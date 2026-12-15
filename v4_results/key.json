@@ -1,0 +1,125 @@
+{
+  "assignments": {
+    "D01": {
+      "A": "after",
+      "B": "before"
+    },
+    "D02": {
+      "A": "before",
+      "B": "after"
+    },
+    "D03": {
+      "A": "before",
+      "B": "after"
+    },
+    "D04": {
+      "A": "before",
+      "B": "after"
+    },
+    "D05": {
+      "A": "after",
+      "B": "before"
+    },
+    "D06": {
+      "A": "before",
+      "B": "after"
+    },
+    "D07": {
+      "A": "before",
+      "B": "after"
+    },
+    "D08": {
+      "A": "after",
+      "B": "before"
+    },
+    "D09": {
+      "A": "before",
+      "B": "after"
+    },
+    "D10": {
+      "A": "after",
+      "B": "before"
+    },
+    "D11": {
+      "A": "after",
+      "B": "before"
+    },
+    "D12": {
+      "A": "before",
+      "B": "after"
+    },
+    "D13": {
+      "A": "before",
+      "B": "after"
+    },
+    "D14": {
+      "A": "before",
+      "B": "after"
+    },
+    "D15": {
+      "A": "after",
+      "B": "before"
+    },
+    "D16": {
+      "A": "before",
+      "B": "after"
+    },
+    "D17": {
+      "A": "after",
+      "B": "before"
+    },
+    "D18": {
+      "A": "after",
+      "B": "before"
+    },
+    "D19": {
+      "A": "after",
+      "B": "before"
+    },
+    "D20": {
+      "A": "before",
+      "B": "after"
+    },
+    "D21": {
+      "A": "before",
+      "B": "after"
+    },
+    "D22": {
+      "A": "before",
+      "B": "after"
+    },
+    "D23": {
+      "A": "before",
+      "B": "after"
+    },
+    "D24": {
+      "A": "after",
+      "B": "before"
+    },
+    "D25": {
+      "A": "before",
+      "B": "after"
+    },
+    "D26": {
+      "A": "after",
+      "B": "before"
+    },
+    "D27": {
+      "A": "after",
+      "B": "before"
+    },
+    "D28": {
+      "A": "before",
+      "B": "after"
+    },
+    "D29": {
+      "A": "before",
+      "B": "after"
+    },
+    "D30": {
+      "A": "after",
+      "B": "before"
+    }
+  },
+  "blind_sha256": "7fc9a16beb923088d31ddb06178d3ff25b8eada1c306af7d07643131eec2e3f4"
+}

@@ -1,0 +1,28 @@
+{
+  "model": "Offline  \u00b7  500,000,000 parameters",
+  "turns": [
+    [
+      "Hi, my name is Wrenley.",
+      "Hi, Wrenley! How is your day going?"
+    ],
+    [
+      "I like taking photos.",
+      "What draws you to taking photos, the light or the moment you capture?"
+    ],
+    [
+      "the first one",
+      "Let's focus on the light. A puddle can put the whole skyline at your feet."
+    ],
+    [
+      "what is my name?",
+      "You asked me to call you Wrenley."
+    ],
+    [
+      "What is 87 + 6?",
+      "93"
+    ]
+  ],
+  "name": "Zero-backpropagation-500m V3",
+  "introduction": "I am Zero-backpropagation-500m V3. I can follow a topic, remember details and work through ideas. What is on your mind?",
+  "after_reset": "I don't know your name yet. What should I call you?"
+}

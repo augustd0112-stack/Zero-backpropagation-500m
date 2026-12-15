@@ -1,0 +1,4122 @@
+{
+  "models": {
+    "listener": {
+      "correct": 2,
+      "n": 120,
+      "accuracy": 0.016666666666666666,
+      "categories": {
+        "quantities": {
+          "correct": 0,
+          "n": 20,
+          "accuracy": 0.0
+        },
+        "money_and_percentages": {
+          "correct": 0,
+          "n": 20,
+          "accuracy": 0.0
+        },
+        "deduction": {
+          "correct": 0,
+          "n": 20,
+          "accuracy": 0.0
+        },
+        "ordering": {
+          "correct": 2,
+          "n": 20,
+          "accuracy": 0.1
+        },
+        "location": {
+          "correct": 0,
+          "n": 20,
+          "accuracy": 0.0
+        },
+        "references": {
+          "correct": 0,
+          "n": 20,
+          "accuracy": 0.0
+        }
+      },
+      "depths": {
+        "2": {
+          "correct": 1,
+          "n": 63,
+          "accuracy": 0.015873015873015872
+        },
+        "3": {
+          "correct": 1,
+          "n": 50,
+          "accuracy": 0.02
+        },
+        "4": {
+          "correct": 0,
+          "n": 4,
+          "accuracy": 0.0
+        },
+        "1": {
+          "correct": 0,
+          "n": 3,
+          "accuracy": 0.0
+        }
+      },
+      "cases": [
+        {
+          "id": "R001",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Four trays hold seven rolls each. We sell nine rolls. How many are left?"
+          ],
+          "replies": [
+            "-9"
+          ],
+          "expected": "19",
+          "actual": "-9",
+          "ok": false
+        },
+        {
+          "id": "R002",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Davi keeps six of his 36 stickers and divides the rest equally among five friends. How many does each friend get?"
+          ],
+          "replies": [
+            "One thing about friendship is that an ordinary phrase can become a private joke after one shared adventure. Which interests you more, the things you have in common or the ways you surprise each other?"
+          ],
+          "expected": "6",
+          "actual": "One thing about friendship is that an ordinary phrase can become a private joke after one shared adventure. Which interests you more, the things you have in common or the ways you surprise each other?",
+          "ok": false
+        },
+        {
+          "id": "R003",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "We packed three large boxes and two small ones.",
+            "A large box fits eight mugs and a small one fits five. If all the boxes are full, how many mugs did we pack?"
+          ],
+          "replies": [
+            "Go on. How did that come up?",
+            "So there's a connection between boxes two small ones and pack. How does that work?"
+          ],
+          "expected": "34",
+          "actual": "So there's a connection between boxes two small ones and pack. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R004",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Nell has 17 shells and I have 13. We pool them and make three equal piles. How many shells per pile?"
+          ],
+          "replies": [
+            "13"
+          ],
+          "expected": "10",
+          "actual": "13",
+          "ok": false
+        },
+        {
+          "id": "R005",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "Tavi picked 11 plums. Rin picked twice as many.",
+            "We ate four of the plums. How many are left altogether?"
+          ],
+          "replies": [
+            "You mentioned Rin picked twice many. What would you like me to know about it?",
+            "-4"
+          ],
+          "expected": "29",
+          "actual": "-4",
+          "ok": false
+        },
+        {
+          "id": "R006",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "A van seats six passengers. What's the fewest vans needed to move 47 passengers in one trip?"
+          ],
+          "replies": [
+            "One thing about travel is that a local bakery can reveal what a neighborhood is like early in the morning. Which interests you more, the places you visit or the people you meet?"
+          ],
+          "expected": "8",
+          "actual": "One thing about travel is that a local bakery can reveal what a neighborhood is like early in the morning. Which interests you more, the places you visit or the people you meet?",
+          "ok": false
+        },
+        {
+          "id": "R007",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "With 53 beads I make as many complete bracelets of eight beads as I can. How many loose beads remain?"
+          ],
+          "replies": [
+            "I'm not sure about many loose beads remain yet. What would you like me to know about it?"
+          ],
+          "expected": "5",
+          "actual": "I'm not sure about many loose beads remain yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R008",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "I bought five dozen eggs.",
+            "Three batches of dough used four eggs each. How many eggs are left?"
+          ],
+          "replies": [
+            "So you bought five dozen eggs. What happened next?",
+            "-4"
+          ],
+          "expected": "48",
+          "actual": "-4",
+          "ok": false
+        },
+        {
+          "id": "R009",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "A printer prints 84 pages in seven minutes at a steady rate. How many pages does it print in three minutes?"
+          ],
+          "replies": [
+            "One thing about document printers is that a pattern of separate black dots can look gray from a distance. Which interests you more, crisp detail or fast output?"
+          ],
+          "expected": "36",
+          "actual": "One thing about document printers is that a pattern of separate black dots can look gray from a distance. Which interests you more, crisp detail or fast output?",
+          "ok": false
+        },
+        {
+          "id": "R010",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "There are six rows of nine chairs. Two chairs in every row are broken. How many chairs work?"
+          ],
+          "replies": [
+            "That sounds frustrating. What was the hardest part?"
+          ],
+          "expected": "42",
+          "actual": "That sounds frustrating. What was the hardest part?",
+          "ok": false
+        },
+        {
+          "id": "R011",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Each of four cabinets has three shelves, each with five jars. How many jars in all?"
+          ],
+          "replies": [
+            "3"
+          ],
+          "expected": "60",
+          "actual": "3",
+          "ok": false
+        },
+        {
+          "id": "R012",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "I've got 70 tiles.",
+            "I use nine for each of two borders.",
+            "The rest go into four equal panels. How many tiles per panel?"
+          ],
+          "replies": [
+            "Go on. What happened next?",
+            "Go on. How did that turn out?",
+            "What about the shape of the land? One possibility is that a reliable river crossing can lead to a natural meeting place for travelers."
+          ],
+          "expected": "13",
+          "actual": "What about the shape of the land? One possibility is that a reliable river crossing can lead to a natural meeting place for travelers.",
+          "ok": false
+        },
+        {
+          "id": "R013",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "A tank held 90 liters. We drained 25 liters in the morning and 18 at night. How many liters remain?"
+          ],
+          "replies": [
+            "90"
+          ],
+          "expected": "47",
+          "actual": "90",
+          "ok": false
+        },
+        {
+          "id": "R014",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "Half of 48 pears were ripe. We ate six ripe pears and split the other ripe ones equally between three bowls. How many ripe pears in each bowl?"
+          ],
+          "replies": [
+            "-6"
+          ],
+          "expected": "6",
+          "actual": "-6",
+          "ok": false
+        },
+        {
+          "id": "R015",
+          "category": "quantities",
+          "depth": 4,
+          "turns": [
+            "I read 12 pages on Monday and five more than that on Tuesday.",
+            "On Wednesday I read three fewer than on Tuesday. How many pages over the three days?"
+          ],
+          "replies": [
+            "Go on. How did that come up?",
+            "What about the characters? One way to explore it is to choose a book and imagine a different opening scene."
+          ],
+          "expected": "43",
+          "actual": "What about the characters? One way to explore it is to choose a book and imagine a different opening scene.",
+          "ok": false
+        },
+        {
+          "id": "R016",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "A bus starts with 19 people. Eight get on, then 12 get off. The bus has 45 seats. How many seats are empty if everyone sits?"
+          ],
+          "replies": [
+            "45"
+          ],
+          "expected": "30",
+          "actual": "45",
+          "ok": false
+        },
+        {
+          "id": "R017",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "A rectangular garden is nine meters long and six meters wide. How many meters of fence go all the way around it?"
+          ],
+          "replies": [
+            "One thing about gardening is that a garden can change color through the year without anything new being planted. Which interests you more, the colors or the way things change over time?"
+          ],
+          "expected": "30",
+          "actual": "One thing about gardening is that a garden can change color through the year without anything new being planted. Which interests you more, the colors or the way things change over time?",
+          "ok": false
+        },
+        {
+          "id": "R018",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "I need 20 paper birds. I've made eight.",
+            "Each remaining bird takes two minutes. How many minutes of work are left?"
+          ],
+          "replies": [
+            "For birds, you could turn a bird call into a pattern of dots. What would you change first?",
+            "2"
+          ],
+          "expected": "24",
+          "actual": "2",
+          "ok": false
+        },
+        {
+          "id": "R019",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "Seven teams have four players each. Three more players join, then five go home. How many players are still there?"
+          ],
+          "replies": [
+            "4"
+          ],
+          "expected": "26",
+          "actual": "4",
+          "ok": false
+        },
+        {
+          "id": "R020",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Four kids each feed six fish. Each fish gets the same number of pellets. If they use 96 pellets altogether, how many pellets per fish?"
+          ],
+          "replies": [
+            "-96"
+          ],
+          "expected": "4",
+          "actual": "-96",
+          "ok": false
+        },
+        {
+          "id": "R021",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "I pay with $50 for three tickets at $12 each. How many dollars in change do I get?"
+          ],
+          "replies": [
+            "One thing about hope is that a small sign of change can give a distant possibility a concrete shape. Which interests you more, imagining a better possibility or seeing a small sign of progress?"
+          ],
+          "expected": "14",
+          "actual": "One thing about hope is that a small sign of change can give a distant possibility a concrete shape. Which interests you more, imagining a better possibility or seeing a small sign of progress?",
+          "ok": false
+        },
+        {
+          "id": "R022",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A jacket costs $80 before a 25 percent discount. What's the sale price in dollars?"
+          ],
+          "replies": [
+            "I'm not sure about discount sale price dollars yet. What would you like me to know about it?"
+          ],
+          "expected": "60",
+          "actual": "I'm not sure about discount sale price dollars yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R023",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A $60 order has a 10% delivery fee added. How many dollars is the total?"
+          ],
+          "replies": [
+            "10"
+          ],
+          "expected": "66",
+          "actual": "10",
+          "ok": false
+        },
+        {
+          "id": "R024",
+          "category": "money_and_percentages",
+          "depth": 1,
+          "turns": [
+            "There are 120 trees in our park. Twenty percent are oaks. How many oaks is that?"
+          ],
+          "replies": [
+            "One thing about forests is that a fallen branch can become a small garden of moss and ferns. Which interests you more, the canopy overhead or the life on the forest floor?"
+          ],
+          "expected": "24",
+          "actual": "One thing about forests is that a fallen branch can become a small garden of moss and ferns. Which interests you more, the canopy overhead or the life on the forest floor?",
+          "ok": false
+        },
+        {
+          "id": "R025",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "The bill came to $48 including an $8 service fee.",
+            "The rest was for five identical lunches. How many dollars did each lunch cost?"
+          ],
+          "replies": [
+            "I can picture the bill. What stood out about the bill?",
+            "A detail about food is that two people at the same table can remember entirely different parts of a meal. What matters more to you, the taste or the memories that come with it?"
+          ],
+          "expected": "8",
+          "actual": "A detail about food is that two people at the same table can remember entirely different parts of a meal. What matters more to you, the taste or the memories that come with it?",
+          "ok": false
+        },
+        {
+          "id": "R026",
+          "category": "money_and_percentages",
+          "depth": 4,
+          "turns": [
+            "Four adults pay $9 each and two children pay $7 each.",
+            "If I pay the whole bill with $100, how many dollars do I get back?"
+          ],
+          "replies": [
+            "You mentioned children pay 7 each. What would you like me to know about it?",
+            "So there's a connection between children pay 7 each and dollars. How does that work?"
+          ],
+          "expected": "50",
+          "actual": "So there's a connection between children pay 7 each and dollars. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R027",
+          "category": "money_and_percentages",
+          "depth": 4,
+          "turns": [
+            "A $200 desk gets a 10% discount, then 20% off the reduced price. How many dollars does it cost now?"
+          ],
+          "replies": [
+            "10"
+          ],
+          "expected": "144",
+          "actual": "10",
+          "ok": false
+        },
+        {
+          "id": "R028",
+          "category": "money_and_percentages",
+          "depth": 1,
+          "turns": [
+            "I finished 15 of the 60 puzzles. What percentage did I finish? Give just the number."
+          ],
+          "replies": [
+            "One thing about logic puzzles is that a clue about where something cannot go can reveal its only possible location. Which interests you more, the first clue or the moment everything fits?"
+          ],
+          "expected": "25",
+          "actual": "One thing about logic puzzles is that a clue about where something cannot go can reveal its only possible location. Which interests you more, the first clue or the moment everything fits?",
+          "ok": false
+        },
+        {
+          "id": "R029",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A backpack costs $90 after 25% off. What was its original price in dollars?"
+          ],
+          "replies": [
+            "I'm not sure about off original price dollars yet. What would you like me to know about it?"
+          ],
+          "expected": "120",
+          "actual": "I'm not sure about off original price dollars yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R030",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "We ordered six sandwiches at $5 each and a $12 fruit platter. Three of us split the bill equally. How many dollars did each pay?"
+          ],
+          "replies": [
+            "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?"
+          ],
+          "expected": "14",
+          "actual": "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?",
+          "ok": false
+        },
+        {
+          "id": "R031",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "There were 150 cupcakes. We sold 40% of them.",
+            "Then we gave away 16 of the unsold ones. How many remain?"
+          ],
+          "replies": [
+            "Go on. What happened next?",
+            "-16"
+          ],
+          "expected": "74",
+          "actual": "-16",
+          "ok": false
+        },
+        {
+          "id": "R032",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "I saved $25 a week for four weeks.",
+            "Then I spent $72 on shoes. How many dollars of those savings are left?"
+          ],
+          "replies": [
+            "So you saved 25 a week for four weeks. How did that come up?",
+            "-72"
+          ],
+          "expected": "28",
+          "actual": "-72",
+          "ok": false
+        },
+        {
+          "id": "R033",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "I have five coins worth 250 cents each. I buy three items at 125 cents each. How many cents do I have left?"
+          ],
+          "replies": [
+            "8"
+          ],
+          "expected": "875",
+          "actual": "8",
+          "ok": false
+        },
+        {
+          "id": "R034",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "Club membership grew by 25% from 40 people. Eight members then left. How many members are there now?"
+          ],
+          "replies": [
+            "One thing about community is that a shared garden gives people a reason to meet across different generations. Which interests you more, a sense of belonging or a chance to improve something together?"
+          ],
+          "expected": "42",
+          "actual": "One thing about community is that a shared garden gives people a reason to meet across different generations. Which interests you more, a sense of belonging or a chance to improve something together?",
+          "ok": false
+        },
+        {
+          "id": "R035",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A book normally costs $14. Today every copy is $2 cheaper. How many dollars for three copies?"
+          ],
+          "replies": [
+            "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+          ],
+          "expected": "36",
+          "actual": "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?",
+          "ok": false
+        },
+        {
+          "id": "R036",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "Half of our 64 tickets went to students. Half of those student tickets were free. How many free student tickets were there?"
+          ],
+          "replies": [
+            "I'm not sure about many free student tickets yet. What would you like me to know about it?"
+          ],
+          "expected": "16",
+          "actual": "I'm not sure about many free student tickets yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R037",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "My goal is $75 and I already have $45. If I save $6 every week, how many more weeks do I need?"
+          ],
+          "replies": [
+            "I don't have your goal yet. What should I remember about weeks?"
+          ],
+          "expected": "5",
+          "actual": "I don't have your goal yet. What should I remember about weeks?",
+          "ok": false
+        },
+        {
+          "id": "R038",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "Eight friends buy a shared gift. Each puts in $6.",
+            "The gift costs $8 less than they collected. Two siblings split the cost of an identical gift equally. How many dollars does each sibling pay?"
+          ],
+          "replies": [
+            "Tell me more about the shared gift.",
+            "A detail about growing up together is that one person can remember the journey while another remembers the destination. What matters more to you, shared memories or the ways people become different?"
+          ],
+          "expected": "20",
+          "actual": "A detail about growing up together is that one person can remember the journey while another remembers the destination. What matters more to you, shared memories or the ways people become different?",
+          "ok": false
+        },
+        {
+          "id": "R039",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A museum has 120 paintings. A quarter are portraits.",
+            "Four more portraits arrive. How many portraits are there now?"
+          ],
+          "replies": [
+            "Tell me more about the quarter.",
+            "What about the colors? One way to explore it is to paint one scene with only three colors."
+          ],
+          "expected": "34",
+          "actual": "What about the colors? One way to explore it is to paint one scene with only three colors.",
+          "ok": false
+        },
+        {
+          "id": "R040",
+          "category": "money_and_percentages",
+          "depth": 4,
+          "turns": [
+            "I have $90 for supplies. I buy six pads at $10 each and three pens at $5 each. How many dollars remain?"
+          ],
+          "replies": [
+            "96"
+          ],
+          "expected": "15",
+          "actual": "96",
+          "ok": false
+        },
+        {
+          "id": "R041",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Every fep is a lom. All loms glow. If Nemi is a fep, does Nemi glow?"
+          ],
+          "replies": [
+            "I'm not sure about Nemi fep Nemi glow yet. What would you like me to know about it?"
+          ],
+          "expected": "yes",
+          "actual": "I'm not sure about Nemi fep Nemi glow yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R042",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "No wooden toy floats in this game. The boat is a wooden toy. Does the boat float in this game?"
+          ],
+          "replies": [
+            "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+          ],
+          "expected": "no",
+          "actual": "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?",
+          "ok": false
+        },
+        {
+          "id": "R043",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "The marble is red, blue or green. It isn't blue.",
+            "It isn't red either. What color is the marble?"
+          ],
+          "replies": [
+            "Tell me more about the marble.",
+            "So there's a connection between blue green isn blue and marble. How does that work?"
+          ],
+          "expected": "green",
+          "actual": "So there's a connection between blue green isn blue and marble. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R044",
+          "category": "deduction",
+          "depth": 1,
+          "turns": [
+            "All poets in the room wear hats. Nilo wears a hat. Does that prove Nilo is a poet?"
+          ],
+          "replies": [
+            "One thing about poetry is that the sounds in a line can imitate the thing it describes. Which interests you more, the images or the sound of the words?"
+          ],
+          "expected": "no",
+          "actual": "One thing about poetry is that the sounds in a line can imitate the thing it describes. Which interests you more, the images or the sound of the words?",
+          "ok": false
+        },
+        {
+          "id": "R045",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "If the bell rings, the dog always wakes up. If the dog wakes up, it barks.",
+            "The bell rang. Did the dog bark?"
+          ],
+          "replies": [
+            "Tell me more about the dog wakes.",
+            "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells."
+          ],
+          "expected": "yes",
+          "actual": "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells.",
+          "ok": false
+        },
+        {
+          "id": "R046",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Every member has a badge. Jora has no badge. Is Jora a member?"
+          ],
+          "replies": [
+            "I'm not sure about Jora badge Jora member yet. What would you like me to know about it?"
+          ],
+          "expected": "no",
+          "actual": "I'm not sure about Jora badge Jora member yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R047",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Exactly one of Daro, Leni and Ovi has the key. Leni doesn't have it and Ovi doesn't either. Who has it?"
+          ],
+          "replies": [
+            "Okay. What is on your mind?"
+          ],
+          "expected": "Daro",
+          "actual": "Okay. What is on your mind?",
+          "ok": false
+        },
+        {
+          "id": "R048",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "Every wug is a dax. No dax can swim.",
+            "Kavi is a wug. Can Kavi swim?"
+          ],
+          "replies": [
+            "Tell me more about the dax.",
+            "What about the rhythm of a stroke? One way to explore it is to compare the wake behind two swimmers in a race."
+          ],
+          "expected": "no",
+          "actual": "What about the rhythm of a stroke? One way to explore it is to compare the wake behind two swimmers in a race.",
+          "ok": false
+        },
+        {
+          "id": "R049",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "If the gate opens, a light flashes. The gate opened. Did a light flash?"
+          ],
+          "replies": [
+            "One thing about light and shadow is that a round shadow can come from a flat disc or a ball. Which interests you more, the shape of a shadow or the colors in a reflection?"
+          ],
+          "expected": "yes",
+          "actual": "One thing about light and shadow is that a round shadow can come from a flat disc or a ball. Which interests you more, the shape of a shadow or the colors in a reflection?",
+          "ok": false
+        },
+        {
+          "id": "R050",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "Vera and Miko each have a different pen, one red and one blue. Miko's pen isn't blue. What color is Vera's pen?"
+          ],
+          "replies": [
+            "One thing about color is that two different shades of blue can suggest two different times of day. Which interests you more, bold contrasts or subtle changes in shade?"
+          ],
+          "expected": "blue",
+          "actual": "One thing about color is that two different shades of blue can suggest two different times of day. Which interests you more, bold contrasts or subtle changes in shade?",
+          "ok": false
+        },
+        {
+          "id": "R051",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Every red box contains a coin. This box is empty. Can it be a red box?"
+          ],
+          "replies": [
+            "I'm not sure about box empty red box yet. What would you like me to know about it?"
+          ],
+          "expected": "no",
+          "actual": "I'm not sure about box empty red box yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R052",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "You need both a pass and a stamp to enter, and that's all you need.",
+            "Oren has a stamp and a pass. Can Oren enter?"
+          ],
+          "replies": [
+            "Tell me more about the stamp.",
+            "Could you walk me through one example of pass stamp enter?"
+          ],
+          "expected": "yes",
+          "actual": "Could you walk me through one example of pass stamp enter?",
+          "ok": false
+        },
+        {
+          "id": "R053",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "One exit is open. The only exits are east and west.",
+            "The west exit is closed. Which exit is open?"
+          ],
+          "replies": [
+            "Tell me more about the only exits.",
+            "So there's a connection between exit and open. How does that work?"
+          ],
+          "expected": "east",
+          "actual": "So there's a connection between exit and open. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R054",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Some musicians are painters. Ruli is a musician. Must Ruli be a painter?"
+          ],
+          "replies": [
+            "One thing about painting is that a patch of bare canvas can stand in for the brightest light. Which interests you more, the colors or the texture of the brushstrokes?"
+          ],
+          "expected": "no",
+          "actual": "One thing about painting is that a patch of bare canvas can stand in for the brightest light. Which interests you more, the colors or the texture of the brushstrokes?",
+          "ok": false
+        },
+        {
+          "id": "R055",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "Every glim is a plin. Every plin is a zed. Every zed can sing. Is a glim able to sing?"
+          ],
+          "replies": [
+            "One thing about singing is that several voices on one note can still sound like distinct people. Which interests you more, the sound of the voice or the feeling behind the words?"
+          ],
+          "expected": "yes",
+          "actual": "One thing about singing is that several voices on one note can still sound like distinct people. Which interests you more, the sound of the voice or the feeling behind the words?",
+          "ok": false
+        },
+        {
+          "id": "R056",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "I packed exactly two different fruits from apple, pear and plum. One was an apple.",
+            "I didn't pack a plum. What was the other fruit?"
+          ],
+          "replies": [
+            "I can picture the apple. What stood out about the apple?",
+            "What about the sweetness? One way to explore it is to arrange an imaginary fruit bowl from tart to sweet."
+          ],
+          "expected": "pear",
+          "actual": "What about the sweetness? One way to explore it is to arrange an imaginary fruit bowl from tart to sweet.",
+          "ok": false
+        },
+        {
+          "id": "R057",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "If the alarm sounds, the screen always turns orange. The screen never turned orange. Did the alarm sound?"
+          ],
+          "replies": [
+            "One thing about everyday sounds is that the same footsteps sound different on carpet and a wooden floor. Which interests you more, a single clear sound or the layers in the background?"
+          ],
+          "expected": "no",
+          "actual": "One thing about everyday sounds is that the same footsteps sound different on carpet and a wooden floor. Which interests you more, a single clear sound or the layers in the background?",
+          "ok": false
+        },
+        {
+          "id": "R058",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "At least one of the two lamps is on. The left lamp is off. Is the right lamp on?"
+          ],
+          "replies": [
+            "I'm not sure about left lamp off lamp yet. What would you like me to know about it?"
+          ],
+          "expected": "yes",
+          "actual": "I'm not sure about left lamp off lamp yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R059",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "Toma, Zeri and Fenn each play one different instrument from flute, harp and drum. Fenn plays harp.",
+            "Zeri plays flute. Who plays drum?"
+          ],
+          "replies": [
+            "One thing about theater is that an empty stage can become a crowded station through sound alone. Which interests you more, the performance or the space around the actors?",
+            "What about the performance? One way to explore it is to read one line as a secret and then a surprise."
+          ],
+          "expected": "Toma",
+          "actual": "What about the performance? One way to explore it is to read one line as a secret and then a surprise.",
+          "ok": false
+        },
+        {
+          "id": "R060",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "In this puzzle a door opens if either button is pressed.",
+            "I press only the second button. Does the door open?"
+          ],
+          "replies": [
+            "One thing about logic puzzles is that a clue about where something cannot go can reveal its only possible location. Which interests you more, the first clue or the moment everything fits?",
+            "Let's focus on the moment everything fits. A clue about where something cannot go can reveal its only possible location."
+          ],
+          "expected": "yes",
+          "actual": "Let's focus on the moment everything fits. A clue about where something cannot go can reveal its only possible location.",
+          "ok": false
+        },
+        {
+          "id": "R061",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Eli is taller than Nara. Nara is taller than Vito. Who is tallest?"
+          ],
+          "replies": [
+            "I'm not sure about Nara taller Vito tallest yet. What would you like me to know about it?"
+          ],
+          "expected": "Eli",
+          "actual": "I'm not sure about Nara taller Vito tallest yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R062",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Mira arrived before Juno but after Pax. Who arrived second?"
+          ],
+          "replies": [
+            "I'm not sure about Juno after Pax arrived yet. What would you like me to know about it?"
+          ],
+          "expected": "Mira",
+          "actual": "I'm not sure about Juno after Pax arrived yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R063",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "A cedar is shorter than an oak. A birch is taller than the oak. Is the cedar taller than the birch?"
+          ],
+          "replies": [
+            "No"
+          ],
+          "expected": "no",
+          "actual": "No",
+          "ok": true
+        },
+        {
+          "id": "R064",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The silver box weighs less than the gold one.",
+            "The gold box is lighter than the copper box. Which box is lightest?"
+          ],
+          "replies": [
+            "You mentioned box weighs less gold. What would you like me to know about it?",
+            "So there's a connection between box weighs less gold and lightest. How does that work?"
+          ],
+          "expected": "silver",
+          "actual": "So there's a connection between box weighs less gold and lightest. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R065",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Suli is older than Buna. Buna is older than Ivo. Ivo is older than Tev. Is Tev younger than Suli?"
+          ],
+          "replies": [
+            "Yes"
+          ],
+          "expected": "yes",
+          "actual": "Yes",
+          "ok": true
+        },
+        {
+          "id": "R066",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Rae finished behind Mo and ahead of Kim. Who finished between Mo and Kim?"
+          ],
+          "replies": [
+            "Between mo and Kim, I'd compare what you gain and what you give up. What matters most to you?"
+          ],
+          "expected": "Rae",
+          "actual": "Between mo and Kim, I'd compare what you gain and what you give up. What matters most to you?",
+          "ok": false
+        },
+        {
+          "id": "R067",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The coffee costs more than the tea but less than the juice. Which drink is cheapest?"
+          ],
+          "replies": [
+            "I'm not sure about less juice drink cheapest yet. What would you like me to know about it?"
+          ],
+          "expected": "tea",
+          "actual": "I'm not sure about less juice drink cheapest yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R068",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Ola stands ahead of Nox in line. Piri stands ahead of Ola.",
+            "Zim stands behind Nox. Who is first among the four?"
+          ],
+          "replies": [
+            "You mentioned line Piri stands Ola. What would you like me to know about it?",
+            "So there's a connection between line Piri stands Ola and four. How does that work?"
+          ],
+          "expected": "Piri",
+          "actual": "So there's a connection between line Piri stands Ola and four. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R069",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The green car is faster than the black car. The white car is slower than the black one. Is white faster than green?"
+          ],
+          "replies": [
+            "One thing about cars is that the shape of a window changes how much of the surroundings passengers can see. Which interests you more, the shape of the design or how the interior feels?"
+          ],
+          "expected": "no",
+          "actual": "One thing about cars is that the shape of a window changes how much of the surroundings passengers can see. Which interests you more, the shape of the design or how the interior feels?",
+          "ok": false
+        },
+        {
+          "id": "R070",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Lio scored 20 points. Joss scored four more than Lio. Anu scored two fewer than Joss. Who scored the most?"
+          ],
+          "replies": [
+            "I'm not sure about fewer Joss scored most yet. What would you like me to know about it?"
+          ],
+          "expected": "Joss",
+          "actual": "I'm not sure about fewer Joss scored most yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R071",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Reading from left to right, the pear is before the plum, and the peach comes after the plum. Which fruit is in the middle?"
+          ],
+          "replies": [
+            "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?"
+          ],
+          "expected": "plum",
+          "actual": "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?",
+          "ok": false
+        },
+        {
+          "id": "R072",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The four runners finished in this order, first to last. Ava, Neri, Pavo, Ilan.",
+            "Ava was disqualified and removed from the results. Who is now first?"
+          ],
+          "replies": [
+            "You did it! What are you most proud of with the four runners?",
+            "What about finding a steady rhythm? One way to explore it is to design an imaginary route through your favorite scenery."
+          ],
+          "expected": "Neri",
+          "actual": "What about finding a steady rhythm? One way to explore it is to design an imaginary route through your favorite scenery.",
+          "ok": false
+        },
+        {
+          "id": "R073",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The library opens earlier than the bakery.",
+            "The bakery opens before the cafe. Does the cafe open later than the library?"
+          ],
+          "replies": [
+            "Tell me more about the bakery.",
+            "A detail about reading is that a letter inside a novel can give a different account of the same scene. What matters more to you, the characters or the world they live in?"
+          ],
+          "expected": "yes",
+          "actual": "A detail about reading is that a letter inside a novel can give a different account of the same scene. What matters more to you, the characters or the world they live in?",
+          "ok": false
+        },
+        {
+          "id": "R074",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "The gray book is on top of the pink book. The pink book is on top of the tan one. The tan book is on top of the blue one. Which book is highest?"
+          ],
+          "replies": [
+            "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+          ],
+          "expected": "gray",
+          "actual": "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?",
+          "ok": false
+        },
+        {
+          "id": "R075",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Yara is younger than Kiro but older than Luma. Who is oldest?"
+          ],
+          "replies": [
+            "I'm not sure about Kiro older Luma oldest yet. What would you like me to know about it?"
+          ],
+          "expected": "Kiro",
+          "actual": "I'm not sure about Kiro older Luma oldest yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R076",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The train leaves after the bus. The ferry leaves before the bus. Does the train leave before the ferry?"
+          ],
+          "replies": [
+            "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+          ],
+          "expected": "no",
+          "actual": "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?",
+          "ok": false
+        },
+        {
+          "id": "R077",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Dena got 16 votes. Pella got three fewer votes than Dena.",
+            "Rafi got two more than Pella. Who won the most votes?"
+          ],
+          "replies": [
+            "Go on. What happened next?",
+            "So there's a connection between three fewer votes Dena and votes. How does that work?"
+          ],
+          "expected": "Dena",
+          "actual": "So there's a connection between three fewer votes Dena and votes. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R078",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Art is right after math. Music is right before math. Which class is between the other two?"
+          ],
+          "replies": [
+            "Between between and two, which fits your priorities better, the subjects you enjoy or the people you learn with?"
+          ],
+          "expected": "math",
+          "actual": "Between between and two, which fits your priorities better, the subjects you enjoy or the people you learn with?",
+          "ok": false
+        },
+        {
+          "id": "R079",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Zuri is slower than Pio. Kemi is faster than Pio.",
+            "Nash is faster than Kemi. Who is slowest?"
+          ],
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "So there's a connection between Pio Kemi faster Pio and slowest. How does that work?"
+          ],
+          "expected": "Zuri",
+          "actual": "So there's a connection between Pio Kemi faster Pio and slowest. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R080",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The east trail is longer than the north trail. The west trail is longer than the east trail. Which trail is longest?"
+          ],
+          "replies": [
+            "One thing about hiking is that a landmark can look surprisingly different on the return journey. Which interests you more, the view at the end or the small discoveries along the way?"
+          ],
+          "expected": "west",
+          "actual": "One thing about hiking is that a landmark can look surprisingly different on the return journey. Which interests you more, the view at the end or the small discoveries along the way?",
+          "ok": false
+        },
+        {
+          "id": "R081",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "I put my keys in a bag. I carried the bag to the kitchen. In which room are the keys?"
+          ],
+          "replies": [
+            "One thing about playing piano is that a note can keep ringing under a new melody when the pedal is held. Which interests you more, the melody or the harmony underneath it?"
+          ],
+          "expected": "kitchen",
+          "actual": "One thing about playing piano is that a note can keep ringing under a new melody when the pedal is held. Which interests you more, the melody or the harmony underneath it?",
+          "ok": false
+        },
+        {
+          "id": "R082",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "Lari is in the office with a kite.",
+            "Lari takes the kite to the garden and leaves it there.",
+            "Lari goes back to the office. Where is the kite?"
+          ],
+          "replies": [
+            "Got it. I'll remember that location.",
+            "What else stands out about the garden?",
+            "I'm not sure about Lari goes office kite yet. What is it like?"
+          ],
+          "expected": "garden",
+          "actual": "I'm not sure about Lari goes office kite yet. What is it like?",
+          "ok": false
+        },
+        {
+          "id": "R083",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "I face north and make two right turns of 90 degrees each. Which way am I facing?"
+          ],
+          "replies": [
+            "I'm not sure about 90 degrees each facing yet. What would you like me to know about it?"
+          ],
+          "expected": "south",
+          "actual": "I'm not sure about 90 degrees each facing yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R084",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "Pia walks three blocks west and one block east. In which direction is she from her start?"
+          ],
+          "replies": [
+            "I'm not sure about west block east direction yet. What would you like me to know about it?"
+          ],
+          "expected": "west",
+          "actual": "I'm not sure about west block east direction yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R085",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "The coin is in a cup on the desk. I take the coin out and set it on the desk.",
+            "I move the empty cup to the shelf. What is the coin resting on?"
+          ],
+          "replies": [
+            "Tell me more about the desk.",
+            "So there's a connection between take coin set desk and resting. How does that work?"
+          ],
+          "expected": "desk",
+          "actual": "So there's a connection between take coin set desk and resting. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R086",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "There is a note in a tin. The tin is in a trunk.",
+            "I move the trunk to the attic. In which room is the note?"
+          ],
+          "replies": [
+            "Got it. I'll remember that location.",
+            "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?"
+          ],
+          "expected": "attic",
+          "actual": "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?",
+          "ok": false
+        },
+        {
+          "id": "R087",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "The cafe is east of the bank. The school is east of the cafe. Which direction is the school from the bank?"
+          ],
+          "replies": [
+            "One thing about restaurants is that the layout of the tables can change how a conversation feels. Which interests you more, the food or the atmosphere?"
+          ],
+          "expected": "east",
+          "actual": "One thing about restaurants is that the layout of the tables can change how a conversation feels. Which interests you more, the food or the atmosphere?",
+          "ok": false
+        },
+        {
+          "id": "R088",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "Vana leaves a scarf in the hall and goes to the garden.",
+            "Beri joins Vana there. Where is the scarf?"
+          ],
+          "replies": [
+            "Tell me more about the garden.",
+            "What about the colors? One way to explore it is to design a tiny garden around two contrasting colors."
+          ],
+          "expected": "hall",
+          "actual": "What about the colors? One way to explore it is to design a tiny garden around two contrasting colors.",
+          "ok": false
+        },
+        {
+          "id": "R089",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I start facing west.",
+            "I turn left, then turn around. Which compass direction am I facing?"
+          ],
+          "replies": [
+            "So you start facing west. How did that come up?",
+            "Could you walk me through one example of facing west?"
+          ],
+          "expected": "north",
+          "actual": "Could you walk me through one example of facing west?",
+          "ok": false
+        },
+        {
+          "id": "R090",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "Neko puts a ball in a basket in the yard. Pavi carries the basket into the kitchen.",
+            "Then Pavi moves it to the garage. Where is the ball now?"
+          ],
+          "replies": [
+            "Tell me more about the kitchen.",
+            "What about following a recipe? One way to explore it is to plan a meal with something creamy and something crunchy."
+          ],
+          "expected": "garage",
+          "actual": "What about following a recipe? One way to explore it is to plan a meal with something creamy and something crunchy.",
+          "ok": false
+        },
+        {
+          "id": "R091",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I walk seven steps north, five south and two more north. How many steps north of my starting point am I?"
+          ],
+          "replies": [
+            "I'm not sure about many steps north starting yet. What would you like me to know about it?"
+          ],
+          "expected": "4",
+          "actual": "I'm not sure about many steps north starting yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R092",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "The dog follows Remi everywhere. Remi goes from the yard to the shed.",
+            "Remi returns to the yard. Where is the dog now?"
+          ],
+          "replies": [
+            "Tell me more about the shed.",
+            "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells."
+          ],
+          "expected": "yard",
+          "actual": "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells.",
+          "ok": false
+        },
+        {
+          "id": "R093",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "The notebook was on the couch. I took it into the bedroom.",
+            "I took my phone to the kitchen and left the notebook where it was. Which room has the notebook?"
+          ],
+          "replies": [
+            "I can picture the bedroom. What stood out about the bedroom?",
+            "A detail about taking notes is that a question in the margin can give you a place to restart later. What matters more to you, capturing details or seeing how the ideas connect?"
+          ],
+          "expected": "bedroom",
+          "actual": "A detail about taking notes is that a question in the margin can give you a place to restart later. What matters more to you, capturing details or seeing how the ideas connect?",
+          "ok": false
+        },
+        {
+          "id": "R094",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "The pond is north of the cabin. The barn is south of the cabin. Which direction is the barn from the pond?"
+          ],
+          "replies": [
+            "I'm not sure about cabin direction barn pond yet. What would you like me to know about it?"
+          ],
+          "expected": "south",
+          "actual": "I'm not sure about cabin direction barn pond yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R095",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I move a ring from a drawer into a box.",
+            "Then I put the ring back where I found it. Where is the ring?"
+          ],
+          "replies": [
+            "So you move a ring from a drawer into a box. How did that come up?",
+            "So there's a connection between move ring drawer box and ring. How does that work?"
+          ],
+          "expected": "drawer",
+          "actual": "So there's a connection between move ring drawer box and ring. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R096",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I face east, turn right, then turn right again. Which way do I face?"
+          ],
+          "replies": [
+            "I'm not sure about east turn turn face yet. What would you like me to know about it?"
+          ],
+          "expected": "west",
+          "actual": "I'm not sure about east turn turn face yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R097",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I hide a bead under a red cup. A blue cup is next to it.",
+            "I slide both cups so they swap positions, keeping the bead under its cup. What color cup covers the bead now?"
+          ],
+          "replies": [
+            "Tell me more about the blue cup.",
+            "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?"
+          ],
+          "expected": "red",
+          "actual": "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?",
+          "ok": false
+        },
+        {
+          "id": "R098",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "Fira gives her backpack to Hugo at school.",
+            "Hugo walks with it to the park while Fira goes home. Where is the backpack?"
+          ],
+          "replies": [
+            "Tell me more about her backpack.",
+            "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?"
+          ],
+          "expected": "park",
+          "actual": "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?",
+          "ok": false
+        },
+        {
+          "id": "R099",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "The train travels from the station to the harbor.",
+            "It goes back to its starting point. Where is it now?"
+          ],
+          "replies": [
+            "Tell me more about the harbor.",
+            "I'm not sure about goes starting yet. What makes it interesting to you?"
+          ],
+          "expected": "station",
+          "actual": "I'm not sure about goes starting yet. What makes it interesting to you?",
+          "ok": false
+        },
+        {
+          "id": "R100",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I go five blocks east, two north and two south. What direction am I from where I began?"
+          ],
+          "replies": [
+            "I'm not sure about two south direction began yet. What would you like me to know about it?"
+          ],
+          "expected": "east",
+          "actual": "I'm not sure about two south direction began yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R101",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "Mavi has a rabbit named Tobo. Tobo likes lime best of all colors.",
+            "What's the favorite color of Mavi's rabbit?"
+          ],
+          "replies": [
+            "Tobo is a fun name for a rabbit. What is Tobo like?",
+            "I don't have your favorite color yet. What should I remember about rabbit?"
+          ],
+          "expected": "lime",
+          "actual": "I don't have your favorite color yet. What should I remember about rabbit?",
+          "ok": false
+        },
+        {
+          "id": "R102",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "The editor is Ceri. The editor picked the cover.",
+            "Who picked the cover?"
+          ],
+          "replies": [
+            "Tell me more about the cover.",
+            "What about keyboard shortcuts? One way to explore it is to design an editor with only three visible controls."
+          ],
+          "expected": "Ceri",
+          "actual": "What about keyboard shortcuts? One way to explore it is to design an editor with only three visible controls.",
+          "ok": false
+        },
+        {
+          "id": "R103",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Halu owns a bike called Arrow. Arrow has a violet frame.",
+            "Halu lends the bike to Bex. What color is the frame of the bike Bex borrowed?"
+          ],
+          "replies": [
+            "So you call it Arrow. How would you describe it to someone who has never seen it?",
+            "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?"
+          ],
+          "expected": "violet",
+          "actual": "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?",
+          "ok": false
+        },
+        {
+          "id": "R104",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "My sister's name is Rika. Her coach is Mora.",
+            "Rika practices on Fridays. Who coaches my sister?"
+          ],
+          "replies": [
+            "So Rika is in your family. What do you two like to do together?",
+            "You mentioned Rika."
+          ],
+          "expected": "Mora",
+          "actual": "You mentioned Rika.",
+          "ok": false
+        },
+        {
+          "id": "R105",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "Ena plays piano. Voll plays cello.",
+            "My neighbor is Ena. What instrument does my neighbor play?"
+          ],
+          "replies": [
+            "One thing about orchestral music is that a single triangle can stand out above a whole group of strings. Which interests you more, a single instrument standing out or the sound of the whole group?",
+            "What about a single instrument standing out? One way to explore it is to follow one instrument through a piece of music."
+          ],
+          "expected": "piano",
+          "actual": "What about a single instrument standing out? One way to explore it is to follow one instrument through a piece of music.",
+          "ok": false
+        },
+        {
+          "id": "R106",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Rovo's dog is called Wren. Nessa's dog is called Puck.",
+            "The first dog I mentioned won a ribbon. What's the winning dog's name?"
+          ],
+          "replies": [
+            "Puck is a fun name for a dog. What is Puck like?",
+            "Your dog is called Puck."
+          ],
+          "expected": "Wren",
+          "actual": "Your dog is called Puck.",
+          "ok": false
+        },
+        {
+          "id": "R107",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "My old tent was orange. I replaced it with a blue tent.",
+            "I lent the new one to Kela. What color tent did Kela borrow?"
+          ],
+          "replies": [
+            "I can picture the blue tent. What stood out about the blue tent?",
+            "What about the quiet? One way to explore it is to plan a campsite for a group with different interests."
+          ],
+          "expected": "blue",
+          "actual": "What about the quiet? One way to explore it is to plan a campsite for a group with different interests.",
+          "ok": false
+        },
+        {
+          "id": "R108",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Ami gave a map to Theo.",
+            "Theo handed it to Lumi. Who has the map now?"
+          ],
+          "replies": [
+            "I can picture the map. What stood out about the map?",
+            "What about the shape of the land? One way to explore it is to draw an imaginary island and choose a site for a town."
+          ],
+          "expected": "Lumi",
+          "actual": "What about the shape of the land? One way to explore it is to draw an imaginary island and choose a site for a town.",
+          "ok": false
+        },
+        {
+          "id": "R109",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "At lunch, Sora ordered rice and Meli ordered soup.",
+            "They swapped meals before eating. What did Meli eat?"
+          ],
+          "replies": [
+            "One thing about rice dishes is that the same grain can be the base of a savory lunch or a sweet pudding. Which interests you more, the texture of the rice or the flavors around it?",
+            "What about the texture of the rice? One way to explore it is to invent a rice bowl using three different colors."
+          ],
+          "expected": "rice",
+          "actual": "What about the texture of the rice? One way to explore it is to invent a rice bowl using three different colors.",
+          "ok": false
+        },
+        {
+          "id": "R110",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "The little cabin is made of pine. The big cabin is made of maple.",
+            "Gavi stayed in the larger one. What wood was Gavi's cabin made of?"
+          ],
+          "replies": [
+            "I can picture the big cabin. What stood out about the big cabin?",
+            "So there's a connection between pine big cabin maple and cabin. How does that work?"
+          ],
+          "expected": "maple",
+          "actual": "So there's a connection between pine big cabin maple and cabin. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R111",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "Taro's mother is Naya. Taro has a daughter named Omi.",
+            "Who is Omi's paternal grandmother if Taro is her father?"
+          ],
+          "replies": [
+            "So you call it Omi. What do you want people to notice first about Omi?",
+            "What about the everyday routines? One way to explore it is to ask a relative about a favorite childhood game."
+          ],
+          "expected": "Naya",
+          "actual": "What about the everyday routines? One way to explore it is to ask a relative about a favorite childhood game.",
+          "ok": false
+        },
+        {
+          "id": "R112",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "My lesson was set for Monday.",
+            "We moved it one day later. What day is it now?"
+          ],
+          "replies": [
+            "I can picture your lesson. What stood out about your lesson?",
+            "So there's a connection between lesson set Monday and later. How does that work?"
+          ],
+          "expected": "Tuesday",
+          "actual": "So there's a connection between lesson set Monday and later. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R113",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Sela paints. Zeno sings. Kori dances.",
+            "The singer is also our driver. Who drives us?"
+          ],
+          "replies": [
+            "One thing about painting is that a patch of bare canvas can stand in for the brightest light. Which interests you more, the colors or the texture of the brushstrokes?",
+            "A detail about singing is that several voices on one note can still sound like distinct people. What matters more to you, the sound of the voice or the feeling behind the words?"
+          ],
+          "expected": "Zeno",
+          "actual": "A detail about singing is that several voices on one note can still sound like distinct people. What matters more to you, the sound of the voice or the feeling behind the words?",
+          "ok": false
+        },
+        {
+          "id": "R114",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Our two cats are Pepper and Mint. Mint is the younger cat.",
+            "The older cat sleeps on my bed. Which cat sleeps there?"
+          ],
+          "replies": [
+            "Tell me more about the younger cat.",
+            "You mentioned a cat."
+          ],
+          "expected": "Pepper",
+          "actual": "You mentioned a cat.",
+          "ok": false
+        },
+        {
+          "id": "R115",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "I wanted to learn violin, but I signed up for drums instead.",
+            "My friend joined the same class as me. What instrument is my friend learning?"
+          ],
+          "replies": [
+            "Go on. How did that come up?",
+            "I don't have your friend yet. What should I remember about learning?"
+          ],
+          "expected": "drums",
+          "actual": "I don't have your friend yet. What should I remember about learning?",
+          "ok": false
+        },
+        {
+          "id": "R116",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "The jars marked A and B hold peach jam and fig jam respectively.",
+            "Zala opened the first jar. What fruit was in the jam she opened?"
+          ],
+          "replies": [
+            "Tell me more about the jars marked.",
+            "A detail about fruit is that the outside of a fruit gives only a hint of the pattern inside. What matters more to you, the sweetness or the fresh sharp flavors?"
+          ],
+          "expected": "peach",
+          "actual": "A detail about fruit is that the outside of a fruit gives only a hint of the pattern inside. What matters more to you, the sweetness or the fresh sharp flavors?",
+          "ok": false
+        },
+        {
+          "id": "R117",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Ado and Runi are twins. Runi wears glasses and Ado doesn't.",
+            "I lent a pencil to the twin with glasses. Who borrowed my pencil?"
+          ],
+          "replies": [
+            "You mentioned wears glasses Ado doesn. What would you like me to know about it?",
+            "A detail about drawing is that the gap between two fingers is a shape you can draw too. What matters more to you, the shapes or the character of the lines?"
+          ],
+          "expected": "Runi",
+          "actual": "A detail about drawing is that the gap between two fingers is a shape you can draw too. What matters more to you, the shapes or the character of the lines?",
+          "ok": false
+        },
+        {
+          "id": "R118",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "My dog has a green leash and my cat has a yellow collar.",
+            "My dog is named Zib. What color is Zib's leash?"
+          ],
+          "replies": [
+            "Tell me more about the yellow collar.",
+            "I don't have your dog yet. What should I remember about leash?"
+          ],
+          "expected": "green",
+          "actual": "I don't have your dog yet. What should I remember about leash?",
+          "ok": false
+        },
+        {
+          "id": "R119",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "I thought our guide was Bina.",
+            "Correction, our guide is Mako. Bina is our cook.",
+            "Who's showing us around?"
+          ],
+          "replies": [
+            "So you thought your guide was Bina. What stood out about your guide?",
+            "What else stands out about your cook?",
+            "What about following a recipe? One possibility is that a single change in texture can lead to a very different feel for a familiar dish."
+          ],
+          "expected": "Mako",
+          "actual": "What about following a recipe? One possibility is that a single change in texture can lead to a very different feel for a familiar dish.",
+          "ok": false
+        },
+        {
+          "id": "R120",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Jani likes tea with honey. Peli drinks it with lemon.",
+            "I made the same tea as Jani. What did I add to it?"
+          ],
+          "replies": [
+            "You mentioned honey Peli drinks lemon. What would you like me to know about it?",
+            "I'm not sure about same tea Jani add yet. What makes it interesting to you?"
+          ],
+          "expected": "honey",
+          "actual": "I'm not sure about same tea Jani add yet. What makes it interesting to you?",
+          "ok": false
+        }
+      ],
+      "metrics": {
+        "path": "models/listener-500m.npz",
+        "load_ms": 2062.1174000000337,
+        "turns": 181,
+        "nonempty": 181,
+        "unique": 166,
+        "unique_nonempty": 166,
+        "median_ms": 438.7471000000005,
+        "p95_ms": 542.1272999999474,
+        "total_reply_ms": 78397.10049999985,
+        "latencies_ms": [
+          194.26369999996496,
+          158.67610000009336,
+          268.6455999998998,
+          394.73950000001423,
+          321.87580000004345,
+          293.3906000000661,
+          373.5847000000376,
+          373.01239999987956,
+          403.71329999993577,
+          421.9069999999192,
+          309.2563000000155,
+          426.8529999999373,
+          471.6803000001164,
+          381.99039999994966,
+          350.6778999999369,
+          298.5844999998335,
+          386.7615999999998,
+          369.5185000001402,
+          427.74050000002717,
+          387.7895000000535,
+          404.48019999985263,
+          479.7576000000845,
+          458.6653000001206,
+          387.85680000000866,
+          332.100999999966,
+          373.74980000004143,
+          469.78809999995974,
+          397.2920000001068,
+          408.9908999999352,
+          460.94749999997475,
+          424.1008999999849,
+          415.4687999998714,
+          357.4851000000763,
+          388.89049999988856,
+          406.31340000004457,
+          475.7361000001765,
+          475.5517000000964,
+          352.81780000013896,
+          290.65700000001016,
+          409.88640000000487,
+          365.24420000000646,
+          379.01609999994434,
+          452.85760000001574,
+          407.09450000008474,
+          382.5423000000683,
+          388.23520000005374,
+          387.1563000000151,
+          327.4171999998998,
+          368.8250000000153,
+          499.0306999998211,
+          323.65550000008625,
+          405.2715000000262,
+          388.17669999980353,
+          420.1514999999745,
+          355.23369999987153,
+          452.9801999999563,
+          424.40090000013697,
+          491.91670000004706,
+          430.72289999986424,
+          404.03089999995245,
+          443.715500000053,
+          570.4158999999436,
+          479.2684999999892,
+          391.8389999998908,
+          461.90610000007837,
+          521.3753000000452,
+          438.7471000000005,
+          404.8341000000164,
+          461.86489999990954,
+          435.21529999998165,
+          443.0408999999145,
+          416.7069000000083,
+          466.43620000008923,
+          407.96399999999267,
+          437.87879999990764,
+          429.867300000069,
+          330.41750000006687,
+          357.57200000011835,
+          238.8424999999188,
+          237.0418000000427,
+          204.6419999999216,
+          272.81360000006316,
+          404.7238999999081,
+          441.9826999999259,
+          386.76970000005895,
+          453.08909999994285,
+          434.8806999998942,
+          436.0719999999674,
+          417.90629999991324,
+          386.6078999999445,
+          423.6077999998997,
+          461.4727999999104,
+          543.7726000000112,
+          516.0398000000441,
+          414.6567000000232,
+          414.5340000000033,
+          407.79619999989336,
+          429.85750000002554,
+          534.147300000086,
+          469.51120000017,
+          511.13249999980326,
+          444.96399999979985,
+          451.1690000001636,
+          448.31020000015087,
+          427.35349999998107,
+          427.3381000000427,
+          573.8464000000931,
+          512.0746999998573,
+          486.4187000000584,
+          463.06540000000496,
+          505.7885000001079,
+          524.2782999998781,
+          451.41209999997045,
+          433.19980000001124,
+          447.19390000000203,
+          464.3848999999136,
+          434.93980000016563,
+          465.70040000005974,
+          379.80719999995927,
+          397.2924000001967,
+          398.47839999993084,
+          504.5052999998916,
+          507.9808000000412,
+          480.57489999996506,
+          568.3618000000479,
+          524.6296999998776,
+          392.5605000001724,
+          458.8659999999436,
+          556.443199999876,
+          527.2860000000037,
+          444.9216000000433,
+          516.5951000001314,
+          545.162499999833,
+          483.9065000001028,
+          430.9636999998929,
+          387.28489999994054,
+          501.74889999993866,
+          503.5389000001942,
+          430.9349000000111,
+          495.711700000129,
+          452.71649999995134,
+          362.8525999999965,
+          288.2093000000623,
+          362.89479999982177,
+          426.31649999998444,
+          542.1272999999474,
+          521.4450999999372,
+          452.04039999998713,
+          441.5922999999111,
+          497.7117000000817,
+          488.3852000000388,
+          519.8143999998592,
+          447.3407999998926,
+          507.5676999999814,
+          448.86899999983143,
+          445.20920000013575,
+          496.94350000004306,
+          463.80389999990257,
+          471.65640000002895,
+          495.1995999999781,
+          468.8767000000098,
+          432.6487000000725,
+          382.9032000001007,
+          459.8536000000877,
+          496.570199999951,
+          456.45059999992554,
+          480.9338000000025,
+          571.3955999999598,
+          576.1183999998138,
+          643.2212000001982,
+          483.01370000012867,
+          473.5395000000153,
+          473.43019999993885,
+          482.0568000000094,
+          521.4650999998867,
+          492.2900000001391,
+          463.2770000000619,
+          464.0873000000738,
+          468.08610000016415,
+          470.3999000000749,
+          524.6705000001839
+        ],
+        "peak_rss_bytes": 1386450944,
+        "peak_rss_mib": 1322.22265625
+      }
+    },
+    "v3": {
+      "correct": 18,
+      "n": 120,
+      "accuracy": 0.15,
+      "categories": {
+        "quantities": {
+          "correct": 2,
+          "n": 20,
+          "accuracy": 0.1
+        },
+        "money_and_percentages": {
+          "correct": 5,
+          "n": 20,
+          "accuracy": 0.25
+        },
+        "deduction": {
+          "correct": 1,
+          "n": 20,
+          "accuracy": 0.05
+        },
+        "ordering": {
+          "correct": 5,
+          "n": 20,
+          "accuracy": 0.25
+        },
+        "location": {
+          "correct": 5,
+          "n": 20,
+          "accuracy": 0.25
+        },
+        "references": {
+          "correct": 0,
+          "n": 20,
+          "accuracy": 0.0
+        }
+      },
+      "depths": {
+        "2": {
+          "correct": 12,
+          "n": 63,
+          "accuracy": 0.19047619047619047
+        },
+        "3": {
+          "correct": 5,
+          "n": 50,
+          "accuracy": 0.1
+        },
+        "4": {
+          "correct": 1,
+          "n": 4,
+          "accuracy": 0.25
+        },
+        "1": {
+          "correct": 0,
+          "n": 3,
+          "accuracy": 0.0
+        }
+      },
+      "cases": [
+        {
+          "id": "R001",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Four trays hold seven rolls each. We sell nine rolls. How many are left?"
+          ],
+          "replies": [
+            "19"
+          ],
+          "expected": "19",
+          "actual": "19",
+          "ok": true
+        },
+        {
+          "id": "R002",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Davi keeps six of his 36 stickers and divides the rest equally among five friends. How many does each friend get?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "6",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R003",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "We packed three large boxes and two small ones.",
+            "A large box fits eight mugs and a small one fits five. If all the boxes are full, how many mugs did we pack?"
+          ],
+          "replies": [
+            "Go on. How did that come up?",
+            "So there's a connection between boxes two small ones and pack. How does that work?"
+          ],
+          "expected": "34",
+          "actual": "So there's a connection between boxes two small ones and pack. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R004",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Nell has 17 shells and I have 13. We pool them and make three equal piles. How many shells per pile?"
+          ],
+          "replies": [
+            "13"
+          ],
+          "expected": "10",
+          "actual": "13",
+          "ok": false
+        },
+        {
+          "id": "R005",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "Tavi picked 11 plums. Rin picked twice as many.",
+            "We ate four of the plums. How many are left altogether?"
+          ],
+          "replies": [
+            "You mentioned Rin picked twice many. What would you like me to know about it?",
+            "-4"
+          ],
+          "expected": "29",
+          "actual": "-4",
+          "ok": false
+        },
+        {
+          "id": "R006",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "A van seats six passengers. What's the fewest vans needed to move 47 passengers in one trip?"
+          ],
+          "replies": [
+            "One thing about travel is that a local bakery can reveal what a neighborhood is like early in the morning. Which interests you more, the places you visit or the people you meet?"
+          ],
+          "expected": "8",
+          "actual": "One thing about travel is that a local bakery can reveal what a neighborhood is like early in the morning. Which interests you more, the places you visit or the people you meet?",
+          "ok": false
+        },
+        {
+          "id": "R007",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "With 53 beads I make as many complete bracelets of eight beads as I can. How many loose beads remain?"
+          ],
+          "replies": [
+            "I'm not sure about many loose beads remain yet. What would you like me to know about it?"
+          ],
+          "expected": "5",
+          "actual": "I'm not sure about many loose beads remain yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R008",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "I bought five dozen eggs.",
+            "Three batches of dough used four eggs each. How many eggs are left?"
+          ],
+          "replies": [
+            "So you bought five dozen eggs. What happened next?",
+            "12"
+          ],
+          "expected": "48",
+          "actual": "12",
+          "ok": false
+        },
+        {
+          "id": "R009",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "A printer prints 84 pages in seven minutes at a steady rate. How many pages does it print in three minutes?"
+          ],
+          "replies": [
+            "36"
+          ],
+          "expected": "36",
+          "actual": "36",
+          "ok": true
+        },
+        {
+          "id": "R010",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "There are six rows of nine chairs. Two chairs in every row are broken. How many chairs work?"
+          ],
+          "replies": [
+            "52"
+          ],
+          "expected": "42",
+          "actual": "52",
+          "ok": false
+        },
+        {
+          "id": "R011",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Each of four cabinets has three shelves, each with five jars. How many jars in all?"
+          ],
+          "replies": [
+            "3"
+          ],
+          "expected": "60",
+          "actual": "3",
+          "ok": false
+        },
+        {
+          "id": "R012",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "I've got 70 tiles.",
+            "I use nine for each of two borders.",
+            "The rest go into four equal panels. How many tiles per panel?"
+          ],
+          "replies": [
+            "Go on. What happened next?",
+            "Go on. How did that turn out?",
+            "What about the shape of the land? One possibility is that a reliable river crossing can lead to a natural meeting place for travelers."
+          ],
+          "expected": "13",
+          "actual": "What about the shape of the land? One possibility is that a reliable river crossing can lead to a natural meeting place for travelers.",
+          "ok": false
+        },
+        {
+          "id": "R013",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "A tank held 90 liters. We drained 25 liters in the morning and 18 at night. How many liters remain?"
+          ],
+          "replies": [
+            "133"
+          ],
+          "expected": "47",
+          "actual": "133",
+          "ok": false
+        },
+        {
+          "id": "R014",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "Half of 48 pears were ripe. We ate six ripe pears and split the other ripe ones equally between three bowls. How many ripe pears in each bowl?"
+          ],
+          "replies": [
+            "-6"
+          ],
+          "expected": "6",
+          "actual": "-6",
+          "ok": false
+        },
+        {
+          "id": "R015",
+          "category": "quantities",
+          "depth": 4,
+          "turns": [
+            "I read 12 pages on Monday and five more than that on Tuesday.",
+            "On Wednesday I read three fewer than on Tuesday. How many pages over the three days?"
+          ],
+          "replies": [
+            "What has kept you reading?",
+            "0"
+          ],
+          "expected": "43",
+          "actual": "0",
+          "ok": false
+        },
+        {
+          "id": "R016",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "A bus starts with 19 people. Eight get on, then 12 get off. The bus has 45 seats. How many seats are empty if everyone sits?"
+          ],
+          "replies": [
+            "45"
+          ],
+          "expected": "30",
+          "actual": "45",
+          "ok": false
+        },
+        {
+          "id": "R017",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "A rectangular garden is nine meters long and six meters wide. How many meters of fence go all the way around it?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "30",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R018",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "I need 20 paper birds. I've made eight.",
+            "Each remaining bird takes two minutes. How many minutes of work are left?"
+          ],
+          "replies": [
+            "How did you settle on that plan?",
+            "2"
+          ],
+          "expected": "24",
+          "actual": "2",
+          "ok": false
+        },
+        {
+          "id": "R019",
+          "category": "quantities",
+          "depth": 3,
+          "turns": [
+            "Seven teams have four players each. Three more players join, then five go home. How many players are still there?"
+          ],
+          "replies": [
+            "4"
+          ],
+          "expected": "26",
+          "actual": "4",
+          "ok": false
+        },
+        {
+          "id": "R020",
+          "category": "quantities",
+          "depth": 2,
+          "turns": [
+            "Four kids each feed six fish. Each fish gets the same number of pellets. If they use 96 pellets altogether, how many pellets per fish?"
+          ],
+          "replies": [
+            "2304"
+          ],
+          "expected": "4",
+          "actual": "2304",
+          "ok": false
+        },
+        {
+          "id": "R021",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "I pay with $50 for three tickets at $12 each. How many dollars in change do I get?"
+          ],
+          "replies": [
+            "14"
+          ],
+          "expected": "14",
+          "actual": "14",
+          "ok": true
+        },
+        {
+          "id": "R022",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A jacket costs $80 before a 25 percent discount. What's the sale price in dollars?"
+          ],
+          "replies": [
+            "60"
+          ],
+          "expected": "60",
+          "actual": "60",
+          "ok": true
+        },
+        {
+          "id": "R023",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A $60 order has a 10% delivery fee added. How many dollars is the total?"
+          ],
+          "replies": [
+            "66"
+          ],
+          "expected": "66",
+          "actual": "66",
+          "ok": true
+        },
+        {
+          "id": "R024",
+          "category": "money_and_percentages",
+          "depth": 1,
+          "turns": [
+            "There are 120 trees in our park. Twenty percent are oaks. How many oaks is that?"
+          ],
+          "replies": [
+            "One thing about forests is that a fallen branch can become a small garden of moss and ferns. Which interests you more, the canopy overhead or the life on the forest floor?"
+          ],
+          "expected": "24",
+          "actual": "One thing about forests is that a fallen branch can become a small garden of moss and ferns. Which interests you more, the canopy overhead or the life on the forest floor?",
+          "ok": false
+        },
+        {
+          "id": "R025",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "The bill came to $48 including an $8 service fee.",
+            "The rest was for five identical lunches. How many dollars did each lunch cost?"
+          ],
+          "replies": [
+            "How did that go with the bill?",
+            "Unknown"
+          ],
+          "expected": "8",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R026",
+          "category": "money_and_percentages",
+          "depth": 4,
+          "turns": [
+            "Four adults pay $9 each and two children pay $7 each.",
+            "If I pay the whole bill with $100, how many dollars do I get back?"
+          ],
+          "replies": [
+            "You mentioned children pay 7 each. What would you like me to know about it?",
+            "So there's a connection between children pay 7 each and dollars. How does that work?"
+          ],
+          "expected": "50",
+          "actual": "So there's a connection between children pay 7 each and dollars. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R027",
+          "category": "money_and_percentages",
+          "depth": 4,
+          "turns": [
+            "A $200 desk gets a 10% discount, then 20% off the reduced price. How many dollars does it cost now?"
+          ],
+          "replies": [
+            "10"
+          ],
+          "expected": "144",
+          "actual": "10",
+          "ok": false
+        },
+        {
+          "id": "R028",
+          "category": "money_and_percentages",
+          "depth": 1,
+          "turns": [
+            "I finished 15 of the 60 puzzles. What percentage did I finish? Give just the number."
+          ],
+          "replies": [
+            "9"
+          ],
+          "expected": "25",
+          "actual": "9",
+          "ok": false
+        },
+        {
+          "id": "R029",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A backpack costs $90 after 25% off. What was its original price in dollars?"
+          ],
+          "replies": [
+            "120"
+          ],
+          "expected": "120",
+          "actual": "120",
+          "ok": true
+        },
+        {
+          "id": "R030",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "We ordered six sandwiches at $5 each and a $12 fruit platter. Three of us split the bill equally. How many dollars did each pay?"
+          ],
+          "replies": [
+            "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?"
+          ],
+          "expected": "14",
+          "actual": "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?",
+          "ok": false
+        },
+        {
+          "id": "R031",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "There were 150 cupcakes. We sold 40% of them.",
+            "Then we gave away 16 of the unsold ones. How many remain?"
+          ],
+          "replies": [
+            "60",
+            "-16"
+          ],
+          "expected": "74",
+          "actual": "-16",
+          "ok": false
+        },
+        {
+          "id": "R032",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "I saved $25 a week for four weeks.",
+            "Then I spent $72 on shoes. How many dollars of those savings are left?"
+          ],
+          "replies": [
+            "Tell me a little more about the week.",
+            "-72"
+          ],
+          "expected": "28",
+          "actual": "-72",
+          "ok": false
+        },
+        {
+          "id": "R033",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "I have five coins worth 250 cents each. I buy three items at 125 cents each. How many cents do I have left?"
+          ],
+          "replies": [
+            "1625"
+          ],
+          "expected": "875",
+          "actual": "1625",
+          "ok": false
+        },
+        {
+          "id": "R034",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "Club membership grew by 25% from 40 people. Eight members then left. How many members are there now?"
+          ],
+          "replies": [
+            "I could not work out which quantities go together."
+          ],
+          "expected": "42",
+          "actual": "I could not work out which quantities go together.",
+          "ok": false
+        },
+        {
+          "id": "R035",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A book normally costs $14. Today every copy is $2 cheaper. How many dollars for three copies?"
+          ],
+          "replies": [
+            "8"
+          ],
+          "expected": "36",
+          "actual": "8",
+          "ok": false
+        },
+        {
+          "id": "R036",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "Half of our 64 tickets went to students. Half of those student tickets were free. How many free student tickets were there?"
+          ],
+          "replies": [
+            "0"
+          ],
+          "expected": "16",
+          "actual": "0",
+          "ok": false
+        },
+        {
+          "id": "R037",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "My goal is $75 and I already have $45. If I save $6 every week, how many more weeks do I need?"
+          ],
+          "replies": [
+            "I don't have your goal yet. What should I remember about weeks?"
+          ],
+          "expected": "5",
+          "actual": "I don't have your goal yet. What should I remember about weeks?",
+          "ok": false
+        },
+        {
+          "id": "R038",
+          "category": "money_and_percentages",
+          "depth": 3,
+          "turns": [
+            "Eight friends buy a shared gift. Each puts in $6.",
+            "The gift costs $8 less than they collected. Two siblings split the cost of an identical gift equally. How many dollars does each sibling pay?"
+          ],
+          "replies": [
+            "What was their reaction?",
+            "4"
+          ],
+          "expected": "20",
+          "actual": "4",
+          "ok": false
+        },
+        {
+          "id": "R039",
+          "category": "money_and_percentages",
+          "depth": 2,
+          "turns": [
+            "A museum has 120 paintings. A quarter are portraits.",
+            "Four more portraits arrive. How many portraits are there now?"
+          ],
+          "replies": [
+            "Tell me a little more about the quarter.",
+            "What about the colors? One way to explore it is to paint one scene with only three colors."
+          ],
+          "expected": "34",
+          "actual": "What about the colors? One way to explore it is to paint one scene with only three colors.",
+          "ok": false
+        },
+        {
+          "id": "R040",
+          "category": "money_and_percentages",
+          "depth": 4,
+          "turns": [
+            "I have $90 for supplies. I buy six pads at $10 each and three pens at $5 each. How many dollars remain?"
+          ],
+          "replies": [
+            "15"
+          ],
+          "expected": "15",
+          "actual": "15",
+          "ok": true
+        },
+        {
+          "id": "R041",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Every fep is a lom. All loms glow. If Nemi is a fep, does Nemi glow?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "yes",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R042",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "No wooden toy floats in this game. The boat is a wooden toy. Does the boat float in this game?"
+          ],
+          "replies": [
+            "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+          ],
+          "expected": "no",
+          "actual": "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?",
+          "ok": false
+        },
+        {
+          "id": "R043",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "The marble is red, blue or green. It isn't blue.",
+            "It isn't red either. What color is the marble?"
+          ],
+          "replies": [
+            "Tell me a little more about the marble.",
+            "Red"
+          ],
+          "expected": "green",
+          "actual": "Red",
+          "ok": false
+        },
+        {
+          "id": "R044",
+          "category": "deduction",
+          "depth": 1,
+          "turns": [
+            "All poets in the room wear hats. Nilo wears a hat. Does that prove Nilo is a poet?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "no",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R045",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "If the bell rings, the dog always wakes up. If the dog wakes up, it barks.",
+            "The bell rang. Did the dog bark?"
+          ],
+          "replies": [
+            "Is that typical for your dog?",
+            "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells."
+          ],
+          "expected": "yes",
+          "actual": "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells.",
+          "ok": false
+        },
+        {
+          "id": "R046",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Every member has a badge. Jora has no badge. Is Jora a member?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "no",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R047",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Exactly one of Daro, Leni and Ovi has the key. Leni doesn't have it and Ovi doesn't either. Who has it?"
+          ],
+          "replies": [
+            "Okay. What is on your mind?"
+          ],
+          "expected": "Daro",
+          "actual": "Okay. What is on your mind?",
+          "ok": false
+        },
+        {
+          "id": "R048",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "Every wug is a dax. No dax can swim.",
+            "Kavi is a wug. Can Kavi swim?"
+          ],
+          "replies": [
+            "I will keep that rule in mind.",
+            "No"
+          ],
+          "expected": "no",
+          "actual": "No",
+          "ok": true
+        },
+        {
+          "id": "R049",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "If the gate opens, a light flashes. The gate opened. Did a light flash?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "yes",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R050",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "Vera and Miko each have a different pen, one red and one blue. Miko's pen isn't blue. What color is Vera's pen?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "blue",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R051",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Every red box contains a coin. This box is empty. Can it be a red box?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "no",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R052",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "You need both a pass and a stamp to enter, and that's all you need.",
+            "Oren has a stamp and a pass. Can Oren enter?"
+          ],
+          "replies": [
+            "Tell me a little more about the stamp.",
+            "Could you walk me through one example of pass stamp enter?"
+          ],
+          "expected": "yes",
+          "actual": "Could you walk me through one example of pass stamp enter?",
+          "ok": false
+        },
+        {
+          "id": "R053",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "One exit is open. The only exits are east and west.",
+            "The west exit is closed. Which exit is open?"
+          ],
+          "replies": [
+            "Tell me a little more about the only exits.",
+            "So there's a connection between exit and open. How does that work?"
+          ],
+          "expected": "east",
+          "actual": "So there's a connection between exit and open. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R054",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "Some musicians are painters. Ruli is a musician. Must Ruli be a painter?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "no",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R055",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "Every glim is a plin. Every plin is a zed. Every zed can sing. Is a glim able to sing?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "yes",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R056",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "I packed exactly two different fruits from apple, pear and plum. One was an apple.",
+            "I didn't pack a plum. What was the other fruit?"
+          ],
+          "replies": [
+            "How did that go with the apple?",
+            "What about the sweetness? One way to explore it is to arrange an imaginary fruit bowl from tart to sweet."
+          ],
+          "expected": "pear",
+          "actual": "What about the sweetness? One way to explore it is to arrange an imaginary fruit bowl from tart to sweet.",
+          "ok": false
+        },
+        {
+          "id": "R057",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "If the alarm sounds, the screen always turns orange. The screen never turned orange. Did the alarm sound?"
+          ],
+          "replies": [
+            "Unknown"
+          ],
+          "expected": "no",
+          "actual": "Unknown",
+          "ok": false
+        },
+        {
+          "id": "R058",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "At least one of the two lamps is on. The left lamp is off. Is the right lamp on?"
+          ],
+          "replies": [
+            "I can see why you feel that way. Sometimes a small detail is what stays with you."
+          ],
+          "expected": "yes",
+          "actual": "I can see why you feel that way. Sometimes a small detail is what stays with you.",
+          "ok": false
+        },
+        {
+          "id": "R059",
+          "category": "deduction",
+          "depth": 3,
+          "turns": [
+            "Toma, Zeri and Fenn each play one different instrument from flute, harp and drum. Fenn plays harp.",
+            "Zeri plays flute. Who plays drum?"
+          ],
+          "replies": [
+            "Playing a difficult passage slowly can make it easier to hear where the rhythm slips. What are you playing at the moment?",
+            "What about the performance? One way to explore it is to read one line as a secret and then a surprise."
+          ],
+          "expected": "Toma",
+          "actual": "What about the performance? One way to explore it is to read one line as a secret and then a surprise.",
+          "ok": false
+        },
+        {
+          "id": "R060",
+          "category": "deduction",
+          "depth": 2,
+          "turns": [
+            "In this puzzle a door opens if either button is pressed.",
+            "I press only the second button. Does the door open?"
+          ],
+          "replies": [
+            "I will keep that rule in mind.",
+            "What about the first clue? One way to explore it is to draw a map of what each clue rules out."
+          ],
+          "expected": "yes",
+          "actual": "What about the first clue? One way to explore it is to draw a map of what each clue rules out.",
+          "ok": false
+        },
+        {
+          "id": "R061",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Eli is taller than Nara. Nara is taller than Vito. Who is tallest?"
+          ],
+          "replies": [
+            "Eli"
+          ],
+          "expected": "Eli",
+          "actual": "Eli",
+          "ok": true
+        },
+        {
+          "id": "R062",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Mira arrived before Juno but after Pax. Who arrived second?"
+          ],
+          "replies": [
+            "I'm not sure about Juno after Pax arrived yet. What would you like me to know about it?"
+          ],
+          "expected": "Mira",
+          "actual": "I'm not sure about Juno after Pax arrived yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R063",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "A cedar is shorter than an oak. A birch is taller than the oak. Is the cedar taller than the birch?"
+          ],
+          "replies": [
+            "No"
+          ],
+          "expected": "no",
+          "actual": "No",
+          "ok": true
+        },
+        {
+          "id": "R064",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The silver box weighs less than the gold one.",
+            "The gold box is lighter than the copper box. Which box is lightest?"
+          ],
+          "replies": [
+            "You mentioned box weighs less gold. What would you like me to know about it?",
+            "So there's a connection between box weighs less gold and lightest. How does that work?"
+          ],
+          "expected": "silver",
+          "actual": "So there's a connection between box weighs less gold and lightest. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R065",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Suli is older than Buna. Buna is older than Ivo. Ivo is older than Tev. Is Tev younger than Suli?"
+          ],
+          "replies": [
+            "Yes"
+          ],
+          "expected": "yes",
+          "actual": "Yes",
+          "ok": true
+        },
+        {
+          "id": "R066",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Rae finished behind Mo and ahead of Kim. Who finished between Mo and Kim?"
+          ],
+          "replies": [
+            "Between mo and Kim, I'd compare what you gain and what you give up. What matters most to you?"
+          ],
+          "expected": "Rae",
+          "actual": "Between mo and Kim, I'd compare what you gain and what you give up. What matters most to you?",
+          "ok": false
+        },
+        {
+          "id": "R067",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The coffee costs more than the tea but less than the juice. Which drink is cheapest?"
+          ],
+          "replies": [
+            "I'm not sure about less juice drink cheapest yet. What would you like me to know about it?"
+          ],
+          "expected": "tea",
+          "actual": "I'm not sure about less juice drink cheapest yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R068",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Ola stands ahead of Nox in line. Piri stands ahead of Ola.",
+            "Zim stands behind Nox. Who is first among the four?"
+          ],
+          "replies": [
+            "You mentioned line Piri stands Ola. What would you like me to know about it?",
+            "So there's a connection between line Piri stands Ola and four. How does that work?"
+          ],
+          "expected": "Piri",
+          "actual": "So there's a connection between line Piri stands Ola and four. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R069",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The green car is faster than the black car. The white car is slower than the black one. Is white faster than green?"
+          ],
+          "replies": [
+            "One thing about cars is that the shape of a window changes how much of the surroundings passengers can see. Which interests you more, the shape of the design or how the interior feels?"
+          ],
+          "expected": "no",
+          "actual": "One thing about cars is that the shape of a window changes how much of the surroundings passengers can see. Which interests you more, the shape of the design or how the interior feels?",
+          "ok": false
+        },
+        {
+          "id": "R070",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Lio scored 20 points. Joss scored four more than Lio. Anu scored two fewer than Joss. Who scored the most?"
+          ],
+          "replies": [
+            "I'm not sure about fewer Joss scored most yet. What would you like me to know about it?"
+          ],
+          "expected": "Joss",
+          "actual": "I'm not sure about fewer Joss scored most yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R071",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Reading from left to right, the pear is before the plum, and the peach comes after the plum. Which fruit is in the middle?"
+          ],
+          "replies": [
+            "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?"
+          ],
+          "expected": "plum",
+          "actual": "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?",
+          "ok": false
+        },
+        {
+          "id": "R072",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The four runners finished in this order, first to last. Ava, Neri, Pavo, Ilan.",
+            "Ava was disqualified and removed from the results. Who is now first?"
+          ],
+          "replies": [
+            "Nice work! How do you feel about the result?",
+            "What about finding a steady rhythm? One way to explore it is to design an imaginary route through your favorite scenery."
+          ],
+          "expected": "Neri",
+          "actual": "What about finding a steady rhythm? One way to explore it is to design an imaginary route through your favorite scenery.",
+          "ok": false
+        },
+        {
+          "id": "R073",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The library opens earlier than the bakery.",
+            "The bakery opens before the cafe. Does the cafe open later than the library?"
+          ],
+          "replies": [
+            "What has kept you reading?",
+            "A detail about reading is that a letter inside a novel can give a different account of the same scene. What matters more to you, the characters or the world they live in?"
+          ],
+          "expected": "yes",
+          "actual": "A detail about reading is that a letter inside a novel can give a different account of the same scene. What matters more to you, the characters or the world they live in?",
+          "ok": false
+        },
+        {
+          "id": "R074",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "The gray book is on top of the pink book. The pink book is on top of the tan one. The tan book is on top of the blue one. Which book is highest?"
+          ],
+          "replies": [
+            "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+          ],
+          "expected": "gray",
+          "actual": "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?",
+          "ok": false
+        },
+        {
+          "id": "R075",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Yara is younger than Kiro but older than Luma. Who is oldest?"
+          ],
+          "replies": [
+            "Kiro"
+          ],
+          "expected": "Kiro",
+          "actual": "Kiro",
+          "ok": true
+        },
+        {
+          "id": "R076",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The train leaves after the bus. The ferry leaves before the bus. Does the train leave before the ferry?"
+          ],
+          "replies": [
+            "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+          ],
+          "expected": "no",
+          "actual": "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?",
+          "ok": false
+        },
+        {
+          "id": "R077",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Dena got 16 votes. Pella got three fewer votes than Dena.",
+            "Rafi got two more than Pella. Who won the most votes?"
+          ],
+          "replies": [
+            "Go on. What happened next?",
+            "So there's a connection between three fewer votes Dena and votes. How does that work?"
+          ],
+          "expected": "Dena",
+          "actual": "So there's a connection between three fewer votes Dena and votes. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R078",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "Art is right after math. Music is right before math. Which class is between the other two?"
+          ],
+          "replies": [
+            "Between between and two, which fits your priorities better, the subjects you enjoy or the people you learn with?"
+          ],
+          "expected": "math",
+          "actual": "Between between and two, which fits your priorities better, the subjects you enjoy or the people you learn with?",
+          "ok": false
+        },
+        {
+          "id": "R079",
+          "category": "ordering",
+          "depth": 3,
+          "turns": [
+            "Zuri is slower than Pio. Kemi is faster than Pio.",
+            "Nash is faster than Kemi. Who is slowest?"
+          ],
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Zuri"
+          ],
+          "expected": "Zuri",
+          "actual": "Zuri",
+          "ok": true
+        },
+        {
+          "id": "R080",
+          "category": "ordering",
+          "depth": 2,
+          "turns": [
+            "The east trail is longer than the north trail. The west trail is longer than the east trail. Which trail is longest?"
+          ],
+          "replies": [
+            "One thing about hiking is that a landmark can look surprisingly different on the return journey. Which interests you more, the view at the end or the small discoveries along the way?"
+          ],
+          "expected": "west",
+          "actual": "One thing about hiking is that a landmark can look surprisingly different on the return journey. Which interests you more, the view at the end or the small discoveries along the way?",
+          "ok": false
+        },
+        {
+          "id": "R081",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "I put my keys in a bag. I carried the bag to the kitchen. In which room are the keys?"
+          ],
+          "replies": [
+            "One thing about playing piano is that a note can keep ringing under a new melody when the pedal is held. Which interests you more, the melody or the harmony underneath it?"
+          ],
+          "expected": "kitchen",
+          "actual": "One thing about playing piano is that a note can keep ringing under a new melody when the pedal is held. Which interests you more, the melody or the harmony underneath it?",
+          "ok": false
+        },
+        {
+          "id": "R082",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "Lari is in the office with a kite.",
+            "Lari takes the kite to the garden and leaves it there.",
+            "Lari goes back to the office. Where is the kite?"
+          ],
+          "replies": [
+            "Got it. I'll remember that location.",
+            "What are you growing?",
+            "I'm not sure about Lari goes office kite yet. What is it like?"
+          ],
+          "expected": "garden",
+          "actual": "I'm not sure about Lari goes office kite yet. What is it like?",
+          "ok": false
+        },
+        {
+          "id": "R083",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "I face north and make two right turns of 90 degrees each. Which way am I facing?"
+          ],
+          "replies": [
+            "I'm not sure about 90 degrees each facing yet. What would you like me to know about it?"
+          ],
+          "expected": "south",
+          "actual": "I'm not sure about 90 degrees each facing yet. What would you like me to know about it?",
+          "ok": false
+        },
+        {
+          "id": "R084",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "Pia walks three blocks west and one block east. In which direction is she from her start?"
+          ],
+          "replies": [
+            "West"
+          ],
+          "expected": "west",
+          "actual": "West",
+          "ok": true
+        },
+        {
+          "id": "R085",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "The coin is in a cup on the desk. I take the coin out and set it on the desk.",
+            "I move the empty cup to the shelf. What is the coin resting on?"
+          ],
+          "replies": [
+            "Tell me a little more about the desk.",
+            "So there's a connection between take coin set desk and resting. How does that work?"
+          ],
+          "expected": "desk",
+          "actual": "So there's a connection between take coin set desk and resting. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R086",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "There is a note in a tin. The tin is in a trunk.",
+            "I move the trunk to the attic. In which room is the note?"
+          ],
+          "replies": [
+            "Got it. I'll remember that location.",
+            "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?"
+          ],
+          "expected": "attic",
+          "actual": "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?",
+          "ok": false
+        },
+        {
+          "id": "R087",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "The cafe is east of the bank. The school is east of the cafe. Which direction is the school from the bank?"
+          ],
+          "replies": [
+            "East"
+          ],
+          "expected": "east",
+          "actual": "East",
+          "ok": true
+        },
+        {
+          "id": "R088",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "Vana leaves a scarf in the hall and goes to the garden.",
+            "Beri joins Vana there. Where is the scarf?"
+          ],
+          "replies": [
+            "What are you growing?",
+            "What about the colors? One way to explore it is to design a tiny garden around two contrasting colors."
+          ],
+          "expected": "hall",
+          "actual": "What about the colors? One way to explore it is to design a tiny garden around two contrasting colors.",
+          "ok": false
+        },
+        {
+          "id": "R089",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I start facing west.",
+            "I turn left, then turn around. Which compass direction am I facing?"
+          ],
+          "replies": [
+            "So you start facing west. How did that come up?",
+            "East"
+          ],
+          "expected": "north",
+          "actual": "East",
+          "ok": false
+        },
+        {
+          "id": "R090",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "Neko puts a ball in a basket in the yard. Pavi carries the basket into the kitchen.",
+            "Then Pavi moves it to the garage. Where is the ball now?"
+          ],
+          "replies": [
+            "Tell me a little more about the kitchen.",
+            "What about following a recipe? One way to explore it is to plan a meal with something creamy and something crunchy."
+          ],
+          "expected": "garage",
+          "actual": "What about following a recipe? One way to explore it is to plan a meal with something creamy and something crunchy.",
+          "ok": false
+        },
+        {
+          "id": "R091",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I walk seven steps north, five south and two more north. How many steps north of my starting point am I?"
+          ],
+          "replies": [
+            "3"
+          ],
+          "expected": "4",
+          "actual": "3",
+          "ok": false
+        },
+        {
+          "id": "R092",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "The dog follows Remi everywhere. Remi goes from the yard to the shed.",
+            "Remi returns to the yard. Where is the dog now?"
+          ],
+          "replies": [
+            "Is that typical for your dog?",
+            "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells."
+          ],
+          "expected": "yard",
+          "actual": "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells.",
+          "ok": false
+        },
+        {
+          "id": "R093",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "The notebook was on the couch. I took it into the bedroom.",
+            "I took my phone to the kitchen and left the notebook where it was. Which room has the notebook?"
+          ],
+          "replies": [
+            "How did that go with the bedroom?",
+            "A detail about taking notes is that a question in the margin can give you a place to restart later. What matters more to you, capturing details or seeing how the ideas connect?"
+          ],
+          "expected": "bedroom",
+          "actual": "A detail about taking notes is that a question in the margin can give you a place to restart later. What matters more to you, capturing details or seeing how the ideas connect?",
+          "ok": false
+        },
+        {
+          "id": "R094",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "The pond is north of the cabin. The barn is south of the cabin. Which direction is the barn from the pond?"
+          ],
+          "replies": [
+            "South"
+          ],
+          "expected": "south",
+          "actual": "South",
+          "ok": true
+        },
+        {
+          "id": "R095",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I move a ring from a drawer into a box.",
+            "Then I put the ring back where I found it. Where is the ring?"
+          ],
+          "replies": [
+            "Tell me a little more about the box.",
+            "So there's a connection between move ring drawer box and ring. How does that work?"
+          ],
+          "expected": "drawer",
+          "actual": "So there's a connection between move ring drawer box and ring. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R096",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I face east, turn right, then turn right again. Which way do I face?"
+          ],
+          "replies": [
+            "West"
+          ],
+          "expected": "west",
+          "actual": "West",
+          "ok": true
+        },
+        {
+          "id": "R097",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I hide a bead under a red cup. A blue cup is next to it.",
+            "I slide both cups so they swap positions, keeping the bead under its cup. What color cup covers the bead now?"
+          ],
+          "replies": [
+            "Tell me a little more about the blue cup.",
+            "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?"
+          ],
+          "expected": "red",
+          "actual": "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?",
+          "ok": false
+        },
+        {
+          "id": "R098",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "Fira gives her backpack to Hugo at school.",
+            "Hugo walks with it to the park while Fira goes home. Where is the backpack?"
+          ],
+          "replies": [
+            "What was class like today?",
+            "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?"
+          ],
+          "expected": "park",
+          "actual": "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?",
+          "ok": false
+        },
+        {
+          "id": "R099",
+          "category": "location",
+          "depth": 2,
+          "turns": [
+            "The train travels from the station to the harbor.",
+            "It goes back to its starting point. Where is it now?"
+          ],
+          "replies": [
+            "Tell me a little more about the harbor.",
+            "I'm not sure about goes starting yet. What makes it interesting to you?"
+          ],
+          "expected": "station",
+          "actual": "I'm not sure about goes starting yet. What makes it interesting to you?",
+          "ok": false
+        },
+        {
+          "id": "R100",
+          "category": "location",
+          "depth": 3,
+          "turns": [
+            "I go five blocks east, two north and two south. What direction am I from where I began?"
+          ],
+          "replies": [
+            "East"
+          ],
+          "expected": "east",
+          "actual": "East",
+          "ok": true
+        },
+        {
+          "id": "R101",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "Mavi has a rabbit named Tobo. Tobo likes lime best of all colors.",
+            "What's the favorite color of Mavi's rabbit?"
+          ],
+          "replies": [
+            "Tobo is a fun name for a rabbit. What is Tobo like?",
+            "I don't have your favorite color yet. What should I remember about rabbit?"
+          ],
+          "expected": "lime",
+          "actual": "I don't have your favorite color yet. What should I remember about rabbit?",
+          "ok": false
+        },
+        {
+          "id": "R102",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "The editor is Ceri. The editor picked the cover.",
+            "Who picked the cover?"
+          ],
+          "replies": [
+            "Tell me a little more about the cover.",
+            "What about keyboard shortcuts? One way to explore it is to design an editor with only three visible controls."
+          ],
+          "expected": "Ceri",
+          "actual": "What about keyboard shortcuts? One way to explore it is to design an editor with only three visible controls.",
+          "ok": false
+        },
+        {
+          "id": "R103",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Halu owns a bike called Arrow. Arrow has a violet frame.",
+            "Halu lends the bike to Bex. What color is the frame of the bike Bex borrowed?"
+          ],
+          "replies": [
+            "So you call it Arrow. How would you describe it to someone who has never seen it?",
+            "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?"
+          ],
+          "expected": "violet",
+          "actual": "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?",
+          "ok": false
+        },
+        {
+          "id": "R104",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "My sister's name is Rika. Her coach is Mora.",
+            "Rika practices on Fridays. Who coaches my sister?"
+          ],
+          "replies": [
+            "So Rika is in your family. What do you two like to do together?",
+            "You mentioned Rika."
+          ],
+          "expected": "Mora",
+          "actual": "You mentioned Rika.",
+          "ok": false
+        },
+        {
+          "id": "R105",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "Ena plays piano. Voll plays cello.",
+            "My neighbor is Ena. What instrument does my neighbor play?"
+          ],
+          "replies": [
+            "Playing a difficult passage slowly can make it easier to hear where the rhythm slips. What are you playing at the moment?",
+            "What about a single instrument standing out? One way to explore it is to follow one instrument through a piece of music."
+          ],
+          "expected": "piano",
+          "actual": "What about a single instrument standing out? One way to explore it is to follow one instrument through a piece of music.",
+          "ok": false
+        },
+        {
+          "id": "R106",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Rovo's dog is called Wren. Nessa's dog is called Puck.",
+            "The first dog I mentioned won a ribbon. What's the winning dog's name?"
+          ],
+          "replies": [
+            "Puck is a fun name for a dog. What is Puck like?",
+            "Your dog is called Puck."
+          ],
+          "expected": "Wren",
+          "actual": "Your dog is called Puck.",
+          "ok": false
+        },
+        {
+          "id": "R107",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "My old tent was orange. I replaced it with a blue tent.",
+            "I lent the new one to Kela. What color tent did Kela borrow?"
+          ],
+          "replies": [
+            "How did that go with the blue tent?",
+            "What about the quiet? One way to explore it is to plan a campsite for a group with different interests."
+          ],
+          "expected": "blue",
+          "actual": "What about the quiet? One way to explore it is to plan a campsite for a group with different interests.",
+          "ok": false
+        },
+        {
+          "id": "R108",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Ami gave a map to Theo.",
+            "Theo handed it to Lumi. Who has the map now?"
+          ],
+          "replies": [
+            "How did that go with the map?",
+            "Theo"
+          ],
+          "expected": "Lumi",
+          "actual": "Theo",
+          "ok": false
+        },
+        {
+          "id": "R109",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "At lunch, Sora ordered rice and Meli ordered soup.",
+            "They swapped meals before eating. What did Meli eat?"
+          ],
+          "replies": [
+            "Texture can matter just as much as flavor. What did it taste like?",
+            "What about the texture of the rice? One way to explore it is to invent a rice bowl using three different colors."
+          ],
+          "expected": "rice",
+          "actual": "What about the texture of the rice? One way to explore it is to invent a rice bowl using three different colors.",
+          "ok": false
+        },
+        {
+          "id": "R110",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "The little cabin is made of pine. The big cabin is made of maple.",
+            "Gavi stayed in the larger one. What wood was Gavi's cabin made of?"
+          ],
+          "replies": [
+            "How did that go with the big cabin?",
+            "So there's a connection between pine big cabin maple and cabin. How does that work?"
+          ],
+          "expected": "maple",
+          "actual": "So there's a connection between pine big cabin maple and cabin. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R111",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "Taro's mother is Naya. Taro has a daughter named Omi.",
+            "Who is Omi's paternal grandmother if Taro is her father?"
+          ],
+          "replies": [
+            "So you call it Omi. What do you want people to notice first about Omi?",
+            "What about the everyday routines? One way to explore it is to ask a relative about a favorite childhood game."
+          ],
+          "expected": "Naya",
+          "actual": "What about the everyday routines? One way to explore it is to ask a relative about a favorite childhood game.",
+          "ok": false
+        },
+        {
+          "id": "R112",
+          "category": "references",
+          "depth": 2,
+          "turns": [
+            "My lesson was set for Monday.",
+            "We moved it one day later. What day is it now?"
+          ],
+          "replies": [
+            "What has been hardest to get the hang of?",
+            "So there's a connection between lesson set monday and later. How does that work?"
+          ],
+          "expected": "Tuesday",
+          "actual": "So there's a connection between lesson set monday and later. How does that work?",
+          "ok": false
+        },
+        {
+          "id": "R113",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Sela paints. Zeno sings. Kori dances.",
+            "The singer is also our driver. Who drives us?"
+          ],
+          "replies": [
+            "One thing about painting is that a patch of bare canvas can stand in for the brightest light. Which interests you more, the colors or the texture of the brushstrokes?",
+            "A detail about singing is that several voices on one note can still sound like distinct people. What matters more to you, the sound of the voice or the feeling behind the words?"
+          ],
+          "expected": "Zeno",
+          "actual": "A detail about singing is that several voices on one note can still sound like distinct people. What matters more to you, the sound of the voice or the feeling behind the words?",
+          "ok": false
+        },
+        {
+          "id": "R114",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Our two cats are Pepper and Mint. Mint is the younger cat.",
+            "The older cat sleeps on my bed. Which cat sleeps there?"
+          ],
+          "replies": [
+            "Does your cat do that often?",
+            "You mentioned a cat."
+          ],
+          "expected": "Pepper",
+          "actual": "You mentioned a cat.",
+          "ok": false
+        },
+        {
+          "id": "R115",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "I wanted to learn violin, but I signed up for drums instead.",
+            "My friend joined the same class as me. What instrument is my friend learning?"
+          ],
+          "replies": [
+            "What has been hardest to get the hang of?",
+            "I don't have your friend yet. What should I remember about learning?"
+          ],
+          "expected": "drums",
+          "actual": "I don't have your friend yet. What should I remember about learning?",
+          "ok": false
+        },
+        {
+          "id": "R116",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "The jars marked A and B hold peach jam and fig jam respectively.",
+            "Zala opened the first jar. What fruit was in the jam she opened?"
+          ],
+          "replies": [
+            "Tell me a little more about the jars marked.",
+            "A detail about fruit is that the outside of a fruit gives only a hint of the pattern inside. What matters more to you, the sweetness or the fresh sharp flavors?"
+          ],
+          "expected": "peach",
+          "actual": "A detail about fruit is that the outside of a fruit gives only a hint of the pattern inside. What matters more to you, the sweetness or the fresh sharp flavors?",
+          "ok": false
+        },
+        {
+          "id": "R117",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Ado and Runi are twins. Runi wears glasses and Ado doesn't.",
+            "I lent a pencil to the twin with glasses. Who borrowed my pencil?"
+          ],
+          "replies": [
+            "You mentioned wears glasses Ado doesn. What would you like me to know about it?",
+            "A detail about drawing is that the gap between two fingers is a shape you can draw too. What matters more to you, the shapes or the character of the lines?"
+          ],
+          "expected": "Runi",
+          "actual": "A detail about drawing is that the gap between two fingers is a shape you can draw too. What matters more to you, the shapes or the character of the lines?",
+          "ok": false
+        },
+        {
+          "id": "R118",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "My dog has a green leash and my cat has a yellow collar.",
+            "My dog is named Zib. What color is Zib's leash?"
+          ],
+          "replies": [
+            "Does your cat do that often?",
+            "I don't have your dog yet. What should I remember about leash?"
+          ],
+          "expected": "green",
+          "actual": "I don't have your dog yet. What should I remember about leash?",
+          "ok": false
+        },
+        {
+          "id": "R119",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "I thought our guide was Bina.",
+            "Correction, our guide is Mako. Bina is our cook.",
+            "Who's showing us around?"
+          ],
+          "replies": [
+            "How did that go with your guide?",
+            "How did it turn out?",
+            "What about following a recipe? One possibility is that a single change in texture can lead to a very different feel for a familiar dish."
+          ],
+          "expected": "Mako",
+          "actual": "What about following a recipe? One possibility is that a single change in texture can lead to a very different feel for a familiar dish.",
+          "ok": false
+        },
+        {
+          "id": "R120",
+          "category": "references",
+          "depth": 3,
+          "turns": [
+            "Jani likes tea with honey. Peli drinks it with lemon.",
+            "I made the same tea as Jani. What did I add to it?"
+          ],
+          "replies": [
+            "You mentioned honey Peli drinks lemon. What would you like me to know about it?",
+            "I'm not sure about same tea Jani add yet. What makes it interesting to you?"
+          ],
+          "expected": "honey",
+          "actual": "I'm not sure about same tea Jani add yet. What makes it interesting to you?",
+          "ok": false
+        }
+      ],
+      "metrics": {
+        "path": "models/v3-500m.npz",
+        "load_ms": 6225.304999999935,
+        "turns": 181,
+        "nonempty": 181,
+        "unique": 148,
+        "unique_nonempty": 148,
+        "median_ms": 275.1781000001756,
+        "p95_ms": 660.1061999999729,
+        "total_reply_ms": 60629.72030000173,
+        "latencies_ms": [
+          593.2938000000831,
+          706.6743000000315,
+          464.7152999998525,
+          296.51300000000447,
+          665.7120999998369,
+          565.2817000000141,
+          623.4009999998307,
+          682.1988000001511,
+          713.0936999999449,
+          476.95520000002034,
+          503.06159999990996,
+          642.9407000000538,
+          660.1061999999729,
+          471.6939999998431,
+          562.2140999998919,
+          610.3468999999677,
+          391.9192999999268,
+          608.6536000000251,
+          613.6469999999008,
+          575.5327000001671,
+          502.07929999987755,
+          568.0572000001121,
+          750.4608000001554,
+          479.9800000000687,
+          503.3981000001404,
+          674.852299999884,
+          581.5473000000111,
+          705.8044000000336,
+          647.8056000000834,
+          596.3968999999452,
+          702.1649999999227,
+          617.0040000001791,
+          618.4805999998844,
+          587.8949000000375,
+          582.6606000000538,
+          599.2194000000381,
+          651.3253999999051,
+          518.985100000009,
+          739.9059000001671,
+          555.3133000000798,
+          533.5167999999157,
+          255.98260000015216,
+          291.63340000013704,
+          247.54480000001422,
+          266.1964999999782,
+          270.122899999933,
+          266.1705999998958,
+          222.92160000006334,
+          251.4650000000529,
+          305.2139999999781,
+          226.6979999999421,
+          209.7719999999299,
+          275.1781000001756,
+          269.0284000000247,
+          286.8871000000581,
+          252.4485999999797,
+          225.33440000006522,
+          310.61300000010306,
+          240.48199999992903,
+          264.69680000013796,
+          215.75290000009772,
+          302.814699999999,
+          245.95140000019455,
+          308.4589000000051,
+          295.71979999991527,
+          279.3406999999206,
+          271.5599000000566,
+          272.65409999995427,
+          255.86029999999482,
+          260.5098999999882,
+          242.08169999997153,
+          173.54329999989204,
+          269.2208999999366,
+          254.1048000000501,
+          258.632900000066,
+          268.9631000000645,
+          288.2936000000882,
+          244.33840000006057,
+          262.48710000004394,
+          198.81949999989956,
+          257.70630000010897,
+          241.76039999997556,
+          236.50640000005296,
+          283.23329999989255,
+          261.9934000001649,
+          213.61830000000737,
+          394.6055000001252,
+          311.1343999999008,
+          286.43929999998363,
+          231.3854999999876,
+          253.9589000000433,
+          284.2805000000226,
+          279.2329999999765,
+          277.9038999999557,
+          290.3534000001855,
+          261.2134999999398,
+          229.32560000003832,
+          270.6311000001733,
+          317.71600000001854,
+          200.27249999998276,
+          193.5456000001068,
+          297.65520000000834,
+          227.88650000006783,
+          323.3979999999974,
+          216.4470000000165,
+          308.4443000000192,
+          288.458700000092,
+          294.10280000001876,
+          199.21210000006795,
+          284.2044999999871,
+          231.6812999999911,
+          281.0802999999851,
+          201.46669999985534,
+          310.1939000000584,
+          266.79769999987,
+          270.8669999999529,
+          250.95919999989746,
+          301.8243999999868,
+          234.54270000001998,
+          203.52500000012697,
+          255.95130000010613,
+          218.10870000012983,
+          317.97439999991184,
+          220.71589999995922,
+          281.731900000068,
+          291.0251999999218,
+          278.1701000001249,
+          289.9985999999899,
+          254.15670000006685,
+          347.2584999999526,
+          219.14910000009513,
+          279.43210000012186,
+          281.92980000017087,
+          264.5308999999543,
+          278.5793000000467,
+          233.52859999999964,
+          257.29809999984354,
+          244.95580000007067,
+          252.58899999994355,
+          283.51880000013807,
+          292.3061999999845,
+          268.7166000000616,
+          243.98010000004433,
+          251.4582999999675,
+          298.0274000001373,
+          260.9904999999344,
+          271.9489999999496,
+          235.71700000002238,
+          261.95549999988543,
+          226.1450999999397,
+          272.19910000007985,
+          265.351100000089,
+          279.2735000000448,
+          200.84360000009838,
+          226.02979999987838,
+          188.57189999994262,
+          257.50540000012734,
+          171.78119999994124,
+          255.35730000001422,
+          213.51800000002186,
+          167.16139999994084,
+          189.09400000006826,
+          221.03790000005574,
+          274.67029999979786,
+          254.3647999998484,
+          298.1174999999894,
+          279.5282000001862,
+          263.2856999998694,
+          299.5037000000593,
+          281.63070000005064,
+          249.5934999999463,
+          276.01959999992687,
+          313.1759000000329,
+          263.0493999999999,
+          256.0433999999532,
+          279.7843000000739,
+          266.20469999988927,
+          277.8145999998287,
+          242.1441000001323,
+          274.47719999986475,
+          288.8703000000987
+        ],
+        "peak_rss_bytes": 1473703936,
+        "peak_rss_mib": 1405.43359375
+      }
+    }
+  }
+}

@@ -1,0 +1,2516 @@
+{
+  "primary": {
+    "correct": 182,
+    "n": 224,
+    "categories": {
+      "deduction": [
+        18,
+        24
+      ],
+      "language": [
+        16,
+        16
+      ],
+      "memory_owner": [
+        8,
+        8
+      ],
+      "induction": [
+        12,
+        12
+      ],
+      "planning": [
+        15,
+        20
+      ],
+      "comparison": [
+        16,
+        20
+      ],
+      "composition": [
+        8,
+        8
+      ],
+      "arithmetic": [
+        20,
+        20
+      ],
+      "open/reasoning": [
+        1,
+        6
+      ],
+      "open/language": [
+        2,
+        6
+      ],
+      "location": [
+        16,
+        16
+      ],
+      "inventory": [
+        8,
+        8
+      ],
+      "open/composition": [
+        0,
+        6
+      ],
+      "error_detection": [
+        6,
+        6
+      ],
+      "open/math": [
+        1,
+        6
+      ],
+      "knowledge": [
+        16,
+        16
+      ],
+      "memory_color": [
+        8,
+        8
+      ],
+      "grammar": [
+        4,
+        4
+      ],
+      "open/memory": [
+        0,
+        4
+      ],
+      "verification": [
+        6,
+        6
+      ],
+      "open/induction": [
+        1,
+        4
+      ]
+    },
+    "cases": [
+      [
+        "deduction",
+        "bogup implies paloz. matev is fakib. horak implies bogup. pelup is susub. volav implies susub. paloz implies makuz. All nemab are tesim. If something is susub then it is nemab. If something is tesim then it is tisez. If something is tisez then it is horak. makuz implies jusub. Is pelup jusub?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "language",
+        "negate: the children drew the flowers",
+        "the children did not draw the flowers",
+        "The children did not draw the flowers",
+        true
+      ],
+      [
+        "deduction",
+        "begup implies zorob. kizak implies fitav. All zorob are zagib. numav is dozob. If something is fitav then it is begup. cibeb is fitav. Is cibeb dozob?",
+        "unknown",
+        "I'm not sure about cibeb fitav cibeb dozob yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "memory_owner",
+        "mebaz has guzib. tumem has regoz. lebev has liniz. narab has juvob. Who has guzib?",
+        "mebaz",
+        "Mebaz",
+        true
+      ],
+      [
+        "induction",
+        "What comes next: 6, 10, 17, 27, 40, ?",
+        "56",
+        "56",
+        true
+      ],
+      [
+        "planning",
+        "kepem connects to nogik. mazem connects to kepem. cusub connects to vomuv. porez -> kogeb. nogik -> mogiv. kogeb -> zepuk. ganek -> cusub. nenez connects to lozik. kogeb -> porez. vomuv -> hazob. zepuk connects to mazem. rabam connects to bolom. porez connects to rabam. hazob connects to mogiv. bolom connects to ganek. Path from kogeb to mogiv?",
+        "kogeb zepuk mazem kepem nogik mogiv",
+        "Kogeb zepuk mazem kepem nogik mogiv",
+        true
+      ],
+      [
+        "comparison",
+        "satez is taller than devap. nunam is taller than lotip. lotip is taller than satez. fenok is shorter than dobav. Is devap taller than nunam?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "comparison",
+        "takib is taller than cotep. vaseb is taller than takib. bigip is taller than puvaz. hozum is shorter than kinup. colib is shorter than cotep. hozum is taller than bitip. calev is shorter than putuv. bitip is taller than bigip. jolup is taller than futuk. vaseb is shorter than puvaz. jolup is shorter than colib. Is futuk shorter than kinup?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "composition",
+        "future active: the old car is washed by my students",
+        "my students will wash the old car",
+        "My students will wash the old car",
+        true
+      ],
+      [
+        "arithmetic",
+        "Compute 120 * (151 - (197 + (34 - 120)))",
+        "4800",
+        "4800",
+        true
+      ],
+      [
+        "open/reasoning",
+        "All fens are rens. No rens are gray. Can a fen be gray?",
+        "no",
+        "I'm not sure about rens gray fen gray yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "language",
+        "passive: the children draw the flowers",
+        "the flowers are drawn by the children",
+        "The flowers are drawn by the children",
+        true
+      ],
+      [
+        "composition",
+        "future active: the flowers are drawn by the children",
+        "the children will draw the flowers",
+        "The children will draw the flowers",
+        true
+      ],
+      [
+        "induction",
+        "Next 15 18 21 24 27",
+        "30",
+        "30",
+        true
+      ],
+      [
+        "deduction",
+        "rolav implies vobov. All rakik are puvez. All puvez are rolav. If something is livev then it is rakik. fulom is tinek. pimuv is livev. pimuv is not tinek. jusib implies livev. Is pimuv tinek?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "arithmetic",
+        "Calculate 63 + 117 * 198 - 145.",
+        "23084",
+        "23084",
+        true
+      ],
+      [
+        "deduction",
+        "jurev implies pupiz. All liseb are kanek. All kulem are gelik. If something is hozum then it is kulem. pakem is pupiz. All pupiz are hozum. If something is gelik then it is liseb. All kanek are melum. buveb is dokuk. All melum are tasib. If something is tasib then it is bemik. Is pakem dokuk?",
+        "unknown",
+        "I'm not sure about tasib bemik pakem dokuk yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "open/language",
+        "Reverse the letters in planet.",
+        "tenalp",
+        "Planet in letters the",
+        false
+      ],
+      [
+        "location",
+        "lemup is inside herap. nigiz is inside lemup. jupum went to kokep. bokuz is inside fanap. herap is inside jupum. jupum went to lokom. Where is nigiz?",
+        "lokom",
+        "Lokom",
+        true
+      ],
+      [
+        "composition",
+        "past passive: the girl takes your red books",
+        "your red books were taken by the girl",
+        "Your red books were taken by the girl",
+        true
+      ],
+      [
+        "planning",
+        "lenup connects to piguz. tibum connects to habez. fitob -> lenup. habez -> pezap. zuzok connects to jorip. pazuz -> porip. pezap -> nipep. jorip connects to gekub. fitob connects to giruz. viliv -> rusav. giruz connects to vekop. doteb -> gekub. piguz -> pazuz. giruz connects to fitob. vekop -> tibum. nipep connects to zuzok. porip -> doteb. Path from fitob to rusav?",
+        "unknown",
+        "I'm not sure about doteb path fitob rusav yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "comparison",
+        "gunop is shorter than kigop. holov is shorter than gisob. Is kigop taller than gunop?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "comparison",
+        "zuruk is older than metub. zetum is older than fenok. fenok is older than nolip. batom is younger than metub. zigip is younger than dasap. nukok is younger than nolip. zigip is older than zetum. sivap is younger than norum. dasap is younger than sivap. batem is younger than hotez. norum is younger than batom. Is nukok younger than zuruk?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "inventory",
+        "Mira has 53 oranges. She gets 6 oranges. She gives away 6 oranges. How many oranges does Mira have left?",
+        "53",
+        "53",
+        true
+      ],
+      [
+        "induction",
+        "Next 3 12 48 192 768",
+        "3072",
+        "3072",
+        true
+      ],
+      [
+        "memory_owner",
+        "jebab has pokop. lagek has donub. libev has lamub. resab has maruk. betip has dosov. lolob has repev. dupak has gavuv. sepup has piroz. cenuz has fivak. hatom has lopiv. zegik has hosib. pigib has vizez. hetiv has nirak. fevum has kurab. bozoz has cupom. mezuk has felab. bovip has lukom. suraz has zitov. mumuv has vivam. zilek has magem. pevop has sivez. nazuk has mativ. guzov has geguk. homik has munik. goneb has mupiz. vuvev has babeb. jolim has pupub. tesep has sevoz. zakev has zolov. tinab has lupap. selab has cisup. kokik has cigap. rizop has fisip. dogoz has delab. bagip has jezuz. zekum has mezom. forem has zazam. jazip has pomaz. cutik has tekib. cutap has ratek. tosim has zakam. gamiz has nimav. zumob has votez. zilop has galik. sosib has homip. mitov has nabib. fumuk has hizuv. Who has pokop?",
+        "jebab",
+        "Jebab",
+        true
+      ],
+      [
+        "open/composition",
+        "If a box holds 4 pens and I have 3 full boxes, then lose 2 pens, how many pens remain?",
+        "10",
+        "1",
+        false
+      ],
+      [
+        "composition",
+        "past passive: the young teacher catches a ball",
+        "a ball was caught by the young teacher",
+        "A ball was caught by the young teacher",
+        true
+      ],
+      [
+        "language",
+        "active: the old car was washed by my students",
+        "my students washed the old car",
+        "My students washed the old car",
+        true
+      ],
+      [
+        "error_detection",
+        "Compute 304 mod 0",
+        "error",
+        "Error",
+        true
+      ],
+      [
+        "language",
+        "question: my students wash the old car",
+        "do my students wash the old car",
+        "Do my students wash the old car",
+        true
+      ],
+      [
+        "open/reasoning",
+        "Ira is older than Jo but younger than Lin. Who is the oldest?",
+        "Lin",
+        "I'm not sure about Jo younger Lin oldest yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "open/math",
+        "Find the average of 14, 24, and 34.",
+        "24",
+        "44",
+        false
+      ],
+      [
+        "open/math",
+        "What is the greatest common divisor of 30 and 70?",
+        "10",
+        "I'm not sure about common divisor 30 70 yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "language",
+        "negate: my students washed the old car",
+        "my students did not wash the old car",
+        "My students did not wash the old car",
+        true
+      ],
+      [
+        "comparison",
+        "tumik is faster than hasik. levom is slower than hasik. civem is slower than levom. tumik is slower than digop. vekub is slower than hotev. Is digop slower than hotev?",
+        "unknown",
+        "I'm not sure about hotev digop slower hotev yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "knowledge",
+        "What is the capital of Kenya?",
+        "Nairobi",
+        "Nairobi",
+        true
+      ],
+      [
+        "planning",
+        "famuz -> gurup. gurup connects to famuz. ravav -> gugub. gurup connects to dilam. beguv -> gosaz. capok connects to fabep. famuz connects to ravav. gugub connects to tibap. dilam connects to pezup. pezup connects to beguv. gosaz -> tibap. Path from famuz to tibap?",
+        "famuz ravav gugub tibap",
+        "Famuz ravav gugub tibap",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the symbol for chlorine?",
+        "Cl",
+        "Cl",
+        true
+      ],
+      [
+        "location",
+        "finom is inside bukuz. nakeb went to feruk. The datep is in the ratuk. The kegek is in the jenaz. vobov is inside kubik. tivim is inside kegek. The ratuk is in the nakeb. kubik is inside datep. jenaz is inside vobov. nakeb went to takob. Where is tivim?",
+        "takob",
+        "Takob",
+        true
+      ],
+      [
+        "deduction",
+        "nesiv implies doguz. If something is kekuk then it is bariv. luvuk is josov. kukep is doguz. All hutop are kekuk. All doguz are hutop. Is kukep bariv?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "arithmetic",
+        "Compute 106 * (34 - (110 + (124 - 106)))",
+        "-9964",
+        "-9964",
+        true
+      ],
+      [
+        "memory_color",
+        "sobok is white. dilov is red. What color is dilov?",
+        "red",
+        "Red",
+        true
+      ],
+      [
+        "location",
+        "lirik is inside nomiv. gukek is inside devop. nomiv is inside vumem. Where is lirik?",
+        "vumem",
+        "Vumem",
+        true
+      ],
+      [
+        "error_detection",
+        "Compute 304 / (17 - 17)",
+        "error",
+        "Error",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the capital of Japan?",
+        "Tokyo",
+        "Tokyo",
+        true
+      ],
+      [
+        "location",
+        "huvup is inside hurak. The sisez is in the novek. jenok is inside sisez. hurak is inside jenok. domuz is inside kusop. novek is inside ravok. Where is huvup?",
+        "ravok",
+        "Ravok",
+        true
+      ],
+      [
+        "planning",
+        "narem -> golup. golup -> narem. hizub connects to jegav. narem connects to fugob. jegav -> fugob. golup connects to hizub. bobeb -> supob. Path from narem to fugob?",
+        "narem fugob",
+        "Narem fugob",
+        true
+      ],
+      [
+        "comparison",
+        "linap is younger than cuvim. depob is younger than zevub. nimeb is older than zevub. depob is older than zesov. Is zesov older than nimeb?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "arithmetic",
+        "Calculate 141 + 141 * 60 - 190.",
+        "8411",
+        "8411",
+        true
+      ],
+      [
+        "location",
+        "The nasem is in the nomek. robip is inside catek. nomek went to tekok. nomek went to mapob. Where is nasem?",
+        "mapob",
+        "Mapob",
+        true
+      ],
+      [
+        "memory_color",
+        "dumiz is blue. lapik is pink. misav is orange. zunup is white. kagoz is blue. borim is yellow. masib is green. hazek is blue. What color is dumiz?",
+        "blue",
+        "Blue",
+        true
+      ],
+      [
+        "open/language",
+        "Put this in the past tense: the birds fly away.",
+        "the birds flew away",
+        "The birds flew away",
+        true
+      ],
+      [
+        "language",
+        "question: the girl takes your red books",
+        "does the girl take your red books",
+        "Does the girl take your red books",
+        true
+      ],
+      [
+        "grammar",
+        "correct: the mice was quiet",
+        "the mice were quiet",
+        "The mice were quiet",
+        true
+      ],
+      [
+        "open/memory",
+        "A green cup sits next to a pink mug. What color is the mug?",
+        "pink",
+        "One thing about color is that two different shades of blue can suggest two different times of day. Which interests you more, bold contrasts or subtle changes in shade?",
+        false
+      ],
+      [
+        "open/math",
+        "What is 24 squared?",
+        "576",
+        "I'm not sure about 24 squared yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "deduction",
+        "susiv implies hakap. zuviz implies zazov. All pukuk are bigiz. biguk is zazov. All bigiz are zutoz. biguk is not himam. tubiv is himam. If something is comak then it is fanab. zazov implies pukuk. All zutoz are susiv. All hakap are comak. Is biguk himam?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the capital of France?",
+        "Paris",
+        "Paris",
+        true
+      ],
+      [
+        "open/memory",
+        "Ava has a kite. She loans it to Ben. Who has the kite now?",
+        "Ben",
+        "I'm not sure about kite loans Ben kite yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "open/memory",
+        "The vase was red until I painted it blue. What color is the vase now?",
+        "blue",
+        "One thing about color is that two different shades of blue can suggest two different times of day. Which interests you more, bold contrasts or subtle changes in shade?",
+        false
+      ],
+      [
+        "inventory",
+        "Mira has 71 oranges. Mira buys 3 more oranges. She loses 9 oranges. She receives 8 more oranges. Mira gives away 5 oranges. How many oranges does Mira have left?",
+        "68",
+        "68",
+        true
+      ],
+      [
+        "open/composition",
+        "What is the first letter of the capital of France?",
+        "p",
+        "I'm not sure about letter capital france yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "deduction",
+        "tegoz is tiriv. cubav is zipuz. revak implies zipuz. Is cubav zipuz?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "arithmetic",
+        "What is (141 minus 141) times (60 + 190)?",
+        "0",
+        "0",
+        true
+      ],
+      [
+        "arithmetic",
+        "Evaluate -3607 / 34 + 110 % 124",
+        "4",
+        "4",
+        true
+      ],
+      [
+        "language",
+        "active: your red books were taken by the girl",
+        "the girl took your red books",
+        "The girl took your red books",
+        true
+      ],
+      [
+        "deduction",
+        "pemav is vetuz. jonom is fopop. jibap implies vetuz. vetuz implies fegak. Is pemav fegak?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "induction",
+        "Next 19 76 304 1216 4864",
+        "19456",
+        "19456",
+        true
+      ],
+      [
+        "planning",
+        "nosuv -> kosop. furek connects to razek. dugeb -> sitaz. turib -> ronuz. razek connects to cepoz. cepoz -> ronuz. peguv -> betav. fonap -> dugeb. kegiv connects to turib. letav connects to mutiv. mutiv -> furek. pisab connects to letav. fonap -> povum. dugeb connects to fonap. betav -> kegiv. sitaz -> peguv. povum connects to pisab. Path from dugeb to ronuz?",
+        "dugeb sitaz peguv betav kegiv turib ronuz",
+        "Dugeb sitaz peguv betav kegiv turib ronuz",
+        true
+      ],
+      [
+        "deduction",
+        "nizob implies lisob. lurov is lisob. nilim is metov. If something is bipav then it is motuz. gusev implies bipav. If something is lisob then it is gusev. If something is cizaz then it is musok. All motuz are cizaz. Is lurov musok?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "induction",
+        "Next 14 21 32 47 66",
+        "89",
+        "89",
+        true
+      ],
+      [
+        "composition",
+        "future active: your red books are taken by the girl",
+        "the girl will take your red books",
+        "The girl will take your red books",
+        true
+      ],
+      [
+        "induction",
+        "What comes next: 9, 36, 144, 576, 2304, ?",
+        "9216",
+        "9216",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the symbol for gold?",
+        "Au",
+        "Au",
+        true
+      ],
+      [
+        "arithmetic",
+        "What is (63 minus 117) times (198 + 145)?",
+        "-18522",
+        "-18522",
+        true
+      ],
+      [
+        "verification",
+        "Is 16 * 19 - 47 > 256?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "open/memory",
+        "Kai placed the ticket in a book. He put that book in a bag. Where is the book?",
+        "bag",
+        "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?",
+        false
+      ],
+      [
+        "inventory",
+        "Owen has 65 pencils. Owen gives away 10 pencils. How many pencils does Owen have left?",
+        "55",
+        "55",
+        true
+      ],
+      [
+        "comparison",
+        "cokuz is older than misup. vabak is younger than povib. Is cokuz older than misup?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "grammar",
+        "correct: the brown dog play",
+        "the brown dog plays",
+        "The brown dog plays",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the symbol for sodium?",
+        "Na",
+        "Na",
+        true
+      ],
+      [
+        "memory_color",
+        "cigev is yellow. hiruv is white. sotok is black. rineb is black. herav is orange. sosov is red. dekom is yellow. mapaz is blue. rimav is orange. fogup is orange. turez is orange. dutov is blue. negaz is yellow. What color is cigev?",
+        "yellow",
+        "Yellow",
+        true
+      ],
+      [
+        "memory_color",
+        "cugaz is white. zegav is red. minik is black. riguk is black. tonok is yellow. votip is green. huzaz is orange. kunam is white. leniv is green. kunuz is black. lisiv is orange. nizik is pink. musib is blue. zegip is red. savem is pink. mizem is orange. ferop is pink. fuvak is black. lotom is orange. kaneb is red. kelom is orange. vagav is green. zerep is yellow. jasub is red. bovuz is red. cunop is yellow. What color is cugaz?",
+        "white",
+        "White",
+        true
+      ],
+      [
+        "location",
+        "The nugez is in the cugiz. gebom is inside jubiv. The rebiz is in the rekek. The rekek is in the gebom. futum is inside hagik. The jubiv is in the nugez. cugiz went to masiz. cugiz went to mubim. Where is rebiz?",
+        "mubim",
+        "Mubim",
+        true
+      ],
+      [
+        "open/reasoning",
+        "Mo is the mother of Ada. Ada is the mother of Ty. Who is Ty's maternal grandmother?",
+        "Mo",
+        "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?",
+        false
+      ],
+      [
+        "planning",
+        "tesov -> munup. bigab -> ronuz. pozuv -> fapoz. sitop connects to tilap. riluz -> nizap. casuk -> favaz. zunam connects to feviv. geneb -> casuk. subap connects to pobop. namom connects to navip. vapib connects to subap. bigab connects to tesov. pobop -> jatup. jatup -> gokuk. favaz connects to zunam. jegik -> geneb. munup -> riluz. fapoz connects to feviv. tesov connects to bigab. gokuk connects to pozuv. tilap -> jegik. vakem connects to sitop. lepoz connects to vapib. ronuz -> vakem. nizap -> lepoz. Path from bigab to navip?",
+        "unknown",
+        "I'm not sure about lepoz path bigab navip yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "inventory",
+        "Owen has 74 cards. He loses 2 cards. Owen finds 11 cards. He loses 7 cards. How many cards does Owen have left?",
+        "76",
+        "76",
+        true
+      ],
+      [
+        "open/induction",
+        "One more symbol of the repeating pattern red blue green red blue green?",
+        "red",
+        "I'm not sure about green red blue green yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "error_detection",
+        "Compute 100304 * 30017",
+        "error",
+        "Error",
+        true
+      ],
+      [
+        "comparison",
+        "sapak is slower than cotum. dagiz is faster than hasoz. jobiz is slower than hasoz. dagiz is slower than jumab. Is jobiz faster than jumab?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "inventory",
+        "Owen has 87 pencils. He loses 10 pencils. Owen gets 4 pencils. Owen gives away 6 pencils. How many pencils does Owen have left?",
+        "75",
+        "75",
+        true
+      ],
+      [
+        "location",
+        "rivem went to mubup. vivem is inside lunab. rivem went to cosem. Where is rivem?",
+        "cosem",
+        "Cosem",
+        true
+      ],
+      [
+        "error_detection",
+        "Compute (17 - 17) / 0",
+        "error",
+        "Error",
+        true
+      ],
+      [
+        "deduction",
+        "neziz implies folib. folib implies pumov. All donip are tikok. covib is folib. tikok implies rotip. ripeb is mobiz. If something is pumov then it is donip. Is covib rotip?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "memory_owner",
+        "cugoz has jinap. nozam has huzuv. kalam has kurem. janev has citep. tomep has jilep. juzip has nonuv. sisap has hipak. jovak has vavem. liliv has tutep. gemum has jasek. ponam has tokuz. sapiv has kakak. figiz has kemak. gapap has sinap. hitav has lilev. moboz has voloz. ponom has zuruk. kotaz has futiv. lubaz has ganim. guvip has dimap. polak has ferov. mukav has furab. hotib has juvam. tugim has tolum. bisum has zonab. famov has luzak. jesov has vonup. felok has dekuv. motez has topob. burip has hobov. mugab has zerub. latek has mebem. bagum has cekaz. zukob has kuvev. Who has sinap?",
+        "gapap",
+        "Gapap",
+        true
+      ],
+      [
+        "arithmetic",
+        "Evaluate -18123 / 151 + 197 % 34",
+        "-93",
+        "-93",
+        true
+      ],
+      [
+        "arithmetic",
+        "What is (106 minus 34) times (110 + 124)?",
+        "16848",
+        "16848",
+        true
+      ],
+      [
+        "comparison",
+        "dubob is lighter than fozaz. dubob is heavier than dipab. cezap is heavier than cogub. finop is lighter than nezob. cezap is lighter than parab. dipab is heavier than nipok. nipok is heavier than parab. Is fozaz lighter than cogub?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "arithmetic",
+        "Evaluate -7374 / 117 + 198 % 145",
+        "-10",
+        "-10",
+        true
+      ],
+      [
+        "comparison",
+        "lasup is taller than suvop. lemub is shorter than botak. bebiz is shorter than mazum. cotop is shorter than lemub. lasup is shorter than cotop. Is botak shorter than mazum?",
+        "unknown",
+        "I'm not sure about cotop botak shorter mazum yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "location",
+        "hovaz is inside nepez. lozov is inside dalep. Where is lozov?",
+        "dalep",
+        "Dalep",
+        true
+      ],
+      [
+        "planning",
+        "dunuk -> ligeb. buvev -> zorub. susab -> lukiz. mukab -> pasam. dunuk connects to buvev. lukiz -> pasam. favoz connects to susab. buvev -> dunuk. zorub -> mukab. ligeb -> favoz. megav -> nesib. Path from buvev to pasam?",
+        "buvev zorub mukab pasam",
+        "Buvev zorub mukab pasam",
+        true
+      ],
+      [
+        "open/composition",
+        "How many letters are in the chemical symbol for iron?",
+        "2",
+        "I see. What is on your mind?",
+        false
+      ],
+      [
+        "memory_color",
+        "dizup is green. bukok is black. katuv is orange. hopak is pink. danib is blue. bikaz is green. kamev is white. jugab is blue. tugeb is green. cezip is red. ciruk is white. letem is white. gabuk is red. kupev is black. sezav is white. mulim is black. linop is pink. fivup is yellow. napeb is white. jareb is blue. tutum is red. tutek is blue. nurab is red. pitev is pink. bibav is white. danap is yellow. dotum is black. nabam is orange. ponam is black. renop is yellow. gerak is red. jaziv is orange. dakok is orange. bamab is white. What color is jaziv?",
+        "orange",
+        "Orange",
+        true
+      ],
+      [
+        "verification",
+        "Is 95 * 87 - 57 <= 8208?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "open/language",
+        "Passive: the fox steals the bread.",
+        "the bread is stolen by the fox",
+        "The bread is stolen by the fox",
+        true
+      ],
+      [
+        "open/language",
+        "What is the first letter in the word lantern?",
+        "l",
+        "I'm not sure about letter word lantern yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "knowledge",
+        "What is the capital of Canada?",
+        "Ottawa",
+        "Ottawa",
+        true
+      ],
+      [
+        "deduction",
+        "cekaz implies covok. All covok are hakez. totiv is keniv. delom is covok. Is delom hakez?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "arithmetic",
+        "What is (120 minus 151) times (197 + 34)?",
+        "-7161",
+        "-7161",
+        true
+      ],
+      [
+        "open/math",
+        "Solve for x: 3x + 10 = 82.",
+        "24",
+        "24",
+        true
+      ],
+      [
+        "comparison",
+        "savup is lighter than vabub. hutap is lighter than pireb. Is pireb heavier than hutap?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the capital of Peru?",
+        "Lima",
+        "Lima",
+        true
+      ],
+      [
+        "grammar",
+        "correct: she are happy",
+        "she is happy",
+        "She is happy",
+        true
+      ],
+      [
+        "memory_owner",
+        "hoboz has pomep. babok has rugoz. lenim has vamip. cuveb has kobom. nobim has gamik. mukuv has varop. torem has natez. cusem has gelop. nirip has tupez. jizuz has febub. hibom has fasez. fasob has tabom. bigib has keviz. pupav has kuviv. zomuk has pamoz. moluk has solim. kobup has ditum. notiv has jogev. tanek has hegup. colub has hubuz. zetov has mogob. junaz has rabek. javik has fanub. bamik has sepob. vateb has natak. jukab has movum. Who has pomep?",
+        "hoboz",
+        "Hoboz",
+        true
+      ],
+      [
+        "comparison",
+        "tenev is younger than nizoz. kezik is older than kivub. hasum is older than catep. kivub is older than hasum. zesop is younger than tenev. caluv is younger than lamam. nizoz is younger than catep. Is kezik younger than zesop?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "deduction",
+        "jamap implies nalim. zulob is telak. hizak is not telak. pilev implies jamap. runev implies pilev. If something is nalim then it is duzem. hizak is pilev. Is hizak telak?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "language",
+        "negate: the girl took your red books",
+        "the girl did not take your red books",
+        "The girl did not take your red books",
+        true
+      ],
+      [
+        "planning",
+        "lisek -> vonup. kizep -> dapab. tituk connects to tesiz. zusam -> kizep. cuveb -> korub. pusam connects to zusam. dapab -> lusaz. korub connects to tituk. gebob connects to lisek. vonup connects to devez. kobiz connects to hegap. devez connects to lusaz. korub connects to cuveb. cuveb -> pusam. tesiz -> gebob. Path from cuveb to lusaz?",
+        "cuveb pusam zusam kizep dapab lusaz",
+        "Cuveb pusam zusam kizep dapab lusaz",
+        true
+      ],
+      [
+        "comparison",
+        "dipuv is slower than kinap. balup is slower than bapip. timoz is faster than jivik. jimub is slower than kimup. kimup is slower than jivik. balup is faster than sabam. vizim is slower than cunem. nukeb is slower than vizim. pasiv is slower than nukeb. jimub is faster than cunem. pasiv is faster than bapip. Is sabam slower than timoz?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "induction",
+        "What comes next: 11, 44, 176, 704, 2816, ?",
+        "11264",
+        "11264",
+        true
+      ],
+      [
+        "deduction",
+        "If something is guviv then it is jinip. derov implies hepab. hepab implies mamuk. If something is nebek then it is guviv. savik is not vetam. If something is mamuk then it is veziv. If something is jinip then it is satav. savik is hepab. veziv implies nebek. sokup is vetam. Is savik vetam?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "open/reasoning",
+        "Nia and Lev both own bikes. Lev also owns a sled. Who owns both a bike and a sled?",
+        "Lev",
+        "One thing about cycling is that the same hill can feel like two different landmarks depending on your direction. Which interests you more, the feeling of motion or the places a ride can take you?",
+        false
+      ],
+      [
+        "deduction",
+        "If something is kizup then it is gizop. If something is jubep then it is jisak. resuz is jubep. jokov implies leluv. If something is jisak then it is kizup. If something is gizop then it is lekib. lekib implies jokov. mukaz implies jubep. cosib is fekup. Is resuz leluv?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "arithmetic",
+        "subtract 531 from 45",
+        "-486",
+        "-486",
+        true
+      ],
+      [
+        "language",
+        "negate: the young teacher caught a ball",
+        "the young teacher did not catch a ball",
+        "The young teacher did not catch a ball",
+        true
+      ],
+      [
+        "memory_color",
+        "bakob is red. fubop is blue. zonam is orange. rokem is yellow. dolab is red. gitub is orange. dirop is red. hakub is black. kisab is pink. nupip is white. karik is green. tumap is white. kasep is pink. hiseb is black. robob is yellow. pokup is green. reviz is black. dabib is yellow. What color is hiseb?",
+        "black",
+        "Black",
+        true
+      ],
+      [
+        "memory_color",
+        "lesob is green. zizep is red. debup is green. matom is black. What color is lesob?",
+        "green",
+        "Green",
+        true
+      ],
+      [
+        "language",
+        "active: a ball was caught by the young teacher",
+        "the young teacher caught a ball",
+        "The young teacher caught a ball",
+        true
+      ],
+      [
+        "arithmetic",
+        "Compute 141 * (141 - (60 + (190 - 141)))",
+        "4512",
+        "4512",
+        true
+      ],
+      [
+        "deduction",
+        "fabev implies vakev. bumab is vakev. venap is cigom. Is bumab cigom?",
+        "unknown",
+        "I'm not sure about venap cigom bumab cigom yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "arithmetic",
+        "Calculate 106 + 34 * 110 - 124.",
+        "3722",
+        "3722",
+        true
+      ],
+      [
+        "planning",
+        "regez -> veloz. demam -> sirek. canuk connects to jemam. segak connects to ketek. jemam connects to kuvaz. ketek connects to canuk. regez -> gonev. savoz connects to segak. veloz connects to demam. sirek connects to kuvaz. gonev connects to savoz. likob -> zobez. gonev -> regez. Path from regez to kuvaz?",
+        "regez veloz demam sirek kuvaz",
+        "Regez veloz demam sirek kuvaz",
+        true
+      ],
+      [
+        "comparison",
+        "peliv is slower than fepov. filip is slower than venab. Is venab faster than filip?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "location",
+        "fobiz is inside litap. vavab is inside kovez. The satib is in the vasob. The litap is in the vavab. zigam is inside sabam. coliv is inside satib. kovez is inside coliv. vasob is inside rasop. rasop is inside mavoz. Where is fobiz?",
+        "mavoz",
+        "Mavoz",
+        true
+      ],
+      [
+        "language",
+        "question: the children draw the flowers",
+        "do the children draw the flowers",
+        "Do the children draw the flowers",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the capital of Portugal?",
+        "Lisbon",
+        "Lisbon",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the capital of Ghana?",
+        "Accra",
+        "Accra",
+        true
+      ],
+      [
+        "open/language",
+        "Write the plural of goose.",
+        "geese",
+        "I can imagine the plural. What do you picture when it is finished?",
+        false
+      ],
+      [
+        "comparison",
+        "malob is heavier than muzum. cugov is lighter than juvup. sinem is lighter than muzum. sinem is heavier than rorom. malob is lighter than fapov. Is fapov lighter than juvup?",
+        "unknown",
+        "I'm not sure about fapov fapov lighter juvup yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "verification",
+        "Is 47 * 35 - 94 = 1552?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "inventory",
+        "Owen has 56 oranges. He loses 8 oranges. How many oranges does Owen have left?",
+        "48",
+        "48",
+        true
+      ],
+      [
+        "memory_color",
+        "tazab is pink. kenum is blue. fopup is green. nulap is blue. gigev is green. takem is black. pugib is yellow. kigub is white. memuv is pink. gugab is pink. gilam is pink. coliz is orange. tegim is black. cobub is orange. zitev is orange. bokip is green. dokiz is blue. jitib is green. vupub is red. cegaz is red. vazez is pink. buseb is yellow. ninom is orange. nugip is yellow. tolav is yellow. gimez is yellow. silom is red. likov is black. varez is blue. jakik is black. nizip is blue. zogap is pink. dumeb is black. depik is green. nataz is blue. duvov is green. novub is yellow. jizav is pink. tasam is black. henav is yellow. risuk is yellow. loguv is blue. kuzav is yellow. metek is yellow. karuv is orange. vitam is orange. zamuz is orange. What color is tazab?",
+        "pink",
+        "Pink",
+        true
+      ],
+      [
+        "location",
+        "The dopep is in the nikuk. datob went to luvep. nikuk is inside datob. zilav is inside vikap. The kagoz is in the bubok. The bubok is in the dopep. datob went to neloz. Where is kagoz?",
+        "neloz",
+        "Neloz",
+        true
+      ],
+      [
+        "location",
+        "humem is inside ramok. fepuz is inside merib. nikiv went to tutuk. The merib is in the humem. pupip is inside fepuz. ramok is inside gikiz. gikiz is inside nikiv. nukuz is inside pakuv. nikiv went to ketup. Where is pupip?",
+        "ketup",
+        "Ketup",
+        true
+      ],
+      [
+        "open/induction",
+        "Next Fibonacci number after 3, 5, 8, 13, 21?",
+        "34",
+        "34",
+        true
+      ],
+      [
+        "inventory",
+        "Mira has 83 pencils. Mira finds 10 more pencils. Mira loses 7 pencils. She receives 5 more pencils. She loses 10 pencils. How many pencils does Mira have left?",
+        "81",
+        "81",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the symbol for tin?",
+        "Sn",
+        "Sn",
+        true
+      ],
+      [
+        "comparison",
+        "neriv is lighter than vatop. vatop is lighter than fakip. linuz is lighter than neriv. takek is lighter than dakip. Is linuz heavier than fakip?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "comparison",
+        "pevak is taller than rilem. ropek is taller than finub. luluv is shorter than harap. pevak is shorter than sebab. ropek is shorter than jetim. jetim is shorter than tabev. tabev is shorter than rilem. Is sebab shorter than finub?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "verification",
+        "Is 44 * 69 - 64 >= 2973?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "comparison",
+        "segak is lighter than mimop. hetav is heavier than gutez. sipub is lighter than rigoz. lusaz is heavier than kinab. jesek is lighter than segak. lusaz is lighter than jesek. mimop is lighter than zukik. zutev is heavier than zukik. gutez is heavier than nezeb. nezeb is heavier than zutev. tepep is lighter than kinab. Is tepep lighter than hetav?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "deduction",
+        "valuk implies cisak. cozip is lutok. cisak implies romak. romak implies ralim. fubep implies dazav. All donob are simak. All simak are valuk. nanov implies donob. ralim implies fubep. patev is donob. Is patev dazav?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the symbol for lithium?",
+        "Li",
+        "Li",
+        true
+      ],
+      [
+        "planning",
+        "risiv connects to povev. pebik -> rerav. gamem -> zumom. dukep connects to goliv. galuv -> jamum. bovek connects to buniv. buniv connects to furav. furav -> pebik. jamum connects to puliz. puliz connects to zumom. zeveb connects to gamem. buniv connects to bovek. rupim connects to gusiv. dinik connects to bobem. rerav connects to bisek. gusiv connects to galuv. bovek -> dinik. povev -> rupim. gerup -> depem. bisek connects to gerup. vupam -> risiv. depem connects to zeveb. bobem -> vupam. Path from buniv to zumom?",
+        "buniv furav pebik rerav bisek gerup depem zeveb gamem zumom",
+        "Buniv furav pebik rerav bisek gerup depem zeveb gamem zumom",
+        true
+      ],
+      [
+        "arithmetic",
+        "Compute 63 * (117 - (198 + (145 - 63)))",
+        "-10269",
+        "-10269",
+        true
+      ],
+      [
+        "comparison",
+        "figub is slower than jabop. jabop is slower than mabib. nuruv is slower than lotub. palav is slower than lekok. lotub is slower than ruvak. figub is faster than titum. ruvak is slower than titum. Is mabib slower than nuruv?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "planning",
+        "betom connects to havum. pogup connects to zelev. tatik -> logam. havum connects to titob. zusiv connects to hunek. betom connects to jalib. jalib connects to pogup. havum -> betom. zelev connects to halab. titob connects to zusiv. halab connects to tatik. hunek connects to logam. zonup connects to dabap. Path from havum to dabap?",
+        "unknown",
+        "I'm not sure about dabap path havum dabap yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "planning",
+        "lesok -> pugub. cezib -> capek. boneb connects to murem. cezib -> runem. pugub -> nisub. cupum connects to nisub. runem connects to cupum. capek -> lesok. runem connects to cezib. Path from runem to murem?",
+        "unknown",
+        "I'm not sure about cezib path runem murem yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "grammar",
+        "correct: these boys runs",
+        "these boys run",
+        "These boys run",
+        true
+      ],
+      [
+        "arithmetic",
+        "Evaluate -19884 / 141 + 60 % 190",
+        "-81",
+        "-81",
+        true
+      ],
+      [
+        "open/composition",
+        "All squares are rectangles. Rex is a square. How many sides does Rex have?",
+        "4",
+        "I'm not sure about square many sides Rex yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "planning",
+        "moluk -> foseb. foseb -> sineb. konuz connects to cemam. mesoz connects to nibop. ligak -> liruv. roziv connects to palob. vopub -> mugok. liruv -> vopub. vipiz -> volum. ligak -> kukuv. mugok -> konuz. kukuv -> moluk. katov -> mesoz. rakez connects to pikem. liruv connects to ligak. nibop -> vipiz. cemam connects to rakez. sineb connects to katov. pikem -> volum. Path from liruv to volum?",
+        "liruv vopub mugok konuz cemam rakez pikem volum",
+        "Liruv vopub mugok konuz cemam rakez pikem volum",
+        true
+      ],
+      [
+        "induction",
+        "What comes next: 6, 14, 24, 36, 50, ?",
+        "66",
+        "66",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the capital of Finland?",
+        "Helsinki",
+        "Helsinki",
+        true
+      ],
+      [
+        "open/reasoning",
+        "Sami has 8 shells. Bo has 3. Sami gives Bo 2 shells. How many shells does Bo now have?",
+        "5",
+        "5",
+        true
+      ],
+      [
+        "memory_owner",
+        "jarim has rebum. jotek has povop. rukip has hezoz. gikav has reviv. tazak has sipev. pazim has hikub. nemim has hopem. sumob has nozeb. zozik has hetiz. lisek has zapoz. takap has runik. laviv has zotov. fokum has sunok. Who has rebum?",
+        "jarim",
+        "Jarim",
+        true
+      ],
+      [
+        "arithmetic",
+        "add 262 and 59",
+        "321",
+        "321",
+        true
+      ],
+      [
+        "location",
+        "hitop is inside futim. The vuziz is in the hekam. hekam is inside gobup. gobup is inside bupim. Where is vuziz?",
+        "bupim",
+        "Bupim",
+        true
+      ],
+      [
+        "verification",
+        "Is 35 * 41 - 87 = 1348?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "inventory",
+        "Mira has 89 cards. She receives 5 cards. Mira loses 6 cards. How many cards does Mira have left?",
+        "88",
+        "88",
+        true
+      ],
+      [
+        "composition",
+        "past passive: my students wash the old car",
+        "the old car was washed by my students",
+        "The old car was washed by my students",
+        true
+      ],
+      [
+        "open/induction",
+        "What comes next if we alternate adding 1 and doubling: 2, 3, 6, 7, 14, 15?",
+        "30",
+        "I'm not sure about 6 7 14 15 yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "open/math",
+        "How many minutes are there in 10 hours?",
+        "600",
+        "I see. What is on your mind?",
+        false
+      ],
+      [
+        "knowledge",
+        "What is the symbol for oxygen?",
+        "O",
+        "O",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the symbol for silicon?",
+        "Si",
+        "Si",
+        true
+      ],
+      [
+        "error_detection",
+        "Compute 2147483647 + 304",
+        "error",
+        "Error",
+        true
+      ],
+      [
+        "deduction",
+        "nupev implies begum. cokep is jenem. zesup is begum. All begum are holep. Is zesup jenem?",
+        "unknown",
+        "I'm not sure about begum holep zesup jenem yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "comparison",
+        "cokim is younger than zikib. hebap is older than lotak. legek is younger than lotak. legek is older than cikav. jamuv is older than hebap. Is jamuv younger than zikib?",
+        "unknown",
+        "I'm not sure about hebap jamuv younger zikib yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "planning",
+        "pekev -> vovam. pubaz -> nopiz. cibem -> cozak. batob -> fikom. fikom -> batob. muveb connects to rovom. remap -> tovap. nezep connects to remuz. fikom -> nuvom. remuz -> muveb. nopiz -> mozum. relem connects to givip. rovom -> zavuz. tolez connects to nezep. mozum -> relem. batob -> pubaz. tovap -> zatub. nuvom -> cibem. givip connects to remap. cozak connects to tolez. zavuz connects to zatub. Path from batob to zatub?",
+        "batob pubaz nopiz mozum relem givip remap tovap zatub",
+        "Batob pubaz nopiz mozum relem givip remap tovap zatub",
+        true
+      ],
+      [
+        "induction",
+        "What comes next: 10, 18, 26, 34, 42, ?",
+        "50",
+        "50",
+        true
+      ],
+      [
+        "arithmetic",
+        "divide 482 by 79",
+        "6",
+        "6",
+        true
+      ],
+      [
+        "deduction",
+        "vilaz implies genov. If something is genov then it is fokuv. vosak is not feboz. All basop are losim. gepov implies basop. losim implies vilaz. vosak is basop. hipiz is feboz. fokuv implies lugak. Is vosak feboz?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "memory_owner",
+        "kulob has goniz. vemez has komib. Who has goniz?",
+        "kulob",
+        "Kulob",
+        true
+      ],
+      [
+        "planning",
+        "fasaz -> vemok. fupeb -> celev. celev connects to sipub. guliz connects to zosuk. lopup -> sipub. vemok -> lopup. vemok -> fasaz. fasaz connects to livok. livok connects to fupeb. Path from vemok to sipub?",
+        "vemok lopup sipub",
+        "Vemok lopup sipub",
+        true
+      ],
+      [
+        "deduction",
+        "If something is bigip then it is ruzom. All ruzom are latak. vopiz implies bozev. All latak are katup. If something is fotim then it is tolep. venek is tovom. All bozev are kogub. All kogub are fotim. lelim implies dukub. devov is dukub. All dukub are vopiz. All tolep are bigip. Is devov katup?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "knowledge",
+        "What is the symbol for iron?",
+        "Fe",
+        "Fe",
+        true
+      ],
+      [
+        "location",
+        "The periz is in the putem. The conez is in the jotuk. The hakib is in the bemom. jotuk is inside periz. The bemom is in the conez. duvik is inside dunup. putem is inside zosep. Where is hakib?",
+        "zosep",
+        "Zosep",
+        true
+      ],
+      [
+        "open/math",
+        "What is 25 percent of 96?",
+        "24",
+        "I'm not sure about 25 percent 96 yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "language",
+        "make this sentence passive: the girl takes your red books",
+        "your red books are taken by the girl",
+        "Your red books are taken by the girl",
+        true
+      ],
+      [
+        "open/composition",
+        "Paths go from Zim to Pir and from Pir to Ulm. How many edges from Zim to Ulm?",
+        "2",
+        "I'm not sure about many edges Zim Ulm yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "arithmetic",
+        "multiply 763 by 19",
+        "14497",
+        "14497",
+        true
+      ],
+      [
+        "composition",
+        "future active: a ball is caught by the young teacher",
+        "the young teacher will catch a ball",
+        "The young teacher will catch a ball",
+        true
+      ],
+      [
+        "location",
+        "sagub went to potoz. The tiraz is in the sagub. fukuz is inside semuz. The cerep is in the tiraz. sagub went to ribiz. Where is cerep?",
+        "ribiz",
+        "Ribiz",
+        true
+      ],
+      [
+        "memory_owner",
+        "zatov has zapem. raraz has dokap. jimem has gepek. miraz has busim. sasik has ditep. cukap has gokak. garab has namik. tanap has hamab. Who has namik?",
+        "garab",
+        "Garab",
+        true
+      ],
+      [
+        "open/composition",
+        "Pia is in Rome. Rome is in Italy. What country is Pia in?",
+        "Italy",
+        "One thing about ancient greece and rome is that a public square could serve both traders and people discussing news. Which interests you more, the public spaces or the ideas people discussed there?",
+        false
+      ],
+      [
+        "arithmetic",
+        "Calculate 120 + 151 * 197 - 34.",
+        "29833",
+        "29833",
+        true
+      ],
+      [
+        "memory_owner",
+        "jamov has disob. vosev has kisam. hunek has momuk. nezev has relim. sigom has dolub. hamez has guzuv. julup has pekiv. zonob has cageb. nelom has tikuk. gapiv has disak. kebuk has juzam. tusiv has fokoz. cegem has dotip. laliz has felik. desap has reniv. tanov has galum. tumup has tobak. tamib has hebem. Who has pekiv?",
+        "julup",
+        "Julup",
+        true
+      ],
+      [
+        "induction",
+        "Next 18 26 34 42 50",
+        "58",
+        "58",
+        true
+      ],
+      [
+        "deduction",
+        "pumub is dasem. zazuv implies gulov. pumub is not rutem. If something is dasem then it is zazuv. furiz is rutem. gokop implies dasem. Is pumub rutem?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "planning",
+        "banov -> makav. jerav -> bimiv. tikap connects to femiv. foboz -> tinuz. kobop -> banov. vesom connects to susoz. bimiv connects to gasak. tikap connects to nuzum. nuzum connects to lokok. gasak -> papuk. zugem connects to zebiv. homep connects to zugem. sekob -> homep. susoz connects to jerav. zebiv -> kobop. lokok -> vesom. femiv connects to sekob. nuzum -> tikap. papuk -> jusik. jusik -> rimez. rimez -> makav. Path from tikap to tinuz?",
+        "unknown",
+        "I'm not sure about makav path tikap tinuz yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "language",
+        "active: the flowers were drawn by the children",
+        "the children drew the flowers",
+        "The children drew the flowers",
+        true
+      ],
+      [
+        "planning",
+        "lutom connects to ziboz. fatep connects to funob. funob connects to manaz. resip connects to lutom. jevob -> fatep. gakak -> sitev. ziboz connects to bolam. komaz -> hopaz. kepep connects to bapuk. sitev -> somuv. somuv connects to komaz. bolam -> kopiz. ceruk -> puruz. kerep -> bapuk. lutom -> resip. manaz -> kepep. resip -> gakak. kopiz connects to jevob. hopaz -> kerep. Path from resip to bapuk?",
+        "resip gakak sitev somuv komaz hopaz kerep bapuk",
+        "Resip gakak sitev somuv komaz hopaz kerep bapuk",
+        true
+      ],
+      [
+        "location",
+        "zesev is inside vokap. The supiv is in the zesev. The vokap is in the disep. livom is inside mosoz. disep is inside savem. Where is supiv?",
+        "savem",
+        "Savem",
+        true
+      ],
+      [
+        "deduction",
+        "If something is ronip then it is fubub. moseb is cugum. If something is cugum then it is ronip. nalez is juloz. fipoz implies cugum. Is moseb juloz?",
+        "unknown",
+        "I'm not sure about implies cugum moseb juloz yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "verification",
+        "Is 76 * 91 - 35 < 6880?",
+        "no",
+        "No",
+        true
+      ],
+      [
+        "induction",
+        "Next 17 22 31 44 61",
+        "82",
+        "82",
+        true
+      ],
+      [
+        "planning",
+        "sozik -> moriv. negeb -> pimom. bopez -> detoz. fitap -> regam. canak connects to tonuz. fevek -> sozik. zigiz -> tazoz. moriv -> kebip. fitap -> zigiz. tazoz -> canak. sibuz connects to fatop. regam -> fitap. pimom -> nosev. nosev -> vivev. tonuz -> negeb. fatop connects to kipom. hamub connects to bonam. kebip connects to bopez. tivum connects to fevek. vivev connects to kipom. detoz connects to sibuz. cizev connects to tivum. regam connects to cizev. Path from fitap to kipom?",
+        "fitap zigiz tazoz canak tonuz negeb pimom nosev vivev kipom",
+        "Fitap zigiz tazoz canak tonuz negeb pimom nosev vivev kipom",
+        true
+      ],
+      [
+        "deduction",
+        "tikup is kavaz. cizuz is muziz. kuzav implies muziz. Is cizuz muziz?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "language",
+        "make this sentence passive: my students wash the old car",
+        "the old car is washed by my students",
+        "The old car is washed by my students",
+        true
+      ],
+      [
+        "open/induction",
+        "What is the next prime after 29?",
+        "31",
+        "I'm not sure about prime after 29 yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "composition",
+        "past passive: the children draw the flowers",
+        "the flowers were drawn by the children",
+        "The flowers were drawn by the children",
+        true
+      ],
+      [
+        "planning",
+        "dezak connects to kisip. puzep connects to fenam. takep connects to parob. tazop -> rigak. pizub -> vurov. tetim connects to pazaz. viram connects to zabov. cubeb connects to tesek. rigak connects to dezak. pazaz -> nesez. parob -> vurov. lazuv connects to rebuk. jumek -> takep. ceveb -> tetim. zuvaz -> viram. ceveb connects to tazop. tesek connects to puzep. fenam -> zinav. zabov -> pizub. nilip -> dogez. dogez connects to jumek. kisip connects to nilip. nesez connects to cubeb. zinav -> zuvaz. tetim connects to ceveb. Path from ceveb to vurov?",
+        "ceveb tazop rigak dezak kisip nilip dogez jumek takep parob vurov",
+        "Ceveb tazop rigak dezak kisip nilip dogez jumek takep parob vurov",
+        true
+      ],
+      [
+        "deduction",
+        "tisiz implies gibup. tezob is tisiz. sepup implies tisiz. rosiv is laluk. If something is gibup then it is ketem. Is tezob ketem?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "language",
+        "question: the young teacher catches a ball",
+        "does the young teacher catch a ball",
+        "Does the young teacher catch a ball",
+        true
+      ],
+      [
+        "planning",
+        "lilav connects to nazik. nazik -> lilav. limim connects to tubum. huvob connects to limim. pimop connects to donuz. nazik -> tubum. lilav -> huvob. Path from nazik to tubum?",
+        "nazik tubum",
+        "Nazik tubum",
+        true
+      ],
+      [
+        "language",
+        "passive: the young teacher catches a ball",
+        "a ball is caught by the young teacher",
+        "A ball is caught by the young teacher",
+        true
+      ],
+      [
+        "open/reasoning",
+        "No glims are swens. Tavi is a glim. Is Tavi a swen?",
+        "no",
+        "I'm not sure about Tavi glim Tavi swen yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "deduction",
+        "gobub implies pokav. jipip implies remoz. lipaz is sivok. fovak implies jorok. All feboz are gobub. If something is norob then it is lenem. pokav implies fovak. All lenem are hizuz. If something is remoz then it is norob. vutik is remoz. If something is hizuz then it is vamem. All vamem are feboz. Is vutik sivok?",
+        "unknown",
+        "I'm not sure about vamem feboz vutik sivok yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "induction",
+        "What comes next: 8, 13, 18, 23, 28, ?",
+        "33",
+        "33",
+        true
+      ],
+      [
+        "location",
+        "mebok is inside vebub. The kubib is in the zokiz. The tubek is in the palev. The palev is in the milam. The milam is in the mebok. vimib is inside nugap. vebub is inside kubib. zokiz is inside regem. Where is tubek?",
+        "regem",
+        "Regem",
+        true
+      ],
+      [
+        "open/language",
+        "Which word is the verb in 'Maria opens windows'?",
+        "opens",
+        "One thing about windows computers is that a window can keep its place in a layout while its contents change completely. Which interests you more, familiar controls or flexible window layouts?",
+        false
+      ],
+      [
+        "error_detection",
+        "Compute -2147483647 - 17",
+        "error",
+        "Error",
+        true
+      ]
+    ]
+  },
+  "supplementary": {
+    "correct": 102,
+    "n": 110,
+    "categories": {
+      "sorting": [
+        12,
+        12
+      ],
+      "nested_color": [
+        4,
+        4
+      ],
+      "conjunction": [
+        8,
+        12
+      ],
+      "semantic_roles": [
+        6,
+        6
+      ],
+      "word_lists": [
+        12,
+        12
+      ],
+      "nested_family": [
+        4,
+        4
+      ],
+      "transfer": [
+        10,
+        10
+      ],
+      "nested_capital": [
+        4,
+        4
+      ],
+      "equations": [
+        14,
+        14
+      ],
+      "range": [
+        4,
+        4
+      ],
+      "median": [
+        4,
+        4
+      ],
+      "interleaved_sequence": [
+        5,
+        5
+      ],
+      "language_composition": [
+        6,
+        6
+      ],
+      "open/additive_sequence": [
+        1,
+        1
+      ],
+      "open/transfer": [
+        2,
+        2
+      ],
+      "open/equations": [
+        0,
+        2
+      ],
+      "open/interleaved_sequence": [
+        1,
+        1
+      ],
+      "open/sorting": [
+        0,
+        2
+      ],
+      "additive_sequence": [
+        5,
+        5
+      ]
+    },
+    "cases": [
+      [
+        "sorting",
+        "sort descending even: -11, 18, -5, -11, -12, -15, 18, 3, -42, 6",
+        "18 18 6 -12 -42",
+        "18 18 6 -12 -42",
+        true
+      ],
+      [
+        "nested_color",
+        "Cody owns the bike. The kite is green. Elin owns the kite. The bike is yellow. What color is the object that Elin owns?",
+        "green",
+        "Green",
+        true
+      ],
+      [
+        "conjunction",
+        "If something is tek and lisk then it is glen. tiv implies lisk. Nola is lisk. Milo is tiv. Milo is tek. Nola is jom. Is Milo glen?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "conjunction",
+        "Nola is dov. If something is jom and dov then it is lisk. Milo is jom. Nola is wug. Milo is wug. Is Milo lisk?",
+        "unknown",
+        "I'm not sure about Milo wug Milo lisk yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "semantic_roles",
+        "Patient: the lion follows the rabbit",
+        "the rabbit",
+        "The rabbit",
+        true
+      ],
+      [
+        "conjunction",
+        "Suki is zag. Milo is lisk. If something is lisk and zag then it is tiv. Milo is nab. Suki is dov. nab implies zag. Is Milo tiv?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "word_lists",
+        "Reverse: snail fern moon gem frost otter reed wren",
+        "wren reed otter frost gem moon fern snail",
+        "Wren reed otter frost gem moon fern snail",
+        true
+      ],
+      [
+        "semantic_roles",
+        "Agent: the young boys carried a box",
+        "the young boys",
+        "The young boys",
+        true
+      ],
+      [
+        "nested_family",
+        "Bert is the parent of Cody. Rina is the parent of Bert. Cody is the parent of Elin. Who is the grandparent of Elin?",
+        "Bert",
+        "Bert",
+        true
+      ],
+      [
+        "sorting",
+        "sort descending: 34, 18, 8, 18, 5, -24, -11, 6, 3, -11",
+        "34 18 18 8 6 5 3 -11 -11 -24",
+        "34 18 18 8 6 5 3 -11 -11 -24",
+        true
+      ],
+      [
+        "sorting",
+        "sort even: 18, 3, -11, -11, -20, -31, 8, 18, -27, 6",
+        "-20 6 8 18 18",
+        "-20 6 8 18 18",
+        true
+      ],
+      [
+        "word_lists",
+        "Reverse: reed gem frost hawk wren moon",
+        "moon wren hawk frost gem reed",
+        "Moon wren hawk frost gem reed",
+        true
+      ],
+      [
+        "word_lists",
+        "Reverse: frost reed gem hawk ivy wren bee",
+        "bee wren ivy hawk gem reed frost",
+        "Bee wren ivy hawk gem reed frost",
+        true
+      ],
+      [
+        "transfer",
+        "Lila has 45 pins. Seth has 23 pins. Lila gives Seth 4 pins. Seth gives Lila 2 pins. Lila gives Seth 5 pins. How many pins does Lila have?",
+        "38",
+        "38",
+        true
+      ],
+      [
+        "nested_capital",
+        "Mira lives in Canada. Ana lives in Spain. What is the capital of the country where Ana lives?",
+        "Madrid",
+        "Madrid",
+        true
+      ],
+      [
+        "equations",
+        "Solve 9(x - 7) = -7x + 1",
+        "4",
+        "4",
+        true
+      ],
+      [
+        "range",
+        "range: -29, -12, -24, 32, -3, -37, 50, -42, -48",
+        "98",
+        "98",
+        true
+      ],
+      [
+        "transfer",
+        "Otis has 37 coins. Max has 15 coins. Otis gives Max 5 coins. Max gives Otis 4 coins. Otis gives Max 4 coins. How many coins does Max have?",
+        "20",
+        "20",
+        true
+      ],
+      [
+        "sorting",
+        "sort unique descending odd: -11, 6, -5, 37, -26, 31, -11, 3, 18, 18",
+        "37 31 3 -5 -11",
+        "37 31 3 -5 -11",
+        true
+      ],
+      [
+        "word_lists",
+        "Rotate left by 1: gem moon snail ivy hawk",
+        "moon snail ivy hawk gem",
+        "Moon snail ivy hawk gem",
+        true
+      ],
+      [
+        "equations",
+        "Solve 3 * x - 13 = 4 * x - 21",
+        "8",
+        "8",
+        true
+      ],
+      [
+        "sorting",
+        "sort unique descending: -25, 6, -11, -15, 3, -33, 18, -16, -11, 18",
+        "18 6 3 -11 -15 -16 -25 -33",
+        "18 6 3 -11 -15 -16 -25 -33",
+        true
+      ],
+      [
+        "equations",
+        "Solve 9(x - 7) = 5x - 99",
+        "-9",
+        "-9",
+        true
+      ],
+      [
+        "median",
+        "median: -7, -15, -30, 48, -45, -29, -16",
+        "-16",
+        "-16",
+        true
+      ],
+      [
+        "conjunction",
+        "Milo is dov. If something is tiv and fep then it is glen. Bert is fep. Bert is tiv. Milo is fep. Is Bert glen?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "conjunction",
+        "Nola is lisk. If something is tiv and lisk then it is dov. Bert is tiv. Nola is zag. Bert is lisk. Is Bert dov?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "transfer",
+        "Kian has 35 pins. Otis has 16 pins. Kian gives Otis 6 pins. Otis gives Kian 8 pins. Kian gives Otis 5 pins. How many pins does Otis have?",
+        "19",
+        "19",
+        true
+      ],
+      [
+        "range",
+        "range: 50, 14, -16, -6, 8",
+        "66",
+        "66",
+        true
+      ],
+      [
+        "interleaved_sequence",
+        "What comes next: 5, 83, 9, 76, 13, 69, 17, 62, ?",
+        "21",
+        "21",
+        true
+      ],
+      [
+        "equations",
+        "Solve -3 * x + 8 = 2 * x - 22",
+        "6",
+        "6",
+        true
+      ],
+      [
+        "word_lists",
+        "Rotate left by 2: frost hawk snail ivy reed gem",
+        "snail ivy reed gem frost hawk",
+        "Snail ivy reed gem frost hawk",
+        true
+      ],
+      [
+        "language_composition",
+        "Present passive: Pam built the houses",
+        "the houses are built by Pam",
+        "The houses are built by Pam",
+        true
+      ],
+      [
+        "word_lists",
+        "Rotate left by 1: bee snail moon fern gem wren hawk reed",
+        "snail moon fern gem wren hawk reed bee",
+        "Snail moon fern gem wren hawk reed bee",
+        true
+      ],
+      [
+        "conjunction",
+        "Nola is lisk. Bert is dov. If something is nab and lisk then it is zag. Nola is dov. Bert is nab. Is Bert zag?",
+        "unknown",
+        "I'm not sure about Bert nab Bert zag yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "interleaved_sequence",
+        "What comes next: 2, 78, 9, 76, 16, 74, 23, 72, ?",
+        "30",
+        "30",
+        true
+      ],
+      [
+        "open/additive_sequence",
+        "Give the missing next term: 8, 13, 21, 34, 55, 89, ?",
+        "144",
+        "144",
+        true
+      ],
+      [
+        "open/transfer",
+        "Max has 39 pins. Seth has 22 pins. Max gives 4 pins to Seth. Seth gives 5 pins to Max. How many pins does Seth have?",
+        "21",
+        "21",
+        true
+      ],
+      [
+        "sorting",
+        "sort unique even: -11, 6, -31, -34, 18, -11, 3, 42, -32, 18",
+        "-34 -32 6 18 42",
+        "-34 -32 6 18 42",
+        true
+      ],
+      [
+        "language_composition",
+        "Past active: the bikes are taken by our students",
+        "our students took the bikes",
+        "Our students took the bikes",
+        true
+      ],
+      [
+        "conjunction",
+        "Nola is fep. Suki is jom. Suki is tek. If something is fep and tek then it is lisk. Nola is jom. Is Nola lisk?",
+        "unknown",
+        "I'm not sure about Nola jom Nola lisk yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "interleaved_sequence",
+        "What comes next: 5, 84, 7, 81, 9, 78, 11, ?",
+        "75",
+        "75",
+        true
+      ],
+      [
+        "semantic_roles",
+        "Agent: the window was opened by Marta",
+        "Marta",
+        "Marta",
+        true
+      ],
+      [
+        "nested_capital",
+        "Elin lives in Italy. Bert lives in Canada. What is the capital of the country where Elin lives?",
+        "Rome",
+        "Rome",
+        true
+      ],
+      [
+        "word_lists",
+        "Rotate right by 3: frost hawk fern reed coral gem",
+        "reed coral gem frost hawk fern",
+        "Reed coral gem frost hawk fern",
+        true
+      ],
+      [
+        "open/equations",
+        "Find the value of x if 4 * (x - 7) = 2 * x - 68",
+        "-20",
+        "Tell me more about the value.",
+        false
+      ],
+      [
+        "nested_color",
+        "The boat is blue. Cody owns the kite. Mira owns the boat. The kite is yellow. What color is the object that Mira owns?",
+        "blue",
+        "Blue",
+        true
+      ],
+      [
+        "open/interleaved_sequence",
+        "Give the missing next term: 12, 73, 19, 65, 26, 57, 33, ?",
+        "49",
+        "49",
+        true
+      ],
+      [
+        "open/sorting",
+        "Put the numbers in ascending order without duplicates: -11, -15, -3, 3, -11, 18, 6, 12, 41, 18",
+        "-15 -11 -3 3 6 12 18 41",
+        "Error",
+        false
+      ],
+      [
+        "equations",
+        "Solve 9x + 15 = -5x + 309",
+        "21",
+        "21",
+        true
+      ],
+      [
+        "interleaved_sequence",
+        "What comes next: 3, 72, 11, 68, 19, 64, 27, 60, ?",
+        "35",
+        "35",
+        true
+      ],
+      [
+        "additive_sequence",
+        "What comes next: 7, 13, 20, 33, 53, 86, ?",
+        "139",
+        "139",
+        true
+      ],
+      [
+        "language_composition",
+        "Future passive: Zoe drew a flower",
+        "a flower will be drawn by Zoe",
+        "A flower will be drawn by Zoe",
+        true
+      ],
+      [
+        "median",
+        "median: -25, -19, -6, -32, 8, 23, 28, 47, 44",
+        "8",
+        "8",
+        true
+      ],
+      [
+        "equations",
+        "Solve 5 * x - 13 = 2 * x - 40",
+        "-9",
+        "-9",
+        true
+      ],
+      [
+        "transfer",
+        "Kian has 37 pears. Pia has 14 pears. Kian gives Pia 7 pears. How many pears does Kian have?",
+        "30",
+        "30",
+        true
+      ],
+      [
+        "transfer",
+        "Max has 40 coins. Seth has 25 coins. Max gives Seth 6 coins. Seth gives Max 4 coins. How many coins does Max have?",
+        "38",
+        "38",
+        true
+      ],
+      [
+        "conjunction",
+        "If something is fep and dov then it is nab. tek implies dov. Luca is jom. Milo is fep. Milo is tek. Luca is dov. Is Milo nab?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "nested_color",
+        "The truck is red. Bert owns the kite. The kite is blue. Elin owns the truck. What color is the object that Bert owns?",
+        "blue",
+        "Blue",
+        true
+      ],
+      [
+        "sorting",
+        "sort: -35, -11, 18, -11, 3, 6, 39, 20, 18, 31",
+        "-35 -11 -11 3 6 18 18 20 31 39",
+        "-35 -11 -11 3 6 18 18 20 31 39",
+        true
+      ],
+      [
+        "range",
+        "range: -41, 29, -25, 12, -27",
+        "70",
+        "70",
+        true
+      ],
+      [
+        "word_lists",
+        "Rotate right by 1: snail ivy hawk reed otter bee wren",
+        "wren snail ivy hawk reed otter bee",
+        "Wren snail ivy hawk reed otter bee",
+        true
+      ],
+      [
+        "word_lists",
+        "Rotate right by 2: frost reed ivy wren gem fern coral snail",
+        "coral snail frost reed ivy wren gem fern",
+        "Coral snail frost reed ivy wren gem fern",
+        true
+      ],
+      [
+        "median",
+        "median: 15, -13, -45, -10, -24, 41, 25",
+        "-10",
+        "-10",
+        true
+      ],
+      [
+        "nested_capital",
+        "Ana lives in Canada. Bert lives in Egypt. What is the capital of the country where Bert lives?",
+        "Cairo",
+        "Cairo",
+        true
+      ],
+      [
+        "nested_family",
+        "Cody is the parent of Mira. Troy is the parent of Emma. Emma is the parent of Cody. Who is the grandparent of Mira?",
+        "Emma",
+        "Emma",
+        true
+      ],
+      [
+        "language_composition",
+        "Future negate: the boys watch the birds",
+        "the boys will not watch the birds",
+        "The boys will not watch the birds",
+        true
+      ],
+      [
+        "semantic_roles",
+        "Patient: Nora will visit the old teacher",
+        "the old teacher",
+        "The old teacher",
+        true
+      ],
+      [
+        "conjunction",
+        "Milo is tek. Nola is tiv. If something is dov and fep then it is zag. Nola is dov. Milo is fep. tiv implies fep. Is Nola zag?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "range",
+        "range: -11, -28, 17, -29, 32, -6, 6",
+        "61",
+        "61",
+        true
+      ],
+      [
+        "sorting",
+        "sort unique descending even: -11, 31, -11, 3, 13, 18, 6, 18, 39, -20",
+        "18 6 -20",
+        "18 6 -20",
+        true
+      ],
+      [
+        "transfer",
+        "Kian has 37 coins. Pia has 26 coins. Kian gives Pia 7 coins. Pia gives Kian 5 coins. How many coins does Kian have?",
+        "35",
+        "35",
+        true
+      ],
+      [
+        "sorting",
+        "sort odd: -32, 18, 3, -11, -11, -20, 34, 6, 18, 19",
+        "-11 -11 3 19",
+        "-11 -11 3 19",
+        true
+      ],
+      [
+        "open/equations",
+        "Find the value of x if 2(x + 8) = -7x + 223",
+        "23",
+        "Tell me more about the value.",
+        false
+      ],
+      [
+        "median",
+        "median: -34, -8, 25, -49, 37",
+        "-8",
+        "-8",
+        true
+      ],
+      [
+        "word_lists",
+        "Rotate left by 3: fern coral gem otter snail hawk reed",
+        "otter snail hawk reed fern coral gem",
+        "Otter snail hawk reed fern coral gem",
+        true
+      ],
+      [
+        "semantic_roles",
+        "Patient: Vera was admired by Tim",
+        "Vera",
+        "Vera",
+        true
+      ],
+      [
+        "additive_sequence",
+        "What comes next: 6, 14, 20, 34, 54, 88, ?",
+        "142",
+        "142",
+        true
+      ],
+      [
+        "language_composition",
+        "Past question: the artist paints the car",
+        "did the artist paint the car",
+        "Did the artist paint the car",
+        true
+      ],
+      [
+        "conjunction",
+        "If something is dov and zag then it is wug. Milo is zag. Milo is dov. Bert is zag. Bert is glen. Is Milo wug?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "equations",
+        "Solve 2(x - 10) = 3x - 30",
+        "10",
+        "10",
+        true
+      ],
+      [
+        "additive_sequence",
+        "What comes next: 4, 19, 23, 42, 65, 107, ?",
+        "172",
+        "172",
+        true
+      ],
+      [
+        "additive_sequence",
+        "What comes next: 3, 17, 20, 37, 57, 94, ?",
+        "151",
+        "151",
+        true
+      ],
+      [
+        "word_lists",
+        "Reverse: bee coral moon gem hawk",
+        "hawk gem moon coral bee",
+        "Hawk gem moon coral bee",
+        true
+      ],
+      [
+        "nested_family",
+        "Rina is the parent of Ana. Emma is the parent of Mira. Mira is the parent of Rina. Who is the grandparent of Ana?",
+        "Mira",
+        "Mira",
+        true
+      ],
+      [
+        "sorting",
+        "sort unique odd: 3, 6, -13, 25, -11, 32, 18, -11, 30, 18",
+        "-13 -11 3 25",
+        "-13 -11 3 25",
+        true
+      ],
+      [
+        "conjunction",
+        "Nola is glen. If something is jom and glen then it is tiv. Nola is nab. Luca is jom. Luca is glen. Is Luca tiv?",
+        "yes",
+        "Yes",
+        true
+      ],
+      [
+        "open/transfer",
+        "Lila has 45 tickets. Max has 19 tickets. Lila gives 5 tickets to Max. Max gives 6 tickets to Lila. Lila gives 9 tickets to Max. How many tickets does Lila have?",
+        "37",
+        "37",
+        true
+      ],
+      [
+        "nested_color",
+        "Ana owns the bike. The boat is yellow. The bike is blue. Rina owns the boat. What color is the object that Ana owns?",
+        "blue",
+        "Blue",
+        true
+      ],
+      [
+        "sorting",
+        "sort unique: -11, 18, 3, -30, -36, -31, 1, 18, -11, 6",
+        "-36 -31 -30 -11 1 3 6 18",
+        "-36 -31 -30 -11 1 3 6 18",
+        true
+      ],
+      [
+        "language_composition",
+        "Past passive: my teacher sees a small mouse",
+        "a small mouse was seen by my teacher",
+        "A small mouse was seen by my teacher",
+        true
+      ],
+      [
+        "transfer",
+        "Kian has 46 pears. Lila has 23 pears. Kian gives Lila 8 pears. How many pears does Lila have?",
+        "31",
+        "31",
+        true
+      ],
+      [
+        "equations",
+        "Solve 4 * (x - 13) = 2 * x - 10",
+        "21",
+        "21",
+        true
+      ],
+      [
+        "open/sorting",
+        "Put the numbers in ascending order: 36, 3, -11, 6, 6, 11, 6, -11, 18, 18",
+        "-11 -11 3 6 6 6 11 18 18 36",
+        "Error",
+        false
+      ],
+      [
+        "equations",
+        "Solve -5 * (x + 8) = 4 * x - 220",
+        "20",
+        "20",
+        true
+      ],
+      [
+        "additive_sequence",
+        "What comes next: 5, 15, 20, 35, 55, 90, ?",
+        "145",
+        "145",
+        true
+      ],
+      [
+        "interleaved_sequence",
+        "What comes next: 10, 80, 13, 76, 16, 72, 19, ?",
+        "68",
+        "68",
+        true
+      ],
+      [
+        "nested_capital",
+        "Emma lives in Canada. Mira lives in Japan. What is the capital of the country where Mira lives?",
+        "Tokyo",
+        "Tokyo",
+        true
+      ],
+      [
+        "conjunction",
+        "Bert is jom. Bert is dov. If something is dov and fep then it is tiv. Luca is jom. Luca is fep. Is Bert tiv?",
+        "unknown",
+        "I'm not sure about Luca fep Bert tiv yet. What would you like me to know about it?",
+        false
+      ],
+      [
+        "equations",
+        "Solve -9 * (x + 8) = 3 * x - 12",
+        "-5",
+        "-5",
+        true
+      ],
+      [
+        "equations",
+        "Solve 2x - 7 = 4x - 19",
+        "6",
+        "6",
+        true
+      ],
+      [
+        "nested_family",
+        "Elin is the parent of Bert. Ana is the parent of Elin. Rina is the parent of Ana. Who is the grandparent of Bert?",
+        "Ana",
+        "Ana",
+        true
+      ],
+      [
+        "transfer",
+        "Max has 43 stones. Kian has 27 stones. Max gives Kian 5 stones. How many stones does Kian have?",
+        "32",
+        "32",
+        true
+      ],
+      [
+        "transfer",
+        "Seth has 43 stones. Lila has 14 stones. Seth gives Lila 6 stones. How many stones does Seth have?",
+        "37",
+        "37",
+        true
+      ],
+      [
+        "sorting",
+        "sort descending odd: -11, 3, 18, 18, 38, 6, -16, 6, -4, -11",
+        "3 -11 -11",
+        "3 -11 -11",
+        true
+      ],
+      [
+        "word_lists",
+        "Rotate right by 2: gem fern wren reed ivy",
+        "reed ivy gem fern wren",
+        "Reed ivy gem fern wren",
+        true
+      ],
+      [
+        "equations",
+        "Solve -5 * x - 7 = 7 * x - 187",
+        "15",
+        "15",
+        true
+      ],
+      [
+        "semantic_roles",
+        "Agent: the blue cars will be washed by my students",
+        "my students",
+        "My students",
+        true
+      ],
+      [
+        "transfer",
+        "Seth has 38 coins. Lila has 29 coins. Seth gives Lila 7 coins. Lila gives Seth 8 coins. How many coins does Lila have?",
+        "28",
+        "28",
+        true
+      ],
+      [
+        "equations",
+        "Solve 2x - 13 = -7x - 193",
+        "-20",
+        "-20",
+        true
+      ],
+      [
+        "equations",
+        "Solve 4x + 8 = 7x + 74",
+        "-22",
+        "-22",
+        true
+      ]
+    ]
+  }
+}

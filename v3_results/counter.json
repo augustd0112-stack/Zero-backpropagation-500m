@@ -1,0 +1,3472 @@
+{
+  "model": "models/v3-500m.npz",
+  "model_sha256": "ed76af9e66edf48a9079806afc2d544221252f8b4941ff617ff0bb88fd9dc8f9",
+  "script_sha256": "a60b7bf70df28be585bf1021e7afb8846f74385321cd8b7fc82695043b258759",
+  "scoring": "Score the final reply only. Casefold, strip surrounding whitespace, remove one final period or exclamation point and strip again. An optional exact plural unit listed on a numeric case may follow the answer after whitespace. Require full-string equality with the normalized key. No substring matching, number extraction, alternate phrasings or partial credit. A pair passes only if both independent conversations pass.",
+  "summary": {
+    "arithmetic": {
+      "pairs": 20,
+      "both_correct": 20,
+      "changed_reply": 20,
+      "individual_correct": 40,
+      "individual_total": 40
+    },
+    "comparison": {
+      "pairs": 20,
+      "both_correct": 20,
+      "changed_reply": 20,
+      "individual_correct": 40,
+      "individual_total": 40
+    },
+    "compass": {
+      "pairs": 20,
+      "both_correct": 0,
+      "changed_reply": 0,
+      "individual_correct": 0,
+      "individual_total": 40
+    },
+    "groups": {
+      "pairs": 20,
+      "both_correct": 20,
+      "changed_reply": 20,
+      "individual_correct": 40,
+      "individual_total": 40
+    },
+    "logic": {
+      "pairs": 20,
+      "both_correct": 0,
+      "changed_reply": 20,
+      "individual_correct": 20,
+      "individual_total": 40
+    },
+    "overall": {
+      "pairs": 100,
+      "both_correct": 60,
+      "changed_reply": 80,
+      "individual_correct": 140,
+      "individual_total": 200
+    }
+  },
+  "pairs": [
+    {
+      "category": "logic",
+      "id": "logic-01",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Vela is striped. All striped things are green. Is Vela green?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Vela is striped. All striped things are not green. Is Vela green?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-01",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Vela is taller than Selen.",
+            "Selen is taller than Juna.",
+            "Juna is taller than Zaya.",
+            "Zaya is taller than Luma.",
+            "Who is taller, Juna or Vela?"
+          ],
+          "expected": "Vela",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Vela"
+          ],
+          "normalized": "vela",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Vela is taller than Selen.",
+            "Selen is taller than Juna.",
+            "Juna is taller than Zaya.",
+            "Zaya is taller than Luma.",
+            "Who is taller, Juna or Luma?"
+          ],
+          "expected": "Juna",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Juna"
+          ],
+          "normalized": "juna",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-01",
+      "unit": "muffins",
+      "cases": [
+        {
+          "messages": [
+            "Vela has 3 trays with 4 muffins in each. How many muffins does Vela have in total?"
+          ],
+          "expected": "12",
+          "replies": [
+            "12"
+          ],
+          "normalized": "12",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Vela has 5 trays with 4 muffins in each. How many muffins does Vela have in total?"
+          ],
+          "expected": "20",
+          "replies": [
+            "20"
+          ],
+          "normalized": "20",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-01",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (11 + 2) * 3 - 2?"
+          ],
+          "expected": "37",
+          "replies": [
+            "37"
+          ],
+          "normalized": "37",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (14 + 2) * 3 - 2?"
+          ],
+          "expected": "46",
+          "replies": [
+            "46"
+          ],
+          "normalized": "46",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-01",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 12 steps north and 5 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "13",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 12 steps north and 9 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "15",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-02",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Torin is fast. All fast things are not red. Is Torin red?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Torin is fast. All fast things are red. Is Torin red?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-02",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Torin is older than Orlo.",
+            "Orlo is older than Elio.",
+            "Elio is older than Bren.",
+            "Bren is older than Kora.",
+            "Who is older, Elio or Kora?"
+          ],
+          "expected": "Elio",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Elio"
+          ],
+          "normalized": "elio",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Torin is older than Orlo.",
+            "Orlo is older than Elio.",
+            "Elio is older than Bren.",
+            "Bren is older than Kora.",
+            "Who is older, Elio or Torin?"
+          ],
+          "expected": "Torin",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Torin"
+          ],
+          "normalized": "torin",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-02",
+      "unit": "pencils",
+      "cases": [
+        {
+          "messages": [
+            "Torin has 6 boxes with 11 pencils in each. How many pencils does Torin have in total?"
+          ],
+          "expected": "66",
+          "replies": [
+            "66"
+          ],
+          "normalized": "66",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Torin has 4 boxes with 11 pencils in each. How many pencils does Torin have in total?"
+          ],
+          "expected": "44",
+          "replies": [
+            "44"
+          ],
+          "normalized": "44",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-02",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is 15 * (3 + 4) + 3?"
+          ],
+          "expected": "108",
+          "replies": [
+            "108"
+          ],
+          "normalized": "108",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is 12 * (3 + 4) + 3?"
+          ],
+          "expected": "87",
+          "replies": [
+            "87"
+          ],
+          "normalized": "87",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-02",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 15 steps north and 20 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "25",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 15 steps north and 8 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "17",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-03",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Amri is round. All round things are heavy. Is Amri heavy?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Amri is round. All round things are not heavy. Is Amri heavy?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-03",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Amri is faster than Mavi.",
+            "Mavi is faster than Kavi.",
+            "Kavi is faster than Nuri.",
+            "Nuri is faster than Tycho.",
+            "Who is faster, Kavi or Amri?"
+          ],
+          "expected": "Amri",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Amri"
+          ],
+          "normalized": "amri",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Amri is faster than Mavi.",
+            "Mavi is faster than Kavi.",
+            "Kavi is faster than Nuri.",
+            "Nuri is faster than Tycho.",
+            "Who is faster, Kavi or Tycho?"
+          ],
+          "expected": "Kavi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Kavi"
+          ],
+          "normalized": "kavi",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-03",
+      "unit": "marbles",
+      "cases": [
+        {
+          "messages": [
+            "Amri has 5 bags with 5 marbles in each. How many marbles does Amri have in total?"
+          ],
+          "expected": "25",
+          "replies": [
+            "25"
+          ],
+          "normalized": "25",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Amri has 7 bags with 5 marbles in each. How many marbles does Amri have in total?"
+          ],
+          "expected": "35",
+          "replies": [
+            "35"
+          ],
+          "normalized": "35",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-03",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (13 - 4) * (5 + 4)?"
+          ],
+          "expected": "81",
+          "replies": [
+            "81"
+          ],
+          "normalized": "81",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (16 - 4) * (5 + 4)?"
+          ],
+          "expected": "108",
+          "replies": [
+            "108"
+          ],
+          "normalized": "108",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-03",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 20 steps north and 15 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "25",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 20 steps north and 21 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "29",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-04",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Selen is smooth. All smooth things are not blue. Is Selen blue?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Selen is smooth. All smooth things are blue. Is Selen blue?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-04",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Selen is heavier than Juna.",
+            "Juna is heavier than Zaya.",
+            "Zaya is heavier than Luma.",
+            "Luma is heavier than Xavi.",
+            "Who is heavier, Zaya or Xavi?"
+          ],
+          "expected": "Zaya",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Zaya"
+          ],
+          "normalized": "zaya",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Selen is heavier than Juna.",
+            "Juna is heavier than Zaya.",
+            "Zaya is heavier than Luma.",
+            "Luma is heavier than Xavi.",
+            "Who is heavier, Zaya or Selen?"
+          ],
+          "expected": "Selen",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Selen"
+          ],
+          "normalized": "selen",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-04",
+      "unit": "books",
+      "cases": [
+        {
+          "messages": [
+            "Selen has 8 shelves with 12 books in each. How many books does Selen have in total?"
+          ],
+          "expected": "96",
+          "replies": [
+            "96"
+          ],
+          "normalized": "96",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Selen has 6 shelves with 12 books in each. How many books does Selen have in total?"
+          ],
+          "expected": "72",
+          "replies": [
+            "72"
+          ],
+          "normalized": "72",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-04",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is 17 + (5 * 6) - 5?"
+          ],
+          "expected": "42",
+          "replies": [
+            "42"
+          ],
+          "normalized": "42",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is 14 + (5 * 6) - 5?"
+          ],
+          "expected": "39",
+          "replies": [
+            "39"
+          ],
+          "normalized": "39",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-04",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 24 steps north and 10 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "26",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 24 steps north and 7 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "25",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-05",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Orlo is soft. All soft things are small. Is Orlo small?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Orlo is soft. All soft things are not small. Is Orlo small?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-05",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Orlo is taller than Elio.",
+            "Elio is taller than Bren.",
+            "Bren is taller than Kora.",
+            "Kora is taller than Eira.",
+            "Who is taller, Bren or Orlo?"
+          ],
+          "expected": "Orlo",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Orlo"
+          ],
+          "normalized": "orlo",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Orlo is taller than Elio.",
+            "Elio is taller than Bren.",
+            "Bren is taller than Kora.",
+            "Kora is taller than Eira.",
+            "Who is taller, Bren or Eira?"
+          ],
+          "expected": "Bren",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Bren"
+          ],
+          "normalized": "bren",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-05",
+      "unit": "pears",
+      "cases": [
+        {
+          "messages": [
+            "Orlo has 7 baskets with 6 pears in each. How many pears does Orlo have in total?"
+          ],
+          "expected": "42",
+          "replies": [
+            "42"
+          ],
+          "normalized": "42",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Orlo has 9 baskets with 6 pears in each. How many pears does Orlo have in total?"
+          ],
+          "expected": "54",
+          "replies": [
+            "54"
+          ],
+          "normalized": "54",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-05",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (15 * 6 - 7) + 6?"
+          ],
+          "expected": "89",
+          "replies": [
+            "89"
+          ],
+          "normalized": "89",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (18 * 6 - 7) + 6?"
+          ],
+          "expected": "107",
+          "replies": [
+            "107"
+          ],
+          "normalized": "107",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-05",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 40 steps north and 9 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "41",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 40 steps north and 30 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "50",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-06",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Mavi is striped. All striped things are not green. Is Mavi green?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Mavi is striped. All striped things are green. Is Mavi green?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-06",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Mavi is older than Kavi.",
+            "Kavi is older than Nuri.",
+            "Nuri is older than Tycho.",
+            "Tycho is older than Davi.",
+            "Who is older, Nuri or Davi?"
+          ],
+          "expected": "Nuri",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Nuri"
+          ],
+          "normalized": "nuri",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Mavi is older than Kavi.",
+            "Kavi is older than Nuri.",
+            "Nuri is older than Tycho.",
+            "Tycho is older than Davi.",
+            "Who is older, Nuri or Mavi?"
+          ],
+          "expected": "Mavi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Mavi"
+          ],
+          "normalized": "mavi",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-06",
+      "unit": "muffins",
+      "cases": [
+        {
+          "messages": [
+            "Mavi has 10 trays with 13 muffins in each. How many muffins does Mavi have in total?"
+          ],
+          "expected": "130",
+          "replies": [
+            "130"
+          ],
+          "normalized": "130",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Mavi has 8 trays with 13 muffins in each. How many muffins does Mavi have in total?"
+          ],
+          "expected": "104",
+          "replies": [
+            "104"
+          ],
+          "normalized": "104",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-06",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (19 + 7) * 8 - 2?"
+          ],
+          "expected": "206",
+          "replies": [
+            "206"
+          ],
+          "normalized": "206",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (16 + 7) * 8 - 2?"
+          ],
+          "expected": "182",
+          "replies": [
+            "182"
+          ],
+          "normalized": "182",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-06",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 36 steps north and 27 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "45",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 36 steps north and 15 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "39",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-07",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Juna is fast. All fast things are red. Is Juna red?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Juna is fast. All fast things are not red. Is Juna red?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-07",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Juna is faster than Zaya.",
+            "Zaya is faster than Luma.",
+            "Luma is faster than Xavi.",
+            "Xavi is faster than Mika.",
+            "Who is faster, Luma or Juna?"
+          ],
+          "expected": "Juna",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Juna"
+          ],
+          "normalized": "juna",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Juna is faster than Zaya.",
+            "Zaya is faster than Luma.",
+            "Luma is faster than Xavi.",
+            "Xavi is faster than Mika.",
+            "Who is faster, Luma or Mika?"
+          ],
+          "expected": "Luma",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Luma"
+          ],
+          "normalized": "luma",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-07",
+      "unit": "pencils",
+      "cases": [
+        {
+          "messages": [
+            "Juna has 9 boxes with 7 pencils in each. How many pencils does Juna have in total?"
+          ],
+          "expected": "63",
+          "replies": [
+            "63"
+          ],
+          "normalized": "63",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Juna has 11 boxes with 7 pencils in each. How many pencils does Juna have in total?"
+          ],
+          "expected": "77",
+          "replies": [
+            "77"
+          ],
+          "normalized": "77",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-07",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is 17 * (2 + 9) + 3?"
+          ],
+          "expected": "190",
+          "replies": [
+            "190"
+          ],
+          "normalized": "190",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is 20 * (2 + 9) + 3?"
+          ],
+          "expected": "223",
+          "replies": [
+            "223"
+          ],
+          "normalized": "223",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-07",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 45 steps north and 24 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "51",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 45 steps north and 60 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "75",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-08",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Elio is round. All round things are not heavy. Is Elio heavy?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Elio is round. All round things are heavy. Is Elio heavy?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-08",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Elio is heavier than Bren.",
+            "Bren is heavier than Kora.",
+            "Kora is heavier than Eira.",
+            "Eira is heavier than Remi.",
+            "Who is heavier, Kora or Remi?"
+          ],
+          "expected": "Kora",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Kora"
+          ],
+          "normalized": "kora",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Elio is heavier than Bren.",
+            "Bren is heavier than Kora.",
+            "Kora is heavier than Eira.",
+            "Eira is heavier than Remi.",
+            "Who is heavier, Kora or Elio?"
+          ],
+          "expected": "Elio",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Elio"
+          ],
+          "normalized": "elio",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-08",
+      "unit": "marbles",
+      "cases": [
+        {
+          "messages": [
+            "Elio has 12 bags with 14 marbles in each. How many marbles does Elio have in total?"
+          ],
+          "expected": "168",
+          "replies": [
+            "168"
+          ],
+          "normalized": "168",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Elio has 10 bags with 14 marbles in each. How many marbles does Elio have in total?"
+          ],
+          "expected": "140",
+          "replies": [
+            "140"
+          ],
+          "normalized": "140",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-08",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (21 - 3) * (3 + 4)?"
+          ],
+          "expected": "126",
+          "replies": [
+            "126"
+          ],
+          "normalized": "126",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (18 - 3) * (3 + 4)?"
+          ],
+          "expected": "105",
+          "replies": [
+            "105"
+          ],
+          "normalized": "105",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-08",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 60 steps north and 63 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "87",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 60 steps north and 45 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "75",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-09",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Kavi is smooth. All smooth things are blue. Is Kavi blue?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Kavi is smooth. All smooth things are not blue. Is Kavi blue?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-09",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Kavi is taller than Nuri.",
+            "Nuri is taller than Tycho.",
+            "Tycho is taller than Davi.",
+            "Davi is taller than Vela.",
+            "Who is taller, Tycho or Kavi?"
+          ],
+          "expected": "Kavi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Kavi"
+          ],
+          "normalized": "kavi",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Kavi is taller than Nuri.",
+            "Nuri is taller than Tycho.",
+            "Tycho is taller than Davi.",
+            "Davi is taller than Vela.",
+            "Who is taller, Tycho or Vela?"
+          ],
+          "expected": "Tycho",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Tycho"
+          ],
+          "normalized": "tycho",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-09",
+      "unit": "books",
+      "cases": [
+        {
+          "messages": [
+            "Kavi has 11 shelves with 8 books in each. How many books does Kavi have in total?"
+          ],
+          "expected": "88",
+          "replies": [
+            "88"
+          ],
+          "normalized": "88",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Kavi has 13 shelves with 8 books in each. How many books does Kavi have in total?"
+          ],
+          "expected": "104",
+          "replies": [
+            "104"
+          ],
+          "normalized": "104",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-09",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is 19 + (4 * 4) - 5?"
+          ],
+          "expected": "30",
+          "replies": [
+            "30"
+          ],
+          "normalized": "30",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is 22 + (4 * 4) - 5?"
+          ],
+          "expected": "33",
+          "replies": [
+            "33"
+          ],
+          "normalized": "33",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-09",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 72 steps north and 21 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "75",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 72 steps north and 30 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "78",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-10",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Zaya is soft. All soft things are not small. Is Zaya small?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Zaya is soft. All soft things are small. Is Zaya small?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-10",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Zaya is older than Luma.",
+            "Luma is older than Xavi.",
+            "Xavi is older than Mika.",
+            "Mika is older than Torin.",
+            "Who is older, Xavi or Torin?"
+          ],
+          "expected": "Xavi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Xavi"
+          ],
+          "normalized": "xavi",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Zaya is older than Luma.",
+            "Luma is older than Xavi.",
+            "Xavi is older than Mika.",
+            "Mika is older than Torin.",
+            "Who is older, Xavi or Zaya?"
+          ],
+          "expected": "Zaya",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Zaya"
+          ],
+          "normalized": "zaya",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-10",
+      "unit": "pears",
+      "cases": [
+        {
+          "messages": [
+            "Zaya has 5 baskets with 15 pears in each. How many pears does Zaya have in total?"
+          ],
+          "expected": "75",
+          "replies": [
+            "75"
+          ],
+          "normalized": "75",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Zaya has 3 baskets with 15 pears in each. How many pears does Zaya have in total?"
+          ],
+          "expected": "45",
+          "replies": [
+            "45"
+          ],
+          "normalized": "45",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-10",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (23 * 5 - 5) + 6?"
+          ],
+          "expected": "116",
+          "replies": [
+            "116"
+          ],
+          "normalized": "116",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (20 * 5 - 5) + 6?"
+          ],
+          "expected": "101",
+          "replies": [
+            "101"
+          ],
+          "normalized": "101",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-10",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 120 steps north and 90 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "150",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 120 steps north and 27 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "123",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-11",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Bren is striped. All striped things are green. Is Bren green?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Bren is striped. All striped things are not green. Is Bren green?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-11",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Bren is faster than Kora.",
+            "Kora is faster than Eira.",
+            "Eira is faster than Remi.",
+            "Remi is faster than Amri.",
+            "Who is faster, Eira or Bren?"
+          ],
+          "expected": "Bren",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Bren"
+          ],
+          "normalized": "bren",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Bren is faster than Kora.",
+            "Kora is faster than Eira.",
+            "Eira is faster than Remi.",
+            "Remi is faster than Amri.",
+            "Who is faster, Eira or Amri?"
+          ],
+          "expected": "Eira",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Eira"
+          ],
+          "normalized": "eira",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-11",
+      "unit": "muffins",
+      "cases": [
+        {
+          "messages": [
+            "Bren has 4 trays with 9 muffins in each. How many muffins does Bren have in total?"
+          ],
+          "expected": "36",
+          "replies": [
+            "36"
+          ],
+          "normalized": "36",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Bren has 6 trays with 9 muffins in each. How many muffins does Bren have in total?"
+          ],
+          "expected": "54",
+          "replies": [
+            "54"
+          ],
+          "normalized": "54",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-11",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (21 + 6) * 6 - 2?"
+          ],
+          "expected": "160",
+          "replies": [
+            "160"
+          ],
+          "normalized": "160",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (24 + 6) * 6 - 2?"
+          ],
+          "expected": "178",
+          "replies": [
+            "178"
+          ],
+          "normalized": "178",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-11",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 84 steps north and 35 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "91",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 84 steps north and 63 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "105",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-12",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Nuri is fast. All fast things are not red. Is Nuri red?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Nuri is fast. All fast things are red. Is Nuri red?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-12",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Nuri is heavier than Tycho.",
+            "Tycho is heavier than Davi.",
+            "Davi is heavier than Vela.",
+            "Vela is heavier than Selen.",
+            "Who is heavier, Davi or Selen?"
+          ],
+          "expected": "Davi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Davi"
+          ],
+          "normalized": "davi",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Nuri is heavier than Tycho.",
+            "Tycho is heavier than Davi.",
+            "Davi is heavier than Vela.",
+            "Vela is heavier than Selen.",
+            "Who is heavier, Davi or Nuri?"
+          ],
+          "expected": "Nuri",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Nuri"
+          ],
+          "normalized": "nuri",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-12",
+      "unit": "pencils",
+      "cases": [
+        {
+          "messages": [
+            "Nuri has 7 boxes with 16 pencils in each. How many pencils does Nuri have in total?"
+          ],
+          "expected": "112",
+          "replies": [
+            "112"
+          ],
+          "normalized": "112",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Nuri has 5 boxes with 16 pencils in each. How many pencils does Nuri have in total?"
+          ],
+          "expected": "80",
+          "replies": [
+            "80"
+          ],
+          "normalized": "80",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-12",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is 25 * (7 + 7) + 3?"
+          ],
+          "expected": "353",
+          "replies": [
+            "353"
+          ],
+          "normalized": "353",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is 22 * (7 + 7) + 3?"
+          ],
+          "expected": "311",
+          "replies": [
+            "311"
+          ],
+          "normalized": "311",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-12",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 105 steps north and 140 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "175",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 105 steps north and 56 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "119",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-13",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Luma is round. All round things are heavy. Is Luma heavy?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Luma is round. All round things are not heavy. Is Luma heavy?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-13",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Luma is taller than Xavi.",
+            "Xavi is taller than Mika.",
+            "Mika is taller than Torin.",
+            "Torin is taller than Orlo.",
+            "Who is taller, Mika or Luma?"
+          ],
+          "expected": "Luma",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Luma"
+          ],
+          "normalized": "luma",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Luma is taller than Xavi.",
+            "Xavi is taller than Mika.",
+            "Mika is taller than Torin.",
+            "Torin is taller than Orlo.",
+            "Who is taller, Mika or Orlo?"
+          ],
+          "expected": "Mika",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Mika"
+          ],
+          "normalized": "mika",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-13",
+      "unit": "marbles",
+      "cases": [
+        {
+          "messages": [
+            "Luma has 6 bags with 10 marbles in each. How many marbles does Luma have in total?"
+          ],
+          "expected": "60",
+          "replies": [
+            "60"
+          ],
+          "normalized": "60",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Luma has 8 bags with 10 marbles in each. How many marbles does Luma have in total?"
+          ],
+          "expected": "80",
+          "replies": [
+            "80"
+          ],
+          "normalized": "80",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-13",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (23 - 2) * (8 + 4)?"
+          ],
+          "expected": "252",
+          "replies": [
+            "252"
+          ],
+          "normalized": "252",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (26 - 2) * (8 + 4)?"
+          ],
+          "expected": "288",
+          "replies": [
+            "288"
+          ],
+          "normalized": "288",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-13",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 140 steps north and 105 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "175",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 140 steps north and 147 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "203",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-14",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Kora is smooth. All smooth things are not blue. Is Kora blue?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Kora is smooth. All smooth things are blue. Is Kora blue?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-14",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Kora is older than Eira.",
+            "Eira is older than Remi.",
+            "Remi is older than Amri.",
+            "Amri is older than Mavi.",
+            "Who is older, Remi or Mavi?"
+          ],
+          "expected": "Remi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Remi"
+          ],
+          "normalized": "remi",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Kora is older than Eira.",
+            "Eira is older than Remi.",
+            "Remi is older than Amri.",
+            "Amri is older than Mavi.",
+            "Who is older, Remi or Kora?"
+          ],
+          "expected": "Kora",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Kora"
+          ],
+          "normalized": "kora",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-14",
+      "unit": "books",
+      "cases": [
+        {
+          "messages": [
+            "Kora has 9 shelves with 4 books in each. How many books does Kora have in total?"
+          ],
+          "expected": "36",
+          "replies": [
+            "36"
+          ],
+          "normalized": "36",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Kora has 7 shelves with 4 books in each. How many books does Kora have in total?"
+          ],
+          "expected": "28",
+          "replies": [
+            "28"
+          ],
+          "normalized": "28",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-14",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is 27 + (3 * 9) - 5?"
+          ],
+          "expected": "49",
+          "replies": [
+            "49"
+          ],
+          "normalized": "49",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is 24 + (3 * 9) - 5?"
+          ],
+          "expected": "46",
+          "replies": [
+            "46"
+          ],
+          "normalized": "46",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-14",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 168 steps north and 70 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "182",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 168 steps north and 49 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "175",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-15",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Tycho is soft. All soft things are small. Is Tycho small?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Tycho is soft. All soft things are not small. Is Tycho small?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-15",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Tycho is faster than Davi.",
+            "Davi is faster than Vela.",
+            "Vela is faster than Selen.",
+            "Selen is faster than Juna.",
+            "Who is faster, Vela or Tycho?"
+          ],
+          "expected": "Tycho",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Tycho"
+          ],
+          "normalized": "tycho",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Tycho is faster than Davi.",
+            "Davi is faster than Vela.",
+            "Vela is faster than Selen.",
+            "Selen is faster than Juna.",
+            "Who is faster, Vela or Juna?"
+          ],
+          "expected": "Vela",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Vela"
+          ],
+          "normalized": "vela",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-15",
+      "unit": "pears",
+      "cases": [
+        {
+          "messages": [
+            "Tycho has 8 baskets with 11 pears in each. How many pears does Tycho have in total?"
+          ],
+          "expected": "88",
+          "replies": [
+            "88"
+          ],
+          "normalized": "88",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Tycho has 10 baskets with 11 pears in each. How many pears does Tycho have in total?"
+          ],
+          "expected": "110",
+          "replies": [
+            "110"
+          ],
+          "normalized": "110",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-15",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (25 * 4 - 3) + 6?"
+          ],
+          "expected": "103",
+          "replies": [
+            "103"
+          ],
+          "normalized": "103",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (28 * 4 - 3) + 6?"
+          ],
+          "expected": "115",
+          "replies": [
+            "115"
+          ],
+          "normalized": "115",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-15",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 280 steps north and 63 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "287",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 280 steps north and 210 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "350",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-16",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Xavi is striped. All striped things are not green. Is Xavi green?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Xavi is striped. All striped things are green. Is Xavi green?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-16",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Xavi is heavier than Mika.",
+            "Mika is heavier than Torin.",
+            "Torin is heavier than Orlo.",
+            "Orlo is heavier than Elio.",
+            "Who is heavier, Torin or Elio?"
+          ],
+          "expected": "Torin",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Torin"
+          ],
+          "normalized": "torin",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Xavi is heavier than Mika.",
+            "Mika is heavier than Torin.",
+            "Torin is heavier than Orlo.",
+            "Orlo is heavier than Elio.",
+            "Who is heavier, Torin or Xavi?"
+          ],
+          "expected": "Xavi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Xavi"
+          ],
+          "normalized": "xavi",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-16",
+      "unit": "muffins",
+      "cases": [
+        {
+          "messages": [
+            "Xavi has 11 trays with 5 muffins in each. How many muffins does Xavi have in total?"
+          ],
+          "expected": "55",
+          "replies": [
+            "55"
+          ],
+          "normalized": "55",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Xavi has 9 trays with 5 muffins in each. How many muffins does Xavi have in total?"
+          ],
+          "expected": "45",
+          "replies": [
+            "45"
+          ],
+          "normalized": "45",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-16",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (29 + 5) * 4 - 2?"
+          ],
+          "expected": "134",
+          "replies": [
+            "134"
+          ],
+          "normalized": "134",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (26 + 5) * 4 - 2?"
+          ],
+          "expected": "122",
+          "replies": [
+            "122"
+          ],
+          "normalized": "122",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-16",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 132 steps north and 99 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "165",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 132 steps north and 55 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "143",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-17",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Eira is fast. All fast things are red. Is Eira red?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Eira is fast. All fast things are not red. Is Eira red?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-17",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Eira is taller than Remi.",
+            "Remi is taller than Amri.",
+            "Amri is taller than Mavi.",
+            "Mavi is taller than Kavi.",
+            "Who is taller, Amri or Eira?"
+          ],
+          "expected": "Eira",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Eira"
+          ],
+          "normalized": "eira",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Eira is taller than Remi.",
+            "Remi is taller than Amri.",
+            "Amri is taller than Mavi.",
+            "Mavi is taller than Kavi.",
+            "Who is taller, Amri or Kavi?"
+          ],
+          "expected": "Amri",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Amri"
+          ],
+          "normalized": "amri",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-17",
+      "unit": "pencils",
+      "cases": [
+        {
+          "messages": [
+            "Eira has 10 boxes with 12 pencils in each. How many pencils does Eira have in total?"
+          ],
+          "expected": "120",
+          "replies": [
+            "120"
+          ],
+          "normalized": "120",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Eira has 12 boxes with 12 pencils in each. How many pencils does Eira have in total?"
+          ],
+          "expected": "144",
+          "replies": [
+            "144"
+          ],
+          "normalized": "144",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-17",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is 27 * (6 + 5) + 3?"
+          ],
+          "expected": "300",
+          "replies": [
+            "300"
+          ],
+          "normalized": "300",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is 30 * (6 + 5) + 3?"
+          ],
+          "expected": "333",
+          "replies": [
+            "333"
+          ],
+          "normalized": "333",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-17",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 165 steps north and 88 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "187",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 165 steps north and 220 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "275",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-18",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Davi is round. All round things are not heavy. Is Davi heavy?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Davi is round. All round things are heavy. Is Davi heavy?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-18",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Davi is older than Vela.",
+            "Vela is older than Selen.",
+            "Selen is older than Juna.",
+            "Juna is older than Zaya.",
+            "Who is older, Selen or Zaya?"
+          ],
+          "expected": "Selen",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Selen"
+          ],
+          "normalized": "selen",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Davi is older than Vela.",
+            "Vela is older than Selen.",
+            "Selen is older than Juna.",
+            "Juna is older than Zaya.",
+            "Who is older, Selen or Davi?"
+          ],
+          "expected": "Davi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Davi"
+          ],
+          "normalized": "davi",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-18",
+      "unit": "marbles",
+      "cases": [
+        {
+          "messages": [
+            "Davi has 13 bags with 6 marbles in each. How many marbles does Davi have in total?"
+          ],
+          "expected": "78",
+          "replies": [
+            "78"
+          ],
+          "normalized": "78",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Davi has 11 bags with 6 marbles in each. How many marbles does Davi have in total?"
+          ],
+          "expected": "66",
+          "replies": [
+            "66"
+          ],
+          "normalized": "66",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-18",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (31 - 7) * (6 + 4)?"
+          ],
+          "expected": "240",
+          "replies": [
+            "240"
+          ],
+          "normalized": "240",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (28 - 7) * (6 + 4)?"
+          ],
+          "expected": "210",
+          "replies": [
+            "210"
+          ],
+          "normalized": "210",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-18",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 220 steps north and 231 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "319",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 220 steps north and 165 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "275",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-19",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Mika is smooth. All smooth things are blue. Is Mika blue?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Mika is smooth. All smooth things are not blue. Is Mika blue?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-19",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Mika is faster than Torin.",
+            "Torin is faster than Orlo.",
+            "Orlo is faster than Elio.",
+            "Elio is faster than Bren.",
+            "Who is faster, Orlo or Mika?"
+          ],
+          "expected": "Mika",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Mika"
+          ],
+          "normalized": "mika",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Mika is faster than Torin.",
+            "Torin is faster than Orlo.",
+            "Orlo is faster than Elio.",
+            "Elio is faster than Bren.",
+            "Who is faster, Orlo or Bren?"
+          ],
+          "expected": "Orlo",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Orlo"
+          ],
+          "normalized": "orlo",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-19",
+      "unit": "books",
+      "cases": [
+        {
+          "messages": [
+            "Mika has 3 shelves with 13 books in each. How many books does Mika have in total?"
+          ],
+          "expected": "39",
+          "replies": [
+            "39"
+          ],
+          "normalized": "39",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Mika has 5 shelves with 13 books in each. How many books does Mika have in total?"
+          ],
+          "expected": "65",
+          "replies": [
+            "65"
+          ],
+          "normalized": "65",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-19",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is 29 + (2 * 7) - 5?"
+          ],
+          "expected": "38",
+          "replies": [
+            "38"
+          ],
+          "normalized": "38",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is 32 + (2 * 7) - 5?"
+          ],
+          "expected": "41",
+          "replies": [
+            "41"
+          ],
+          "normalized": "41",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-19",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 264 steps north and 77 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "275",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 264 steps north and 110 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "286",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    },
+    {
+      "category": "logic",
+      "id": "logic-20",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Remi is soft. All soft things are not small. Is Remi small?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Unknown"
+          ],
+          "normalized": "unknown",
+          "correct": false
+        },
+        {
+          "messages": [
+            "Remi is soft. All soft things are small. Is Remi small?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "normalized": "yes",
+          "correct": true
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": true
+    },
+    {
+      "category": "comparison",
+      "id": "comparison-20",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "Remi is heavier than Amri.",
+            "Amri is heavier than Mavi.",
+            "Mavi is heavier than Kavi.",
+            "Kavi is heavier than Nuri.",
+            "Who is heavier, Mavi or Nuri?"
+          ],
+          "expected": "Mavi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Mavi"
+          ],
+          "normalized": "mavi",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Remi is heavier than Amri.",
+            "Amri is heavier than Mavi.",
+            "Mavi is heavier than Kavi.",
+            "Kavi is heavier than Nuri.",
+            "Who is heavier, Mavi or Remi?"
+          ],
+          "expected": "Remi",
+          "replies": [
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Got it. I'll keep that relationship in mind.",
+            "Okay. I'll keep that relationship in mind.",
+            "Remi"
+          ],
+          "normalized": "remi",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "groups",
+      "id": "groups-20",
+      "unit": "pears",
+      "cases": [
+        {
+          "messages": [
+            "Remi has 6 baskets with 7 pears in each. How many pears does Remi have in total?"
+          ],
+          "expected": "42",
+          "replies": [
+            "42"
+          ],
+          "normalized": "42",
+          "correct": true
+        },
+        {
+          "messages": [
+            "Remi has 4 baskets with 7 pears in each. How many pears does Remi have in total?"
+          ],
+          "expected": "28",
+          "replies": [
+            "28"
+          ],
+          "normalized": "28",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "arithmetic",
+      "id": "arithmetic-20",
+      "unit": null,
+      "cases": [
+        {
+          "messages": [
+            "What is (33 * 3 - 8) + 6?"
+          ],
+          "expected": "97",
+          "replies": [
+            "97"
+          ],
+          "normalized": "97",
+          "correct": true
+        },
+        {
+          "messages": [
+            "What is (30 * 3 - 8) + 6?"
+          ],
+          "expected": "88",
+          "replies": [
+            "88"
+          ],
+          "normalized": "88",
+          "correct": true
+        }
+      ],
+      "both_correct": true,
+      "changed_reply": true
+    },
+    {
+      "category": "compass",
+      "id": "compass-20",
+      "unit": "steps",
+      "cases": [
+        {
+          "messages": [
+            "I walk 440 steps north and 330 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "550",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        },
+        {
+          "messages": [
+            "I walk 440 steps north and 99 steps east. What is the straight-line distance from my start in steps?"
+          ],
+          "expected": "451",
+          "replies": [
+            "I'm not sure about straight line distance steps yet. What would you like me to know about it?"
+          ],
+          "normalized": "i'm not sure about straight line distance steps yet. what would you like me to know about it?",
+          "correct": false
+        }
+      ],
+      "both_correct": false,
+      "changed_reply": false
+    }
+  ]
+}

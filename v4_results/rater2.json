@@ -1,0 +1,516 @@
+{
+  "sha256": "7fc9a16beb923088d31ddb06178d3ff25b8eada1c306af7d07643131eec2e3f4",
+  "rubric": "Each turn scored independently in context. 0 for unrelated, seriously misunderstood or incoherent replies, 1 for plausible but generic, weak or awkward replies, 2 for meaningfully responsive, coherent and natural replies. Whole-dialogue preferences consider continuity, repetition and usefulness.",
+  "dialogues": [
+    {
+      "id": "D01",
+      "A": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A offers a casual message, though it omits the change of plans."
+    },
+    {
+      "id": "D02",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both mistake musical notes for written notes and miss the request for a stage cue."
+    },
+    {
+      "id": "D03",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B brings the mitten and fence into the opening scene. Both drop the mystery."
+    },
+    {
+      "id": "D04",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A at least asks about an ingredient. B suggests unrelated social activities."
+    },
+    {
+      "id": "D05",
+      "A": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A offers a private opener and shortens it, though the complaint stays vague."
+    },
+    {
+      "id": "D06",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B suggests a useful mockup but keeps repeating it instead of placing the bridge."
+    },
+    {
+      "id": "D07",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Neither tracks the scheduled days or produces the requested list."
+    },
+    {
+      "id": "D08",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both discuss other shadow facts and then abandon the experiment for dinosaur trivia."
+    },
+    {
+      "id": "D09",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both express sympathy but neither produces a usable lost and found note."
+    },
+    {
+      "id": "D10",
+      "A": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "B": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "pick": "B",
+      "why": "B follows up on watching birds while A repeats its earlier question. Both miss the steps."
+    },
+    {
+      "id": "D11",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B acknowledges the naming goal. A produces garbled phrases instead of names."
+    },
+    {
+      "id": "D12",
+      "A": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both ask a useful opening question and then fail to plan the remaining time."
+    },
+    {
+      "id": "D13",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Neither explains the idiom and both return to food after it was excluded."
+    },
+    {
+      "id": "D14",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both express uncertainty about bats and leave the factual questions unanswered."
+    },
+    {
+      "id": "D15",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both switch to worldbuilding and ignore the short reading windows."
+    },
+    {
+      "id": "D16",
+      "A": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "pick": "B",
+      "why": "B provides a usable opener that gives the brother space, though it omits the apology."
+    },
+    {
+      "id": "D17",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both treat a playful debate as an interpersonal disagreement."
+    },
+    {
+      "id": "D18",
+      "A": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both ask about landmarks but fail to assemble the route into steps."
+    },
+    {
+      "id": "D19",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both confuse the tired audience with the writer and never draft the sign."
+    },
+    {
+      "id": "D20",
+      "A": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both recognize Pebble but mistake the mouse for a device and lose the boat details."
+    },
+    {
+      "id": "D21",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both repeat vague questions and offer no way to change the photograph."
+    },
+    {
+      "id": "D22",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B suggests testing a small section before both drift into unrelated study advice."
+    },
+    {
+      "id": "D23",
+      "A": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "pick": "tie",
+      "why": "Neither suggests a hobby or a song challenge. Their only useful follow-up is identical."
+    },
+    {
+      "id": "D24",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both mistake a scheduling ambiguity for a problem with practice technique."
+    },
+    {
+      "id": "D25",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "pick": "B",
+      "why": "B opens with a nighttime train poem, though its final verse loses the train and spoon."
+    },
+    {
+      "id": "D26",
+      "A": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A celebrates without assuming the first tomato grew on the first try. Neither writes a caption."
+    },
+    {
+      "id": "D27",
+      "A": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A writes a friendly thank-you that names the crane without guessing the motive."
+    },
+    {
+      "id": "D28",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both acknowledge the corrected expression but fail to explain either calculation."
+    },
+    {
+      "id": "D29",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both veer into computer screens and never sustain the museum role."
+    },
+    {
+      "id": "D30",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B briefly stays with the notebook while A shifts to study advice. Neither sorts the items."
+    }
+  ]
+}

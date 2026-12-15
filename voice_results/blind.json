@@ -1,0 +1,584 @@
+{
+  "dialogues": [
+    {
+      "id": "D01",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "hey how's it going",
+          "A": "Hi! I'm ready to chat. How is your day going?",
+          "B": "Hi! I'm ready to chat. How is your day going?"
+        },
+        {
+          "turn": 2,
+          "user": "i actually had a pretty good morning for a monday",
+          "A": "So you actually had a pretty good morning for a monday. What stood out about the monday?",
+          "B": "What do you like most about daily routines?"
+        },
+        {
+          "turn": 3,
+          "user": "the lady at the corner store remembered my name for the first time",
+          "A": "How is it going with your name?",
+          "B": "How does remembered fit into daily routines? One possibility is that a small ritual can lead to a clearer boundary between work and rest."
+        },
+        {
+          "turn": 4,
+          "user": "funny how little things like that can make your day, huh?",
+          "A": "A detail about comedy is that a perfectly ordinary line can become funny the third time it comes back. Which would you rather explore, the surprise or the timing?",
+          "B": "A detail about comedy is that a perfectly ordinary line can become funny the third time it comes back. Which would you rather explore, the surprise or the timing?"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I have exactly one sleeve left to knit and zero motivation.",
+          "A": "Go on. How did that come up?",
+          "B": "One thing about personal goals is that a goal can have a visible halfway point long before the final result. Which interests you more, the destination or the experience of getting there?"
+        },
+        {
+          "turn": 2,
+          "user": "It's for a sweater I started back in February.",
+          "A": "How is it going with the sweater?",
+          "B": "How does February fit into personal goals? One way to explore it is to describe one sign that you are moving forward."
+        },
+        {
+          "turn": 3,
+          "user": "Every time I pick it up I start thinking about all the other things I could make.",
+          "A": "That could be worth trying. What part appeals to you most?",
+          "B": "One thing about philosophy is that a familiar word like chair becomes surprisingly hard to define without exceptions. Which would you pick, finding a convincing answer or discovering a better question?"
+        },
+        {
+          "turn": 4,
+          "user": "Would you finish the sleeve or give in and start something new?",
+          "A": "Between sleeve and give, which fits your priorities better, finding a convincing answer or discovering a better question?",
+          "B": "Between sleeve and give, which fits your priorities better, finding a convincing answer or discovering a better question?"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "i think i'm finally getting into spicy food",
+          "A": "Getting there on a first try is a big deal! What would you do differently the next time?",
+          "B": "Nice work! What was the moment you knew it had worked?"
+        },
+        {
+          "turn": 2,
+          "user": "actually scratch that. i just like the mango sauce it came with lol",
+          "A": "I can picture the mango sauce now. Did you manage to keep a straight face?",
+          "B": "A detail about block programming is that the shape of a block can show where an instruction fits. What matters more to you, seeing the logic or instant visual feedback?"
+        },
+        {
+          "turn": 3,
+          "user": "my dad's been trying to convince me for ages",
+          "A": "How is it going with your dad?",
+          "B": "You want to convince you for ages. As an experiment, you could ask a relative about a favorite childhood game. What would you change first?"
+        },
+        {
+          "turn": 4,
+          "user": "do you think he gets to count this as a win?",
+          "A": "For family life, I'd explore the stories people pass down first. Often, an old photograph can result in a story about a place you know well.",
+          "B": "For family life, I'd explore the stories people pass down first. Often, an old photograph can result in a story about a place you know well."
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "You know what I brought back from my trip?",
+          "A": "One thing about travel is that a local bakery can reveal what a neighborhood is like early in the morning. Which interests you more, the places you visit or the people you meet?",
+          "B": "One thing about travel is that a local bakery can reveal what a neighborhood is like early in the morning. Which interests you more, the places you visit or the people you meet?"
+        },
+        {
+          "turn": 2,
+          "user": "A perfectly round gray pebble. That's it.",
+          "A": "How does pebble fit into travel? One way to explore it is to plan a day in a new city around one interest.",
+          "B": "How does pebble fit into travel? One way to explore it is to plan a day in a new city around one interest."
+        },
+        {
+          "turn": 3,
+          "user": "I picked it up while we were waiting for our last ride home.",
+          "A": "I can picture your last ride home. What stood out about your last ride home?",
+          "B": "One thing about a room of your own is that the direction a chair faces can change which part of a room feels central. Which would you pick, the atmosphere or the way the space works?"
+        },
+        {
+          "turn": 4,
+          "user": "I like it more than anything I saw in the gift shops. Is that odd?",
+          "A": "I don't have something you like yet. What should I remember about odd?",
+          "B": "I don't have something you like yet. What should I remember about odd?"
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "so my sister moved into her own place",
+          "A": "So moved is in your family. What do you two like to do together?",
+          "B": "What did your sister think?"
+        },
+        {
+          "turn": 2,
+          "user": "i've got the whole room to myself now which sounded great",
+          "A": "What do you like most about personal identity?",
+          "B": "Sounds like the whole room made an impression. Do you think you will do it again?"
+        },
+        {
+          "turn": 3,
+          "user": "it's too quiet. never thought i'd miss her talking through every show",
+          "A": "Got it. For your friend, I'll remember too.",
+          "B": "There's a memory tied to her talking. What do you miss most about it?"
+        },
+        {
+          "turn": 4,
+          "user": "anyway, tell me something nice about having my own space?",
+          "A": "A detail about astronomy is that looking farther into space also means seeing light from farther back in time. Which would you rather explore, the sheer distances or the things you can see from home?",
+          "B": "A detail about astronomy is that looking farther into space also means seeing light from farther back in time. Which would you rather explore, the sheer distances or the things you can see from home?"
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "What's your take on endings that leave you hanging?",
+          "A": "I'm not sure about take endings leave hanging yet. What would you like me to know about it?",
+          "B": "I'm not sure about take endings leave hanging yet. What would you like me to know about it?"
+        },
+        {
+          "turn": 2,
+          "user": "Most of the time I hate them.",
+          "A": "What is it about them that doesn't work for you?",
+          "B": "What is it about them that doesn't work for you?"
+        },
+        {
+          "turn": 3,
+          "user": "But I finished this book last week and I'm still changing my mind about what happened.",
+          "A": "Both feelings make sense together. Which feeling is stronger right now?",
+          "B": "Nice work! What was the moment you knew it had worked?"
+        },
+        {
+          "turn": 4,
+          "user": "Maybe that's what I liked about it. Does that make sense?",
+          "A": "We could start small with perception. It might be worth trying to describe a familiar object without saying what it does.",
+          "B": "We could start small with perception. It might be worth trying to describe a familiar object without saying what it does."
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "my latest weird hobby is trying to tell birds apart by sound",
+          "A": "I can picture your latest weird hobby now. What happened?",
+          "B": "You want to tell birds apart by sound. You could map the sounds around you using dots and lines. What would you change first?"
+        },
+        {
+          "turn": 2,
+          "user": "there's one outside that sounds exactly like a squeaky shopping cart",
+          "A": "That adds some detail. How did that turn out?",
+          "B": "So cart matters for your plan. In practice, a minute of listening closely can mean a discovery about a familiar room."
+        },
+        {
+          "turn": 3,
+          "user": "haven't seen it once though",
+          "A": "That changes things. How do you feel about that now?",
+          "B": "How does though fit into everyday sounds? One possibility is that a minute of listening closely can lead to a discovery about a familiar room."
+        },
+        {
+          "turn": 4,
+          "user": "what would you call it until i figure out its actual name?",
+          "A": "What about a single clear sound? It might be worth trying to map the sounds around you using dots and lines.",
+          "B": "What about a single clear sound? It might be worth trying to map the sounds around you using dots and lines."
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I'm early for once and now I have twenty minutes to fill.",
+          "A": "Go on. How did that come up?",
+          "B": "You mentioned once twenty minutes fill. What would you like me to know about it?"
+        },
+        {
+          "turn": 2,
+          "user": "I'm meeting my aunt for lunch. She's the one who's usually early.",
+          "A": "How did that go with your aunt?",
+          "B": "A detail about food is that two people at the same table can remember entirely different parts of a meal. What matters more to you, the taste or the memories that come with it?"
+        },
+        {
+          "turn": 3,
+          "user": "There's a guy here balancing a spoon on his nose and nobody seems to care.",
+          "A": "That adds some detail. What stood out about his nose?",
+          "B": "How does care fit into food? One possibility is that a familiar smell can lead to a vivid memory of a place or person."
+        },
+        {
+          "turn": 4,
+          "user": "I kinda hope he's still doing it when she gets here.",
+          "A": "Go on. How did it go from there?",
+          "B": "A detail about hope is that a small sign of change can give a distant possibility a concrete shape. Which would you rather explore, imagining a better possibility or seeing a small sign of progress?"
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "took the long way home today for no particular reason",
+          "A": "I can picture the long way home. What stood out about the long way home?",
+          "B": "One thing about a room of your own is that the direction a chair faces can change which part of a room feels central. Which interests you more, the atmosphere or the way the space works?"
+        },
+        {
+          "turn": 2,
+          "user": "there's this whole little courtyard behind the library i never knew about",
+          "A": "That adds some detail. How did that turn out?",
+          "B": "A detail about reading is that a letter inside a novel can give a different account of the same scene. What matters more to you, the characters or the world they live in?"
+        },
+        {
+          "turn": 3,
+          "user": "someone put a chess set out there with all the pieces ready to go",
+          "A": "That adds some detail. What stood out about the pieces ready?",
+          "B": "One thing about chess is that two moves can reach the same position in a different order. Which would you pick, setting up a long plan or spotting a tactical chance?"
+        },
+        {
+          "turn": 4,
+          "user": "would you make the first move and leave it for someone else?",
+          "A": "What about setting up a long plan? It might be worth trying to play a position from the other side of the board.",
+          "B": "Let's focus on setting up a long plan. Two moves can reach the same position in a different order."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I tried speaking French with my grandma today.",
+          "A": "What did you think of your grandma?",
+          "B": "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?"
+        },
+        {
+          "turn": 2,
+          "user": "It was going fine until I completely forgot the word for chair.",
+          "A": "Oh no. Did you find a way around it?",
+          "B": "What do you like most about family life?"
+        },
+        {
+          "turn": 3,
+          "user": "I called it the thing your knees get a break on. She cracked up.",
+          "A": "That adds some detail. What stood out about the break?",
+          "B": "So you call it It. What do you want people to notice first about It?"
+        },
+        {
+          "turn": 4,
+          "user": "Honestly I might keep using my version.",
+          "A": "That could be worth trying. What part appeals to you most?",
+          "B": "How does version fit into family life? It might be worth trying to ask a relative about a favorite childhood game."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "ever seen those tiny scenes people make inside old mint tins?",
+          "A": "I'm not sure about people inside mint tins yet. What would you like me to know about it?",
+          "B": "I'm not sure about people inside mint tins yet. What would you like me to know about it?"
+        },
+        {
+          "turn": 2,
+          "user": "i'm working on one. it's a laundromat at midnight",
+          "A": "Tell me more about the laundromat.",
+          "B": "So there's a connection between people inside mint tins and midnight. How does that work?"
+        },
+        {
+          "turn": 3,
+          "user": "i've only got space for one more detail",
+          "A": "I see. How did that feel?",
+          "B": "Given that limit, what's the smallest way to work on one? I'd keep one essential part and leave the rest for later."
+        },
+        {
+          "turn": 4,
+          "user": "what would make it look like someone just stepped out?",
+          "A": "What about the sheer distances? It might be worth trying to invent a constellation and give it a story.",
+          "B": "What about the sheer distances? It might be worth trying to invent a constellation and give it a story."
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Three more sleeps till the fair!",
+          "A": "Tell me more about the fair.",
+          "B": "One thing about fairness is that splitting something equally can give different benefits to people with different needs. Which interests you more, equal shares or attention to different needs?"
+        },
+        {
+          "turn": 2,
+          "user": "I always say I'm going for the rides but I spend most of the day looking at giant vegetables.",
+          "A": "I wasn't expecting the part about the day looking. How do you feel about that now?",
+          "B": "A detail about vegetables is that a carrot can become a ribbon or a tiny circle depending on the cut. What matters more to you, the color or the crunch?"
+        },
+        {
+          "turn": 3,
+          "user": "Last year there was a squash bigger than my backpack.",
+          "A": "Backpack",
+          "B": "Backpack"
+        },
+        {
+          "turn": 4,
+          "user": "What would you head for first?",
+          "A": "What about the color? It might be worth trying to plan a salad with three kinds of crunch.",
+          "B": "What about the color? It might be worth trying to plan a salad with three kinds of crunch."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "someone keeps leaving a single origami crane on the piano at school",
+          "A": "One thing about playing piano is that a note can keep ringing under a new melody when the pedal is held. Which interests you more, the melody or the harmony underneath it?",
+          "B": "Tell me more about the piano."
+        },
+        {
+          "turn": 2,
+          "user": "always on thursdays. always green.",
+          "A": "How does green fit into playing piano? One way to explore it is to play a short tune over two different bass notes.",
+          "B": "Go on. How did that turn out?"
+        },
+        {
+          "turn": 3,
+          "user": "my friend thinks it's the music teacher but i have my doubts",
+          "A": "So thinks is your friend. What do you two like to do together?",
+          "B": "I wasn't expecting the part about your doubts. How do you feel about that now?"
+        },
+        {
+          "turn": 4,
+          "user": "give me your most ridiculous theory",
+          "A": "How does theory fit into school? It might be worth trying to turn one thing you learned today into a quick sketch.",
+          "B": "That sounds like quite a scene. Was that the funniest part?"
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Well, I didn't get the part.",
+          "A": "Go on. What happened next?",
+          "B": "You mentioned part. What would you like me to know about it?"
+        },
+        {
+          "turn": 2,
+          "user": "It was just a little play but I really wanted to be the narrator.",
+          "A": "I wasn't expecting the part about the narrator. Did it turn out better than you expected?",
+          "B": "So there's a connection between part and narrator. How does that work?"
+        },
+        {
+          "turn": 3,
+          "user": "My friend got it and I meant it when I said congrats.",
+          "A": "Where does congrats come in with part?",
+          "B": "Got it. For your friend, I'll remember got."
+        },
+        {
+          "turn": 4,
+          "user": "Still bummed though. I don't really want advice right now.",
+          "A": "For bummed though advice, I'd start with a version you could test in a day. What would it need to do first?",
+          "B": "For bummed though advice, I'd start with a version you could test in a day. What would it need to do first?"
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "i'm trying to clear off my desk so i can actually use it",
+          "A": "You want to clear off your desk. I'd start with a version you could test in a day. What would it need to do first?",
+          "B": "How did you get started with your desk?"
+        },
+        {
+          "turn": 2,
+          "user": "so far i've found five guitar picks and a postcard from my uncle",
+          "A": "So uncle matters for your plan. How would you know if the first version worked?",
+          "B": "Your uncle! Was that what you expected to find?"
+        },
+        {
+          "turn": 3,
+          "user": "i don't even play guitar. my roommate does",
+          "A": "One thing about playing guitar is that the same note can sound different on two different strings. Which would you pick, the chord changes or the strumming pattern?",
+          "B": "What did your roommate think?"
+        },
+        {
+          "turn": 4,
+          "user": "the postcard's staying on the desk though. reminds me of home",
+          "A": "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. Which would you rather explore, the atmosphere or the way the space works?",
+          "B": "There's a memory tied to the desk. What do you miss most about it?"
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I'd pick a foggy morning over a clear one every time.",
+          "A": "One thing about daily routines is that a particular song can mark the shift from one part of a day to another. Which interests you more, a peaceful start or a satisfying end to the day?",
+          "B": "Tell me more about the foggy morning."
+        },
+        {
+          "turn": 2,
+          "user": "It's like the neighborhood gets smaller for a while.",
+          "A": "How does while fit into daily routines? One way to explore it is to design a five-minute ritual for finishing your day.",
+          "B": "That adds some detail. How did that turn out?"
+        },
+        {
+          "turn": 3,
+          "user": "Have you got a favorite kind of weather?",
+          "A": "I don't have something you like yet. What should I remember about weather?",
+          "B": "I don't have something you like yet. What should I remember about weather?"
+        },
+        {
+          "turn": 4,
+          "user": "For me half the appeal is how ordinary stuff looks mysterious in fog.",
+          "A": "How does fog fit into weather? It might be worth trying to compare the sky from the same window at different times.",
+          "B": "Tell me more about the appeal."
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "my friends and i have a tradition of giving our houseplants job titles",
+          "A": "What did your friends think about your houseplants job titles?",
+          "B": "One thing about traditions is that a recipe can carry a family custom across several generations. Which interests you more, the stories behind them or the way people make them their own?"
+        },
+        {
+          "turn": 2,
+          "user": "the fern is head of security because it blocks the front door",
+          "A": "That adds some detail. How did that turn out?",
+          "B": "It sounds like it blocks the front is part of the reason. In practice, a small change to a familiar ritual can mean a tradition for a new generation."
+        },
+        {
+          "turn": 3,
+          "user": "we just got a cactus that leans way over to one side",
+          "A": "I can picture the cactus. How did that feel?",
+          "B": "How does side fit into traditions? One possibility is that a small change to a familiar ritual can lead to a tradition for a new generation."
+        },
+        {
+          "turn": 4,
+          "user": "what job should we give the new guy?",
+          "A": "What about the stories behind them? It might be worth trying to design a festival around a favorite local season.",
+          "B": "What about the stories behind them? It might be worth trying to design a festival around a favorite local season."
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Lately I've been saving little scraps of wrapping paper.",
+          "A": "You mentioned saving scraps wrapping paper. What would you like me to know about it?",
+          "B": "Go on. How did that come up?"
+        },
+        {
+          "turn": 2,
+          "user": "I write who the present was from on the back.",
+          "A": "A detail about storytelling is that a missed appointment can start two completely different adventures. What matters more to you, the people in the story or the choices they have to make?",
+          "B": "I can picture the present. How close is it to what you first pictured?"
+        },
+        {
+          "turn": 3,
+          "user": "Some of the older ones are from people I barely get to see anymore.",
+          "A": "How does anymore fit into storytelling? One possibility is that a character with two competing wishes can lead to a natural source of tension.",
+          "B": "How does the older ones fit into the bigger picture?"
+        },
+        {
+          "turn": 4,
+          "user": "Would you put them in a book or keep them loose in a box?",
+          "A": "Between loose and box, which fits your priorities better, the characters or the world they live in?",
+          "B": "Between loose and box, which fits your priorities better, the characters or the world they live in?"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I just made the most boring sandwich in history.",
+          "A": "Let's try something different. Here's a challenge for history: describe today for someone living centuries from now.",
+          "B": "Let's try something different. Here's a challenge for history: describe today for someone living centuries from now."
+        },
+        {
+          "turn": 2,
+          "user": "Anyway enough about lunch. I'm going to see my friend's band tonight!",
+          "A": "You want to see your friend s band tonight. One way to explore it is to compare a live performance with its studio version. Would that fit your idea?",
+          "B": "So see your friend s band tonight is your friend. What do you two like to do together?"
+        },
+        {
+          "turn": 3,
+          "user": "He plays bass. First time he's ever been on stage.",
+          "A": "What got you interested? You have already taken the first step.",
+          "B": "So S plays bass. How does that work?"
+        },
+        {
+          "turn": 4,
+          "user": "I think I'm more nervous for him than he is. How does that happen?",
+          "A": "That sounds stressful. What was the hardest part?",
+          "B": "That sounds stressful. What was the hardest part?"
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "we named our trivia team the wrong answers",
+          "A": "So you call it Our. What do you want people to notice first about Our?",
+          "B": "So you call it Our. What do you want people to notice first about Our?"
+        },
+        {
+          "turn": 2,
+          "user": "the place was packed tonight and we ended up sitting right by the kitchen",
+          "A": "A detail about cooking is that a thin slice and a thick chunk of the same vegetable can feel quite different. What matters more to you, following a recipe or making something your own?",
+          "B": "I wasn't expecting the part about the kitchen. Did it turn out better than you expected?"
+        },
+        {
+          "turn": 3,
+          "user": "somehow we came in first by a single point!",
+          "A": "Let's focus on following a recipe. One possibility is that a single change in texture can lead to a very different feel for a familiar dish.",
+          "B": "I can picture the single point. How did that feel?"
+        },
+        {
+          "turn": 4,
+          "user": "so now the name feels a little dishonest haha. keep it?",
+          "A": "What about following a recipe? It might be worth trying to plan a meal with something creamy and something crunchy.",
+          "B": "What about following a recipe? It might be worth trying to plan a meal with something creamy and something crunchy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2712 @@
+{
+  "summary": {
+    "correct": 48,
+    "n": 200,
+    "seconds": 2.860185900000033,
+    "workers": 6,
+    "load_seconds": 1.9947980999995707,
+    "model_sha256": "d8493af2d257fa4b17dbada3986d44cf1b4d8b4cc3573bd715fd3f5310af1b38",
+    "parameters": 500000000,
+    "peak_bytes": 1653645312
+  },
+  "categories": {
+    "arithmetic": {
+      "correct": 9,
+      "n": 20
+    },
+    "calendar and time": {
+      "correct": 7,
+      "n": 20
+    },
+    "comparisons": {
+      "correct": 7,
+      "n": 20
+    },
+    "family": {
+      "correct": 0,
+      "n": 20
+    },
+    "memory": {
+      "correct": 2,
+      "n": 20
+    },
+    "ordered collections": {
+      "correct": 2,
+      "n": 20
+    },
+    "spatial": {
+      "correct": 4,
+      "n": 20
+    },
+    "syllogism": {
+      "correct": 0,
+      "n": 20
+    },
+    "vocabulary and grammar": {
+      "correct": 0,
+      "n": 20
+    },
+    "word problems": {
+      "correct": 17,
+      "n": 20
+    }
+  },
+  "depths": {
+    "1": {
+      "correct": 34,
+      "n": 128
+    },
+    "2": {
+      "correct": 14,
+      "n": 72
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is 16 plus 7?"
+      ],
+      "replies": [
+        "23"
+      ],
+      "key": "23"
+    },
+    {
+      "index": 1,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Subtract 6 from 43."
+      ],
+      "replies": [
+        "37"
+      ],
+      "key": "37"
+    },
+    {
+      "index": 2,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What's the product of 9 and 4?"
+      ],
+      "replies": [
+        "13"
+      ],
+      "key": "36"
+    },
+    {
+      "index": 3,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Divide 48 by 6."
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 4,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Add 5 and 18."
+      ],
+      "replies": [
+        "23"
+      ],
+      "key": "23"
+    },
+    {
+      "index": 5,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is 70 minus 21?"
+      ],
+      "replies": [
+        "49"
+      ],
+      "key": "49"
+    },
+    {
+      "index": 6,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "How much is eight times seven?"
+      ],
+      "replies": [
+        "56"
+      ],
+      "key": "56"
+    },
+    {
+      "index": 7,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Find half of 90."
+      ],
+      "replies": [
+        "45"
+      ],
+      "key": "45"
+    },
+    {
+      "index": 8,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What do you get if you double 12?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 9,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which whole number comes right after 99?"
+      ],
+      "replies": [
+        "I'm not sure about whole number after 99 yet. What would you like me to know about it?"
+      ],
+      "key": "100"
+    },
+    {
+      "index": 10,
+      "category": "arithmetic",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "What's the sum of 6, 4 and 3?"
+      ],
+      "replies": [
+        "I'm not sure about sum 6 4 3 yet. What would you like me to know about it?"
+      ],
+      "key": "13"
+    },
+    {
+      "index": 11,
+      "category": "arithmetic",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Start at 15, subtract 5 and add 7. What's the result?"
+      ],
+      "replies": [
+        "27"
+      ],
+      "key": "17"
+    },
+    {
+      "index": 12,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is one quarter of 64?"
+      ],
+      "replies": [
+        "16"
+      ],
+      "key": "16"
+    },
+    {
+      "index": 13,
+      "category": "arithmetic",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Add 3 to 4 and double the answer."
+      ],
+      "replies": [
+        "Tell me a little more about the answer."
+      ],
+      "key": "14"
+    },
+    {
+      "index": 14,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Five plus what number makes twelve?"
+      ],
+      "replies": [
+        "17"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 15,
+      "category": "arithmetic",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Multiply 5 by 6 and take away 2."
+      ],
+      "replies": [
+        "You mentioned 6 take away 2. What would you like me to know about it?"
+      ],
+      "key": "28"
+    },
+    {
+      "index": 16,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What's triple eleven?"
+      ],
+      "replies": [
+        "33"
+      ],
+      "key": "33"
+    },
+    {
+      "index": 17,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "How many groups of five make 35?"
+      ],
+      "replies": [
+        "0"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 18,
+      "category": "arithmetic",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Take 10 away from 52. What's half of what's left?"
+      ],
+      "replies": [
+        "I'm not sure about away 52 half left yet. What would you like me to know about it?"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 19,
+      "category": "arithmetic",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What is 9 squared?"
+      ],
+      "replies": [
+        "I'm not sure about 9 squared yet. What would you like me to know about it?"
+      ],
+      "key": "81"
+    },
+    {
+      "index": 20,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "I picked 18 strawberries and ate five of them. How many are left?"
+      ],
+      "replies": [
+        "13"
+      ],
+      "key": "13"
+    },
+    {
+      "index": 21,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "A bus carries 9 adults and 12 children. How many passengers is that?"
+      ],
+      "replies": [
+        "21"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 22,
+      "category": "word problems",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "I have four sets of six markers and one extra marker. How many markers do I have?"
+      ],
+      "replies": [
+        "25"
+      ],
+      "key": "25"
+    },
+    {
+      "index": 23,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "We share 32 grapes equally among eight people. How many grapes does each person get?"
+      ],
+      "replies": [
+        "4"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 24,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "We need 30 volunteers and have 19. How many more do we need?"
+      ],
+      "replies": [
+        "11"
+      ],
+      "key": "11"
+    },
+    {
+      "index": 25,
+      "category": "word problems",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "A tree had 22 leaves. Three fell off in the morning and four more fell in the evening. How many stayed on?"
+      ],
+      "replies": [
+        "15"
+      ],
+      "key": "15"
+    },
+    {
+      "index": 26,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "A puzzle costs 9 dollars. How many dollars do three puzzles cost?"
+      ],
+      "replies": [
+        "27"
+      ],
+      "key": "27"
+    },
+    {
+      "index": 27,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "I can see four bicycles with two wheels each. How many bicycle wheels can I see?"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 28,
+      "category": "word problems",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I deal 28 cards equally to four players. Then each draws two more cards. How many does each player have now?"
+      ],
+      "replies": [
+        "I'm not sure about cards many each player yet. What would you like me to know about it?"
+      ],
+      "key": "9"
+    },
+    {
+      "index": 29,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "I spent half of my 60 tokens. How many tokens did I spend?"
+      ],
+      "replies": [
+        "30"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 30,
+      "category": "word problems",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Our club had 15 members. Eight joined and then two left. How many members are there now?"
+      ],
+      "replies": [
+        "21"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 31,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "After giving away five roses, I still have 14. How many roses did I have at first?"
+      ],
+      "replies": [
+        "19"
+      ],
+      "key": "19"
+    },
+    {
+      "index": 32,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "My hamster gets five treats each week. How many treats does it get over six weeks?"
+      ],
+      "replies": [
+        "30"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 33,
+      "category": "word problems",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "We filled two trays with ten cupcakes each and sold seven cupcakes. How many are left?"
+      ],
+      "replies": [
+        "13"
+      ],
+      "key": "13"
+    },
+    {
+      "index": 34,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Each page fits seven drawings. How many pages will 42 drawings fill?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 35,
+      "category": "word problems",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I paid for three scarves at 8 dollars each with a 50 dollar bill. How many dollars in change did I get?"
+      ],
+      "replies": [
+        "-3"
+      ],
+      "key": "26"
+    },
+    {
+      "index": 36,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "I walked 12 blocks before lunch and six more afterward. How many blocks did I walk?"
+      ],
+      "replies": [
+        "18"
+      ],
+      "key": "18"
+    },
+    {
+      "index": 37,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "A theater has 36 seats. Ten are taken. How many are available?"
+      ],
+      "replies": [
+        "26"
+      ],
+      "key": "26"
+    },
+    {
+      "index": 38,
+      "category": "word problems",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "My dog eats three biscuits a day. How many biscuits will last exactly eight days?"
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 39,
+      "category": "word problems",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "We mixed seven red blocks with five white blocks and split them into two equal piles. How many blocks per pile?"
+      ],
+      "replies": [
+        "2"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 40,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What day comes immediately after Monday?"
+      ],
+      "replies": [
+        "I'm not sure about immediately after monday yet. What would you like me to know about it?"
+      ],
+      "key": "Tuesday"
+    },
+    {
+      "index": 41,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which day comes just before Saturday?"
+      ],
+      "replies": [
+        "I'm not sure about saturday yet. What would you like me to know about it?"
+      ],
+      "key": "Friday"
+    },
+    {
+      "index": 42,
+      "category": "calendar and time",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "It's Sunday today. What day of the week will it be in two days?"
+      ],
+      "replies": [
+        "Tuesday"
+      ],
+      "key": "Tuesday"
+    },
+    {
+      "index": 43,
+      "category": "calendar and time",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "If today is Friday, what day of the week was it two days ago?"
+      ],
+      "replies": [
+        "Wednesday"
+      ],
+      "key": "Wednesday"
+    },
+    {
+      "index": 44,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which month follows July?"
+      ],
+      "replies": [
+        "I'm not sure about month follows july yet. What would you like me to know about it?"
+      ],
+      "key": "August"
+    },
+    {
+      "index": 45,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What's the month before December?"
+      ],
+      "replies": [
+        "I'm not sure about month december yet. What would you like me to know about it?"
+      ],
+      "key": "November"
+    },
+    {
+      "index": 46,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Name the third month of the year."
+      ],
+      "replies": [
+        "Tell me a little more about the year."
+      ],
+      "key": "March"
+    },
+    {
+      "index": 47,
+      "category": "calendar and time",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Which month is two months after April?"
+      ],
+      "replies": [
+        "I'm not sure about two months after april yet. What would you like me to know about it?"
+      ],
+      "key": "June"
+    },
+    {
+      "index": 48,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "How many days are in three weeks?"
+      ],
+      "replies": [
+        "21"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 49,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "How many months make up two years?"
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 50,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "How many minutes are in half an hour?"
+      ],
+      "replies": [
+        "I see. What is on your mind?"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 51,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Turn three minutes into seconds. How many seconds is that?"
+      ],
+      "replies": [
+        "180"
+      ],
+      "key": "180"
+    },
+    {
+      "index": 52,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "From 2:15 pm to 2:50 pm, how many minutes pass?"
+      ],
+      "replies": [
+        "35 minutes"
+      ],
+      "key": "35"
+    },
+    {
+      "index": 53,
+      "category": "calendar and time",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The bell rang at 8:55 am and again at 9:10 am. How many minutes apart were the rings?"
+      ],
+      "replies": [
+        "15 minutes"
+      ],
+      "key": "15"
+    },
+    {
+      "index": 54,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "How many hours are there from 1 pm to 6 pm on the same day?"
+      ],
+      "replies": [
+        "5 hours"
+      ],
+      "key": "5"
+    },
+    {
+      "index": 55,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "It's 11:05 in the morning. What time is it 20 minutes later? Give HH:MM."
+      ],
+      "replies": [
+        "11:25"
+      ],
+      "key": "11:25"
+    },
+    {
+      "index": 56,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Write two in the afternoon in 24-hour time using HH:MM."
+      ],
+      "replies": [
+        "Tell me a little more about the afternoon."
+      ],
+      "key": "14:00"
+    },
+    {
+      "index": 57,
+      "category": "calendar and time",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Our tour starts at 11:00 am. What time is 15 minutes before that? Give HH:MM."
+      ],
+      "replies": [
+        "10:45 am"
+      ],
+      "key": "10:45"
+    },
+    {
+      "index": 58,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "A meeting falls on May 7. What day number in May is exactly a week later?"
+      ],
+      "replies": [
+        "I'm not sure about 7 number week later yet. What would you like me to know about it?"
+      ],
+      "key": "14"
+    },
+    {
+      "index": 59,
+      "category": "calendar and time",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "If today is Thursday, what day of the week is it one week from today?"
+      ],
+      "replies": [
+        "Thursday"
+      ],
+      "key": "Thursday"
+    },
+    {
+      "index": 60,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What compass direction is opposite north?"
+      ],
+      "replies": [
+        "I'm not sure about compass direction opposite north yet. What would you like me to know about it?"
+      ],
+      "key": "south"
+    },
+    {
+      "index": 61,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Facing north, I turn right by a quarter turn. Which direction do I face?"
+      ],
+      "replies": [
+        "I'm not sure about quarter turn direction face yet. What would you like me to know about it?"
+      ],
+      "key": "east"
+    },
+    {
+      "index": 62,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "If I face east, which direction is to my left?"
+      ],
+      "replies": [
+        "I'm not sure about face east direction left yet. What would you like me to know about it?"
+      ],
+      "key": "north"
+    },
+    {
+      "index": 63,
+      "category": "spatial",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "The beach is directly east of our house. In which direction is our house from the beach?"
+      ],
+      "replies": [
+        "West"
+      ],
+      "key": "west"
+    },
+    {
+      "index": 64,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I move eight squares to the right and two back to the left. How many squares right of my start am I?"
+      ],
+      "replies": [
+        "10"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 65,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "A cloud is above the kite. Is the kite above or below the cloud?"
+      ],
+      "replies": [
+        "Between below and cloud, which fits your priorities better, the changing sky or the patterns across a whole week?"
+      ],
+      "key": "below"
+    },
+    {
+      "index": 66,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "The plate is on the right of the cup. Which side of the plate is the cup on, left or right?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "left"
+    },
+    {
+      "index": 67,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A pebble is in a pouch inside a backpack. Is the pebble inside or outside the backpack?"
+      ],
+      "replies": [
+        "Between outside and backpack, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "inside"
+    },
+    {
+      "index": 68,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I walk three steps forward and four more in the same direction. How many steps ahead am I?"
+      ],
+      "replies": [
+        "3"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 69,
+      "category": "spatial",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "I'm facing north and turn around to face the opposite way. Which way am I looking?"
+      ],
+      "replies": [
+        "South"
+      ],
+      "key": "south"
+    },
+    {
+      "index": 70,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "On the page, a square is right of a star. The star is right of a dot. Is the square left or right of the dot?"
+      ],
+      "replies": [
+        "I can see why you feel that way. The part about the dot stands out."
+      ],
+      "key": "right"
+    },
+    {
+      "index": 71,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I go down two floors from floor 5. What floor number do I reach?"
+      ],
+      "replies": [
+        "I'm not sure about 5 floor number reach yet. What would you like me to know about it?"
+      ],
+      "key": "3"
+    },
+    {
+      "index": 72,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The attic is above the bedroom and the bedroom is above the kitchen. Is the attic above or below the kitchen?"
+      ],
+      "replies": [
+        "Between below and kitchen, which fits your priorities better, following a recipe or making something your own?"
+      ],
+      "key": "above"
+    },
+    {
+      "index": 73,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Ann stands in front of Vic in line. Is Vic in front of Ann or behind her? Reply front or behind."
+      ],
+      "replies": [
+        "Between front and behind, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "behind"
+    },
+    {
+      "index": 74,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which compass direction is to my left when I'm looking north?"
+      ],
+      "replies": [
+        "I'm not sure about compass direction left north yet. What would you like me to know about it?"
+      ],
+      "key": "west"
+    },
+    {
+      "index": 75,
+      "category": "spatial",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "The zoo is directly east of the hotel. The hotel is directly east of the station. Which direction is the zoo from the station?"
+      ],
+      "replies": [
+        "East"
+      ],
+      "key": "east"
+    },
+    {
+      "index": 76,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "On a grid I start in row 4, move to a row numbered 3 higher, then back one row toward smaller numbers. What row am I in?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 77,
+      "category": "spatial",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "A dog is in the yard, beyond the walls of the house. Is the dog inside or outside the house?"
+      ],
+      "replies": [
+        "Between outside and house, which fits your priorities better, the way they play or the way they notice their surroundings?"
+      ],
+      "key": "outside"
+    },
+    {
+      "index": 78,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I'm facing south. I make two quarter turns to the left. Which direction do I face now?"
+      ],
+      "replies": [
+        "I'm not sure about turns left direction face yet. What would you like me to know about it?"
+      ],
+      "key": "north"
+    },
+    {
+      "index": 79,
+      "category": "spatial",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "I stand six meters from a wall and step two meters straight away from it. How many meters away am I now?"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 80,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "All the shirts in this drawer are clean. Is a shirt from this drawer clean? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 81,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "No pet in the shelter is a bird. Sam is a pet there. Is Sam a bird? Answer yes or no."
+      ],
+      "replies": [
+        "Between Sam and bird, which fits your priorities better, the songs or the different ways they fly?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 82,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Only musicians can join the band. Kai isn't a musician. Can Kai join? Say yes or no."
+      ],
+      "replies": [
+        "Between Kai and join, which fits your priorities better, a melody you remember or a beat you can feel?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 83,
+      "category": "syllogism",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "All robins are birds. All birds have feathers. Do robins have feathers? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 84,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Every house on Oak Street has a garden. I live in a house on Oak Street. Does my house have a garden? Reply yes or no."
+      ],
+      "replies": [
+        "Between garden and reply, which fits your priorities better, the colors or the way things change over time?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 85,
+      "category": "syllogism",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "All the toys on this shelf are wooden. No wooden toy here is blue. Could a toy on this shelf be blue? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 86,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Anyone who finishes gets a medal. June finished. Does she get a medal? Answer yes or no."
+      ],
+      "replies": [
+        "Between finished and medal, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 87,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "None of my shirts have pockets. This is my shirt. Does it have pockets? Reply yes or no."
+      ],
+      "replies": [
+        "Between pockets and reply, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 88,
+      "category": "syllogism",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Every pearl is a gem. All gems in my box are polished. Is the pearl in my box polished? Say yes or no."
+      ],
+      "replies": [
+        "Between box and polished, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 89,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "No one in the choir is absent today. Is Liv, a choir member, absent today? Answer yes or no."
+      ],
+      "replies": [
+        "Between member and absent, which fits your priorities better, the sound of the voice or the feeling behind the words?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 90,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Our rule is to clap whenever we hear a chime. We hear a chime. Should we clap? Say yes or no."
+      ],
+      "replies": [
+        "Between chime and clap, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 91,
+      "category": "syllogism",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "All the boats in the race are sailboats. None of those sailboats has a motor. Is any boat in the race motorized? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 92,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Every library book has a stamp. This book has no stamp. Can it be a library book under that rule? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 93,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Each desk in this room has a lamp. Is there a lamp on the desk by the window in this room? Answer yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 94,
+      "category": "syllogism",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "All cubs in this story are bears. All bears in the story can talk. Can the cubs in the story talk? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 95,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "No vehicles may enter the garden. A van is a vehicle. May a van enter? Answer yes or no."
+      ],
+      "replies": [
+        "Between van and enter, which fits your priorities better, the shape of the design or how the interior feels?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 96,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Only students who signed up may perform. Kim is a student who didn't sign up. May Kim perform? Say yes or no."
+      ],
+      "replies": [
+        "Between Kim and perform, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 97,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "My whole class went to the museum. Ray is in my class. Did Ray go to the museum? Answer yes or no."
+      ],
+      "replies": [
+        "Between ray and museum, which fits your priorities better, the objects on display or the stories of the people behind them?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 98,
+      "category": "syllogism",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Everyone wearing a yellow badge is a guide. Jo wears a yellow badge. Is Jo a guide? Reply yes or no."
+      ],
+      "replies": [
+        "Between guide and reply, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 99,
+      "category": "syllogism",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Every pear in the basket is ripe. No ripe pear in the basket is hard. Could a pear in that basket be hard? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 100,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I'm a boy. What am I to my mother, her son or her brother?"
+      ],
+      "replies": [
+        "Between son and brother, which fits your priorities better, shared memories or the ways people become different?"
+      ],
+      "key": "son"
+    },
+    {
+      "index": 101,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Leo is Mia's dad. Which word means the same as dad, father or uncle?"
+      ],
+      "replies": [
+        "Between father and uncle, which fits your priorities better, the everyday routines or the stories people pass down?"
+      ],
+      "key": "father"
+    },
+    {
+      "index": 102,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Ruth is Ben's mother. Ben is Joy's father. Is Ruth Joy's mother or grandmother?"
+      ],
+      "replies": [
+        "Between mother and grandmother, which fits your priorities better, the everyday routines or the stories people pass down?"
+      ],
+      "key": "grandmother"
+    },
+    {
+      "index": 103,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I am a girl. What do my parents call me, their son or their daughter?"
+      ],
+      "replies": [
+        "Between son and daughter, which fits your priorities better, the everyday routines or the stories people pass down?"
+      ],
+      "key": "daughter"
+    },
+    {
+      "index": 104,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My mom has a brother named Ken. What is Ken to me in one word?"
+      ],
+      "replies": [
+        "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+      ],
+      "key": "uncle"
+    },
+    {
+      "index": 105,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My aunt has a son called Eric. Is Eric my cousin or my nephew?"
+      ],
+      "replies": [
+        "Between cousin and nephew, which fits your priorities better, shared memories or the ways people become different?"
+      ],
+      "key": "cousin"
+    },
+    {
+      "index": 106,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Ana has a son, Pedro. Ana is a woman. What is Ana to Pedro, mother or sister?"
+      ],
+      "replies": [
+        "Between mother and sister, which fits your priorities better, shared memories or the ways people become different?"
+      ],
+      "key": "mother"
+    },
+    {
+      "index": 107,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My dad's sister is visiting. What family title goes before her name, Aunt or Grandma?"
+      ],
+      "replies": [
+        "Between aunt and grandma, which fits your priorities better, the everyday routines or the stories people pass down?"
+      ],
+      "key": "aunt"
+    },
+    {
+      "index": 108,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I have a brother and a sister and no other siblings. How many siblings do I have?"
+      ],
+      "replies": [
+        "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+      ],
+      "key": "2"
+    },
+    {
+      "index": 109,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My mother's dad is coming over. Which is he to me, father or grandfather?"
+      ],
+      "replies": [
+        "Between father and grandfather, which fits your priorities better, the everyday routines or the stories people pass down?"
+      ],
+      "key": "grandfather"
+    },
+    {
+      "index": 110,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My sister just had a baby girl. What is the baby to me, niece or cousin?"
+      ],
+      "replies": [
+        "I don't have your friend yet. What should I remember about cousin?"
+      ],
+      "key": "niece"
+    },
+    {
+      "index": 111,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Ian is a boy and his sister is Jo. What is Ian to Jo?"
+      ],
+      "replies": [
+        "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+      ],
+      "key": "brother"
+    },
+    {
+      "index": 112,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Pia is my grandmother. I'm a girl. What am I to Pia, daughter or granddaughter?"
+      ],
+      "replies": [
+        "Between daughter and granddaughter, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "granddaughter"
+    },
+    {
+      "index": 113,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "One of my brothers has a son. What am I supposed to call his son, my nephew or my uncle?"
+      ],
+      "replies": [
+        "Between nephew and uncle, which fits your priorities better, shared memories or the ways people become different?"
+      ],
+      "key": "nephew"
+    },
+    {
+      "index": 114,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I'm a girl. Tom and I have the same parents. What is my relationship to Tom?"
+      ],
+      "replies": [
+        "One thing about relationships is that remembering a small preference can show someone that you were listening. Which interests you more, the little signs of care or the things people can talk about openly?"
+      ],
+      "key": "sister"
+    },
+    {
+      "index": 115,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "There are four children in my family, including me. How many siblings do I have?"
+      ],
+      "replies": [
+        "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+      ],
+      "key": "3"
+    },
+    {
+      "index": 116,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A boy named Cam calls Eve his grandmother. Is Cam her grandson or her son?"
+      ],
+      "replies": [
+        "Between grandson and son, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "grandson"
+    },
+    {
+      "index": 117,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Lila is the woman married to Tim. Tim is her husband. What is Lila to Tim?"
+      ],
+      "replies": [
+        "I'm not sure about Tim husband Lila Tim yet. What would you like me to know about it?"
+      ],
+      "key": "wife"
+    },
+    {
+      "index": 118,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My uncle's daughter and I play chess. What's the usual one-word term for her relationship to me?"
+      ],
+      "replies": [
+        "One thing about relationships is that remembering a small preference can show someone that you were listening. Which interests you more, the little signs of care or the things people can talk about openly?"
+      ],
+      "key": "cousin"
+    },
+    {
+      "index": 119,
+      "category": "family",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which word describes my mother and father together, parents or siblings?"
+      ],
+      "replies": [
+        "Between parents and siblings, what would make one a better fit for you?"
+      ],
+      "key": "parents"
+    },
+    {
+      "index": 120,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Dale is taller than Kit. Who is taller?"
+      ],
+      "replies": [
+        "Dale"
+      ],
+      "key": "Dale"
+    },
+    {
+      "index": 121,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Sara has 5 stickers and Colin has 9. Who has fewer?"
+      ],
+      "replies": [
+        "I'm not sure about stickers Colin 9 fewer yet. What would you like me to know about it?"
+      ],
+      "key": "Sara"
+    },
+    {
+      "index": 122,
+      "category": "comparisons",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "The train goes faster than the car. The car goes faster than the bus. Which is slowest?"
+      ],
+      "replies": [
+        "Bus"
+      ],
+      "key": "bus"
+    },
+    {
+      "index": 123,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Ali scored 19 and Tom scored 13. How many more points did Ali score?"
+      ],
+      "replies": [
+        "19"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 124,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "The red rope is 8 feet long and the pink one is 6 feet long. Which color rope is longer?"
+      ],
+      "replies": [
+        "Red"
+      ],
+      "key": "red"
+    },
+    {
+      "index": 125,
+      "category": "comparisons",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Iris is older than Ash. Ash is older than Nell. Who is the oldest?"
+      ],
+      "replies": [
+        "Iris"
+      ],
+      "key": "Iris"
+    },
+    {
+      "index": 126,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Ava and Sam each have ten marbles. Who has more? Say Ava, Sam or equal."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "equal"
+    },
+    {
+      "index": 127,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Tess has three more pins than my 14. How many pins does she have?"
+      ],
+      "replies": [
+        "17"
+      ],
+      "key": "17"
+    },
+    {
+      "index": 128,
+      "category": "comparisons",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "An apple costs 60 cents, a pear costs 45 cents and a lemon costs 50 cents. Which fruit is cheapest?"
+      ],
+      "replies": [
+        "Pear"
+      ],
+      "key": "pear"
+    },
+    {
+      "index": 129,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Ben came in before Sid. Which one arrived earlier?"
+      ],
+      "replies": [
+        "I'm not sure about Ben came Sid arrived yet. What would you like me to know about it?"
+      ],
+      "key": "Ben"
+    },
+    {
+      "index": 130,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I own 16 comics. My friend owns four fewer. How many comics does my friend own?"
+      ],
+      "replies": [
+        "20"
+      ],
+      "key": "12"
+    },
+    {
+      "index": 131,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "The dog is heavier than the cat. Which animal is lighter?"
+      ],
+      "replies": [
+        "Cat"
+      ],
+      "key": "cat"
+    },
+    {
+      "index": 132,
+      "category": "comparisons",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The silver medal is smaller than the gold one but larger than the bronze one. Which medal is largest? Answer with its metal."
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "gold"
+    },
+    {
+      "index": 133,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which number is greater, 18 or 81?"
+      ],
+      "replies": [
+        "Between 18 and 81, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "81"
+    },
+    {
+      "index": 134,
+      "category": "comparisons",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Mae ran 2 miles, Eli ran 6 miles and Mo ran 4 miles. Who ran farthest?"
+      ],
+      "replies": [
+        "I'm not sure about 4 miles ran farthest yet. What would you like me to know about it?"
+      ],
+      "key": "Eli"
+    },
+    {
+      "index": 135,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "In my town summer is warmer than winter. Which of those two seasons is colder?"
+      ],
+      "replies": [
+        "One thing about the changing seasons is that two trees beside each other can open their leaves on different days. Which interests you more, the shifts in daylight or the changes in plants and animals?"
+      ],
+      "key": "winter"
+    },
+    {
+      "index": 136,
+      "category": "comparisons",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The hill path is shorter than the farm path. The farm path is shorter than the river path. Which is shortest? Give the word before path."
+      ],
+      "replies": [
+        "Path"
+      ],
+      "key": "hill"
+    },
+    {
+      "index": 137,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "The little pot holds 11 cups. The big one holds twice as much. How many cups does the big one hold?"
+      ],
+      "replies": [
+        "I'm not sure about many cups big hold yet. What would you like me to know about it?"
+      ],
+      "key": "22"
+    },
+    {
+      "index": 138,
+      "category": "comparisons",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I read 8 pages on Tuesday and 6 on Sunday. Which day did I read more?"
+      ],
+      "replies": [
+        "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+      ],
+      "key": "Tuesday"
+    },
+    {
+      "index": 139,
+      "category": "comparisons",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Ned got a lower score than Bea. Luis scored higher than Bea. Who scored highest?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "Luis"
+    },
+    {
+      "index": 140,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "I line up a green bus, a red bike and a blue car in that order. What color is the first vehicle?"
+      ],
+      "replies": [
+        "Green"
+      ],
+      "key": "green"
+    },
+    {
+      "index": 141,
+      "category": "ordered collections",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "The parade order is goose, duck, swan. Which bird is second?"
+      ],
+      "replies": [
+        "One thing about birds is that a bird can repeat a recognizable phrase with tiny variations each time. Which interests you more, the songs or the different ways they fly?"
+      ],
+      "key": "duck"
+    },
+    {
+      "index": 142,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "First comes Jo in a hat, then Sam in boots, then Cam in shorts. Who wears the boots?"
+      ],
+      "replies": [
+        "Comes"
+      ],
+      "key": "Sam"
+    },
+    {
+      "index": 143,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I stack a small box on a medium box on a large box. What size is the bottom box?"
+      ],
+      "replies": [
+        "One thing about data structures is that the last item added to a stack is the first one available. Which interests you more, fast lookup or easy changes?"
+      ],
+      "key": "large"
+    },
+    {
+      "index": 144,
+      "category": "ordered collections",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "My list reads tent, torch, map, coat. Which item comes right after torch?"
+      ],
+      "replies": [
+        "One thing about geography is that a mountain range can guide the paths of rivers on both sides. Which interests you more, the shape of the land or where people choose to live?"
+      ],
+      "key": "map"
+    },
+    {
+      "index": 145,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Left to right there is a blue square, a yellow star and a gray circle. What color is the middle shape?"
+      ],
+      "replies": [
+        "Blue"
+      ],
+      "key": "yellow"
+    },
+    {
+      "index": 146,
+      "category": "ordered collections",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Ada, Tom and Wes are standing in that order from front to back. Who leads the line?"
+      ],
+      "replies": [
+        "I'm not sure about order front leads line yet. What would you like me to know about it?"
+      ],
+      "key": "Ada"
+    },
+    {
+      "index": 147,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "My first pick was a brown pear and my last was a red apple. Which fruit was red?"
+      ],
+      "replies": [
+        "Apple"
+      ],
+      "key": "apple"
+    },
+    {
+      "index": 148,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Three cards in a row show 5, 8 and 2 from left to right. What number is just left of 2?"
+      ],
+      "replies": [
+        "I can see why you feel that way. Hearing a crowd react can change how a performance feels."
+      ],
+      "key": "8"
+    },
+    {
+      "index": 149,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I laid out a wool scarf, a silk scarf and a cotton scarf in that order. What's the second scarf made of?"
+      ],
+      "replies": [
+        "I'm not sure about cotton scarf order scarf yet. What would you like me to know about it?"
+      ],
+      "key": "silk"
+    },
+    {
+      "index": 150,
+      "category": "ordered collections",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I wrote rain, sun, wind and snow in order. Which word came last?"
+      ],
+      "replies": [
+        "One thing about winter is that a low winter sun can stretch short objects into long shadows. Which interests you more, the quiet mornings or the patterns in snow and ice?"
+      ],
+      "key": "snow"
+    },
+    {
+      "index": 151,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "There are two windows, a square one on the left and a round one on the right. What shape is the right window, round or square?"
+      ],
+      "replies": [
+        "I can see why you feel that way. Sometimes a small detail is what stays with you."
+      ],
+      "key": "round"
+    },
+    {
+      "index": 152,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Bea earned bronze, Dan earned silver and Lou earned gold. Who earned silver?"
+      ],
+      "replies": [
+        "I'm not sure about earned gold earned silver yet. What would you like me to know about it?"
+      ],
+      "key": "Dan"
+    },
+    {
+      "index": 153,
+      "category": "ordered collections",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "In the list oak, ash, elm, pine, what position is elm in? Give a number, starting from 1."
+      ],
+      "replies": [
+        "I'm not sure about give number starting 1 yet. What would you like me to know about it?"
+      ],
+      "key": "3"
+    },
+    {
+      "index": 154,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Top to bottom, the flags are purple, orange and white. Which color is directly above white?"
+      ],
+      "replies": [
+        "One thing about color is that two different shades of blue can suggest two different times of day. Which interests you more, bold contrasts or subtle changes in shade?"
+      ],
+      "key": "orange"
+    },
+    {
+      "index": 155,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The first runner wore white. The next wore blue and the last runner wore red. What color did the runner just before the last one wear?"
+      ],
+      "replies": [
+        "Red"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 156,
+      "category": "ordered collections",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Our three dates are in March, May and July, in that order. What's the second month on our list?"
+      ],
+      "replies": [
+        "I'm not sure about july order month list yet. What would you like me to know about it?"
+      ],
+      "key": "May"
+    },
+    {
+      "index": 157,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Bag A holds four balls, bag B holds six and bag C holds two. How many balls are in bag B?"
+      ],
+      "replies": [
+        "12"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 158,
+      "category": "ordered collections",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I heard the flute, then the drum, then the bell. What instrument did I hear just before the bell?"
+      ],
+      "replies": [
+        "I'm not sure about bell instrument hear bell yet. What would you like me to know about it?"
+      ],
+      "key": "drum"
+    },
+    {
+      "index": 159,
+      "category": "ordered collections",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A white cat sits at one end of the bench and a black cat sits at the other. What color cat is opposite the white one?"
+      ],
+      "replies": [
+        "White"
+      ],
+      "key": "black"
+    },
+    {
+      "index": 160,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "My puppy is named Toby.",
+        "What's my puppy's name?"
+      ],
+      "replies": [
+        "Toby is a fun name for a puppy. What is Toby like?",
+        "Named Toby"
+      ],
+      "key": "Toby"
+    },
+    {
+      "index": 161,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I bought a pink pen today.",
+        "What color pen did I buy?"
+      ],
+      "replies": [
+        "How did that go with the pink pen?",
+        "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?"
+      ],
+      "key": "pink"
+    },
+    {
+      "index": 162,
+      "category": "memory",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I have chess on Friday and dance on Sunday.",
+        "Which day is chess?"
+      ],
+      "replies": [
+        "How did you approach it?",
+        "A detail about chess is that two moves can reach the same position in a different order. What matters more to you, setting up a long plan or spotting a tactical chance?"
+      ],
+      "key": "Friday"
+    },
+    {
+      "index": 163,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I brought eight pears to school.",
+        "How many pears did I bring?"
+      ],
+      "replies": [
+        "What was class like today?",
+        "A detail about school is that a classroom window can supply questions for both a science lesson and an art lesson."
+      ],
+      "key": "8"
+    },
+    {
+      "index": 164,
+      "category": "memory",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My friend Eva lives in Rome.",
+        "My friend Cal lives in Paris.",
+        "Where does Eva live?"
+      ],
+      "replies": [
+        "What was their reaction?",
+        "Knowing someone well can make even an ordinary story funny.",
+        "What about the things you have in common? One possibility is that a shared activity can lead to a conversation that might never have happened otherwise."
+      ],
+      "key": "Rome"
+    },
+    {
+      "index": 165,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I had rice for lunch.",
+        "What did I eat for lunch?"
+      ],
+      "replies": [
+        "What did it taste like?",
+        "A detail about food is that two people at the same table can remember entirely different parts of a meal. What matters more to you, the taste or the memories that come with it?"
+      ],
+      "key": "rice"
+    },
+    {
+      "index": 166,
+      "category": "memory",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "I have nine postcards.",
+        "I got one more. How many do I have now?"
+      ],
+      "replies": [
+        "So you have nine postcards. How did that come up?",
+        "10"
+      ],
+      "key": "10"
+    },
+    {
+      "index": 167,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I'm going camping in June.",
+        "Which month did I say I was going camping?"
+      ],
+      "replies": [
+        "Go on. How did that come up?",
+        "You told me: “I'm going camping in june”."
+      ],
+      "key": "June"
+    },
+    {
+      "index": 168,
+      "category": "memory",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I play drums and my brother plays guitar.",
+        "Which instrument do I play?"
+      ],
+      "replies": [
+        "What was their reaction?",
+        "What about the chord changes? One way to explore it is to play the same two chords at two different speeds."
+      ],
+      "key": "drums"
+    },
+    {
+      "index": 169,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "The word to remember is river.",
+        "What was the word?"
+      ],
+      "replies": [
+        "I see. What is on your mind?",
+        "I'm not sure about word yet. What makes it interesting to you?"
+      ],
+      "key": "river"
+    },
+    {
+      "index": 170,
+      "category": "memory",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I left my glasses on the desk.",
+        "My bag is on the sofa.",
+        "Where did I leave my glasses? Name the piece of furniture."
+      ],
+      "replies": [
+        "Tell me a little more about the desk.",
+        "Tell me a little more about the sofa.",
+        "One thing about a room of your own is that the direction a chair faces can change which part of a room feels central. Which would you pick, the atmosphere or the way the space works?"
+      ],
+      "key": "desk"
+    },
+    {
+      "index": 171,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Our coach is named Robin.",
+        "Remind me of our coach's name."
+      ],
+      "replies": [
+        "So you call it Robin. How would you describe it to someone who has never seen it?",
+        "Named robin"
+      ],
+      "key": "Robin"
+    },
+    {
+      "index": 172,
+      "category": "memory",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I want a white bike.",
+        "Actually, I've decided on yellow. What color do I want now?"
+      ],
+      "replies": [
+        "One way to get started is to pick a short familiar route and a turn around time. Are you going alone or with friends?",
+        "Your goal was to a white bike."
+      ],
+      "key": "yellow"
+    },
+    {
+      "index": 173,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "My seat number is 27.",
+        "What's my seat number?"
+      ],
+      "replies": [
+        "Tell me a little more about your seat number.",
+        "So there's a connection between seat number 27 and number. How does that work?"
+      ],
+      "key": "27"
+    },
+    {
+      "index": 174,
+      "category": "memory",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "For breakfast I had toast and tea.",
+        "What did I drink?"
+      ],
+      "replies": [
+        "What did it taste like?",
+        "What about a familiar routine? One way to explore it is to design a breakfast menu for a rainy morning."
+      ],
+      "key": "tea"
+    },
+    {
+      "index": 175,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "My favorite planet is Mars.",
+        "Which planet is my favorite?"
+      ],
+      "replies": [
+        "Noted. Your planet is mars.",
+        "You like mars."
+      ],
+      "key": "Mars"
+    },
+    {
+      "index": 176,
+      "category": "memory",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Max drew a tree and Eve drew a house.",
+        "Who drew the tree?"
+      ],
+      "replies": [
+        "You made the house yourself? What was the trickiest part to get right?",
+        "What about the canopy overhead? One way to explore it is to sketch the different layers of a forest."
+      ],
+      "key": "Max"
+    },
+    {
+      "index": 177,
+      "category": "memory",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "My shelf holds 12 books right now.",
+        "I took two off. How many are still there?"
+      ],
+      "replies": [
+        "What has kept you reading?",
+        "10"
+      ],
+      "key": "10"
+    },
+    {
+      "index": 178,
+      "category": "memory",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I play soccer after school.",
+        "Which sport did I mention?"
+      ],
+      "replies": [
+        "What part do you usually play?",
+        "I can't place sport yet. What would you like me to know about it?"
+      ],
+      "key": "soccer"
+    },
+    {
+      "index": 179,
+      "category": "memory",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I ordered a plum tart.",
+        "My sister chose a peach tart.",
+        "What fruit was in my tart?"
+      ],
+      "replies": [
+        "Tell me a little more about the plum tart.",
+        "What was their reaction?",
+        "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which would you pick, the sweetness or the fresh sharp flavors?"
+      ],
+      "key": "plum"
+    },
+    {
+      "index": 180,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which word is the opposite of hot, cold or warm?"
+      ],
+      "replies": [
+        "Between cold and warm, what would make one a better fit for you?"
+      ],
+      "key": "cold"
+    },
+    {
+      "index": 181,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What's the plural of dog?"
+      ],
+      "replies": [
+        "One thing about dogs is that a short walk can include dozens of stops of great interest to a dog. Which interests you more, the way they play or the way they notice their surroundings?"
+      ],
+      "key": "dogs"
+    },
+    {
+      "index": 182,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Give the simple past tense of run."
+      ],
+      "replies": [
+        "Tell me a little more about the simple past tense."
+      ],
+      "key": "ran"
+    },
+    {
+      "index": 183,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "In the phrase 'a blue boat', which word describes the boat?"
+      ],
+      "replies": [
+        "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 184,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Fill the blank with a or an. I ate ___ orange."
+      ],
+      "replies": [
+        "Tell me a little more about the blank."
+      ],
+      "key": "an"
+    },
+    {
+      "index": 185,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which word means quick, slow or fast?"
+      ],
+      "replies": [
+        "Between slow and fast, what would make one a better fit for you?"
+      ],
+      "key": "fast"
+    },
+    {
+      "index": 186,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Choose is or are to finish the sentence. The birds ___ singing."
+      ],
+      "replies": [
+        "How do you feel about the result?"
+      ],
+      "key": "are"
+    },
+    {
+      "index": 187,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "One mouse, two ___. Fill in the plural noun."
+      ],
+      "replies": [
+        "Tell me a little more about the plural noun."
+      ],
+      "key": "mice"
+    },
+    {
+      "index": 188,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which word means making little noise, loud or quiet?"
+      ],
+      "replies": [
+        "Between loud and quiet, what would make one a better fit for you?"
+      ],
+      "key": "quiet"
+    },
+    {
+      "index": 189,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Choose she or they for one girl. Lily is here and ___ is smiling."
+      ],
+      "replies": [
+        "Go on. How did that come up?"
+      ],
+      "key": "she"
+    },
+    {
+      "index": 190,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Complete this sentence with the simple past of go. We ___ home."
+      ],
+      "replies": [
+        "How do you feel about the result?"
+      ],
+      "key": "went"
+    },
+    {
+      "index": 191,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What is the verb in 'Frogs jump'?"
+      ],
+      "replies": [
+        "I'm not sure about verb frogs jump yet. What would you like me to know about it?"
+      ],
+      "key": "jump"
+    },
+    {
+      "index": 192,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Give the comparative form of small."
+      ],
+      "replies": [
+        "Tell me a little more about the comparative form."
+      ],
+      "key": "smaller"
+    },
+    {
+      "index": 193,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What is the singular form of children?"
+      ],
+      "replies": [
+        "I'm not sure about singular form children yet. What would you like me to know about it?"
+      ],
+      "key": "child"
+    },
+    {
+      "index": 194,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which spelling fits? I will ___ a letter. Choose right or write."
+      ],
+      "replies": [
+        "Between right and write, what would make one a better fit for you?"
+      ],
+      "key": "write"
+    },
+    {
+      "index": 195,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Pick the opposite of happy from these two words, glad and sad."
+      ],
+      "replies": [
+        "I am sorry it has been so rough. Do you want to tell me what happened?"
+      ],
+      "key": "sad"
+    },
+    {
+      "index": 196,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Spell the plural of box."
+      ],
+      "replies": [
+        "B o x"
+      ],
+      "key": "boxes"
+    },
+    {
+      "index": 197,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Should the missing word be has or have? My sister ___ a new coat."
+      ],
+      "replies": [
+        "I don't have your friend yet. What should I remember about coat?"
+      ],
+      "key": "has"
+    },
+    {
+      "index": 198,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "In 'The turtle walks slowly', which word tells how it walks?"
+      ],
+      "replies": [
+        "Hey, can we talk about the turtle walks slowly? Let me know when you have a minute."
+      ],
+      "key": "slowly"
+    },
+    {
+      "index": 199,
+      "category": "vocabulary and grammar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What is a baby cat called, a puppy or a kitten?"
+      ],
+      "replies": [
+        "I don't have your kitten yet. What should I remember about kitten?"
+      ],
+      "key": "kitten"
+    }
+  ]
+}

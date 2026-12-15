@@ -1,0 +1,53 @@
+{
+  "inputs": [
+    "circuits.py",
+    "arithmetic.py",
+    "language.py",
+    "knowledge.py",
+    "build.py",
+    "order.py",
+    "engine.py",
+    "chat_tech.py",
+    "chat_world.py",
+    "chat_tech_more.py",
+    "chat_world_more.py",
+    "dialogue_v4/algebra.py",
+    "dialogue_v4/bindings.py",
+    "dialogue_v4/chat_compile.py",
+    "dialogue_v4/choices.py",
+    "dialogue_v4/clockmath.py",
+    "dialogue_v4/compile_v4.py",
+    "dialogue_v4/conversation.py",
+    "dialogue_v4/conversation_plan.py",
+    "dialogue_v4/correspondence.py",
+    "dialogue_v4/discourse.py",
+    "dialogue_v4/equations.py",
+    "dialogue_v4/frames.py",
+    "dialogue_v4/graph.py",
+    "dialogue_v4/graph_grammar.py",
+    "dialogue_v4/imagination.py",
+    "dialogue_v4/letters.py",
+    "dialogue_v4/navigation.py",
+    "dialogue_v4/notebook.py",
+    "dialogue_v4/quantities.py",
+    "dialogue_v4/ranking.py",
+    "dialogue_v4/reactions.py",
+    "dialogue_v4/responsive.py",
+    "dialogue_v4/scope.py",
+    "dialogue_v4/spatial.py",
+    "dialogue_v4/stacks.py",
+    "dialogue_v4/witness.py"
+  ],
+  "results": {
+    "v4-small": {
+      "rebuilt": "3a0ce88fc29055dbfb3b890bd7b8b8cb79ff06376f87cbfcb98dbc76fcbb2eab",
+      "release": "3a0ce88fc29055dbfb3b890bd7b8b8cb79ff06376f87cbfcb98dbc76fcbb2eab",
+      "match": true
+    },
+    "v4-500m": {
+      "rebuilt": "37c8606db2b92819fff016c9714d4d78df7467dea4d47ae817a9581e709c4b4b",
+      "release": "37c8606db2b92819fff016c9714d4d78df7467dea4d47ae817a9581e709c4b4b",
+      "match": true
+    }
+  }
+}

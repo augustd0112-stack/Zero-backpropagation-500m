@@ -1,0 +1,29 @@
+{
+  "method": "isolated threshold rows, random binary input, int64 sums, NumPy CSR reference",
+  "rows": 25909717,
+  "edges": 75680499,
+  "signals": 26298204,
+  "patterns": 24,
+  "seed": 247618,
+  "checks_per_gpu": 621833208,
+  "rows_sha256": "50132ecd1accfeab423e68f38d11fee92ffdd42859a9bcc1005fef73ddd6d180",
+  "reference_sha256": "cb69af9cbe0d676f7e8b2ba29bfd1f0e69b57e08dbb4fb2fea1e4c53d83f931e",
+  "devices": [
+    {
+      "board": "AMD Radeon AI PRO R9700",
+      "device": "gfx1201",
+      "driver": "3686.0 (PAL,LC)",
+      "mismatches": 0,
+      "kernel_seconds": 0.10218741
+    },
+    {
+      "board": "AMD Radeon RX 7900 XT",
+      "device": "gfx1100",
+      "driver": "3686.0 (PAL,LC)",
+      "mismatches": 0,
+      "kernel_seconds": 0.19896024
+    }
+  ],
+  "passed": true,
+  "elapsed_seconds": 26.256624900001043
+}

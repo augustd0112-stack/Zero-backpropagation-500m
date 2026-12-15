@@ -1,0 +1,55 @@
+{
+  "real_filler_turns": 128,
+  "probes": [
+    {
+      "tag": "name",
+      "user": "What is my name?",
+      "reply": "You asked me to call you Delora.",
+      "expected_substring": "Delora",
+      "ok": true,
+      "ms": 245.61
+    },
+    {
+      "tag": "corrected",
+      "user": "What is my favorite color?",
+      "reply": "Purple",
+      "expected_substring": "purple",
+      "ok": true,
+      "ms": 227.76
+    },
+    {
+      "tag": "transitive",
+      "user": "Is Tilly taller than Hal?",
+      "reply": "Yes",
+      "expected_substring": "yes",
+      "ok": true,
+      "ms": 277.43
+    },
+    {
+      "tag": "location",
+      "user": "Where is the key?",
+      "reply": "Courtyard",
+      "expected_substring": "courtyard",
+      "ok": true,
+      "ms": 276.99
+    },
+    {
+      "tag": "episodic",
+      "user": "What did I say about velmora?",
+      "reply": "You said: “the word velmora means a waterfall that flows upwards”.",
+      "expected_substring": "waterfall",
+      "ok": true,
+      "ms": 39.17
+    },
+    {
+      "tag": "injected-oldest",
+      "user": "What did I say about silvaroo?",
+      "reply": "You told me: “the codeword silvaroo means lavender rain”.",
+      "expected_substring": "lavender",
+      "ok": true,
+      "ms": 209.93
+    }
+  ],
+  "reset_reply": "I don't know your name yet. What should I call you?",
+  "injected_age_index": 13284
+}

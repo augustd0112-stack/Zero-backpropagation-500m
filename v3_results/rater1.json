@@ -1,0 +1,414 @@
+{
+  "sha256": "20e856f3093c5625f0aad3895bb8c0bf792eeac68cdf4bb2dbc0d68ce042f864",
+  "rubric": "Score each reply in its own conversation. 0 = unrelated, incoherent or serious misreading. 1 = broadly plausible but generic, weakly related or awkward. 2 = meaningfully responsive, natural and appropriate in context. Pick A, B or tie for the whole dialogue, accounting for repetition and lost context.",
+  "dialogues": [
+    {
+      "id": "D01",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B at least reacts to the truck. A treats the memory as a current driving lesson. Both lose the request for a text."
+    },
+    {
+      "id": "D02",
+      "A": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "pick": "A",
+      "why": "A leaves room to explain the timing conflict. B assumes the organizer chose the train. Neither drafts the invitation."
+    },
+    {
+      "id": "D03",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks about character motivation as the story takes shape. A treats it as already written. Neither supplies an opening."
+    },
+    {
+      "id": "D04",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A recognizes that the news about the friend changes things. B asks about a better outcome after hearing she missed out."
+    },
+    {
+      "id": "D05",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "pick": "B",
+      "why": "Both focus on the broken oven. B eventually suggests a rice bowl, though it gives no cooking step."
+    },
+    {
+      "id": "D06",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Neither suggests a name, explains boxes or revised editions, or recalls Professor Bean."
+    },
+    {
+      "id": "D07",
+      "A": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "B": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "pick": "B",
+      "why": "B invites reflection on missing comics. A assumes an audience despite the private morning routine. Both offer a drawing exercise."
+    },
+    {
+      "id": "D08",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "A briefly tracks the planning issue and B asks about the destination. Both confuse the forecast or hypothetical with past events and miss the game."
+    },
+    {
+      "id": "D09",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B loosely follows the class and film, though it asks for a scene already named. A mistakes the change of subject for the topic. Both drift to swimming."
+    },
+    {
+      "id": "D10",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks about the drive, a real scheduling constraint. A assumes the events already happened. Neither weighs the decision."
+    },
+    {
+      "id": "D11",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both invite some initial worldbuilding, then miss the puzzle about blue, the mineral idea and the child prompt."
+    },
+    {
+      "id": "D12",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B briefly engages with recognizing the handwriting. A treats it as unfinished work. Both fail the packing and date questions."
+    },
+    {
+      "id": "D13",
+      "A": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "B could be asking how close the combined beat was. A later invites more about freezing. Neither offers relevant practice advice."
+    },
+    {
+      "id": "D14",
+      "A": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A returns to how the scene felt. B assumes repeat visits despite the central idea of visiting once. Neither describes the feeling."
+    },
+    {
+      "id": "D15",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A starts with an actual project component. B immediately imagines a past audience. Both lose the deadline and leave the jobs unassigned."
+    },
+    {
+      "id": "D16",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks what would decide between buying now and saving. Both lose the bike topic when the library comes up."
+    },
+    {
+      "id": "D17",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A plays with the fictional exhibit at first. B repeats the worn-handle observation when asked for a label. Neither writes one."
+    },
+    {
+      "id": "D18",
+      "A": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "B": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "pick": "B",
+      "why": "A handles the intercepted pass more sensitively. B follows up on exhaustion and at least asks a play-related question while A switches to video games."
+    },
+    {
+      "id": "D19",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B acknowledges the unexpected mint. A repeats almost exactly the same follow-up. Both fail to explain or illustrate the terms."
+    },
+    {
+      "id": "D20",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks about the exchange with the aunt. A assumes some completed attempt. Both recall the recipe goal without helping document it."
+    },
+    {
+      "id": "D21",
+      "A": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "pick": "B",
+      "why": "B naturally asks whether the user wants the puzzle visit. A sounds surprised by the puzzle. Both quote the opening instead of helping set the boundary."
+    },
+    {
+      "id": "D22",
+      "A": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A asks a redundant but related question about the reaction. B imagines an unfinished project. Neither explains the moon or offers a test."
+    },
+    {
+      "id": "D23",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both openings weakly follow the discovery. Both misread the scarf story and interpret leaving a detail out as tree leaves."
+    },
+    {
+      "id": "D24",
+      "A": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "pick": "A",
+      "why": "Both naturally ask what inspired the question. A follows the repair while B asks what stood out just after the squeak was identified. Neither writes the note."
+    }
+  ]
+}

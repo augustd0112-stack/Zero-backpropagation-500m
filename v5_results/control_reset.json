@@ -1,0 +1,736 @@
+{
+  "summary": {
+    "model": "reset",
+    "parameters": 500000000,
+    "load_seconds": 1.8982010999998238,
+    "median_ms": 21.711849999519472,
+    "p95_ms": 27.102199999717413,
+    "throughput": 45.62640491306762,
+    "peak_wset": 1522343936,
+    "rss": 1519513600,
+    "turns": 120,
+    "equal_to_full": 56
+  },
+  "output": [
+    {
+      "dialogue": "D01",
+      "turn": 1,
+      "reply": "What made you pick the school announcements?",
+      "same": true
+    },
+    {
+      "dialogue": "D01",
+      "turn": 2,
+      "reply": "What part about the microphone is worrying you most?",
+      "same": false
+    },
+    {
+      "dialogue": "D01",
+      "turn": 3,
+      "reply": "Hey, are we still on today? Let me know when you have a minute.",
+      "same": false
+    },
+    {
+      "dialogue": "D01",
+      "turn": 4,
+      "reply": "Go on. How did that come up?",
+      "same": false
+    },
+    {
+      "dialogue": "D02",
+      "turn": 1,
+      "reply": "One way to get started is to try one herb in a pot with drainage. How many hours of sun does the spot get?",
+      "same": true
+    },
+    {
+      "dialogue": "D02",
+      "turn": 2,
+      "reply": "I'm not sure about while kite might hear yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D02",
+      "turn": 3,
+      "reply": "Tell me a little more about the flowerpot.",
+      "same": true
+    },
+    {
+      "dialogue": "D02",
+      "turn": 4,
+      "reply": "Tell me a little more about the kid lifts.",
+      "same": false
+    },
+    {
+      "dialogue": "D03",
+      "turn": 1,
+      "reply": "A chickpea wrap. Mash canned chickpeas with lemon juice and a pinch of salt. Spread them on a tortilla and add sliced cucumber.",
+      "same": true
+    },
+    {
+      "dialogue": "D03",
+      "turn": 2,
+      "reply": "Go on. How did that come up?",
+      "same": false
+    },
+    {
+      "dialogue": "D03",
+      "turn": 3,
+      "reply": "What did it taste like?",
+      "same": true
+    },
+    {
+      "dialogue": "D03",
+      "turn": 4,
+      "reply": "For fruit, you could arrange an imaginary fruit bowl from tart to sweet. What would you change first?",
+      "same": false
+    },
+    {
+      "dialogue": "D04",
+      "turn": 1,
+      "reply": "What caught your eye about the ending?",
+      "same": true
+    },
+    {
+      "dialogue": "D04",
+      "turn": 2,
+      "reply": "Saying no can feel awkward when you care about the person. Is the hard part deciding or telling them?",
+      "same": false
+    },
+    {
+      "dialogue": "D04",
+      "turn": 3,
+      "reply": "I can picture the roof. What stood out about the roof?",
+      "same": false
+    },
+    {
+      "dialogue": "D04",
+      "turn": 4,
+      "reply": "Was there a scene that stayed with you?",
+      "same": false
+    },
+    {
+      "dialogue": "D05",
+      "turn": 1,
+      "reply": "So you call it Night. What do you want people to notice first about Night?",
+      "same": true
+    },
+    {
+      "dialogue": "D05",
+      "turn": 2,
+      "reply": "Let the main character discover a sealed envelope at the end of the road. Who else wants it, and what would they trade for it?",
+      "same": false
+    },
+    {
+      "dialogue": "D05",
+      "turn": 3,
+      "reply": "I'm not sure about black stamp details leave yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D05",
+      "turn": 4,
+      "reply": "Choose one object and block in its shape. Then add just the largest areas of light and shadow. Finally, step back to check the balance.",
+      "same": true
+    },
+    {
+      "dialogue": "D06",
+      "turn": 1,
+      "reply": "One thing about summer is that a shady spot under a tree moves as the afternoon passes. Which interests you more, the long evenings or the change of pace?",
+      "same": true
+    },
+    {
+      "dialogue": "D06",
+      "turn": 2,
+      "reply": "It sounds like the sun holds a lot of memories. What do you picture first?",
+      "same": false
+    },
+    {
+      "dialogue": "D06",
+      "turn": 3,
+      "reply": "I'm not sure about use ball lamp picture yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D06",
+      "turn": 4,
+      "reply": "I'm not sure about ball around lamp axis yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D07",
+      "turn": 1,
+      "reply": "When did you first notice that?",
+      "same": true
+    },
+    {
+      "dialogue": "D07",
+      "turn": 2,
+      "reply": "When did you first notice that?",
+      "same": false
+    },
+    {
+      "dialogue": "D07",
+      "turn": 3,
+      "reply": "When did you first notice that?",
+      "same": false
+    },
+    {
+      "dialogue": "D07",
+      "turn": 4,
+      "reply": "I'd mock up one small section before committing to the whole thing. What would a successful first attempt look like?",
+      "same": false
+    },
+    {
+      "dialogue": "D08",
+      "turn": 1,
+      "reply": "What do you like most about logic puzzles?",
+      "same": true
+    },
+    {
+      "dialogue": "D08",
+      "turn": 2,
+      "reply": "What made you pick the shadow?",
+      "same": true
+    },
+    {
+      "dialogue": "D08",
+      "turn": 3,
+      "reply": "Tell me more about the recording.",
+      "same": false
+    },
+    {
+      "dialogue": "D08",
+      "turn": 4,
+      "reply": "I like the idea of exploring that. What do you picture when it is finished?",
+      "same": false
+    },
+    {
+      "dialogue": "D09",
+      "turn": 1,
+      "reply": "That sounds frustrating. What was the part that got to you?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 2,
+      "reply": "Go ahead. How did it start?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 3,
+      "reply": "Hey, can we talk about the captain? Let me know when you have a minute.",
+      "same": false
+    },
+    {
+      "dialogue": "D09",
+      "turn": 4,
+      "reply": "Go on. What happened next?",
+      "same": false
+    },
+    {
+      "dialogue": "D10",
+      "turn": 1,
+      "reply": "I'm not sure about if says fence yet. What would you like me to know about it?",
+      "same": true
+    },
+    {
+      "dialogue": "D10",
+      "turn": 2,
+      "reply": "I'm not sure about basically same yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D10",
+      "turn": 3,
+      "reply": "What was class like today?",
+      "same": true
+    },
+    {
+      "dialogue": "D10",
+      "turn": 4,
+      "reply": "Hey, can we talk about the phrase? Let me know when you have a minute.",
+      "same": false
+    },
+    {
+      "dialogue": "D11",
+      "turn": 1,
+      "reply": "So you call it Pine. What do you want people to notice first about Pine?",
+      "same": true
+    },
+    {
+      "dialogue": "D11",
+      "turn": 2,
+      "reply": "One thing about the ocean is that a wave can travel a long distance while a floating object mostly bobs in place. Which interests you more, the creatures near the surface or the mysteries of the depths?",
+      "same": false
+    },
+    {
+      "dialogue": "D11",
+      "turn": 3,
+      "reply": "Pearl is a fun name for a turtle. What is Pearl like?",
+      "same": true
+    },
+    {
+      "dialogue": "D11",
+      "turn": 4,
+      "reply": "Unknown",
+      "same": true
+    },
+    {
+      "dialogue": "D12",
+      "turn": 1,
+      "reply": "Was it close?",
+      "same": true
+    },
+    {
+      "dialogue": "D12",
+      "turn": 2,
+      "reply": "What are you playing at the moment?",
+      "same": false
+    },
+    {
+      "dialogue": "D12",
+      "turn": 3,
+      "reply": "Tell me a little more about the clock.",
+      "same": false
+    },
+    {
+      "dialogue": "D12",
+      "turn": 4,
+      "reply": "I can see why you feel that way. The part about the one minute exercise stands out.",
+      "same": false
+    },
+    {
+      "dialogue": "D13",
+      "turn": 1,
+      "reply": "What was their reaction?",
+      "same": true
+    },
+    {
+      "dialogue": "D13",
+      "turn": 2,
+      "reply": "What was the water like?",
+      "same": true
+    },
+    {
+      "dialogue": "D13",
+      "turn": 3,
+      "reply": "With 15 minutes, I'd draw the nearest object without looking at the paper. What do you like to draw?",
+      "same": false
+    },
+    {
+      "dialogue": "D13",
+      "turn": 4,
+      "reply": "I'm not sure about loop fits spare yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D14",
+      "turn": 1,
+      "reply": "Color hunt. Pick a color and find five things in different shades of it. Arrange the colors from light to dark in your mind.",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 2,
+      "reply": "I will keep that rule in mind.",
+      "same": false
+    },
+    {
+      "dialogue": "D14",
+      "turn": 3,
+      "reply": "What does the main character want?",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 4,
+      "reply": "Tell me a little more about the complaint.",
+      "same": false
+    },
+    {
+      "dialogue": "D15",
+      "turn": 1,
+      "reply": "One way to get started is to try a small batch before making enough for everyone. What ingredients are on hand?",
+      "same": true
+    },
+    {
+      "dialogue": "D15",
+      "turn": 2,
+      "reply": "I'm not sure about batch worth writing down yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D15",
+      "turn": 3,
+      "reply": "Go on. How did that come up?",
+      "same": false
+    },
+    {
+      "dialogue": "D15",
+      "turn": 4,
+      "reply": "One thing about cooking is that a thin slice and a thick chunk of the same vegetable can feel quite different. Which interests you more, following a recipe or making something your own?",
+      "same": false
+    },
+    {
+      "dialogue": "D16",
+      "turn": 1,
+      "reply": "That sounds frustrating. What was the part that got to you?",
+      "same": true
+    },
+    {
+      "dialogue": "D16",
+      "turn": 2,
+      "reply": "How did the audience react?",
+      "same": true
+    },
+    {
+      "dialogue": "D16",
+      "turn": 3,
+      "reply": "How did that go with the hurry?",
+      "same": false
+    },
+    {
+      "dialogue": "D16",
+      "turn": 4,
+      "reply": "Hey, can we talk about the switch? Let me know when you have a minute.",
+      "same": false
+    },
+    {
+      "dialogue": "D17",
+      "turn": 1,
+      "reply": "I think I misread that. You mean the median, right?",
+      "same": true
+    },
+    {
+      "dialogue": "D17",
+      "turn": 2,
+      "reply": "Go on. How did that come up?",
+      "same": false
+    },
+    {
+      "dialogue": "D17",
+      "turn": 3,
+      "reply": "I'm not sure about find values show each yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D17",
+      "turn": 4,
+      "reply": "Hey, can we talk? Could we pick another day?",
+      "same": false
+    },
+    {
+      "dialogue": "D18",
+      "turn": 1,
+      "reply": "I'd write one scene where two people want different things. That can help you get a first draft moving without planning every detail.",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 2,
+      "reply": "Tell me a little more about the passenger.",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 3,
+      "reply": "Let the tuesday discover a sealed envelope at the end of the road. Who else wants it, and what would they trade for it?",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 4,
+      "reply": "The scene and the button, the lost scene",
+      "same": false
+    },
+    {
+      "dialogue": "D19",
+      "turn": 1,
+      "reply": "Tell me what you want to finish first.",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 2,
+      "reply": "Tell me more about the green stripe.",
+      "same": false
+    },
+    {
+      "dialogue": "D19",
+      "turn": 3,
+      "reply": "Choose one small result. Then work on that one thing without switching tasks. Finally, note the next step for later.",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 4,
+      "reply": "I'm sorry about the pairs apart.",
+      "same": false
+    },
+    {
+      "dialogue": "D20",
+      "turn": 1,
+      "reply": "One way to get started is to mock up one small section before committing to the whole thing. What would a successful first attempt look like?",
+      "same": true
+    },
+    {
+      "dialogue": "D20",
+      "turn": 2,
+      "reply": "Tell me a little more about the door.",
+      "same": false
+    },
+    {
+      "dialogue": "D20",
+      "turn": 3,
+      "reply": "You can feel good about one part and still be unsure about the rest. Which part keeps coming to mind?",
+      "same": true
+    },
+    {
+      "dialogue": "D20",
+      "turn": 4,
+      "reply": "One thing about hope is that a small sign of change can give a distant possibility a concrete shape. Which interests you more, imagining a better possibility or seeing a small sign of progress?",
+      "same": false
+    },
+    {
+      "dialogue": "D21",
+      "turn": 1,
+      "reply": "What was class like today?",
+      "same": true
+    },
+    {
+      "dialogue": "D21",
+      "turn": 2,
+      "reply": "What are you trying to capture?",
+      "same": true
+    },
+    {
+      "dialogue": "D21",
+      "turn": 3,
+      "reply": "How did that go with the round lid?",
+      "same": false
+    },
+    {
+      "dialogue": "D21",
+      "turn": 4,
+      "reply": "One thing about design is that a handle can tell you how to open a door without any words. Which interests you more, the way something looks or the way it feels to use?",
+      "same": false
+    },
+    {
+      "dialogue": "D22",
+      "turn": 1,
+      "reply": "One thing about fish is that a turn by a group of fish can make their sides flash together. Which interests you more, the patterns on their bodies or the way they move together?",
+      "same": true
+    },
+    {
+      "dialogue": "D22",
+      "turn": 2,
+      "reply": "One thing about fish is that a turn by a group of fish can make their sides flash together. Which interests you more, the patterns on their bodies or the way they move together?",
+      "same": false
+    },
+    {
+      "dialogue": "D22",
+      "turn": 3,
+      "reply": "If a fish learned to go to a certain color for food, I would start with the everyday consequences. One thing that could change is bold contrasts.",
+      "same": true
+    },
+    {
+      "dialogue": "D22",
+      "turn": 4,
+      "reply": "Unknown",
+      "same": true
+    },
+    {
+      "dialogue": "D23",
+      "turn": 1,
+      "reply": "Sounds like your poster made an impression. What was class like today?",
+      "same": true
+    },
+    {
+      "dialogue": "D23",
+      "turn": 2,
+      "reply": "What are you trying to capture?",
+      "same": true
+    },
+    {
+      "dialogue": "D23",
+      "turn": 3,
+      "reply": "That could feel pretty awkward. Did anyone else notice?",
+      "same": false
+    },
+    {
+      "dialogue": "D23",
+      "turn": 4,
+      "reply": "Can we talk about the gives Sam credit?",
+      "same": false
+    },
+    {
+      "dialogue": "D24",
+      "turn": 1,
+      "reply": "Past the horizon, the laundromat waits, the echo returns, soft as a footstep at the end of the road.",
+      "same": true
+    },
+    {
+      "dialogue": "D24",
+      "turn": 2,
+      "reply": "Tell me a little more about the machines going round.",
+      "same": false
+    },
+    {
+      "dialogue": "D24",
+      "turn": 3,
+      "reply": "Tell me a little more about the glass.",
+      "same": true
+    },
+    {
+      "dialogue": "D24",
+      "turn": 4,
+      "reply": "Tell me a little more about the sock.",
+      "same": true
+    },
+    {
+      "dialogue": "D25",
+      "turn": 1,
+      "reply": "What was the reaction?",
+      "same": true
+    },
+    {
+      "dialogue": "D25",
+      "turn": 2,
+      "reply": "What does the main character want?",
+      "same": true
+    },
+    {
+      "dialogue": "D25",
+      "turn": 3,
+      "reply": "How did you settle on that plan?",
+      "same": true
+    },
+    {
+      "dialogue": "D25",
+      "turn": 4,
+      "reply": "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?",
+      "same": false
+    },
+    {
+      "dialogue": "D26",
+      "turn": 1,
+      "reply": "Choose one object and block in its shape. Then add just the largest areas of light and shadow. Finally, step back to check the balance.",
+      "same": true
+    },
+    {
+      "dialogue": "D26",
+      "turn": 2,
+      "reply": "Tell me a little more about the pile.",
+      "same": false
+    },
+    {
+      "dialogue": "D26",
+      "turn": 3,
+      "reply": "What surprised you about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D26",
+      "turn": 4,
+      "reply": "What has kept you reading?",
+      "same": false
+    },
+    {
+      "dialogue": "D27",
+      "turn": 1,
+      "reply": "Congratulations! Who did you tell first?",
+      "same": true
+    },
+    {
+      "dialogue": "D27",
+      "turn": 2,
+      "reply": "Tell me more about the snail.",
+      "same": false
+    },
+    {
+      "dialogue": "D27",
+      "turn": 3,
+      "reply": "Hey Grandma, can we talk? Let me know when you have a minute.",
+      "same": false
+    },
+    {
+      "dialogue": "D27",
+      "turn": 4,
+      "reply": "I see. What is on your mind?",
+      "same": false
+    },
+    {
+      "dialogue": "D28",
+      "turn": 1,
+      "reply": "What did it taste like?",
+      "same": true
+    },
+    {
+      "dialogue": "D28",
+      "turn": 2,
+      "reply": "Tell me a little more about your usual table gets.",
+      "same": false
+    },
+    {
+      "dialogue": "D28",
+      "turn": 3,
+      "reply": "Tell me a little more about the courtyard.",
+      "same": false
+    },
+    {
+      "dialogue": "D28",
+      "turn": 4,
+      "reply": "I'd mock up one small section before committing to the whole thing. That can help you find out what needs changing while it is easy to change.",
+      "same": false
+    },
+    {
+      "dialogue": "D29",
+      "turn": 1,
+      "reply": "What is the part that keeps you coming back?",
+      "same": true
+    },
+    {
+      "dialogue": "D29",
+      "turn": 2,
+      "reply": "You made the hole yourself? What was the trickiest part to get right?",
+      "same": true
+    },
+    {
+      "dialogue": "D29",
+      "turn": 3,
+      "reply": "What made you notice that?",
+      "same": false
+    },
+    {
+      "dialogue": "D29",
+      "turn": 4,
+      "reply": "Sounds like your best guess made an impression. What made it stand out for you?",
+      "same": true
+    },
+    {
+      "dialogue": "D30",
+      "turn": 1,
+      "reply": "What was it doing?",
+      "same": true
+    },
+    {
+      "dialogue": "D30",
+      "turn": 2,
+      "reply": "What was it doing?",
+      "same": false
+    },
+    {
+      "dialogue": "D30",
+      "turn": 3,
+      "reply": "What was it doing?",
+      "same": false
+    },
+    {
+      "dialogue": "D30",
+      "turn": 4,
+      "reply": "What caught your eye about the total count?",
+      "same": true
+    }
+  ]
+}

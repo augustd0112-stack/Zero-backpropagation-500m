@@ -1,0 +1,41 @@
+{
+  "inputs": [
+    "chat_compile.py",
+    "circuits.py",
+    "arithmetic.py",
+    "language.py",
+    "knowledge.py",
+    "build.py",
+    "order.py",
+    "engine.py",
+    "chat_tech.py",
+    "chat_world.py",
+    "chat_tech_more.py",
+    "chat_world_more.py",
+    "dialogue_v3/algebra.py",
+    "dialogue_v3/choices.py",
+    "dialogue_v3/clockmath.py",
+    "dialogue_v3/compile_v3.py",
+    "dialogue_v3/conversation.py",
+    "dialogue_v3/frames.py",
+    "dialogue_v3/graph.py",
+    "dialogue_v3/navigation.py",
+    "dialogue_v3/quantities.py",
+    "dialogue_v3/reactions.py",
+    "dialogue_v3/scope.py",
+    "dialogue_v3/spatial.py",
+    "dialogue_v3/stacks.py"
+  ],
+  "results": {
+    "v3-small": {
+      "rebuilt": "f497196cc4c9b912bb40ee6cf718bfafb557edc65e6f70e4fc23fc749ba3d457",
+      "release": "f497196cc4c9b912bb40ee6cf718bfafb557edc65e6f70e4fc23fc749ba3d457",
+      "match": true
+    },
+    "v3-500m": {
+      "rebuilt": "ed76af9e66edf48a9079806afc2d544221252f8b4941ff617ff0bb88fd9dc8f9",
+      "release": "ed76af9e66edf48a9079806afc2d544221252f8b4941ff617ff0bb88fd9dc8f9",
+      "match": true
+    }
+  }
+}

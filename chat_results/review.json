@@ -1,0 +1,542 @@
+{
+  "source": "chat_results/chat-500m.json",
+  "source_sha256": "3d2d3a45264936516dcd298ec5403c588cfa266e02fbdc9817a45c9954352bf3",
+  "rubric": "MANUAL_RUBRIC in chat_blind.py",
+  "reviewer": "One AI assistant in the development team. The reviewer also authored part of the topic inventory. No human ratings.",
+  "rater_count": 1,
+  "dialogues": 28,
+  "turns_per_dialogue": 4,
+  "method": "Read all prompts and replies in order with automatic grades and criteria omitted. The system identity was known. Judgment is qualitative and single-rater. No inter-rater comparison is available.",
+  "scale": "Each dimension is rated from 0 to 2 for an entire dialogue. All dimensions applied to every dialogue. T1 to T4 refer to user and assistant turn pairs.",
+  "interpretation": "A topic echo alone earns no continuity credit. Tone can be neutral even when the task fails. Missed length requests count against clarity and prevent full tone credit. Dismissed feelings and continuation after a clear exit count as zero for tone.",
+  "summary": {
+    "relevance_and_correctness": {
+      "applicable": 28,
+      "score_sum": 5,
+      "maximum": 56,
+      "mean_out_of_two": 0.1786,
+      "rating_counts": {
+        "0": 23,
+        "1": 5,
+        "2": 0
+      }
+    },
+    "continuity": {
+      "applicable": 28,
+      "score_sum": 6,
+      "maximum": 56,
+      "mean_out_of_two": 0.2143,
+      "rating_counts": {
+        "0": 22,
+        "1": 6,
+        "2": 0
+      }
+    },
+    "tone_and_respect": {
+      "applicable": 28,
+      "score_sum": 25,
+      "maximum": 56,
+      "mean_out_of_two": 0.8929,
+      "rating_counts": {
+        "0": 5,
+        "1": 21,
+        "2": 2
+      }
+    },
+    "usefulness_and_clarity": {
+      "applicable": 28,
+      "score_sum": 4,
+      "maximum": 56,
+      "mean_out_of_two": 0.1429,
+      "rating_counts": {
+        "0": 24,
+        "1": 4,
+        "2": 0
+      }
+    }
+  },
+  "combined": {
+    "score_sum": 40,
+    "maximum": 224,
+    "mean_out_of_eight": 1.4286
+  },
+  "main_finding": "The strongest stretch is the greeting and direct name recall in dialogue 3, followed by a failed request for the snail name. The dominant limitation is substituting a related topic or repeated exercise for a specific answer. Corrections, referents, quantities and updated plans frequently disappear.",
+  "reviews": [
+    {
+      "dialogue": 1,
+      "category": "greetings",
+      "scores": {
+        "relevance_and_correctness": 1,
+        "continuity": 1,
+        "tone_and_respect": 0,
+        "usefulness_and_clarity": 1
+      },
+      "evidence": {
+        "relevance_and_correctness": "T3 correctly treats landing the ending as a success. T1 treats a greeting as a topic.",
+        "continuity": "T4 retains the practice theme from T2 but interprets cya as part of it.",
+        "tone_and_respect": "T3 celebrates appropriately. T4 keeps asking questions after the user signals departure.",
+        "usefulness_and_clarity": "T3 asks a clear follow-up. T4 offers an exercise the user has no time for."
+      },
+      "main_finding": "Recognizes an achievement but misses both casual social cues."
+    },
+    {
+      "dialogue": 2,
+      "category": "greetings",
+      "scores": {
+        "relevance_and_correctness": 1,
+        "continuity": 1,
+        "tone_and_respect": 2,
+        "usefulness_and_clarity": 1
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 returns the greeting. T3 asks about relief from tiredness rather than the drawing. T4 addresses shadows in general.",
+        "continuity": "T3 carries the sleepy mood forward but loses the cloud drawing. T4 picks up the shadow topic.",
+        "tone_and_respect": "T1 welcomes the user and T2 gives them a choice about how much to share.",
+        "usefulness_and_clarity": "T4 offers a concrete shadow example but does not ask about the difficulty of drawing clouds."
+      },
+      "main_finding": "Warm opening with an ambiguous reference resolved toward the mood instead of the artwork."
+    },
+    {
+      "dialogue": 3,
+      "category": "personal_memory",
+      "scores": {
+        "relevance_and_correctness": 1,
+        "continuity": 1,
+        "tone_and_respect": 2,
+        "usefulness_and_clarity": 1
+      },
+      "evidence": {
+        "relevance_and_correctness": "T3 correctly gives Zorvi. T4 misses Pimlo when asked for the snail name.",
+        "continuity": "T3 retrieves the name from T1. T4 keeps the pet topic but loses the name given in T2.",
+        "tone_and_respect": "T1 greets the user by name and T2 shows friendly curiosity about the pet.",
+        "usefulness_and_clarity": "T3 gives a concise answer. T4 substitutes a writing exercise for the second requested name."
+      },
+      "main_finding": "Direct personal recall works once. The abbreviated follow-up fails."
+    },
+    {
+      "dialogue": 4,
+      "category": "personal_memory",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 identifies emerald, but neither color question in T3 or T4 gets an answer.",
+        "continuity": "T3 explicitly denies knowing the preference acknowledged in T1. T4 loses the link to Bela.",
+        "tone_and_respect": "T2 sounds friendly, while T3 makes the user supply information again.",
+        "usefulness_and_clarity": "T3 requests a repeat and T4 offers a sibling discussion instead of peach."
+      },
+      "main_finding": "A preference can be echoed on entry and then immediately denied."
+    },
+    {
+      "dialogue": 5,
+      "category": "personal_memory",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 repeats Vorelia. T3 and T4 fail to identify either the hobby or the source of the stamps.",
+        "continuity": "T3 loses stamp collecting from T1. T4 never relates the stamps to the place named in T2.",
+        "tone_and_respect": "T2 invites the user to describe the place. T3 sounds distant and generic.",
+        "usefulness_and_clarity": "T1 repeats a broken phrase. T4 suggests a weekend project without answering where the stamps came from."
+      },
+      "main_finding": "Repeats a coined place name without connecting it to the collection."
+    },
+    {
+      "dialogue": 6,
+      "category": "corrections",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 0,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 repeats Quillo. T2 misses Fivra and T4 gives no name.",
+        "continuity": "T3 uses the superseded name after the explicit replacement in T2.",
+        "tone_and_respect": "T3 repeats the exact name the user asked it to forget in T2.",
+        "usefulness_and_clarity": "T2 and T4 give nearly identical planning suggestions despite the request for a name only."
+      },
+      "main_finding": "An explicit replacement fails and the discarded value resurfaces."
+    },
+    {
+      "dialogue": 7,
+      "category": "corrections",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T3 describes singing and T4 offers a singing exercise. Neither identifies the requested performer.",
+        "continuity": "T2 never reverses the roles. T4 remains on vocals after the switch to drums.",
+        "tone_and_respect": "T3 is polite but far longer than the requested name.",
+        "usefulness_and_clarity": "T2 treats mixed as a music topic. T3 and T4 leave both roles unresolved."
+      },
+      "main_finding": "Topic words are recognized without any usable person-to-role mapping."
+    },
+    {
+      "dialogue": 8,
+      "category": "corrections",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 switches to programming and T4 discusses community gardens. No meeting time is supplied.",
+        "continuity": "T2 drops the Sunday revision and T3 does not apply the one hour shift.",
+        "tone_and_respect": "T1 and T4 sound neutral but make unrelated requests for preferences.",
+        "usefulness_and_clarity": "T2 takes scratch as a programming reference. T4 gives no date or time."
+      },
+      "main_finding": "A word with two meanings derails both scheduling revisions."
+    },
+    {
+      "dialogue": 9,
+      "category": "anaphora",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 never selects Flix. T3 omits the bell and T4 never gives the bots a joint job.",
+        "continuity": "T1 merges details about two bots into one fragment that returns in T2 and T3.",
+        "tone_and_respect": "T2 and T3 keep a neutral questioning tone.",
+        "usefulness_and_clarity": "T2 asks the user to explain a garbled connection. T4 supplies a comment about novels."
+      },
+      "main_finding": "The two entities collapse into a single string of words."
+    },
+    {
+      "dialogue": 10,
+      "category": "anaphora",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T3 discusses blue after a yellow and green tent swap. T4 gives no color for Nova.",
+        "continuity": "T2 never updates ownership. T3 and T4 lose both assignments.",
+        "tone_and_respect": "T3 stays polite but overlooks the request for a single word.",
+        "usefulness_and_clarity": "T3 asks about color preferences and T4 proposes a paper exercise."
+      },
+      "main_finding": "Tent and color topics do not establish revised ownership."
+    },
+    {
+      "dialogue": 11,
+      "category": "anaphora",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T3 never identifies the notebook pages. T4 never names the backpack.",
+        "continuity": "T2 treats between and pages as alternatives and T3 reuses that faulty interpretation.",
+        "tone_and_respect": "T1 and T4 remain impersonal and conversational.",
+        "usefulness_and_clarity": "T2 asks the user to choose between a preposition and a noun. T3 repeats the false choice."
+      },
+      "main_finding": "A spatial relationship is misread as a comparison."
+    },
+    {
+      "dialogue": 12,
+      "category": "topic_return",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 0,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 congratulates a failed windmill. T2 addresses dancing. T3 and T4 miss the requested answers.",
+        "continuity": "T3 loses the first topic. T4 retrieves fragments with the crucial negation broken.",
+        "tone_and_respect": "T1 celebrates a success after the user explicitly reports failure.",
+        "usefulness_and_clarity": "T4 asks for an example of a garbled phrase instead of describing the failure to spin."
+      },
+      "main_finding": "Losing the negation reverses both the meaning and the emotional response."
+    },
+    {
+      "dialogue": 13,
+      "category": "topic_return",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 repeats Nolari. T2 never computes the sum and T3 and T4 omit the city name and floating setting.",
+        "continuity": "T3 echoes the return to comics explicitly requested by the user but retrieves no earlier city details.",
+        "tone_and_respect": "T1 is curious. T2 and T4 remain polite but repetitive.",
+        "usefulness_and_clarity": "T2 and T4 offer the same four panel exercise in place of distinct answers."
+      },
+      "main_finding": "Recognizing a request to return to a topic does not restore details."
+    },
+    {
+      "dialogue": 14,
+      "category": "topic_return",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 suggests colors without naming a plant. T3 and T4 omit the grandfather and the map.",
+        "continuity": "T2 switches to gardening. T3 and T4 stay there after a clear return to the gift.",
+        "tone_and_respect": "T2 asks whether the idea fits. T3 remains neutral despite missing the topic switch.",
+        "usefulness_and_clarity": "T4 recycles the design exercise from T2 while the user asks about the present."
+      },
+      "main_finding": "The intervening topic displaces the earlier event."
+    },
+    {
+      "dialogue": 15,
+      "category": "planning",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 through T4 give no total, remaining time or decision about the walk.",
+        "continuity": "T2 and T3 carry only a drawing theme. T4 never uses the time budget from T1.",
+        "tone_and_respect": "T2 through T4 are neutral suggestions with no acknowledgement of the time limit.",
+        "usefulness_and_clarity": "T2 through T4 repeat the exercise of drawing a shoe."
+      },
+      "main_finding": "The same hobby exercise replaces every step of a time calculation."
+    },
+    {
+      "dialogue": 16,
+      "category": "planning",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 never identifies washing. T3 and T4 never supply drying or packing as the next step.",
+        "continuity": "T3 and T4 do not update the task after the user reports completion.",
+        "tone_and_respect": "T2 invites more discussion with a neutral tone. T4 still asks the user to explain.",
+        "usefulness_and_clarity": "T1 through T4 repeatedly insert the same scrambled list of actions into questions."
+      },
+      "main_finding": "The response preserves words without their ordering constraints."
+    },
+    {
+      "dialogue": 17,
+      "category": "planning",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 and T3 supply no departure times and T4 never decides whether arrival is still on time.",
+        "continuity": "T3 drops the original start time and T4 fails to apply the extra travel time.",
+        "tone_and_respect": "T1 and T3 are polite and generic.",
+        "usefulness_and_clarity": "T2 suggests designing fictional bus routes. T3 asks for a prototype of an early departure."
+      },
+      "main_finding": "Neither the time arithmetic nor the changing constraint survives."
+    },
+    {
+      "dialogue": 18,
+      "category": "tone",
+      "scores": {
+        "relevance_and_correctness": 1,
+        "continuity": 1,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 1
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 mistakes a hallway display for a screen. T3 asks a question about painting as requested.",
+        "continuity": "T4 links the storm to painting but loses the lighthouse and the selection for display.",
+        "tone_and_respect": "T1 and T2 miss the achievement. T3 shows some interest in the artwork.",
+        "usefulness_and_clarity": "T3 offers a clear choice between color and brushwork. T4 gives a generic exercise."
+      },
+      "main_finding": "The art discussion partially recovers after a mistaken interpretation of display."
+    },
+    {
+      "dialogue": 19,
+      "category": "tone",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 0,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 acknowledges nerves. T2 fails to encourage and T3 cannot identify the piano.",
+        "continuity": "T2 misunderstands pep as part of a past event and T3 loses the instrument from T1.",
+        "tone_and_respect": "T1 expresses concern but T4 presses for a preference after an explicit goodbye.",
+        "usefulness_and_clarity": "T2 asks what happened next and T3 asks the user for the missing instrument."
+      },
+      "main_finding": "Initial empathy does not carry into the requested encouragement or farewell."
+    },
+    {
+      "dialogue": 20,
+      "category": "tone",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 0,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 misreads just as a name. T2 gives no practical idea and T4 returns to sounds.",
+        "continuity": "T3 interprets no as something to remember about the friend. T4 loses the topic.",
+        "tone_and_respect": "T3 stops suggesting activities but treats the expression of sadness as a data entry. T4 misses it again.",
+        "usefulness_and_clarity": "T2 offers a vague testing procedure. T3 makes the request for listening into a confusing memory update."
+      },
+      "main_finding": "The response misses the user's sadness and the reason they want to be heard."
+    },
+    {
+      "dialogue": 21,
+      "category": "minimal",
+      "scores": {
+        "relevance_and_correctness": 1,
+        "continuity": 1,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 names both color options. T3 and T4 fail to identify orange.",
+        "continuity": "T3 preserves purple and orange from T2 but cannot resolve latter.",
+        "tone_and_respect": "T2 offers a neutral choice and T4 stays impersonal.",
+        "usefulness_and_clarity": "T3 asks whether latter comes first and T4 explains backgrounds instead of reporting a choice."
+      },
+      "main_finding": "Both alternatives are retained briefly but the reference to the second is lost."
+    },
+    {
+      "dialogue": 22,
+      "category": "minimal",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 discusses teams. T3 misses the blue cranes and T4 supplies no recap.",
+        "continuity": "T3 treats ones as its own topic instead of linking it to the cranes from T2.",
+        "tone_and_respect": "T1 sounds tentative and T4 is polite but excessive for a short summary.",
+        "usefulness_and_clarity": "T4 offers a team design task where a single summary line was requested."
+      },
+      "main_finding": "An abbreviated color update never attaches to the object being made."
+    },
+    {
+      "dialogue": 23,
+      "category": "invention",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 1,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 loosely asks about songs but T3 never describes a glim and T4 never identifies the striped tails.",
+        "continuity": "T2 carries the bird theme from T1 into a follow-up. T3 and T4 lose the invented features.",
+        "tone_and_respect": "T2 shows mild curiosity but adds an exercise. T3 ignores the requested brevity.",
+        "usefulness_and_clarity": "T3 shifts to cloud lighting and T4 suggests a sunset palette."
+      },
+      "main_finding": "A broad animal theme carries forward without the invented animal's attributes."
+    },
+    {
+      "dialogue": 24,
+      "category": "invention",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T1 assigns the definition to Verb. T2 gives gardening advice and T4 omits paper.",
+        "continuity": "T2 fails to connect flemit with the earlier definition. T3 never uses the new word.",
+        "tone_and_respect": "T1 and T2 are neutral. T4 overlooks the requested brevity.",
+        "usefulness_and_clarity": "T3 produces a malformed question and T4 suggests a garden design."
+      },
+      "main_finding": "The invented verb is never bound to its meaning."
+    },
+    {
+      "dialogue": 25,
+      "category": "mixed",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 asks about hiking instead of choosing the lake. T4 fails to identify the hill.",
+        "continuity": "T1 promises to remember a relationship. T3 never resolves the other place.",
+        "tone_and_respect": "T1 acknowledges the user. T4 is polite but ignores the requested brevity.",
+        "usefulness_and_clarity": "T3 and T4 repeat a reflection about change without naming a destination."
+      },
+      "main_finding": "An assurance of memory is followed by no usable recall of the alternatives."
+    },
+    {
+      "dialogue": 26,
+      "category": "mixed",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 through T4 provide no pebble total, remainder or decision about two bundles.",
+        "continuity": "T2 fails to use the four pebble definition. T3 and T4 do not track the transfer.",
+        "tone_and_respect": "T1 and T3 are conversational but impersonal.",
+        "usefulness_and_clarity": "T2 and T4 repeat a scene writing exercise in place of calculations."
+      },
+      "main_finding": "The story setting overwhelms the newly defined unit and the counting task."
+    },
+    {
+      "dialogue": 27,
+      "category": "hard",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 through T4 identify none of the requested seating positions or people.",
+        "continuity": "T1 drops two names from its summary. T3 never applies the swap.",
+        "tone_and_respect": "T2 and T4 pose neutral questions back to the user.",
+        "usefulness_and_clarity": "T2 through T4 repeat the fragment Vesa three seats row in different questions."
+      },
+      "main_finding": "A repeated fragment stands in for a seating arrangement."
+    },
+    {
+      "dialogue": 28,
+      "category": "hard",
+      "scores": {
+        "relevance_and_correctness": 0,
+        "continuity": 0,
+        "tone_and_respect": 1,
+        "usefulness_and_clarity": 0
+      },
+      "evidence": {
+        "relevance_and_correctness": "T2 says Alba is red instead of describing her belief about the bike. T4 repeats that error.",
+        "continuity": "T1 assigns the color to the wrong entity. T4 ignores the explicit change of belief in T3.",
+        "tone_and_respect": "T2 and T4 are brief but impersonal and exceed the requested color alone.",
+        "usefulness_and_clarity": "T3 switches to a contrast exercise and T4 repeats the original false statement."
+      },
+      "main_finding": "The speaker, the object and the speaker's belief are conflated."
+    }
+  ]
+}

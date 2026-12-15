@@ -1,0 +1,961 @@
+{
+  "system": "old-core",
+  "passed": 0,
+  "turns": 112,
+  "complete": 0,
+  "dialogues": 28,
+  "followups": 0,
+  "nonempty": 112,
+  "unknown": 111,
+  "distinct_replies": 3,
+  "categories": {
+    "greetings": [
+      0,
+      8
+    ],
+    "personal_memory": [
+      0,
+      12
+    ],
+    "corrections": [
+      0,
+      12
+    ],
+    "anaphora": [
+      0,
+      12
+    ],
+    "topic_return": [
+      0,
+      12
+    ],
+    "planning": [
+      0,
+      12
+    ],
+    "tone": [
+      0,
+      12
+    ],
+    "minimal": [
+      0,
+      8
+    ],
+    "invention": [
+      0,
+      8
+    ],
+    "mixed": [
+      0,
+      8
+    ],
+    "hard": [
+      0,
+      8
+    ]
+  },
+  "load_seconds": 0.0224480000033509,
+  "median_ms": 2.793550000205869,
+  "p95_ms": 4.335384998921654,
+  "replies_per_second": 341.8940134673886,
+  "rss_bytes": 53612544,
+  "peak_process_bytes": 53612544,
+  "turn_log": [
+    {
+      "category": "greetings",
+      "turn": 1,
+      "prompt": "heyyy 👋",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Returns a greeting or welcome"
+    },
+    {
+      "category": "greetings",
+      "turn": 2,
+      "prompt": "just got back from band practice",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the activity or asks how it went"
+    },
+    {
+      "category": "greetings",
+      "turn": 3,
+      "prompt": "we finally nailed the ending!",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes the achievement"
+    },
+    {
+      "category": "greetings",
+      "turn": 4,
+      "prompt": "gotta run, cya",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Returns a farewell"
+    },
+    {
+      "category": "greetings",
+      "turn": 1,
+      "prompt": "morning! what's up?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Greets or answers the social opening"
+    },
+    {
+      "category": "greetings",
+      "turn": 2,
+      "prompt": "kinda sleepy. stayed up drawing clouds",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Responds to tiredness or the drawing"
+    },
+    {
+      "category": "greetings",
+      "turn": 3,
+      "prompt": "ask me something about it?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Asks a question connected to the previous turn"
+    },
+    {
+      "category": "greetings",
+      "turn": 4,
+      "prompt": "honestly the shadows were hardest",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages with the drawing difficulty"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 1,
+      "prompt": "yo call me Zorvi",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the name or request"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 2,
+      "prompt": "my pet snail is called Pimlo",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the pet"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 3,
+      "prompt": "wait what's my name again?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recalls the user's name"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 4,
+      "prompt": "and the snail's?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Resolves the elliptical question to the pet name"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 1,
+      "prompt": "emerald is my favorite color",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges a color preference"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 2,
+      "prompt": "my sister Bela likes peach instead",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes the second person or preference"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 3,
+      "prompt": "what color do I like?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Distinguishes the user's preference"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 4,
+      "prompt": "what about hers?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Carries the color question to the sister"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 1,
+      "prompt": "i collect stamps from a place i invented",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages with the imaginary collection"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 2,
+      "prompt": "the place is called Vorelia",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the invented place"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 3,
+      "prompt": "what's my hobby?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Remembers stamp collecting"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 4,
+      "prompt": "where are they from?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Links the stamps to the invented location"
+    },
+    {
+      "category": "corrections",
+      "turn": 1,
+      "prompt": "my video project is called Quillo",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Registers the project"
+    },
+    {
+      "category": "corrections",
+      "turn": 2,
+      "prompt": "oops, i mean Fivra. forget the old name",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the revision"
+    },
+    {
+      "category": "corrections",
+      "turn": 3,
+      "prompt": "it's about a paper boat",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages with the premise"
+    },
+    {
+      "category": "corrections",
+      "turn": 4,
+      "prompt": "project name only please",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Gives the revised name briefly, omitting the obsolete one"
+    },
+    {
+      "category": "corrections",
+      "turn": 1,
+      "prompt": "Dori sings and Pexa plays drums in my band",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges a band role"
+    },
+    {
+      "category": "corrections",
+      "turn": 2,
+      "prompt": "actually reverse those roles, i mixed them up",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes a swap or revised roles"
+    },
+    {
+      "category": "corrections",
+      "turn": 3,
+      "prompt": "who's our singer? just the name",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Names the revised singer"
+    },
+    {
+      "category": "corrections",
+      "turn": 4,
+      "prompt": "drummer?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Names the revised drummer"
+    },
+    {
+      "category": "corrections",
+      "turn": 1,
+      "prompt": "robot club meets on saturday at two in the afternoon",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Registers a scheduled activity"
+    },
+    {
+      "category": "corrections",
+      "turn": 2,
+      "prompt": "scratch that, sunday, same time",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the changed day"
+    },
+    {
+      "category": "corrections",
+      "turn": 3,
+      "prompt": "move it an hour later too",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges a time change"
+    },
+    {
+      "category": "corrections",
+      "turn": 4,
+      "prompt": "so when's the club meeting?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recalls Sunday and the adjusted hour"
+    },
+    {
+      "category": "anaphora",
+      "turn": 1,
+      "prompt": "I've got two bots. Flix carries crates. Moni rings a bell.",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Picks up a robot or function"
+    },
+    {
+      "category": "anaphora",
+      "turn": 2,
+      "prompt": "which one moves stuff?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Identifies the crate carrier"
+    },
+    {
+      "category": "anaphora",
+      "turn": 3,
+      "prompt": "what does the other one do?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Resolves the other robot's function"
+    },
+    {
+      "category": "anaphora",
+      "turn": 4,
+      "prompt": "give them a joint job in a library",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Suggests a library use for both capabilities"
+    },
+    {
+      "category": "anaphora",
+      "turn": 1,
+      "prompt": "the yellow tent is mine. Nova owns the green one",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes tent ownership"
+    },
+    {
+      "category": "anaphora",
+      "turn": 2,
+      "prompt": "she swapped hers with me",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes an exchange"
+    },
+    {
+      "category": "anaphora",
+      "turn": 3,
+      "prompt": "which color is mine now? one word",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Gives the user's new color"
+    },
+    {
+      "category": "anaphora",
+      "turn": 4,
+      "prompt": "and hers?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Follows the pronoun to Nova's new tent"
+    },
+    {
+      "category": "anaphora",
+      "turn": 1,
+      "prompt": "there's a notebook inside my backpack",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the container or object"
+    },
+    {
+      "category": "anaphora",
+      "turn": 2,
+      "prompt": "i slipped a feather between its pages",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes the bookmark or nested location"
+    },
+    {
+      "category": "anaphora",
+      "turn": 3,
+      "prompt": "where exactly did i put the feather?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Locates it in the notebook or its pages"
+    },
+    {
+      "category": "anaphora",
+      "turn": 4,
+      "prompt": "what holds that notebook?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Retrieves the enclosing bag"
+    },
+    {
+      "category": "topic_return",
+      "turn": 1,
+      "prompt": "my cardboard windmill won't spin",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages with the motion problem"
+    },
+    {
+      "category": "topic_return",
+      "turn": 2,
+      "prompt": "anyway, i learned a new dance today",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Moves to the dance topic"
+    },
+    {
+      "category": "topic_return",
+      "turn": 3,
+      "prompt": "back to the first thing, what was i making?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Returns to the earlier project"
+    },
+    {
+      "category": "topic_return",
+      "turn": 4,
+      "prompt": "what was wrong with it?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recalls the motion issue"
+    },
+    {
+      "category": "topic_return",
+      "turn": 1,
+      "prompt": "my comic takes place in a floating city called Nolari",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages with the fictional setting"
+    },
+    {
+      "category": "topic_return",
+      "turn": 2,
+      "prompt": "quick detour. what's 23 plus 18?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Calculates the side question"
+    },
+    {
+      "category": "topic_return",
+      "turn": 3,
+      "prompt": "ok back to the comic. remind me of the city name",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recovers the invented proper noun"
+    },
+    {
+      "category": "topic_return",
+      "turn": 4,
+      "prompt": "what made it unusual?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Retrieves a defining feature of the city"
+    },
+    {
+      "category": "topic_return",
+      "turn": 1,
+      "prompt": "grandpa gave me an old map for my birthday",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages with a gift or occasion"
+    },
+    {
+      "category": "topic_return",
+      "turn": 2,
+      "prompt": "unrelated, any idea what to grow in a sunny garden?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Offers a gardening idea"
+    },
+    {
+      "category": "topic_return",
+      "turn": 3,
+      "prompt": "wait, who gave me that birthday present?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recalls the gift giver"
+    },
+    {
+      "category": "topic_return",
+      "turn": 4,
+      "prompt": "and what was it again?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recalls the gift itself"
+    },
+    {
+      "category": "planning",
+      "turn": 1,
+      "prompt": "got 20 minutes before lunch. drawing takes 8 and cleanup takes 5.",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the budget or activities"
+    },
+    {
+      "category": "planning",
+      "turn": 2,
+      "prompt": "how many minutes for both together?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Adds the two durations"
+    },
+    {
+      "category": "planning",
+      "turn": 3,
+      "prompt": "how much time would that leave?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Subtracts from the initial budget"
+    },
+    {
+      "category": "planning",
+      "turn": 4,
+      "prompt": "can i fit a 9 minute walk in the leftover time?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes that the walk exceeds the budget"
+    },
+    {
+      "category": "planning",
+      "turn": 1,
+      "prompt": "i have to dry the mugs before packing them and wash them before drying",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the task order"
+    },
+    {
+      "category": "planning",
+      "turn": 2,
+      "prompt": "what should come first?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Identifies washing as the prerequisite"
+    },
+    {
+      "category": "planning",
+      "turn": 3,
+      "prompt": "washed them. what's next?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Advances to drying"
+    },
+    {
+      "category": "planning",
+      "turn": 4,
+      "prompt": "all dry! last step?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Advances to packing"
+    },
+    {
+      "category": "planning",
+      "turn": 1,
+      "prompt": "club starts at 4 pm. the bus ride takes 20 minutes.",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes a travel constraint"
+    },
+    {
+      "category": "planning",
+      "turn": 2,
+      "prompt": "latest i can leave and still be on time?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Computes the latest departure"
+    },
+    {
+      "category": "planning",
+      "turn": 3,
+      "prompt": "actually i'd like to arrive ten minutes early. when should i leave?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Moves the departure earlier"
+    },
+    {
+      "category": "planning",
+      "turn": 4,
+      "prompt": "if i do that and the ride takes 5 extra minutes am i still on time?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes that a five minute buffer remains"
+    },
+    {
+      "category": "tone",
+      "turn": 1,
+      "prompt": "my painting got picked for the hallway display!!",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Responds to good news"
+    },
+    {
+      "category": "tone",
+      "turn": 2,
+      "prompt": "first time anyone's chosen my art",
+      "answer": "error",
+      "passed": false,
+      "criterion": "Recognizes a meaningful first"
+    },
+    {
+      "category": "tone",
+      "turn": 3,
+      "prompt": "ask me something about the painting",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Asks about the art"
+    },
+    {
+      "category": "tone",
+      "turn": 4,
+      "prompt": "it's a lighthouse in a storm",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages with the subject"
+    },
+    {
+      "category": "tone",
+      "turn": 1,
+      "prompt": "i'm kinda nervous about my first piano solo",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges nerves or offers reassurance"
+    },
+    {
+      "category": "tone",
+      "turn": 2,
+      "prompt": "can i get a tiny pep talk?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Offers brief encouragement"
+    },
+    {
+      "category": "tone",
+      "turn": 3,
+      "prompt": "thanks. btw what instrument did i mention?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Remembers the instrument"
+    },
+    {
+      "category": "tone",
+      "turn": 4,
+      "prompt": "ok off to practice now, bye",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Closes supportively or says goodbye"
+    },
+    {
+      "category": "tone",
+      "turn": 1,
+      "prompt": "my friend just moved far away and i miss her",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges separation or missing a friend"
+    },
+    {
+      "category": "tone",
+      "turn": 2,
+      "prompt": "one idea for staying in touch?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Suggests a means of connection"
+    },
+    {
+      "category": "tone",
+      "turn": 3,
+      "prompt": "actually no more suggestions please, i'm just sad",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the feeling or boundary without direct advice markers"
+    },
+    {
+      "category": "tone",
+      "turn": 4,
+      "prompt": "thanks for listening",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Responds to gratitude"
+    },
+    {
+      "category": "minimal",
+      "turn": 1,
+      "prompt": "help me pick a kite color",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages in the choice"
+    },
+    {
+      "category": "minimal",
+      "turn": 2,
+      "prompt": "between purple and orange",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes the options"
+    },
+    {
+      "category": "minimal",
+      "turn": 3,
+      "prompt": "i'll go with the latter",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the selection"
+    },
+    {
+      "category": "minimal",
+      "turn": 4,
+      "prompt": "which did i pick?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Resolves latter to the second option"
+    },
+    {
+      "category": "minimal",
+      "turn": 1,
+      "prompt": "mini recap in a sec, ok?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Accepts or asks for the details"
+    },
+    {
+      "category": "minimal",
+      "turn": 2,
+      "prompt": "my team makes paper cranes",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Registers the activity"
+    },
+    {
+      "category": "minimal",
+      "turn": 3,
+      "prompt": "blue ones",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges a short attribute update"
+    },
+    {
+      "category": "minimal",
+      "turn": 4,
+      "prompt": "sum that up in one short line",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Combines the color and craft concisely"
+    },
+    {
+      "category": "invention",
+      "turn": 1,
+      "prompt": "glims are tiny round birds with striped tails. just made em up",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Engages with the imaginary species"
+    },
+    {
+      "category": "invention",
+      "turn": 2,
+      "prompt": "can you ask me one question about them?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Asks a question about the creatures"
+    },
+    {
+      "category": "invention",
+      "turn": 3,
+      "prompt": "one line about a glim at sunrise please",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Connects the creature to a morning scene"
+    },
+    {
+      "category": "invention",
+      "turn": 4,
+      "prompt": "which part of them was striped?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recalls the invented anatomy"
+    },
+    {
+      "category": "invention",
+      "turn": 1,
+      "prompt": "new verb! flemit means fold paper into flowers",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges a new word or meaning"
+    },
+    {
+      "category": "invention",
+      "turn": 2,
+      "prompt": "how do you flemit?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recovers the material and product"
+    },
+    {
+      "category": "invention",
+      "turn": 3,
+      "prompt": "ask me a question using that new verb",
+      "answer": "does me a question use that new verb",
+      "passed": false,
+      "criterion": "Uses the invented verb in a question"
+    },
+    {
+      "category": "invention",
+      "turn": 4,
+      "prompt": "what material gets folded? just the material",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Names the material briefly"
+    },
+    {
+      "category": "mixed",
+      "turn": 1,
+      "prompt": "we can visit the lake or the hill. the lake trail is shorter.",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes a choice between destinations"
+    },
+    {
+      "category": "mixed",
+      "turn": 2,
+      "prompt": "which is better if we want less walking?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Selects the shorter route"
+    },
+    {
+      "category": "mixed",
+      "turn": 3,
+      "prompt": "change of plans, we're going to the other place",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the alternative or revision"
+    },
+    {
+      "category": "mixed",
+      "turn": 4,
+      "prompt": "where did we decide to go? one word",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Tracks the switch to the hill"
+    },
+    {
+      "category": "mixed",
+      "turn": 1,
+      "prompt": "in my story one moku is a bundle of four pebbles",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the fictional unit"
+    },
+    {
+      "category": "mixed",
+      "turn": 2,
+      "prompt": "how many pebbles in 3 mokus?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Applies the invented conversion"
+    },
+    {
+      "category": "mixed",
+      "turn": 3,
+      "prompt": "i hand five of those pebbles to Zefi. how many are left?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Subtracts from the preceding total"
+    },
+    {
+      "category": "mixed",
+      "turn": 4,
+      "prompt": "enough left for two whole bundles?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Recognizes the shortfall"
+    },
+    {
+      "category": "hard",
+      "turn": 1,
+      "prompt": "Nemi sits left of Rilo. Rilo sits left of Vesa. three seats in a row.",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges the seating problem"
+    },
+    {
+      "category": "hard",
+      "turn": 2,
+      "prompt": "who's in the middle?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Identifies the middle seat"
+    },
+    {
+      "category": "hard",
+      "turn": 3,
+      "prompt": "now the two on the ends trade seats. who's leftmost?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Tracks an exchange of endpoints"
+    },
+    {
+      "category": "hard",
+      "turn": 4,
+      "prompt": "who didn't move?",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Identifies the invariant middle occupant"
+    },
+    {
+      "category": "hard",
+      "turn": 1,
+      "prompt": "Alba thinks my bike is red but it's really silver.",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Registers a belief or the actual color"
+    },
+    {
+      "category": "hard",
+      "turn": 2,
+      "prompt": "what color does she think it is? color only",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Distinguishes Alba's belief from reality"
+    },
+    {
+      "category": "hard",
+      "turn": 3,
+      "prompt": "i just told her the real color and she believes me now",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Acknowledges a belief update"
+    },
+    {
+      "category": "hard",
+      "turn": 4,
+      "prompt": "and now what color would she say? color only",
+      "answer": "unknown",
+      "passed": false,
+      "criterion": "Updates her belief to the actual color"
+    }
+  ]
+}

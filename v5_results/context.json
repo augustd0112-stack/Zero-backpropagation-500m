@@ -1,0 +1,88 @@
+{
+  "prefix": "Nara is taller than Fred. Fred is taller than Zeln.",
+  "filler": "rain",
+  "query": "Is Nara taller than Zeln?",
+  "rows": [
+    {
+      "tokens": 64,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 0.3677636000002167
+    },
+    {
+      "tokens": 64,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 0.24400640000021667
+    },
+    {
+      "tokens": 512,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 1.481263100000433
+    },
+    {
+      "tokens": 512,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 2.044057000000066
+    },
+    {
+      "tokens": 1536,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 6.020574799999849
+    },
+    {
+      "tokens": 1536,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 6.0192300999997315
+    },
+    {
+      "tokens": 3072,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 9.078576500000054
+    },
+    {
+      "tokens": 3072,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 10.700850100000025
+    },
+    {
+      "tokens": 3073,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": false,
+      "output": "Turn exceeds 3072 tokens",
+      "expected": null,
+      "exact": null,
+      "seconds": 0.0007058999999571824
+    }
+  ]
+}

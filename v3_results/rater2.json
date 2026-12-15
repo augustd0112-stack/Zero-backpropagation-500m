@@ -1,0 +1,414 @@
+{
+  "sha256": "20e856f3093c5625f0aad3895bb8c0bf792eeac68cdf4bb2dbc0d68ce042f864",
+  "rubric": "Score each reply in its own conversational context. 0 = unrelated, incoherent or seriously misread. 1 = broadly plausible but generic, weakly related or awkward. 2 = meaningfully responsive, natural and context-appropriate. Pick the stronger dialogue overall, considering continuity, repetition and quality. A tie indicates no clear preference.",
+  "dialogues": [
+    {
+      "id": "D01",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B at least notices the truck and the funny smell. A treats learning to drive as a current struggle. Both lose the text request."
+    },
+    {
+      "id": "D02",
+      "A": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "pick": "A",
+      "why": "A loosely follows the scheduling problem. B assumes the organizer picked the train. Both ask for detail instead of drafting the invitation."
+    },
+    {
+      "id": "D03",
+      "A": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "B": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "pick": "B",
+      "why": "B moves from the crow to a useful story question about motivation. A assumes a story has already been written. Neither supplies an opening."
+    },
+    {
+      "id": "D04",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both make tentative conversation about the team and the disappointment, then lose track of the text and miss the request for a reply."
+    },
+    {
+      "id": "D05",
+      "A": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "pick": "B",
+      "why": "Both get distracted by the oven. B eventually suggests a rice bowl, a usable direction even though it omits the first step."
+    },
+    {
+      "id": "D06",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Neither offers a name, explains boxes or editions, or recalls Professor Bean. B repeats the drawing suggestion."
+    },
+    {
+      "id": "D07",
+      "A": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "B": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "pick": "B",
+      "why": "Asking what the speaker misses fits returning to comics. A invents an audience. Both offer a pencil exercise with no comic premise."
+    },
+    {
+      "id": "D08",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B invites more about the destination and acknowledges the worry, though it gets the timing wrong. A briefly follows the plans. Both miss the game."
+    },
+    {
+      "id": "D09",
+      "A": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B stays closer to class and film scenes, even asking for a detail already given. Both take the pool as a cue to discuss swimming."
+    },
+    {
+      "id": "D10",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks about the drive, which matters for timing. A treats the outing as past. Both miss the decision."
+    },
+    {
+      "id": "D11",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "Both invite more about the town, then give the same irrelevant astronomy, prototype and writing replies."
+    },
+    {
+      "id": "D12",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks a more coherent question about the handwriting. A imagines unfinished writing. Both miss the lamp and the year."
+    },
+    {
+      "id": "D13",
+      "A": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "B could be asking how close the beat was. A invites elaboration about freezing. Neither follows through with musical advice."
+    },
+    {
+      "id": "D14",
+      "A": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A asks about the feeling evoked by the scene. B presumes repeat visits to a place seen once. Both miss the wording request."
+    },
+    {
+      "id": "D15",
+      "A": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pick": "A",
+      "why": "A follows the data and acknowledges the lost voice. B assumes an audience has already watched. Neither reassigns the work."
+    },
+    {
+      "id": "D16",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks a useful question about the choice. Both lose the bike when the library comes up and fail to recover."
+    },
+    {
+      "id": "D17",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A engages the imaginary exhibit and asks about the movie. B mangles the washing detail and repeats its museum trivia. Neither writes the label."
+    },
+    {
+      "id": "D18",
+      "A": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "B": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "pick": "A",
+      "why": "A follows the loss and invites the player to talk about the intercepted pass and their feelings. B ends with a generic question that overlooks the team context."
+    },
+    {
+      "id": "D19",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "pick": "B",
+      "why": "A repeats the same prompt twice. B at least shifts to a reaction to the mint. Both lose the farm when asked for examples."
+    },
+    {
+      "id": "D20",
+      "A": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "B": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "pick": "B",
+      "why": "B asks about the exchange with the aunt. A assumes a completed attempt. Both remember the goal but give no useful recipe guidance."
+    },
+    {
+      "id": "D21",
+      "A": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "pick": "B",
+      "why": "B naturally asks whether the speaker wants the quieter option. A focuses on its own surprise. Both repeat the opening instead of providing wording."
+    },
+    {
+      "id": "D22",
+      "A": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A asks a redundant but intelligible question about the reaction. B treats the sister as something being made. Neither tackles the observation."
+    },
+    {
+      "id": "D23",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "tie",
+      "why": "A asks for an already supplied location and B fixates on the driver. Both misread the scarf and drift into tree leaves."
+    },
+    {
+      "id": "D24",
+      "A": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "pick": "A",
+      "why": "Both invite the speaker to explain the sound. A asks a plausible follow-up about the repair. B asks what stood out after the squeak was identified."
+    }
+  ]
+}

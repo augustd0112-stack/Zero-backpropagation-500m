@@ -1,0 +1,4 @@
+{"stress_tapes": 320, "final_wire_values": 83520, "mismatches": 0}
+{"model": "models/core.npz", "prompt": "What is 13 * (20 - 7)?", "response": "169", "steps_in_reference": 112, "final_wire_values": 400792, "mismatches": 0, "state_sha256": "d44421891d22c7532b1e80baf1c8dfbc73011b5880f651c35e375e13dedf194e", "comparison_seconds": 0.656}
+{"model": "models/core.npz", "prompt": "Passive: the quiet artists draw pictures.", "response": "pictures are drawn by the quiet artists", "steps_in_reference": 110, "final_wire_values": 400792, "mismatches": 0, "state_sha256": "bfb2e8709a7393d24e3458d3226f4e9ccee4b0a6ff06f1452c88409bf0d3efad", "comparison_seconds": 0.684}
+{"model": "models/core.npz", "prompt": "A is taller than B. B is taller than C. Is A taller than C?", "response": "yes", "steps_in_reference": 120, "final_wire_values": 400792, "mismatches": 0, "state_sha256": "f8b5eab6e2648a9f7a23a3cad18cc35dc5a5b8e4978615266d1c6c5e720d4e3d", "comparison_seconds": 1.281}

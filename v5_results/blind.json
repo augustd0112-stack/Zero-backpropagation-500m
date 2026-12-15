@@ -1,0 +1,874 @@
+{
+  "dialogues": [
+    {
+      "id": "D01",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "i somehow volunteered to read the school announcements tomorrow",
+          "A": "What made you pick the school announcements?",
+          "B": "What made you pick the school announcements?"
+        },
+        {
+          "turn": 2,
+          "user": "I'm fine with the microphone. It's the long names I'm worried about.",
+          "A": "What part about the school announcements is worrying you most?",
+          "B": "What part about the school announcements is worrying you most?"
+        },
+        {
+          "turn": 3,
+          "user": "I can talk to the people on the list at lunch today. What do I ask them?",
+          "A": "Hey, I'm thinking of you. No need to reply, but I'm here if you want to talk.",
+          "B": "Hey, I'm thinking of you. No need to reply, but I'm here if you want to talk."
+        },
+        {
+          "turn": 4,
+          "user": "Give me one casual sentence I could use with someone I've never met.",
+          "A": "Hey, could I ask for some help about the school announcements? I would really appreciate it.",
+          "B": "Hey, could I ask for some help about the school announcements? I would really appreciate it."
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I want to write about a rooftop garden that only appears in the fog.",
+          "A": "One way to get started is to try one herb in a pot with drainage. How many hours of sun does the spot get?",
+          "B": "One way to get started is to try one herb in a pot with drainage. How many hours of sun does the spot get?"
+        },
+        {
+          "turn": 2,
+          "user": "A kid finds it while looking for a kite. What might they hear first?",
+          "A": "What about the colors? One way to explore it is to design a tiny garden around two contrasting colors.",
+          "B": "What about the colors? One way to explore it is to design a tiny garden around two contrasting colors."
+        },
+        {
+          "turn": 3,
+          "user": "Let's have the sound come from under a flowerpot.",
+          "A": "Tell me a little more about the flowerpot.",
+          "B": "Tell me a little more about the flowerpot."
+        },
+        {
+          "turn": 4,
+          "user": "Write the first three sentences and stop just before the kid lifts it.",
+          "A": "What stood out about the kid lifts?",
+          "B": "What stood out about the kid lifts?"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Help me plan snacks for the last day of book club.",
+          "A": "Let the main character discover a broken watch between two seconds. Who else wants it, and what would they trade for it?",
+          "B": "A chickpea wrap. Mash canned chickpeas with lemon juice and a pinch of salt. Spread them on a tortilla and add sliced cucumber."
+        },
+        {
+          "turn": 2,
+          "user": "Eight of us are coming. I'd like two small things per person.",
+          "A": "You could read the first page of three books and keep the one that pulls you in. Do you want something light or something absorbing?",
+          "B": "A fruit cup. Cut up two fruits you like. Mix them with a squeeze of lime and a little cinnamon."
+        },
+        {
+          "turn": 3,
+          "user": "I've got ten little rolls and a bag of apples. Each apple makes two snack portions.",
+          "A": "What did it taste like?",
+          "B": "What did it taste like?"
+        },
+        {
+          "turn": 4,
+          "user": "How many apples should I cut if all the rolls go out too? Show me how you got it.",
+          "A": "For snacks, it might be worth trying to plan a picnic with a different texture in every dish. Would that fit your idea?",
+          "B": "For snacks, it might be worth trying to plan a picnic with a different texture in every dish. Would that fit your idea?"
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "My friend and I saw the same movie and she loved the ending.",
+          "A": "What caught your eye about the ending?",
+          "B": "What caught your eye about the ending?"
+        },
+        {
+          "turn": 2,
+          "user": "I thought it was rushed. I don't want to ruin the fun for her though.",
+          "A": "Saying no can feel awkward when you care about the person. Are you worried about disappointing your friend?",
+          "B": "Saying no can feel awkward when you care about the person. Are you worried about disappointing your friend?"
+        },
+        {
+          "turn": 3,
+          "user": "She just texted asking what I thought. I did love the chase on the roof.",
+          "A": "That is closer than I would expect to get to the same movie.",
+          "B": "That is closer than I would expect to get to the same movie."
+        },
+        {
+          "turn": 4,
+          "user": "Help me answer honestly in two short sentences, ending with a question.",
+          "A": "I would tell your friend as soon as you can. Keep the reason simple and offer another way to spend time together.",
+          "B": "I would tell your friend as soon as you can. Keep the reason simple and offer another way to spend time together."
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "We're drawing a logo for a club called Night Readers.",
+          "A": "So you call it Night. What do you want people to notice first about Night?",
+          "B": "So you call it Night. What do you want people to notice first about Night?"
+        },
+        {
+          "turn": 2,
+          "user": "I like the idea of an open book that looks a little like an owl.",
+          "A": "Let the logo discover a silver feather inside a dream. The catch is that taking it home changes one memory.",
+          "B": "Let the logo discover a silver feather inside a dream. The catch is that taking it home changes one memory."
+        },
+        {
+          "turn": 3,
+          "user": "It has to work as a tiny black stamp. What details would you leave out?",
+          "A": "You could read the first page of three books and keep the one that pulls you in. Do you want something light or something absorbing?",
+          "B": "You could read the first page of three books and keep the one that pulls you in. Do you want something light or something absorbing?"
+        },
+        {
+          "turn": 4,
+          "user": "Talk me through sketching a simpler version in three steps.",
+          "A": "Choose one object and block in its shape. Then add just the largest areas of light and shadow. Finally, step back to check the balance.",
+          "B": "You could pick one short chapter to read before bed."
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "How can it be winter here and summer somewhere else?",
+          "A": "One thing about summer is that a shady spot under a tree moves as the afternoon passes. Which interests you more, the long evenings or the change of pace?",
+          "B": "One thing about summer is that a shady spot under a tree moves as the afternoon passes. Which interests you more, the long evenings or the change of pace?"
+        },
+        {
+          "turn": 2,
+          "user": "I used to think Earth just got closer to the sun in summer.",
+          "A": "What do you remember most clearly?",
+          "B": "What do you remember most clearly?"
+        },
+        {
+          "turn": 3,
+          "user": "Can I use a ball and a lamp to picture what's really going on?",
+          "A": "What about the long evenings? One possibility is that an extra hour of daylight can lead to time for a new evening ritual.",
+          "B": "What about the long evenings? One possibility is that an extra hour of daylight can lead to time for a new evening ritual."
+        },
+        {
+          "turn": 4,
+          "user": "As I move the ball around the lamp, which way should its axis point?",
+          "A": "What about the long evenings? It might be worth trying to plan an afternoon around a favorite summer sound.",
+          "B": "What about the long evenings? It might be worth trying to plan an afternoon around a favorite summer sound."
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I promised to water Nina's plants and feed Jay's rabbit on Saturday.",
+          "A": "When did you first notice that?",
+          "B": "When did you first notice that?"
+        },
+        {
+          "turn": 2,
+          "user": "The plants are in the morning and the rabbit gets fed at dusk.",
+          "A": "A pet with strong opinions can change the routine of a whole household.",
+          "B": "A pet with strong opinions can change the routine of a whole household."
+        },
+        {
+          "turn": 3,
+          "user": "Jay will be back early so he's handling the rabbit. Nina also needs her mail brought in.",
+          "A": "What happened after that with her mail?",
+          "B": "What happened after that with her mail?"
+        },
+        {
+          "turn": 4,
+          "user": "Can you make me a checklist of just the things I still have to do?",
+          "A": "You might mock up one small section before committing to the whole thing. What would a successful first attempt look like?",
+          "B": "You might mock up one small section before committing to the whole thing. What would a successful first attempt look like?"
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "What's a good way to give someone a hint without spoiling a riddle?",
+          "A": "What do you like most about logic puzzles?",
+          "B": "What do you like most about logic puzzles?"
+        },
+        {
+          "turn": 2,
+          "user": "The answer to mine is an echo. The person guessing keeps thinking of a shadow.",
+          "A": "What made you pick the shadow?",
+          "B": "What made you pick the shadow?"
+        },
+        {
+          "turn": 3,
+          "user": "They're getting closer. They just guessed a recording.",
+          "A": "What stood out about the recording?",
+          "B": "What stood out about the recording?"
+        },
+        {
+          "turn": 4,
+          "user": "Write one gentle hint without using echo, sound or voice.",
+          "A": "Did you find another way to solve it?",
+          "B": "Did you find another way to solve it?"
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "We lost the final by one point and I'm still annoyed.",
+          "A": "That sounds frustrating. What was the part that got to you?",
+          "B": "That sounds frustrating. What was the part that got to you?"
+        },
+        {
+          "turn": 2,
+          "user": "I actually played pretty well. I just don't want to hear about next season yet.",
+          "A": "Go ahead. How did it start?",
+          "B": "Go ahead. How did it start?"
+        },
+        {
+          "turn": 3,
+          "user": "Can you help me think of something to say to our captain? She looked crushed.",
+          "A": "Hey, can we talk about the final? Let me know when you have a minute.",
+          "B": "Hey, can we talk about the final? Let me know when you have a minute."
+        },
+        {
+          "turn": 4,
+          "user": "Keep it about how she made everyone feel included this year.",
+          "A": "Hey, can we talk about the final? Let me know when you have a minute.",
+          "B": "Hey, can we talk about the final? Let me know when you have a minute."
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "What does it mean if someone says they're on the fence?",
+          "A": "I'm not sure about if says fence yet. What would you like me to know about it?",
+          "B": "I'm not sure about if says fence yet. What would you like me to know about it?"
+        },
+        {
+          "turn": 2,
+          "user": "Is it basically the same as saying no?",
+          "A": "So there's a connection between if says fence and same. How does that work?",
+          "B": "So there's a connection between if says fence and same. How does that work?"
+        },
+        {
+          "turn": 3,
+          "user": "I'm deciding whether to be in the school play or help backstage.",
+          "A": "What was class like today?",
+          "B": "What was class like today?"
+        },
+        {
+          "turn": 4,
+          "user": "Show me how I'd use that phrase in a sentence about my choice.",
+          "A": "Hey, can we talk about the fence? Let me know when you have a minute.",
+          "B": "Hey, can we talk about the fence? Let me know when you have a minute."
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "In my comic there's a town called Pine Bay with a post office in a tree.",
+          "A": "So you call it Pine. What do you want people to notice first about Pine?",
+          "B": "So you call it Pine. What do you want people to notice first about Pine?"
+        },
+        {
+          "turn": 2,
+          "user": "The postmaster is a crow named Ink. Who could deliver mail underwater?",
+          "A": "A detail about the ocean is that a wave can travel a long distance while a floating object mostly bobs in place. What matters more to you, the creatures near the surface or the mysteries of the depths?",
+          "B": "A detail about the ocean is that a wave can travel a long distance while a floating object mostly bobs in place. What matters more to you, the creatures near the surface or the mysteries of the depths?"
+        },
+        {
+          "turn": 3,
+          "user": "I'll use a turtle named Pearl. Actually, let's call the town Reed Bay.",
+          "A": "Pearl is a fun name for a turtle. What is Pearl like?",
+          "B": "Pearl is a fun name for a turtle. What is Pearl like?"
+        },
+        {
+          "turn": 4,
+          "user": "Can you recap the town name, where the post office is and who does each job?",
+          "A": "Unknown",
+          "B": "Unknown"
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I'd like to get better at keeping a steady beat.",
+          "A": "Was it close?",
+          "B": "Was it close?"
+        },
+        {
+          "turn": 2,
+          "user": "I can tap on my knees but I don't have drums or a metronome.",
+          "A": "To get better at keeping a steady beat, I would start by working out which part actually needs the missing piece. What is the smallest version you could try?",
+          "B": "To get better at keeping a steady beat, I would start by working out which part actually needs the missing piece. What is the smallest version you could try?"
+        },
+        {
+          "turn": 3,
+          "user": "I do have a clock that ticks every second.",
+          "A": "What stood out about the clock?",
+          "B": "What stood out about the clock?"
+        },
+        {
+          "turn": 4,
+          "user": "What's a one minute exercise I could try right now with that clock?",
+          "A": "I can see why you feel that way. Playing a difficult passage slowly can make it easier to hear where the rhythm slips.",
+          "B": "I can see why you feel that way. Playing a difficult passage slowly can make it easier to hear where the rhythm slips."
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "My cousin and I have an hour for a walk before lunch.",
+          "A": "What was their reaction?",
+          "B": "What was their reaction?"
+        },
+        {
+          "turn": 2,
+          "user": "The hill loop takes 55 minutes and the lake loop takes 35.",
+          "A": "What was the water like?",
+          "B": "What was the water like?"
+        },
+        {
+          "turn": 3,
+          "user": "We want to stop somewhere for 15 minutes to draw.",
+          "A": "With 15 minutes, I would draw the nearest object without looking at the paper. What do you like to draw?",
+          "B": "With 15 minutes, I would draw the nearest object without looking at the paper. What do you like to draw?"
+        },
+        {
+          "turn": 4,
+          "user": "Which loop fits, and how much time would we have to spare?",
+          "A": "What about the shapes? It might be worth trying to draw a shoe without lifting your pencil.",
+          "B": "What about the shapes? It might be worth trying to draw a shoe without lifting your pencil."
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Can you help me review a game where you play as a lost suitcase?",
+          "A": "I'd record the cues and leave a pause for each of your lines. That can help you make each cue trigger the right line.",
+          "B": "Color hunt. Pick a color and find five things in different shades of it. Arrange the colors from light to dark in your mind."
+        },
+        {
+          "turn": 2,
+          "user": "The puzzles are clever but the airport music repeats every twenty seconds.",
+          "A": "To save time, you could practice just the first line after each cue.",
+          "B": "To save time, you could practice just the first line after each cue. Which bit feels hardest to remember?"
+        },
+        {
+          "turn": 3,
+          "user": "I want the review to sound like the suitcase wrote it.",
+          "A": "What does the main character want?",
+          "B": "What does the main character want?"
+        },
+        {
+          "turn": 4,
+          "user": "Give me a two sentence version with a compliment and a complaint.",
+          "A": "What stood out about the complaint?",
+          "B": "What stood out about the complaint?"
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I want to write down my aunt's pancake recipe but she measures everything by eye.",
+          "A": "One way to get started is to try a small batch before making enough for everyone. What ingredients are on hand?",
+          "B": "One way to get started is to try a small batch before making enough for everyone. What ingredients are on hand?"
+        },
+        {
+          "turn": 2,
+          "user": "She'll let me watch the next batch. What's worth writing down?",
+          "A": "What about following a recipe? One way to explore it is to plan a meal with something creamy and something crunchy.",
+          "B": "What about following a recipe? One way to explore it is to plan a meal with something creamy and something crunchy."
+        },
+        {
+          "turn": 3,
+          "user": "She doesn't want to pause to measure things for me.",
+          "A": "I would write one scene where two people want different things. Do you have a character in mind?",
+          "B": "I would write one scene where two people want different things. Do you have a character in mind?"
+        },
+        {
+          "turn": 4,
+          "user": "Can you make a blank note template I can fill in as she cooks? Four lines max.",
+          "A": "What about following a recipe? It might be worth trying to plan a meal with something creamy and something crunchy.",
+          "B": "What about following a recipe? It might be worth trying to plan a meal with something creamy and something crunchy."
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "My teammate replied with just 'fine' and now I think he's mad.",
+          "A": "That sounds frustrating. What was the part that got to you?",
+          "B": "That sounds frustrating. What was the part that got to you?"
+        },
+        {
+          "turn": 2,
+          "user": "We were talking about switching which part of the presentation we each do.",
+          "A": "How did the audience react?",
+          "B": "How did the audience react?"
+        },
+        {
+          "turn": 3,
+          "user": "Maybe he was in a hurry. I really can't tell.",
+          "A": "What stood out about the hurry?",
+          "B": "What stood out about the hurry?"
+        },
+        {
+          "turn": 4,
+          "user": "What could I text to check that the switch works for him without guessing his mood?",
+          "A": "Hey, I've been thinking about what happened. Can we talk it over?",
+          "B": "Hey, I've been thinking about what happened. Can we talk it over?"
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I keep mixing up the mean and the median.",
+          "A": "I think I misread that. You mean the median, right?",
+          "B": "I think I misread that. You mean the median, right?"
+        },
+        {
+          "turn": 2,
+          "user": "Say I have three words with lengths 2, 3 and 10.",
+          "A": "Go on. How did that turn out?",
+          "B": "Go on. How did that turn out?"
+        },
+        {
+          "turn": 3,
+          "user": "Could you find both values and show me where each comes from?",
+          "A": "As an experiment, you could move the word only through a short sentence.",
+          "B": "As an experiment, you could move the word only through a short sentence."
+        },
+        {
+          "turn": 4,
+          "user": "What if that last word had 16 letters instead? Which value stays the same and why?",
+          "A": "Hey, can we talk about the mean? Could we pick another day?",
+          "B": "Hey, can we talk about the mean? Could we pick another day?"
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Can we do a scene set in an elevator stuck between the moon and Earth?",
+          "A": "I'd write one scene where two people want different things. That can help you get a first draft moving without planning every detail.",
+          "B": "I'd write one scene where two people want different things. That can help you get a first draft moving without planning every detail."
+        },
+        {
+          "turn": 2,
+          "user": "You're the operator and I'm the passenger. Tell me why we've stopped.",
+          "A": "Tell me a little more about the passenger.",
+          "B": "Tell me a little more about the passenger."
+        },
+        {
+          "turn": 3,
+          "user": "I press the button marked Tuesday. Stay in character and tell me what happens.",
+          "A": "Let the tuesday discover a sealed envelope at the end of the road. Who else wants it, and what would they trade for it?",
+          "B": "Let the tuesday discover a sealed envelope at the end of the road. Who else wants it, and what would they trade for it?"
+        },
+        {
+          "turn": 4,
+          "user": "Pause the scene. Suggest two possible titles that refer to that button.",
+          "A": "The tuesday and the button, the silent tuesday",
+          "B": "The tuesday and the button, the silent tuesday"
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I came home from practice with somebody else's sneakers by mistake.",
+          "A": "Tell me what you want to finish first.",
+          "B": "Which part are you working on?"
+        },
+        {
+          "turn": 2,
+          "user": "They're white with a green stripe. Mine look the same but have blue laces.",
+          "A": "That changes the picture. What are you leaning toward now?",
+          "B": "That changes the picture. What are you leaning toward now?"
+        },
+        {
+          "turn": 3,
+          "user": "I'll bring them back to the gym before tomorrow's practice.",
+          "A": "Choose one small result. Then work on that one thing without switching tasks. Finally, note the next step for later.",
+          "B": "Back to building a skill. One possibility is that a small change in what you practice can lead to a better sense of which part is difficult. Which would you pick, steady repetition or new challenges?"
+        },
+        {
+          "turn": 4,
+          "user": "Write a short team chat message that says sorry and explains how to tell the pairs apart.",
+          "A": "I'm sorry about the green stripe.",
+          "B": "I'm sorry about the green stripe."
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I'm trying to make a reading spot in my room.",
+          "A": "One way to get started is to mock up one small section before committing to the whole thing. What would a successful first attempt look like?",
+          "B": "One way to get started is to mock up one small section before committing to the whole thing. What would a successful first attempt look like?"
+        },
+        {
+          "turn": 2,
+          "user": "I can use the chair next to the window or the beanbag by the door.",
+          "A": "What stood out about the door?",
+          "B": "What stood out about the door?"
+        },
+        {
+          "turn": 3,
+          "user": "There's good light by the window, but I keep looking out and losing my place.",
+          "A": "You can feel good about one part and still be unsure about the rest. Which part keeps coming to mind?",
+          "B": "You can feel good about one part and still be unsure about the rest. Which part keeps coming to mind?"
+        },
+        {
+          "turn": 4,
+          "user": "What's one small change I can try with the chair before giving up on it?",
+          "A": "You could mock up one small section before committing to the whole thing. What would a successful first attempt look like?",
+          "B": "You could mock up one small section before committing to the whole thing. What would a successful first attempt look like?"
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "We're doing a postcard exchange in art class.",
+          "A": "What was class like today?",
+          "B": "What was class like today?"
+        },
+        {
+          "turn": 2,
+          "user": "My partner likes sea creatures and I can barely draw a fish.",
+          "A": "What are you trying to capture?",
+          "B": "What are you trying to capture?"
+        },
+        {
+          "turn": 3,
+          "user": "I've got a blue marker, a pencil and a round lid to trace.",
+          "A": "What stood out about the round lid?",
+          "B": "What stood out about the round lid?"
+        },
+        {
+          "turn": 4,
+          "user": "Could you talk me through a jellyfish design using just those things?",
+          "A": "A detail about design is that a handle can tell you how to open a door without any words. Which would you rather explore, the way something looks or the way it feels to use?",
+          "B": "A detail about design is that a handle can tell you how to open a door without any words. Which would you rather explore, the way something looks or the way it feels to use?"
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "My cousin says goldfish forget everything after three seconds. Really?",
+          "A": "One thing about fish is that a turn by a group of fish can make their sides flash together. Which interests you more, the patterns on their bodies or the way they move together?",
+          "B": "One thing about fish is that a turn by a group of fish can make their sides flash together. Which interests you more, the patterns on their bodies or the way they move together?"
+        },
+        {
+          "turn": 2,
+          "user": "How could anyone even tell what a fish remembers?",
+          "A": "For fish, one way to explore it is to draw a school of fish turning around an obstacle.",
+          "B": "For fish, one way to explore it is to draw a school of fish turning around an obstacle."
+        },
+        {
+          "turn": 3,
+          "user": "Suppose a fish learned to go to a certain color for food.",
+          "A": "If a fish learned to go to a certain color for food, I would start with the everyday consequences. One thing that could change is bold contrasts.",
+          "B": "If a fish learned to go to a certain color for food, I would start with the everyday consequences. One thing that could change is bold contrasts."
+        },
+        {
+          "turn": 4,
+          "user": "What would you look for the next day to see if it remembered the color instead of the location?",
+          "A": "Unknown",
+          "B": "Unknown"
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Our teacher loved my poster and I forgot to mention Sam helped.",
+          "A": "Sounds like your poster made an impression. What was class like today?",
+          "B": "Sounds like your poster made an impression. What was class like today?"
+        },
+        {
+          "turn": 2,
+          "user": "Sam came up with the title and I did the artwork.",
+          "A": "What are you trying to capture?",
+          "B": "What are you trying to capture?"
+        },
+        {
+          "turn": 3,
+          "user": "It feels awkward bringing it up a day later.",
+          "A": "I can see why you'd want to disappear for a second. How did your teacher react?",
+          "B": "I can see why you'd want to disappear for a second. How did your teacher react?"
+        },
+        {
+          "turn": 4,
+          "user": "Draft a quick note to the teacher that gives Sam credit for the right part.",
+          "A": "Thank you so much for the teacher loved.",
+          "B": "Thank you so much for the teacher loved."
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Help me write a little poem about a laundromat.",
+          "A": "Past the horizon, the laundromat waits, the echo returns, soft as a footstep at the end of the road.",
+          "B": "Past the horizon, the laundromat waits, the echo returns, soft as a footstep at the end of the road."
+        },
+        {
+          "turn": 2,
+          "user": "I want it to sound like the machines going round.",
+          "A": "One way to get started is to write one scene where two people want different things. Do you have a character in mind?",
+          "B": "One way to get started is to write one scene where two people want different things. Do you have a character in mind?"
+        },
+        {
+          "turn": 3,
+          "user": "There's also a single red sock thumping against the glass.",
+          "A": "Tell me a little more about the glass.",
+          "B": "Tell me a little more about the glass."
+        },
+        {
+          "turn": 4,
+          "user": "Try four lines with the same first and last line. Include the sock.",
+          "A": "Tell me a little more about the sock.",
+          "B": "Tell me a little more about the sock."
+        }
+      ]
+    },
+    {
+      "id": "D25",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I have a whole drawer full of birthday cards.",
+          "A": "What was the reaction?",
+          "B": "What was the reaction?"
+        },
+        {
+          "turn": 2,
+          "user": "I don't want to throw away the ones with little stories written inside.",
+          "A": "What does the main character want?",
+          "B": "What does the main character want?"
+        },
+        {
+          "turn": 3,
+          "user": "I have room for about ten and maybe thirty have stories. I can take photos.",
+          "A": "How did you settle on that plan?",
+          "B": "How did you settle on that plan?"
+        },
+        {
+          "turn": 4,
+          "user": "How could I pick the ten originals to keep without reading everything three times?",
+          "A": "A detail about photography is that a puddle can put the whole skyline at your feet.",
+          "B": "A detail about photography is that a puddle can put the whole skyline at your feet."
+        }
+      ]
+    },
+    {
+      "id": "D26",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Can you plan a quick warmup for our drawing group?",
+          "A": "Choose one object and block in its shape. Then add just the largest areas of light and shadow. Finally, step back to check the balance.",
+          "B": "To save time, I'd draw the nearest object without looking at the paper."
+        },
+        {
+          "turn": 2,
+          "user": "We have 12 minutes, six people and a pile of old magazines.",
+          "A": "3 minutes to start. Choose one object and block in its shape. Then take 6 minutes to add just the largest areas of light and shadow. Use the last 3 minutes to step back to check the balance.",
+          "B": "With 12 minutes, you could draw the nearest object without looking at the paper."
+        },
+        {
+          "turn": 3,
+          "user": "Actually we started late, so now we have seven minutes including cleanup.",
+          "A": "1 minute to start. Choose one object and block in its shape. Then take 5 minutes to add just the largest areas of light and shadow. Use the last 1 minute to step back to check the balance.",
+          "B": "That changes the picture. How did it turn out?"
+        },
+        {
+          "turn": 4,
+          "user": "Give me a schedule I can read out loud with no cutting or gluing.",
+          "A": "1 minute to start. Choose one object and block in its shape. Then take 5 minutes to add just the largest areas of light and shadow. Use the last 1 minute to step back to check the balance.",
+          "B": "What has kept you reading?"
+        }
+      ]
+    },
+    {
+      "id": "D27",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "My photo made it into the school calendar!",
+          "A": "Congratulations! Who did you tell first?",
+          "B": "Congratulations! Who did you tell first?"
+        },
+        {
+          "turn": 2,
+          "user": "It's a closeup of a snail and they picked it for March.",
+          "A": "What stood out about the snail?",
+          "B": "What stood out about the snail?"
+        },
+        {
+          "turn": 3,
+          "user": "I want to tell my grandma. She's the one who noticed the snail first.",
+          "A": "Hey Grandma, can we talk about the photo? Let me know when you have a minute.",
+          "B": "Hey Grandma, can we talk about the photo? Let me know when you have a minute."
+        },
+        {
+          "turn": 4,
+          "user": "Can you make it a playful thank you that mentions which month to look for?",
+          "A": "Hey Grandma, thank you so much for the photo. I owe you a snack at the very least.",
+          "B": "Hey Grandma, thank you so much for the photo. I owe you a snack at the very least."
+        }
+      ]
+    },
+    {
+      "id": "D28",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I'm inviting the new kid to eat lunch with us.",
+          "A": "What did it taste like?",
+          "B": "What did it taste like?"
+        },
+        {
+          "turn": 2,
+          "user": "Our usual table gets pretty loud and he said he likes quiet places.",
+          "A": "What stood out about your usual table gets?",
+          "B": "What stood out about your usual table gets?"
+        },
+        {
+          "turn": 3,
+          "user": "A couple of us could sit out in the courtyard instead.",
+          "A": "That changes the picture. What are you leaning toward now?",
+          "B": "That changes the picture. What are you leaning toward now?"
+        },
+        {
+          "turn": 4,
+          "user": "How can I offer that option without making him feel like he's putting us out?",
+          "A": "You might mock up one small section before committing to the whole thing. That can help you find out what needs changing while it is easy to change.",
+          "B": "You might mock up one small section before committing to the whole thing. That can help you find out what needs changing while it is easy to change."
+        }
+      ]
+    },
+    {
+      "id": "D29",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "Let's play a guessing game. I have something in a box.",
+          "A": "What is the part that keeps you coming back?",
+          "B": "What is the part that keeps you coming back?"
+        },
+        {
+          "turn": 2,
+          "user": "It's smaller than a tennis ball, made of metal and has a hole in it.",
+          "A": "You made the hole yourself? What was the trickiest part to get right?",
+          "B": "You made the hole yourself? What was the trickiest part to get right?"
+        },
+        {
+          "turn": 3,
+          "user": "I just realized 'metal' was wrong. It's plastic, and I use it when I sew.",
+          "A": "What do you think changed?",
+          "B": "What do you think changed?"
+        },
+        {
+          "turn": 4,
+          "user": "Give me your best guess and one question that would help check it.",
+          "A": "Sounds like your best guess made an impression. What made it stand out for you?",
+          "B": "Sounds like your best guess made an impression. What made it stand out for you?"
+        }
+      ]
+    },
+    {
+      "id": "D30",
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I'm keeping a notebook of birds I see from my kitchen.",
+          "A": "What was it doing?",
+          "B": "What was it doing?"
+        },
+        {
+          "turn": 2,
+          "user": "This morning there were three crows at eight and two robins at nine.",
+          "A": "Did it seem to notice you?",
+          "B": "Did it seem to notice you?"
+        },
+        {
+          "turn": 3,
+          "user": "One correction, those first birds were ravens. At noon I saw another robin.",
+          "A": "Did it seem to notice you?",
+          "B": "Did it seem to notice you?"
+        },
+        {
+          "turn": 4,
+          "user": "List the sightings in time order and give me a total count of birds seen, counting each sighting.",
+          "A": "What caught your eye about the total count?",
+          "B": "What caught your eye about the total count?"
+        }
+      ]
+    }
+  ]
+}

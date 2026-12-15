@@ -1,0 +1,1325 @@
+{
+  "summary": {
+    "turns": 295,
+    "dialogs": 67,
+    "mismatches": 0,
+    "median_sparse_ms": 24.341800000001967,
+    "median_dense_ms": 160.638100000142
+  },
+  "records": [
+    [
+      [
+        "My code is winter.",
+        "Noted. Your code is winter."
+      ],
+      [
+        "My dog is Ben.",
+        "Ben is a great name for a dog. How did you pick the name Ben?"
+      ],
+      [
+        "Change my code to violet.",
+        "Updated. Your code is violet."
+      ],
+      [
+        "What was my code before?",
+        "Winter"
+      ],
+      [
+        "What is my code?",
+        "Violet"
+      ]
+    ],
+    [
+      [
+        "The term solval means clouds in winter.",
+        "I'll remember that solval means clouds in winter."
+      ],
+      [
+        "What does solval mean?",
+        "Clouds in winter"
+      ]
+    ],
+    [
+      [
+        "Rin has a drum. Sid has a notebook.",
+        "Tell me a little more about the notebook."
+      ],
+      [
+        "Sid and Rin trade items.",
+        "Go on. How did that turn out?"
+      ],
+      [
+        "Who has the drum?",
+        "Sid"
+      ],
+      [
+        "What does Rin have?",
+        "Notebook"
+      ]
+    ],
+    [
+      [
+        "Sort alphabetically: blossom leaf petal apple blossom",
+        "Apple blossom blossom leaf petal"
+      ],
+      [
+        "How many times does l appear in lollipop?",
+        "3"
+      ],
+      [
+        "How many consonants in sleeping?",
+        "5"
+      ]
+    ],
+    [
+      [
+        "What is the square root of 841?",
+        "29"
+      ],
+      [
+        "What is the square root of 30?",
+        "Square root of 30"
+      ],
+      [
+        "How many minutes are in 5 days?",
+        "7200 minutes"
+      ]
+    ],
+    [
+      [
+        "My name is Rowan",
+        "Nice to meet you, Rowan! How is your day going?"
+      ],
+      [
+        "What is your name?",
+        "You can call me Zero-backpropagation-500m V5. I can follow a topic, remember details and work through ideas. What would you like to explore?"
+      ],
+      [
+        "What is my name?",
+        "You asked me to call you Rowan."
+      ],
+      [
+        "Call me Fox now.",
+        "Nice to meet you, Fox! How are things going today?"
+      ],
+      [
+        "How are you?",
+        "I'm ready to chat. How is your day going?"
+      ]
+    ],
+    [
+      [
+        "I have to move to a different school tomorrow.",
+        "How did you settle on that plan?"
+      ],
+      [
+        "I just want to vent.",
+        "Okay. I'll listen."
+      ],
+      [
+        "I have known my class for years.",
+        "Is that typical for your school?"
+      ],
+      [
+        "thanks for listening",
+        "You're welcome!"
+      ]
+    ],
+    [
+      [
+        "I have some paint left.",
+        "What are you trying to capture?"
+      ],
+      [
+        "I used up 8 liters and have 6 left. How much did I have originally?",
+        "14"
+      ]
+    ],
+    [
+      [
+        "Zaina is older than Piri. Piri is older than Dara.",
+        "Got it. I'll keep that relationship in mind."
+      ],
+      [
+        "Which of Dara and Zaina is younger?",
+        "Dara"
+      ],
+      [
+        "Is Zaina older than Dara?",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "I walk north 3 steps, turn right and walk 4 steps. How far am I from the starting point?",
+        "5"
+      ]
+    ],
+    [
+      [
+        "(4 + 19) * (6 - 2)",
+        "92"
+      ],
+      [
+        "add 11",
+        "103"
+      ],
+      [
+        "double that",
+        "206"
+      ]
+    ],
+    [
+      [
+        "I need ideas for a story about a castle.",
+        "Let the castle discover a brass key under the floorboards. Who else wants it, and what would they trade for it?"
+      ],
+      [
+        "how should it end?",
+        "When I looked back, the castle had vanished. All I had left was a brass key."
+      ]
+    ],
+    [
+      [
+        "I am planning to build a robot.",
+        "Pick one function to test. Then try a simple version using what you have. Finally, record what worked and what changed."
+      ],
+      [
+        "It should carry my lunch.",
+        "What did it taste like?"
+      ],
+      [
+        "What is my project?",
+        "I don't have your goal yet. What should I remember about project?"
+      ]
+    ],
+    [
+      [
+        "Is there a comet in the sky?",
+        "One thing about astronomy is that looking farther into space also means seeing light from farther back in time. Which interests you more, the sheer distances or the things you can see from home?"
+      ],
+      [
+        "I have a cat called Jupiter",
+        "Jupiter is a great name for a cat. How did you pick the name Jupiter?"
+      ],
+      [
+        "Can you make up a story about it?",
+        "At dawn, I found a sealed envelope at the end of the road. When I touched it, Jupiter began to glow. A tiny map appeared on the window. Its only label was my name."
+      ],
+      [
+        "what next?",
+        "I followed Jupiter past the horizon. Someone was waiting there. They held a sealed envelope and asked if I wanted to start again."
+      ]
+    ],
+    [
+      [
+        "hey how are you doing",
+        "Hi! I'm ready to chat. How is your day going?"
+      ],
+      [
+        "had a long day at school",
+        "What took the most out of you?"
+      ],
+      [
+        "im too tired to finish my project",
+        "You sound worn out. Do you have a chance to slow down now?"
+      ],
+      [
+        "can you just listen",
+        "Okay. Take your time."
+      ],
+      [
+        "my friends did not even show up",
+        "I follow."
+      ],
+      [
+        "thanks",
+        "You're welcome!"
+      ]
+    ],
+    [
+      [
+        "I won a tournament today!",
+        "Congratulations! Who did you tell first?"
+      ],
+      [
+        "we were tied and I hit the last shot",
+        "How did that go with the last shot?"
+      ],
+      [
+        "my whole team started cheering",
+        "What part do you usually play?"
+      ],
+      [
+        "I am really proud",
+        "Congratulations! Who did you tell first?"
+      ]
+    ],
+    [
+      [
+        "I think I am going to build my own PC",
+        "One way to get started is to check what is actually slowing down during your usual workload. What do you mostly run on it?"
+      ],
+      [
+        "I have two GPUs",
+        "What are you running on it?"
+      ],
+      [
+        "what do you think?",
+        "For graphics cards, I'd explore smooth motion first. Many pixels in a picture can be shaded independently at the same time. What do you think?"
+      ],
+      [
+        "would you pick speed or power?",
+        "Between speed and power, what would make one a better fit for you?"
+      ]
+    ],
+    [
+      [
+        "I chose the boat because I wanted to see the island",
+        "That helps explain your decision. Would you feel differently about the island without that?"
+      ],
+      [
+        "We met my brother on the beach.",
+        "What caught your eye about the beach?"
+      ],
+      [
+        "why did I choose the boat?",
+        "You said it was because you wanted to see the island."
+      ]
+    ],
+    [
+      [
+        "The train is faster but the bus is cheaper",
+        "Bus and train have different strengths. What matters most to you?"
+      ],
+      [
+        "I care about cost",
+        "For cost, I would lean toward bus. You said bus was cheaper."
+      ],
+      [
+        "why?",
+        "You put cost first. Bus was the one you described as cheaper, so I picked bus."
+      ],
+      [
+        "What about speed?",
+        "Train"
+      ]
+    ],
+    [
+      [
+        "I need help choosing between hiking or swimming",
+        "Between hiking and swimming, what would make one a better fit for you?"
+      ],
+      [
+        "I love being in water",
+        "What do you like most about being in water?"
+      ],
+      [
+        "what about you?",
+        "I would go with the little signs of care. Remembering a small preference can show someone that you were listening."
+      ]
+    ],
+    [
+      [
+        "I was so nervous to present",
+        "Speaking in front of people can feel like a lot. Which part are you most worried about?"
+      ],
+      [
+        "it turned out great though",
+        "That must have been a relief. What changed?"
+      ],
+      [
+        "my friend helped with the slides",
+        "It sounds like your friend came through for you. Did that make it easier?"
+      ],
+      [
+        "now I just need a break",
+        "It sounds like you could use a little time to yourself."
+      ]
+    ],
+    [
+      [
+        "I am thinking about writing a story",
+        "Let the main character discover a sealed envelope at the end of the road. Who else wants it, and what would they trade for it?"
+      ],
+      [
+        "It is about a boy who can read minds",
+        "What role does the boy play in the story?"
+      ],
+      [
+        "what if he forgets how to do it?",
+        "Let the main character discover a sealed envelope at the end of the road. The catch is that taking it home changes one memory."
+      ],
+      [
+        "what should I name the story?",
+        "The secret at the end of the road"
+      ]
+    ],
+    [
+      [
+        "my cat is named Sky",
+        "Sky is a fun name for a cat. What is Sky like?"
+      ],
+      [
+        "she likes playing with paper",
+        "Does Sky do that often?"
+      ],
+      [
+        "why does she do that?",
+        "You mentioned that Sky likes playing with paper. I do not know the cause yet. What changes just before it happens?"
+      ],
+      [
+        "what did I tell you about Sky?",
+        "Sky likes playing with paper."
+      ]
+    ],
+    [
+      [
+        "I like making games",
+        "What draws you to making games, exploring a world or mastering a challenge?"
+      ],
+      [
+        "the first one",
+        "Let's focus on exploring a world. The same jump can feel different when the camera follows it differently."
+      ],
+      [
+        "why?",
+        "A small choice with a visible consequence can lead to a stronger sense of involvement. As an experiment, you could invent a game where the goal changes halfway through."
+      ],
+      [
+        "can you give me an example?",
+        "Take video games. Imagine a game rewarded noticing small changes instead of moving quickly."
+      ]
+    ],
+    [
+      [
+        "Hi my name is Finley",
+        "Hi, Finley! How is your day going?"
+      ],
+      [
+        "I like music",
+        "What draws you to music, a melody you remember or a beat you can feel?"
+      ],
+      [
+        "What did I say I like?",
+        "You like music."
+      ],
+      [
+        "I changed my mind actually I like art now",
+        "Thanks for correcting me. For something you like, I'll remember art."
+      ],
+      [
+        "What is my name?",
+        "You asked me to call you Finley."
+      ]
+    ],
+    [
+      [
+        "I bought a new game yesterday",
+        "What is the part that keeps you coming back?"
+      ],
+      [
+        "definitely a good surprise",
+        "A detail about video games is that the same jump can feel different when the camera follows it differently."
+      ],
+      [
+        "i tried playing with my cousin but we couldnt figure it out",
+        "What part did you get stuck on?"
+      ],
+      [
+        "oh well lol",
+        "Now I can picture the new game. Did they find it funny too?"
+      ]
+    ],
+    [
+      [
+        "i had such a fun day",
+        "That sounds like a really good moment. What made it stand out for you?"
+      ],
+      [
+        "Guess what happened",
+        "You've got my attention. What happened?"
+      ],
+      [
+        "My friend showed up early for once",
+        "Did you two have anything planned?"
+      ],
+      [
+        "we went for a bike ride",
+        "Where do you usually go?"
+      ]
+    ],
+    [
+      [
+        "i want to chat about anything",
+        "Imagine a town with no cars. The roads could become gardens. How would people move heavy things?"
+      ],
+      [
+        "can you tell me a story about a dog?",
+        "At dawn, I found a sealed envelope at the end of the road. When I touched it, the dog began to glow. A tiny map appeared on the window. Its only label was my name."
+      ],
+      [
+        "that was weird lol",
+        "Now I can picture the dog. Did anyone else see it?"
+      ],
+      [
+        "what if dogs could talk?",
+        "Let the dog discover a sealed envelope at the end of the road. The catch is that taking it home changes one memory."
+      ]
+    ],
+    [
+      [
+        "Hi, my name is Wrenley.",
+        "Hi, Wrenley! How is your day going?"
+      ],
+      [
+        "I like taking photos.",
+        "What draws you to taking photos, the light or the moment you capture?"
+      ],
+      [
+        "the first one",
+        "Let's focus on the light. A puddle can put the whole skyline at your feet."
+      ],
+      [
+        "what is my name?",
+        "You asked me to call you Wrenley."
+      ],
+      [
+        "What is 87 + 6?",
+        "93"
+      ]
+    ],
+    [
+      [
+        "What is the capital of France?",
+        "Paris"
+      ],
+      [
+        "what is 3 times 9?",
+        "27"
+      ],
+      [
+        "add 7",
+        "34"
+      ],
+      [
+        "double it",
+        "68"
+      ]
+    ],
+    [
+      [
+        "A is a bird. All birds are red.",
+        "I will keep that rule in mind."
+      ],
+      [
+        "Is A red?",
+        "Yes"
+      ],
+      [
+        "Why?",
+        "A is bird. Bird implies red. Therefore a is red."
+      ]
+    ],
+    [
+      [
+        "Echo is a glider. All gliders are nimble. No nimble things are heavy.",
+        "I will keep that rule in mind."
+      ],
+      [
+        "Is Echo heavy?",
+        "No"
+      ]
+    ],
+    [
+      [
+        "I walked 5 steps north and 12 steps east. How far am I from my starting point?",
+        "13"
+      ],
+      [
+        "What time is 95 minutes after 2:10 pm?",
+        "3:45 pm"
+      ],
+      [
+        "What weekday is 12 days after Thursday?",
+        "Tuesday"
+      ]
+    ],
+    [
+      [
+        "I have 4 bags with 8 apples each. I give away 5. How many are left?",
+        "27"
+      ],
+      [
+        "what is 18 percent of 150?",
+        "27"
+      ],
+      [
+        "double that",
+        "54"
+      ]
+    ],
+    [
+      [
+        "hi",
+        "Hi! How is your day going?"
+      ],
+      [
+        "today was kind of a mess",
+        "How did that go with the mess?"
+      ],
+      [
+        "we missed the bus",
+        "It sounds like the bus holds a lot of memories. What do you picture first?"
+      ],
+      [
+        "then my dad came to pick me up",
+        "That sounds like a memory worth hanging onto."
+      ],
+      [
+        "it was funny in the end",
+        "So seeing the bus brought you right back. What do you remember doing with your dad?"
+      ]
+    ],
+    [
+      [
+        "I went on a hike",
+        "What did you see along the way?"
+      ],
+      [
+        "I saw a mountain goat",
+        "What caught your eye about the goat?"
+      ],
+      [
+        "it came right up to my backpack",
+        "That is closer than I would expect to get to the hike."
+      ],
+      [
+        "lol it just wanted snacks",
+        "Now I can picture the hike. Did anyone else see it?"
+      ]
+    ],
+    [
+      [
+        "I started a painting yesterday",
+        "You made the painting yourself? What was the trickiest part to get right?"
+      ],
+      [
+        "I was trying to get the clouds right",
+        "One way to get started is to copy one simple example and then change one detail. What made you want to try it?"
+      ],
+      [
+        "the colors look amazing now",
+        "Sounds like the colors made an impression. Would you do it again?"
+      ],
+      [
+        "i want to hang it in my room",
+        "One way to get started is to clear just one surface and put away what belongs elsewhere. Which area would help the most to have clear?"
+      ]
+    ],
+    [
+      [
+        "I was thinking about building a castle",
+        "I'd mock up one small section before committing to the whole thing. What would a successful first attempt look like?"
+      ],
+      [
+        "my cousin has some ideas",
+        "You could mock up one small section before committing to the whole thing. That can help you find out what needs changing while it is easy to change."
+      ],
+      [
+        "he wants to add a moat",
+        "What stood out about the moat?"
+      ],
+      [
+        "the moat has to be huge",
+        "What stood out about the moat?"
+      ]
+    ],
+    [
+      [
+        "I bought a new telescope",
+        "What do you look for first in the night sky?"
+      ],
+      [
+        "I can see the moon now",
+        "Light from a distant star can spend years traveling before you see it."
+      ],
+      [
+        "we took it to our campsite",
+        "What stood out about your campsite?"
+      ],
+      [
+        "it made my day",
+        "Congratulations! Who did you tell first?"
+      ]
+    ],
+    [
+      [
+        "I don't want any advice just listen",
+        "Of course. I'll listen."
+      ],
+      [
+        "my phone stopped working",
+        "I follow."
+      ],
+      [
+        "its really frustrating",
+        "I'm sorry it's been so rough."
+      ],
+      [
+        "now what do I do?",
+        "I would start with the last thing that went wrong. Are you still dealing with it?"
+      ]
+    ],
+    [
+      [
+        "hey i just want to chat",
+        "Hi! We can try a new topic. What is on your mind?"
+      ],
+      [
+        "nice weather today",
+        "What does it look like where you are?"
+      ],
+      [
+        "my mom took me out for ice cream",
+        "A change in the light can make the same place feel completely different."
+      ],
+      [
+        "we tried the peanut butter flavor",
+        "You made the peanut butter flavor yourself? What was the trickiest part to get right?"
+      ]
+    ],
+    [
+      [
+        "let's talk about computers",
+        "One thing about computers is that the same bits can represent a sound or a picture depending on their interpretation. Which interests you more, speed or room to experiment?"
+      ],
+      [
+        "i built a gaming pc",
+        "How far along are you?"
+      ],
+      [
+        "my gpu is crazy fast",
+        "What are you running on it?"
+      ],
+      [
+        "i play minecraft on it",
+        "How far along are you?"
+      ],
+      [
+        "what should i play next?",
+        "I'd record the cues and leave a pause for each of your lines. That can help you make each cue trigger the right line."
+      ]
+    ],
+    [
+      [
+        "i am designing a game called Myth",
+        "So you call it Myth. What do you want people to notice first about Myth?"
+      ],
+      [
+        "it has a secret kingdom",
+        "So Myth has a secret kingdom. How does that work?"
+      ],
+      [
+        "the kingdom is in the sky",
+        "Got it. I'll remember that location."
+      ],
+      [
+        "what about its name?",
+        "You called it myth."
+      ]
+    ],
+    [
+      [
+        "I am tired",
+        "You sound worn out. What took the most out of you?"
+      ],
+      [
+        "can we talk about dogs?",
+        "You could rehearse the opening out loud once without notes. That can help you find the point where a listener might get lost."
+      ],
+      [
+        "tell me more",
+        "You could record a short practice run and listen for where you rush."
+      ],
+      [
+        "can we talk about something else?",
+        "Imagine sending one ordinary object into space as a message. Someone finding it might have to guess its purpose. What object would you send?"
+      ]
+    ],
+    [
+      [
+        "i have a friend named Kairo",
+        "So Kairo is your friend. What do you two like to do together?"
+      ],
+      [
+        "he got me a cool new keyboard",
+        "What are you playing at the moment?"
+      ],
+      [
+        "it has pink lights",
+        "Playing a difficult passage slowly can make it easier to hear where the rhythm slips."
+      ],
+      [
+        "remember my friend?",
+        "You mentioned Kairo."
+      ]
+    ],
+    [
+      [
+        "how are you",
+        "I'm ready to chat. How is your day going?"
+      ],
+      [
+        "I am fine",
+        "Glad to hear it. What have you been up to today?"
+      ],
+      [
+        "i wish i could travel the universe",
+        "I would choose one place you really want to see and plan the day around it. How much time will you have there?"
+      ],
+      [
+        "what about you?",
+        "I would go with the things you can see from home. Looking farther into space also means seeing light from farther back in time."
+      ]
+    ],
+    [
+      [
+        "hello",
+        "Hi! How is your day going?"
+      ],
+      [
+        "pretty good",
+        "Glad to hear it. What have you been up to today?"
+      ],
+      [
+        "how are you?",
+        "I'm ready to chat. What have you been up to?"
+      ],
+      [
+        "what can you do?",
+        "We can talk through an idea, compare options or follow a story. What are you curious about today?"
+      ],
+      [
+        "bye",
+        "Take care."
+      ]
+    ],
+    [
+      [
+        "hey i'm Robin",
+        "Hi, Robin! How is your day going?"
+      ],
+      [
+        "I like photography",
+        "What draws you to photography, the light or the moment you capture?"
+      ],
+      [
+        "the first one",
+        "Let's focus on the light. A puddle can put the whole skyline at your feet."
+      ],
+      [
+        "why?",
+        "A change in viewpoint can lead to a different story about the same place. It might be worth trying to photograph one doorway from three different angles."
+      ],
+      [
+        "give me an example",
+        "Tell me a little more about the example."
+      ],
+      [
+        "what is my name?",
+        "You asked me to call you Robin."
+      ],
+      [
+        "what do i like?",
+        "You like photography."
+      ],
+      [
+        "what did i say about photography?",
+        "You told me: \u201cI like photography\u201d."
+      ]
+    ],
+    [
+      [
+        "I want to build a robot",
+        "One way to get started is to test the simplest behavior on a new example. Which part needs to work first?"
+      ],
+      [
+        "I only have a few hours",
+        "To save time, you could test just one part and write down the result before changing anything."
+      ],
+      [
+        "yeah",
+        "You could test just one part and write down the result before changing anything."
+      ],
+      [
+        "and then?",
+        "Pick one function to test. Then try a simple version using what you have. Finally, record what worked and what changed."
+      ],
+      [
+        "what was my plan?",
+        "I'd test just one part and write down the result before changing anything. Which part needs to work first?"
+      ]
+    ],
+    [
+      [
+        "My favorite color is blue",
+        "So your favorite color is blue. Where do you most like seeing blue?"
+      ],
+      [
+        "actually it is red",
+        "Updated. Your color is red."
+      ],
+      [
+        "what's my favorite color?",
+        "Red"
+      ],
+      [
+        "my cat is named Miso",
+        "Miso is a great name for a cat. How did you pick the name Miso?"
+      ],
+      [
+        "she is very funny",
+        "Now I can picture the favorite color. Did they find it funny too?"
+      ],
+      [
+        "What is my cat called?",
+        "Your cat is called Miso."
+      ],
+      [
+        "I live in new york",
+        "New york, got it. What do you like most about living there?"
+      ],
+      [
+        "where do I live?",
+        "You told me about living in New york."
+      ]
+    ],
+    [
+      [
+        "lets talk about black holes",
+        "One thing about black holes is that light from material near a black hole can outline a dark central region. Which interests you more, the pull of gravity or the strange paths light can take?"
+      ],
+      [
+        "what do you think?",
+        "I would go with the strange paths light can take. Light from material near a black hole can outline a dark central region."
+      ],
+      [
+        "tell me more",
+        "For black holes, as an experiment, you could sketch a star field reflected in a curved spoon."
+      ],
+      [
+        "something else",
+        "Imagine sending one ordinary object into space as a message. Someone finding it might have to guess its purpose. What object would you send?"
+      ],
+      [
+        "I love reading",
+        "What draws you to reading, the characters or the world they live in?"
+      ],
+      [
+        "can we go back to the previous topic?",
+        "Back to black holes. For example, the bending of light around a massive object can mean a distorted view of what lies behind it. What matters more to you, the pull of gravity or the strange paths light can take?"
+      ],
+      [
+        "tell me more",
+        "One thing about black holes is that light from material near a black hole can outline a dark central region."
+      ]
+    ],
+    [
+      [
+        "hello, my name is Cody.",
+        "Hi, Cody! How is your day going?"
+      ],
+      [
+        "I have two dogs",
+        "What are their names?"
+      ],
+      [
+        "my dog is called Roxy",
+        "Roxy is a fun name for a dog. What is Roxy like?"
+      ],
+      [
+        "where do you think she went?",
+        "For dogs, I'd explore the way they notice their surroundings first. Often, a new scent on a familiar path can result in a long and curious pause."
+      ],
+      [
+        "I moved to Miami",
+        "Miami, got it. What do you like most about living there?"
+      ],
+      [
+        "Where do I live?",
+        "You told me about living in Miami."
+      ],
+      [
+        "Actually I live in Oslo now",
+        "Got it. For your home, I'll remember oslo."
+      ],
+      [
+        "what city do I live in?",
+        "You told me about living in Oslo."
+      ]
+    ],
+    [
+      [
+        "Hey whats up",
+        "Hi! I'm ready to chat. How is your day going?"
+      ],
+      [
+        "not great",
+        "I am sorry it has been so rough. Do you want to tell me what happened?"
+      ],
+      [
+        "I am feeling sad about school",
+        "I'm sorry today has been so hard. Do you want to talk about what happened or take your mind off it?"
+      ],
+      [
+        "yes",
+        "A detail about a difficult day is that one part of a day can feel very different from the rest."
+      ],
+      [
+        "I failed a test",
+        "That sounds frustrating. How did it compare with what you expected?"
+      ],
+      [
+        "ugh",
+        "Which part caught you off guard?"
+      ],
+      [
+        "i just need someone to listen",
+        "Go ahead. I'll listen."
+      ],
+      [
+        "thank you",
+        "You're welcome!"
+      ]
+    ],
+    [
+      [
+        "Let us talk about flimberstones",
+        "You mentioned flimberstones. What would you like me to know about it?"
+      ],
+      [
+        "They are blue stones that float in water",
+        "So Flimberstones are blue stones that float in water. How does that work?"
+      ],
+      [
+        "Why do you think they float?",
+        "You mentioned that Flimberstones are blue stones that float in water. I do not know the cause yet. What changes just before it happens?"
+      ],
+      [
+        "what did I tell you about flimberstones?",
+        "Flimberstones are blue stones that float in water."
+      ]
+    ],
+    [
+      [
+        "I am making a game called Skyreef",
+        "So you call it Skyreef. What do you want people to notice first about Skyreef?"
+      ],
+      [
+        "It has flying islands",
+        "So Skyreef has flying islands. How does that work?"
+      ],
+      [
+        "what about dragons?",
+        "One thing about fantasy worlds is that a rule about magic can shape something as ordinary as a market day. Which would you pick, the places or the rules of magic?"
+      ],
+      [
+        "I want to add a dragon",
+        "You want to add a dragon. It might be worth trying to invent a magical gift with one inconvenient condition. Would that fit your idea?"
+      ],
+      [
+        "Any ideas?",
+        "I'd try a photo scavenger hunt with three unusual things to find. Would you rather get outside or stay in?"
+      ],
+      [
+        "what did i say about islands?",
+        "You told me: \u201cit has flying islands\u201d."
+      ]
+    ],
+    [
+      [
+        "Can you help me decide between biking and swimming?",
+        "I'd pick a short familiar route and a turn around time. That can help you let the outing fit the time you have."
+      ],
+      [
+        "the second one",
+        "What about the rhythm of a stroke? One way to explore it is to compare the wake behind two swimmers in a race."
+      ],
+      [
+        "why?",
+        "A smoother movement through water can lead to a smaller trail of ripples. As an experiment, you could compare the wake behind two swimmers in a race."
+      ],
+      [
+        "I like both though",
+        "What do you like most about both?"
+      ]
+    ],
+    [
+      [
+        "I had pizza for dinner",
+        "What did it taste like?"
+      ],
+      [
+        "i like sushi",
+        "What draws you to sushi, the texture of the rice or the flavors around it?"
+      ],
+      [
+        "What do I like?",
+        "You like sushi."
+      ],
+      [
+        "actually I prefer curry",
+        "Thanks for correcting me. For something you like, I'll remember curry."
+      ],
+      [
+        "what do i like now?",
+        "You like curry."
+      ]
+    ],
+    [
+      [
+        "My name is Amber",
+        "Nice to meet you, Amber! How is your day going?"
+      ],
+      [
+        "no call me Alex",
+        "Got it, Alex. I'll use Alex from now on."
+      ],
+      [
+        "who am i?",
+        "You asked me to call you Alex."
+      ],
+      [
+        "i have a pet snake named Speedy",
+        "Speedy is a great name for a snake. How did you pick the name Speedy?"
+      ],
+      [
+        "what is his name?",
+        "Your snake is called Speedy."
+      ],
+      [
+        "what did I just say?",
+        "You told me: \u201cwhat is his name\u201d."
+      ],
+      [
+        "what was my name again?",
+        "You asked me to call you Alex."
+      ]
+    ],
+    [
+      [
+        "a is taller than b",
+        "Got it. I'll keep that relationship in mind."
+      ],
+      [
+        "b is taller than c",
+        "Okay. I'll keep that relationship in mind."
+      ],
+      [
+        "is a taller than c?",
+        "Yes"
+      ],
+      [
+        "17 plus 3",
+        "20"
+      ],
+      [
+        "8/0",
+        "Error"
+      ],
+      [
+        "Blue implies cold. Jem is blue.",
+        "Okay. I can use that rule."
+      ],
+      [
+        "why is jem cold?",
+        "Jem is blue. Blue implies cold. Therefore Jem is cold."
+      ]
+    ],
+    [
+      [
+        "Hey",
+        "Hi! How is your day going?"
+      ],
+      [
+        "Want to talk about space?",
+        "A detail about astronomy is that looking farther into space also means seeing light from farther back in time. What matters more to you, the sheer distances or the things you can see from home?"
+      ],
+      [
+        "the stars",
+        "Let's focus on stars. One possibility is that a familiar pattern of stars can lead to a way to find your bearings in the night sky."
+      ],
+      [
+        "they are cool",
+        "What would you want to see up close?"
+      ],
+      [
+        "what if people could live on them?",
+        "I'd rehearse the opening out loud once without notes. Who will be listening?"
+      ],
+      [
+        "and you?",
+        "You could rehearse the opening out loud once without notes."
+      ],
+      [
+        "I do not know",
+        "You could rehearse the opening out loud once without notes."
+      ],
+      [
+        "thanks",
+        "You're welcome!"
+      ]
+    ],
+    [
+      [
+        "what do you think about AI?",
+        "I would go with creative possibilities. A task that looks simple can depend on a surprising amount of background knowledge."
+      ],
+      [
+        "what about you?",
+        "I would go with careful reasoning. A task that looks simple can depend on a surprising amount of background knowledge."
+      ],
+      [
+        "ok",
+        "For artificial intelligence, as an experiment, you could invent a task where an unexpected answer would be useful."
+      ],
+      [
+        "I love minecraft",
+        "What draws you to minecraft, building ambitious structures or exploring unfamiliar terrain?"
+      ],
+      [
+        "What should I build?",
+        "Pick one function to test. Then try a simple version using what you have. Finally, record what worked and what changed."
+      ],
+      [
+        "I want to play with friends",
+        "You could record the cues and leave a pause for each of your lines. Which bit feels hardest to remember?"
+      ],
+      [
+        "why?",
+        "The idea is to make each cue trigger the right line."
+      ]
+    ],
+    [
+      [
+        "I had a really rough day",
+        "I'm sorry today has been so hard. Do you want to talk about what happened or take your mind off it?"
+      ],
+      [
+        "I lost a game",
+        "I am sorry it has been so rough. Would you try anything differently next time?"
+      ],
+      [
+        "can we talk about something else?",
+        "Imagine if the animals near you could leave reviews of your neighborhood. A bird and a squirrel might disagree about the best tree. Which animal would have the funniest complaint?"
+      ],
+      [
+        "do you like ice cream?",
+        "I would read the reviews from pigeons first."
+      ]
+    ],
+    [
+      [
+        "hi how are you",
+        "Hi! I'm ready to chat. How is your day going?"
+      ],
+      [
+        "fine",
+        "Glad to hear it. What have you been up to today?"
+      ],
+      [
+        "whats your name?",
+        "I am Zero-backpropagation-500m V5. I can follow a topic, remember details and work through ideas. What have you been thinking about lately?"
+      ],
+      [
+        "I am bored",
+        "Color hunt. Pick a color and find five things in different shades of it. Arrange the colors from light to dark in your mind."
+      ],
+      [
+        "surprise me",
+        "Imagine a train that could take you anywhere for one afternoon. The trip home is guaranteed. Where would you go?"
+      ],
+      [
+        "i dont know",
+        "We could start small with a quiet afternoon. One way to explore it is to invent five uses for an empty cardboard box."
+      ],
+      [
+        "can you just talk to me?",
+        "We can talk through a quiet afternoon, compare options or follow a story. What have you been thinking about lately?"
+      ]
+    ],
+    [
+      [
+        "A key is in a box.",
+        "Got it. I'll remember that location."
+      ],
+      [
+        "The box is in the hall.",
+        "Okay. I'll remember that location."
+      ],
+      [
+        "Where is the key?",
+        "Hall"
+      ],
+      [
+        "The box is in the attic.",
+        "Okay. I'll remember that location."
+      ],
+      [
+        "where is the key?",
+        "Attic"
+      ]
+    ],
+    [
+      [
+        "my project is called Driftwood",
+        "So you call it Driftwood. What do you want people to notice first about Driftwood?"
+      ],
+      [
+        "I have three days to finish it",
+        "How do you feel about the result?"
+      ],
+      [
+        "do you remember my project?",
+        "You called it Driftwood."
+      ]
+    ],
+    [
+      [
+        "Sprok is a new instrument I invented",
+        "I would make the new instrument important to the plot. Who would be the first to notice if it disappeared?"
+      ],
+      [
+        "it plays like a violin",
+        "So Sprok plays like a violin. How does that work?"
+      ],
+      [
+        "can you remember what I said about Sprok?",
+        "Sprok plays like a violin."
+      ]
+    ],
+    [
+      [
+        "I enjoy coding",
+        "What draws you to coding, solving a tricky problem or building something useful?"
+      ],
+      [
+        "I hate math",
+        "Mark the first step you cannot explain and compare just that step with a worked example."
+      ],
+      [
+        "what do I like?",
+        "You like coding."
+      ],
+      [
+        "what do I hate?",
+        "You dislike math."
+      ],
+      [
+        "what do you remember about me?",
+        "You like coding."
+      ]
+    ]
+  ]
+}

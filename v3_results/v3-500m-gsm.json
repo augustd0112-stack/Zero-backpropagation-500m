@@ -1,0 +1,6609 @@
+{
+  "summary": {
+    "profile": "v3-500m",
+    "source": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "weights_sha256": "ed76af9e66edf48a9079806afc2d544221252f8b4941ff617ff0bb88fd9dc8f9",
+    "count": 1319,
+    "numerical": 743,
+    "correct": 51,
+    "elapsed_seconds": 109.96773110000004
+  },
+  "records": [
+    {
+      "index": 0,
+      "answer": "18",
+      "exact": true
+    },
+    {
+      "index": 1,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 2,
+      "answer": "80",
+      "exact": false
+    },
+    {
+      "index": 3,
+      "answer": "72",
+      "exact": false
+    },
+    {
+      "index": 4,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 5,
+      "answer": "17",
+      "exact": false
+    },
+    {
+      "index": 6,
+      "answer": "32",
+      "exact": false
+    },
+    {
+      "index": 7,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 8,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 9,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 10,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 11,
+      "answer": "99936",
+      "exact": false
+    },
+    {
+      "index": 12,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 13,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 14,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 15,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 16,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 17,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 18,
+      "answer": "144",
+      "exact": false
+    },
+    {
+      "index": 19,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 20,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 21,
+      "answer": "23",
+      "exact": false
+    },
+    {
+      "index": 22,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 23,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 24,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 25,
+      "answer": "-50",
+      "exact": false
+    },
+    {
+      "index": 26,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 27,
+      "answer": "14",
+      "exact": false
+    },
+    {
+      "index": 28,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 29,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 30,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 31,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 32,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 33,
+      "answer": "140",
+      "exact": false
+    },
+    {
+      "index": 34,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 35,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 36,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 37,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 38,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 39,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 40,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 41,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 42,
+      "answer": "14",
+      "exact": false
+    },
+    {
+      "index": 43,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 44,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 45,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 46,
+      "answer": "23",
+      "exact": false
+    },
+    {
+      "index": 47,
+      "answer": "-150",
+      "exact": false
+    },
+    {
+      "index": 48,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 49,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 50,
+      "answer": "42336",
+      "exact": false
+    },
+    {
+      "index": 51,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 52,
+      "answer": "-30",
+      "exact": false
+    },
+    {
+      "index": 53,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 54,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 55,
+      "answer": "31",
+      "exact": false
+    },
+    {
+      "index": 56,
+      "answer": "42",
+      "exact": false
+    },
+    {
+      "index": 57,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 58,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 59,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 60,
+      "answer": "25",
+      "exact": false
+    },
+    {
+      "index": 61,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 62,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 63,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 64,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 65,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 66,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 67,
+      "answer": "315",
+      "exact": false
+    },
+    {
+      "index": 68,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 69,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 70,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 71,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 72,
+      "answer": "221",
+      "exact": true
+    },
+    {
+      "index": 73,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 74,
+      "answer": "-15",
+      "exact": false
+    },
+    {
+      "index": 75,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 76,
+      "answer": "110",
+      "exact": false
+    },
+    {
+      "index": 77,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 78,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 79,
+      "answer": "70",
+      "exact": true
+    },
+    {
+      "index": 80,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 81,
+      "answer": "17",
+      "exact": true
+    },
+    {
+      "index": 82,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 83,
+      "answer": "600",
+      "exact": true
+    },
+    {
+      "index": 84,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 85,
+      "answer": "24",
+      "exact": false
+    },
+    {
+      "index": 86,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 87,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 88,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 89,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 90,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 91,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 92,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 93,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 94,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 95,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 96,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 97,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 98,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 99,
+      "answer": "76",
+      "exact": false
+    },
+    {
+      "index": 100,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 101,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 102,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 103,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 104,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 105,
+      "answer": "20",
+      "exact": true
+    },
+    {
+      "index": 106,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 107,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 108,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 109,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 110,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 111,
+      "answer": "16",
+      "exact": true
+    },
+    {
+      "index": 112,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 113,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 114,
+      "answer": "1836",
+      "exact": false
+    },
+    {
+      "index": 115,
+      "answer": "21",
+      "exact": false
+    },
+    {
+      "index": 116,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 117,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 118,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 119,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 120,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 121,
+      "answer": "13",
+      "exact": false
+    },
+    {
+      "index": 122,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 123,
+      "answer": "65",
+      "exact": false
+    },
+    {
+      "index": 124,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 125,
+      "answer": "14",
+      "exact": false
+    },
+    {
+      "index": 126,
+      "answer": "82",
+      "exact": true
+    },
+    {
+      "index": 127,
+      "answer": "35",
+      "exact": false
+    },
+    {
+      "index": 128,
+      "answer": "-3",
+      "exact": false
+    },
+    {
+      "index": 129,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 130,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 131,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 132,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 133,
+      "answer": "69",
+      "exact": false
+    },
+    {
+      "index": 134,
+      "answer": "720",
+      "exact": true
+    },
+    {
+      "index": 135,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 136,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 137,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 138,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 139,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 140,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 141,
+      "answer": "1400",
+      "exact": false
+    },
+    {
+      "index": 142,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 143,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 144,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 145,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 146,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 147,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 148,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 149,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 150,
+      "answer": "1848",
+      "exact": false
+    },
+    {
+      "index": 151,
+      "answer": "129",
+      "exact": false
+    },
+    {
+      "index": 152,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 153,
+      "answer": "-17",
+      "exact": false
+    },
+    {
+      "index": 154,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 155,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 156,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 157,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 158,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 159,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 160,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 161,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 162,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 163,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 164,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 165,
+      "answer": "567",
+      "exact": false
+    },
+    {
+      "index": 166,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 167,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 168,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 169,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 170,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 171,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 172,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 173,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 174,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 175,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 176,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 177,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 178,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 179,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 180,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 181,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 182,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 183,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 184,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 185,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 186,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 187,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 188,
+      "answer": "12040",
+      "exact": false
+    },
+    {
+      "index": 189,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 190,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 191,
+      "answer": "35",
+      "exact": false
+    },
+    {
+      "index": 192,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 193,
+      "answer": "19",
+      "exact": false
+    },
+    {
+      "index": 194,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 195,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 196,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 197,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 198,
+      "answer": "43",
+      "exact": false
+    },
+    {
+      "index": 199,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 200,
+      "answer": "150",
+      "exact": false
+    },
+    {
+      "index": 201,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 202,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 203,
+      "answer": "14",
+      "exact": false
+    },
+    {
+      "index": 204,
+      "answer": "28",
+      "exact": false
+    },
+    {
+      "index": 205,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 206,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 207,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 208,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 209,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 210,
+      "answer": "10",
+      "exact": true
+    },
+    {
+      "index": 211,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 212,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 213,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 214,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 215,
+      "answer": "320",
+      "exact": false
+    },
+    {
+      "index": 216,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 217,
+      "answer": "15",
+      "exact": true
+    },
+    {
+      "index": 218,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 219,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 220,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 221,
+      "answer": "150",
+      "exact": false
+    },
+    {
+      "index": 222,
+      "answer": "130",
+      "exact": false
+    },
+    {
+      "index": 223,
+      "answer": "10002",
+      "exact": false
+    },
+    {
+      "index": 224,
+      "answer": "180",
+      "exact": true
+    },
+    {
+      "index": 225,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 226,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 227,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 228,
+      "answer": "720",
+      "exact": false
+    },
+    {
+      "index": 229,
+      "answer": "32",
+      "exact": false
+    },
+    {
+      "index": 230,
+      "answer": "-30",
+      "exact": false
+    },
+    {
+      "index": 231,
+      "answer": "402",
+      "exact": false
+    },
+    {
+      "index": 232,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 233,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 234,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 235,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 236,
+      "answer": "31",
+      "exact": true
+    },
+    {
+      "index": 237,
+      "answer": "70",
+      "exact": false
+    },
+    {
+      "index": 238,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 239,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 240,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 241,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 242,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 243,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 244,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 245,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 246,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 247,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 248,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 249,
+      "answer": "-5",
+      "exact": false
+    },
+    {
+      "index": 250,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 251,
+      "answer": "-18",
+      "exact": false
+    },
+    {
+      "index": 252,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 253,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 254,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 255,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 256,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 257,
+      "answer": "-30",
+      "exact": false
+    },
+    {
+      "index": 258,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 259,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 260,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 261,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 262,
+      "answer": "270",
+      "exact": true
+    },
+    {
+      "index": 263,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 264,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 265,
+      "answer": "355",
+      "exact": false
+    },
+    {
+      "index": 266,
+      "answer": "-658",
+      "exact": false
+    },
+    {
+      "index": 267,
+      "answer": "65",
+      "exact": false
+    },
+    {
+      "index": 268,
+      "answer": "1375",
+      "exact": true
+    },
+    {
+      "index": 269,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 270,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 271,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 272,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 273,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 274,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 275,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 276,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 277,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 278,
+      "answer": "200",
+      "exact": false
+    },
+    {
+      "index": 279,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 280,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 281,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 282,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 283,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 284,
+      "answer": "80",
+      "exact": false
+    },
+    {
+      "index": 285,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 286,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 287,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 288,
+      "answer": "8000",
+      "exact": false
+    },
+    {
+      "index": 289,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 290,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 291,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 292,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 293,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 294,
+      "answer": "17",
+      "exact": false
+    },
+    {
+      "index": 295,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 296,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 297,
+      "answer": "85",
+      "exact": false
+    },
+    {
+      "index": 298,
+      "answer": "10009",
+      "exact": false
+    },
+    {
+      "index": 299,
+      "answer": "-143",
+      "exact": false
+    },
+    {
+      "index": 300,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 301,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 302,
+      "answer": "-10",
+      "exact": false
+    },
+    {
+      "index": 303,
+      "answer": "180",
+      "exact": false
+    },
+    {
+      "index": 304,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 305,
+      "answer": "16",
+      "exact": false
+    },
+    {
+      "index": 306,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 307,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 308,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 309,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 310,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 311,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 312,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 313,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 314,
+      "answer": "105",
+      "exact": false
+    },
+    {
+      "index": 315,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 316,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 317,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 318,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 319,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 320,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 321,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 322,
+      "answer": "75",
+      "exact": false
+    },
+    {
+      "index": 323,
+      "answer": "236",
+      "exact": false
+    },
+    {
+      "index": 324,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 325,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 326,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 327,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 328,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 329,
+      "answer": "14",
+      "exact": true
+    },
+    {
+      "index": 330,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 331,
+      "answer": "-57",
+      "exact": false
+    },
+    {
+      "index": 332,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 333,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 334,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 335,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 336,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 337,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 338,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 339,
+      "answer": "180",
+      "exact": false
+    },
+    {
+      "index": 340,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 341,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 342,
+      "answer": "63",
+      "exact": false
+    },
+    {
+      "index": 343,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 344,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 345,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 346,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 347,
+      "answer": "42",
+      "exact": false
+    },
+    {
+      "index": 348,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 349,
+      "answer": "900",
+      "exact": false
+    },
+    {
+      "index": 350,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 351,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 352,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 353,
+      "answer": "-46",
+      "exact": false
+    },
+    {
+      "index": 354,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 355,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 356,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 357,
+      "answer": "90",
+      "exact": false
+    },
+    {
+      "index": 358,
+      "answer": "145",
+      "exact": false
+    },
+    {
+      "index": 359,
+      "answer": "34",
+      "exact": false
+    },
+    {
+      "index": 360,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 361,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 362,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 363,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 364,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 365,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 366,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 367,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 368,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 369,
+      "answer": "25",
+      "exact": false
+    },
+    {
+      "index": 370,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 371,
+      "answer": "-15",
+      "exact": false
+    },
+    {
+      "index": 372,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 373,
+      "answer": "160000",
+      "exact": false
+    },
+    {
+      "index": 374,
+      "answer": "31",
+      "exact": false
+    },
+    {
+      "index": 375,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 376,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 377,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 378,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 379,
+      "answer": "23",
+      "exact": false
+    },
+    {
+      "index": 380,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 381,
+      "answer": "157",
+      "exact": false
+    },
+    {
+      "index": 382,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 383,
+      "answer": "-18",
+      "exact": false
+    },
+    {
+      "index": 384,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 385,
+      "answer": "52",
+      "exact": false
+    },
+    {
+      "index": 386,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 387,
+      "answer": "36",
+      "exact": true
+    },
+    {
+      "index": 388,
+      "answer": "88",
+      "exact": true
+    },
+    {
+      "index": 389,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 390,
+      "answer": "144",
+      "exact": false
+    },
+    {
+      "index": 391,
+      "answer": "165",
+      "exact": false
+    },
+    {
+      "index": 392,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 393,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 394,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 395,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 396,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 397,
+      "answer": "800",
+      "exact": false
+    },
+    {
+      "index": 398,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 399,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 400,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 401,
+      "answer": "1200",
+      "exact": false
+    },
+    {
+      "index": 402,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 403,
+      "answer": "-905",
+      "exact": false
+    },
+    {
+      "index": 404,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 405,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 406,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 407,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 408,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 409,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 410,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 411,
+      "answer": "570",
+      "exact": false
+    },
+    {
+      "index": 412,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 413,
+      "answer": "50000",
+      "exact": false
+    },
+    {
+      "index": 414,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 415,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 416,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 417,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 418,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 419,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 420,
+      "answer": "5000",
+      "exact": false
+    },
+    {
+      "index": 421,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 422,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 423,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 424,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 425,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 426,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 427,
+      "answer": "149",
+      "exact": false
+    },
+    {
+      "index": 428,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 429,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 430,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 431,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 432,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 433,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 434,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 435,
+      "answer": "5",
+      "exact": true
+    },
+    {
+      "index": 436,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 437,
+      "answer": "34",
+      "exact": false
+    },
+    {
+      "index": 438,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 439,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 440,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 441,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 442,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 443,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 444,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 445,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 446,
+      "answer": "121",
+      "exact": false
+    },
+    {
+      "index": 447,
+      "answer": "225",
+      "exact": false
+    },
+    {
+      "index": 448,
+      "answer": "31",
+      "exact": false
+    },
+    {
+      "index": 449,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 450,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 451,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 452,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 453,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 454,
+      "answer": "120",
+      "exact": false
+    },
+    {
+      "index": 455,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 456,
+      "answer": "24",
+      "exact": false
+    },
+    {
+      "index": 457,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 458,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 459,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 460,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 461,
+      "answer": "7",
+      "exact": false
+    },
+    {
+      "index": 462,
+      "answer": "1050",
+      "exact": false
+    },
+    {
+      "index": 463,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 464,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 465,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 466,
+      "answer": "21",
+      "exact": false
+    },
+    {
+      "index": 467,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 468,
+      "answer": "220",
+      "exact": false
+    },
+    {
+      "index": 469,
+      "answer": "576",
+      "exact": false
+    },
+    {
+      "index": 470,
+      "answer": "-8",
+      "exact": false
+    },
+    {
+      "index": 471,
+      "answer": "9",
+      "exact": false
+    },
+    {
+      "index": 472,
+      "answer": "-7",
+      "exact": false
+    },
+    {
+      "index": 473,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 474,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 475,
+      "answer": "2880",
+      "exact": false
+    },
+    {
+      "index": 476,
+      "answer": "4496",
+      "exact": false
+    },
+    {
+      "index": 477,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 478,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 479,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 480,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 481,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 482,
+      "answer": "174",
+      "exact": false
+    },
+    {
+      "index": 483,
+      "answer": "377",
+      "exact": false
+    },
+    {
+      "index": 484,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 485,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 486,
+      "answer": "600",
+      "exact": false
+    },
+    {
+      "index": 487,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 488,
+      "answer": "27",
+      "exact": false
+    },
+    {
+      "index": 489,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 490,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 491,
+      "answer": "64",
+      "exact": false
+    },
+    {
+      "index": 492,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 493,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 494,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 495,
+      "answer": "200",
+      "exact": true
+    },
+    {
+      "index": 496,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 497,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 498,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 499,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 500,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 501,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 502,
+      "answer": "27",
+      "exact": false
+    },
+    {
+      "index": 503,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 504,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 505,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 506,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 507,
+      "answer": "2",
+      "exact": true
+    },
+    {
+      "index": 508,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 509,
+      "answer": "64",
+      "exact": false
+    },
+    {
+      "index": 510,
+      "answer": "-30",
+      "exact": false
+    },
+    {
+      "index": 511,
+      "answer": "3000",
+      "exact": false
+    },
+    {
+      "index": 512,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 513,
+      "answer": "300",
+      "exact": true
+    },
+    {
+      "index": 514,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 515,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 516,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 517,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 518,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 519,
+      "answer": "78",
+      "exact": false
+    },
+    {
+      "index": 520,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 521,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 522,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 523,
+      "answer": "152",
+      "exact": false
+    },
+    {
+      "index": 524,
+      "answer": "36",
+      "exact": false
+    },
+    {
+      "index": 525,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 526,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 527,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 528,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 529,
+      "answer": "-44",
+      "exact": false
+    },
+    {
+      "index": 530,
+      "answer": "-15",
+      "exact": false
+    },
+    {
+      "index": 531,
+      "answer": "21",
+      "exact": false
+    },
+    {
+      "index": 532,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 533,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 534,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 535,
+      "answer": "7",
+      "exact": false
+    },
+    {
+      "index": 536,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 537,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 538,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 539,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 540,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 541,
+      "answer": "1125",
+      "exact": false
+    },
+    {
+      "index": 542,
+      "answer": "-17",
+      "exact": false
+    },
+    {
+      "index": 543,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 544,
+      "answer": "500",
+      "exact": false
+    },
+    {
+      "index": 545,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 546,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 547,
+      "answer": "-3",
+      "exact": false
+    },
+    {
+      "index": 548,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 549,
+      "answer": "90",
+      "exact": false
+    },
+    {
+      "index": 550,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 551,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 552,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 553,
+      "answer": "188",
+      "exact": false
+    },
+    {
+      "index": 554,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 555,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 556,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 557,
+      "answer": "34",
+      "exact": false
+    },
+    {
+      "index": 558,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 559,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 560,
+      "answer": "27",
+      "exact": false
+    },
+    {
+      "index": 561,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 562,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 563,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 564,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 565,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 566,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 567,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 568,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 569,
+      "answer": "63",
+      "exact": false
+    },
+    {
+      "index": 570,
+      "answer": "80",
+      "exact": false
+    },
+    {
+      "index": 571,
+      "answer": "200",
+      "exact": false
+    },
+    {
+      "index": 572,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 573,
+      "answer": "2800",
+      "exact": false
+    },
+    {
+      "index": 574,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 575,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 576,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 577,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 578,
+      "answer": "-20",
+      "exact": false
+    },
+    {
+      "index": 579,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 580,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 581,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 582,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 583,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 584,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 585,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 586,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 587,
+      "answer": "4500",
+      "exact": false
+    },
+    {
+      "index": 588,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 589,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 590,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 591,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 592,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 593,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 594,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 595,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 596,
+      "answer": "2000",
+      "exact": false
+    },
+    {
+      "index": 597,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 598,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 599,
+      "answer": "17",
+      "exact": false
+    },
+    {
+      "index": 600,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 601,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 602,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 603,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 604,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 605,
+      "answer": "-25",
+      "exact": false
+    },
+    {
+      "index": 606,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 607,
+      "answer": "-120",
+      "exact": false
+    },
+    {
+      "index": 608,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 609,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 610,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 611,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 612,
+      "answer": "-15",
+      "exact": false
+    },
+    {
+      "index": 613,
+      "answer": "3000",
+      "exact": false
+    },
+    {
+      "index": 614,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 615,
+      "answer": "32",
+      "exact": false
+    },
+    {
+      "index": 616,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 617,
+      "answer": "112500",
+      "exact": false
+    },
+    {
+      "index": 618,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 619,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 620,
+      "answer": "491",
+      "exact": false
+    },
+    {
+      "index": 621,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 622,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 623,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 624,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 625,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 626,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 627,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 628,
+      "answer": "4",
+      "exact": true
+    },
+    {
+      "index": 629,
+      "answer": "-20",
+      "exact": false
+    },
+    {
+      "index": 630,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 631,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 632,
+      "answer": "19",
+      "exact": false
+    },
+    {
+      "index": 633,
+      "answer": "288750",
+      "exact": false
+    },
+    {
+      "index": 634,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 635,
+      "answer": "610",
+      "exact": false
+    },
+    {
+      "index": 636,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 637,
+      "answer": "27",
+      "exact": false
+    },
+    {
+      "index": 638,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 639,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 640,
+      "answer": "32",
+      "exact": false
+    },
+    {
+      "index": 641,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 642,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 643,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 644,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 645,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 646,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 647,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 648,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 649,
+      "answer": "22000",
+      "exact": false
+    },
+    {
+      "index": 650,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 651,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 652,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 653,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 654,
+      "answer": "-3",
+      "exact": false
+    },
+    {
+      "index": 655,
+      "answer": "10",
+      "exact": true
+    },
+    {
+      "index": 656,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 657,
+      "answer": "-4850",
+      "exact": false
+    },
+    {
+      "index": 658,
+      "answer": "300",
+      "exact": false
+    },
+    {
+      "index": 659,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 660,
+      "answer": "90",
+      "exact": false
+    },
+    {
+      "index": 661,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 662,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 663,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 664,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 665,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 666,
+      "answer": "183",
+      "exact": false
+    },
+    {
+      "index": 667,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 668,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 669,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 670,
+      "answer": "4",
+      "exact": true
+    },
+    {
+      "index": 671,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 672,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 673,
+      "answer": "27",
+      "exact": false
+    },
+    {
+      "index": 674,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 675,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 676,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 677,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 678,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 679,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 680,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 681,
+      "answer": "103",
+      "exact": false
+    },
+    {
+      "index": 682,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 683,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 684,
+      "answer": "11",
+      "exact": true
+    },
+    {
+      "index": 685,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 686,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 687,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 688,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 689,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 690,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 691,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 692,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 693,
+      "answer": "14",
+      "exact": false
+    },
+    {
+      "index": 694,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 695,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 696,
+      "answer": "110",
+      "exact": false
+    },
+    {
+      "index": 697,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 698,
+      "answer": "-20",
+      "exact": false
+    },
+    {
+      "index": 699,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 700,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 701,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 702,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 703,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 704,
+      "answer": "-10",
+      "exact": false
+    },
+    {
+      "index": 705,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 706,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 707,
+      "answer": "-40",
+      "exact": false
+    },
+    {
+      "index": 708,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 709,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 710,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 711,
+      "answer": "6",
+      "exact": true
+    },
+    {
+      "index": 712,
+      "answer": "-3",
+      "exact": false
+    },
+    {
+      "index": 713,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 714,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 715,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 716,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 717,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 718,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 719,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 720,
+      "answer": "7",
+      "exact": false
+    },
+    {
+      "index": 721,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 722,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 723,
+      "answer": "226",
+      "exact": false
+    },
+    {
+      "index": 724,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 725,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 726,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 727,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 728,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 729,
+      "answer": "16",
+      "exact": false
+    },
+    {
+      "index": 730,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 731,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 732,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 733,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 734,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 735,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 736,
+      "answer": "90",
+      "exact": false
+    },
+    {
+      "index": 737,
+      "answer": "-7",
+      "exact": false
+    },
+    {
+      "index": 738,
+      "answer": "26",
+      "exact": false
+    },
+    {
+      "index": 739,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 740,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 741,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 742,
+      "answer": "120",
+      "exact": false
+    },
+    {
+      "index": 743,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 744,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 745,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 746,
+      "answer": "14",
+      "exact": false
+    },
+    {
+      "index": 747,
+      "answer": "2496",
+      "exact": false
+    },
+    {
+      "index": 748,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 749,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 750,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 751,
+      "answer": "31",
+      "exact": false
+    },
+    {
+      "index": 752,
+      "answer": "4800",
+      "exact": false
+    },
+    {
+      "index": 753,
+      "answer": "-8",
+      "exact": false
+    },
+    {
+      "index": 754,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 755,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 756,
+      "answer": "-33",
+      "exact": false
+    },
+    {
+      "index": 757,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 758,
+      "answer": "133",
+      "exact": true
+    },
+    {
+      "index": 759,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 760,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 761,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 762,
+      "answer": "70",
+      "exact": false
+    },
+    {
+      "index": 763,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 764,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 765,
+      "answer": "290",
+      "exact": false
+    },
+    {
+      "index": 766,
+      "answer": "1595",
+      "exact": false
+    },
+    {
+      "index": 767,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 768,
+      "answer": "300",
+      "exact": false
+    },
+    {
+      "index": 769,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 770,
+      "answer": "-5",
+      "exact": false
+    },
+    {
+      "index": 771,
+      "answer": "3435",
+      "exact": false
+    },
+    {
+      "index": 772,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 773,
+      "answer": "46",
+      "exact": false
+    },
+    {
+      "index": 774,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 775,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 776,
+      "answer": "800",
+      "exact": true
+    },
+    {
+      "index": 777,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 778,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 779,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 780,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 781,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 782,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 783,
+      "answer": "7",
+      "exact": false
+    },
+    {
+      "index": 784,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 785,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 786,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 787,
+      "answer": "-39",
+      "exact": false
+    },
+    {
+      "index": 788,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 789,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 790,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 791,
+      "answer": "172",
+      "exact": false
+    },
+    {
+      "index": 792,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 793,
+      "answer": "-150",
+      "exact": false
+    },
+    {
+      "index": 794,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 795,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 796,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 797,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 798,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 799,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 800,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 801,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 802,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 803,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 804,
+      "answer": "-70",
+      "exact": false
+    },
+    {
+      "index": 805,
+      "answer": "570",
+      "exact": false
+    },
+    {
+      "index": 806,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 807,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 808,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 809,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 810,
+      "answer": "120",
+      "exact": false
+    },
+    {
+      "index": 811,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 812,
+      "answer": "7",
+      "exact": false
+    },
+    {
+      "index": 813,
+      "answer": "31",
+      "exact": false
+    },
+    {
+      "index": 814,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 815,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 816,
+      "answer": "4500",
+      "exact": true
+    },
+    {
+      "index": 817,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 818,
+      "answer": "16",
+      "exact": true
+    },
+    {
+      "index": 819,
+      "answer": "175",
+      "exact": false
+    },
+    {
+      "index": 820,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 821,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 822,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 823,
+      "answer": "16",
+      "exact": false
+    },
+    {
+      "index": 824,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 825,
+      "answer": "159",
+      "exact": false
+    },
+    {
+      "index": 826,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 827,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 828,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 829,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 830,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 831,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 832,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 833,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 834,
+      "answer": "26",
+      "exact": false
+    },
+    {
+      "index": 835,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 836,
+      "answer": "80",
+      "exact": false
+    },
+    {
+      "index": 837,
+      "answer": "80",
+      "exact": false
+    },
+    {
+      "index": 838,
+      "answer": "-20",
+      "exact": false
+    },
+    {
+      "index": 839,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 840,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 841,
+      "answer": "-200",
+      "exact": false
+    },
+    {
+      "index": 842,
+      "answer": "66",
+      "exact": false
+    },
+    {
+      "index": 843,
+      "answer": "11",
+      "exact": false
+    },
+    {
+      "index": 844,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 845,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 846,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 847,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 848,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 849,
+      "answer": "900",
+      "exact": false
+    },
+    {
+      "index": 850,
+      "answer": "45",
+      "exact": false
+    },
+    {
+      "index": 851,
+      "answer": "-2638",
+      "exact": false
+    },
+    {
+      "index": 852,
+      "answer": "445",
+      "exact": false
+    },
+    {
+      "index": 853,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 854,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 855,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 856,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 857,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 858,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 859,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 860,
+      "answer": "3",
+      "exact": true
+    },
+    {
+      "index": 861,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 862,
+      "answer": "-50",
+      "exact": false
+    },
+    {
+      "index": 863,
+      "answer": "170",
+      "exact": false
+    },
+    {
+      "index": 864,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 865,
+      "answer": "75",
+      "exact": false
+    },
+    {
+      "index": 866,
+      "answer": "122",
+      "exact": false
+    },
+    {
+      "index": 867,
+      "answer": "7",
+      "exact": true
+    },
+    {
+      "index": 868,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 869,
+      "answer": "500",
+      "exact": true
+    },
+    {
+      "index": 870,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 871,
+      "answer": "58",
+      "exact": false
+    },
+    {
+      "index": 872,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 873,
+      "answer": "12",
+      "exact": true
+    },
+    {
+      "index": 874,
+      "answer": "132",
+      "exact": true
+    },
+    {
+      "index": 875,
+      "answer": "52",
+      "exact": false
+    },
+    {
+      "index": 876,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 877,
+      "answer": "-53",
+      "exact": false
+    },
+    {
+      "index": 878,
+      "answer": "18",
+      "exact": false
+    },
+    {
+      "index": 879,
+      "answer": "-400",
+      "exact": false
+    },
+    {
+      "index": 880,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 881,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 882,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 883,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 884,
+      "answer": "160",
+      "exact": false
+    },
+    {
+      "index": 885,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 886,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 887,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 888,
+      "answer": "11",
+      "exact": false
+    },
+    {
+      "index": 889,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 890,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 891,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 892,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 893,
+      "answer": "28",
+      "exact": false
+    },
+    {
+      "index": 894,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 895,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 896,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 897,
+      "answer": "27",
+      "exact": false
+    },
+    {
+      "index": 898,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 899,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 900,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 901,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 902,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 903,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 904,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 905,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 906,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 907,
+      "answer": "16",
+      "exact": true
+    },
+    {
+      "index": 908,
+      "answer": "19",
+      "exact": false
+    },
+    {
+      "index": 909,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 910,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 911,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 912,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 913,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 914,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 915,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 916,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 917,
+      "answer": "12",
+      "exact": true
+    },
+    {
+      "index": 918,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 919,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 920,
+      "answer": "9",
+      "exact": false
+    },
+    {
+      "index": 921,
+      "answer": "46",
+      "exact": false
+    },
+    {
+      "index": 922,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 923,
+      "answer": "12",
+      "exact": false
+    },
+    {
+      "index": 924,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 925,
+      "answer": "-500",
+      "exact": false
+    },
+    {
+      "index": 926,
+      "answer": "-10",
+      "exact": false
+    },
+    {
+      "index": 927,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 928,
+      "answer": "-144",
+      "exact": false
+    },
+    {
+      "index": 929,
+      "answer": "540",
+      "exact": false
+    },
+    {
+      "index": 930,
+      "answer": "110",
+      "exact": false
+    },
+    {
+      "index": 931,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 932,
+      "answer": "11",
+      "exact": false
+    },
+    {
+      "index": 933,
+      "answer": "15",
+      "exact": true
+    },
+    {
+      "index": 934,
+      "answer": "36",
+      "exact": false
+    },
+    {
+      "index": 935,
+      "answer": "-6",
+      "exact": false
+    },
+    {
+      "index": 936,
+      "answer": "70",
+      "exact": false
+    },
+    {
+      "index": 937,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 938,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 939,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 940,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 941,
+      "answer": "461",
+      "exact": false
+    },
+    {
+      "index": 942,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 943,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 944,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 945,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 946,
+      "answer": "210",
+      "exact": false
+    },
+    {
+      "index": 947,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 948,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 949,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 950,
+      "answer": "910",
+      "exact": false
+    },
+    {
+      "index": 951,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 952,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 953,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 954,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 955,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 956,
+      "answer": "-16",
+      "exact": false
+    },
+    {
+      "index": 957,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 958,
+      "answer": "9.6",
+      "exact": false
+    },
+    {
+      "index": 959,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 960,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 961,
+      "answer": "85",
+      "exact": false
+    },
+    {
+      "index": 962,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 963,
+      "answer": "357",
+      "exact": false
+    },
+    {
+      "index": 964,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 965,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 966,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 967,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 968,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 969,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 970,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 971,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 972,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 973,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 974,
+      "answer": "14",
+      "exact": false
+    },
+    {
+      "index": 975,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 976,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 977,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 978,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 979,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 980,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 981,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 982,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 983,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 984,
+      "answer": "111",
+      "exact": false
+    },
+    {
+      "index": 985,
+      "answer": "9",
+      "exact": false
+    },
+    {
+      "index": 986,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 987,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 988,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 989,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 990,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 991,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 992,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 993,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 994,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 995,
+      "answer": "54",
+      "exact": false
+    },
+    {
+      "index": 996,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 997,
+      "answer": "-200",
+      "exact": false
+    },
+    {
+      "index": 998,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 999,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1000,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1001,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1002,
+      "answer": "-71",
+      "exact": false
+    },
+    {
+      "index": 1003,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 1004,
+      "answer": "64",
+      "exact": false
+    },
+    {
+      "index": 1005,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1006,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 1007,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1008,
+      "answer": "670",
+      "exact": false
+    },
+    {
+      "index": 1009,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1010,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1011,
+      "answer": "18000",
+      "exact": false
+    },
+    {
+      "index": 1012,
+      "answer": "-7",
+      "exact": false
+    },
+    {
+      "index": 1013,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 1014,
+      "answer": "3",
+      "exact": true
+    },
+    {
+      "index": 1015,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1016,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1017,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1018,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1019,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1020,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1021,
+      "answer": "75",
+      "exact": false
+    },
+    {
+      "index": 1022,
+      "answer": "117",
+      "exact": false
+    },
+    {
+      "index": 1023,
+      "answer": "22",
+      "exact": false
+    },
+    {
+      "index": 1024,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1025,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1026,
+      "answer": "-50",
+      "exact": false
+    },
+    {
+      "index": 1027,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1028,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 1029,
+      "answer": "83",
+      "exact": false
+    },
+    {
+      "index": 1030,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1031,
+      "answer": "6000",
+      "exact": false
+    },
+    {
+      "index": 1032,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1033,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1034,
+      "answer": "203",
+      "exact": false
+    },
+    {
+      "index": 1035,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1036,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1037,
+      "answer": "50",
+      "exact": false
+    },
+    {
+      "index": 1038,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1039,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1040,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1041,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1042,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 1043,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1044,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1045,
+      "answer": "80",
+      "exact": false
+    },
+    {
+      "index": 1046,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1047,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 1048,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1049,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1050,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1051,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1052,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1053,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1054,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1055,
+      "answer": "192",
+      "exact": false
+    },
+    {
+      "index": 1056,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1057,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 1058,
+      "answer": "150",
+      "exact": false
+    },
+    {
+      "index": 1059,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 1060,
+      "answer": "-5",
+      "exact": false
+    },
+    {
+      "index": 1061,
+      "answer": "134",
+      "exact": false
+    },
+    {
+      "index": 1062,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1063,
+      "answer": "80",
+      "exact": false
+    },
+    {
+      "index": 1064,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1065,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1066,
+      "answer": "-150",
+      "exact": false
+    },
+    {
+      "index": 1067,
+      "answer": "-700",
+      "exact": false
+    },
+    {
+      "index": 1068,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 1069,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1070,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 1071,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1072,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1073,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1074,
+      "answer": "750",
+      "exact": true
+    },
+    {
+      "index": 1075,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1076,
+      "answer": "-6",
+      "exact": false
+    },
+    {
+      "index": 1077,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1078,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1079,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1080,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 1081,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1082,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 1083,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 1084,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 1085,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1086,
+      "answer": "-300",
+      "exact": false
+    },
+    {
+      "index": 1087,
+      "answer": "9",
+      "exact": false
+    },
+    {
+      "index": 1088,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 1089,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1090,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1091,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1092,
+      "answer": "135",
+      "exact": false
+    },
+    {
+      "index": 1093,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1094,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1095,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1096,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1097,
+      "answer": "345",
+      "exact": false
+    },
+    {
+      "index": 1098,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1099,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1100,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1101,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1102,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1103,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 1104,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1105,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1106,
+      "answer": "80",
+      "exact": false
+    },
+    {
+      "index": 1107,
+      "answer": "96",
+      "exact": false
+    },
+    {
+      "index": 1108,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1109,
+      "answer": "3",
+      "exact": true
+    },
+    {
+      "index": 1110,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1111,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1112,
+      "answer": "8",
+      "exact": false
+    },
+    {
+      "index": 1113,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1114,
+      "answer": "46",
+      "exact": false
+    },
+    {
+      "index": 1115,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1116,
+      "answer": "60",
+      "exact": true
+    },
+    {
+      "index": 1117,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1118,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1119,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1120,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1121,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1122,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1123,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 1124,
+      "answer": "16",
+      "exact": false
+    },
+    {
+      "index": 1125,
+      "answer": "330",
+      "exact": false
+    },
+    {
+      "index": 1126,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1127,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1128,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1129,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1130,
+      "answer": "200",
+      "exact": false
+    },
+    {
+      "index": 1131,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 1132,
+      "answer": "5000",
+      "exact": false
+    },
+    {
+      "index": 1133,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1134,
+      "answer": "92",
+      "exact": false
+    },
+    {
+      "index": 1135,
+      "answer": "7",
+      "exact": false
+    },
+    {
+      "index": 1136,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1137,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1138,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1139,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1140,
+      "answer": "-2",
+      "exact": false
+    },
+    {
+      "index": 1141,
+      "answer": "-3",
+      "exact": false
+    },
+    {
+      "index": 1142,
+      "answer": "111",
+      "exact": false
+    },
+    {
+      "index": 1143,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 1144,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1145,
+      "answer": "24",
+      "exact": false
+    },
+    {
+      "index": 1146,
+      "answer": "-60",
+      "exact": false
+    },
+    {
+      "index": 1147,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1148,
+      "answer": "144",
+      "exact": false
+    },
+    {
+      "index": 1149,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 1150,
+      "answer": "21",
+      "exact": true
+    },
+    {
+      "index": 1151,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1152,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1153,
+      "answer": "59",
+      "exact": false
+    },
+    {
+      "index": 1154,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 1155,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1156,
+      "answer": "22",
+      "exact": false
+    },
+    {
+      "index": 1157,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1158,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1159,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1160,
+      "answer": "9211",
+      "exact": false
+    },
+    {
+      "index": 1161,
+      "answer": "26",
+      "exact": false
+    },
+    {
+      "index": 1162,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1163,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1164,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1165,
+      "answer": "166",
+      "exact": false
+    },
+    {
+      "index": 1166,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1167,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 1168,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1169,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 1170,
+      "answer": "24",
+      "exact": false
+    },
+    {
+      "index": 1171,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 1172,
+      "answer": "-3",
+      "exact": false
+    },
+    {
+      "index": 1173,
+      "answer": "20",
+      "exact": false
+    },
+    {
+      "index": 1174,
+      "answer": "-15",
+      "exact": false
+    },
+    {
+      "index": 1175,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1176,
+      "answer": "-50",
+      "exact": false
+    },
+    {
+      "index": 1177,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1178,
+      "answer": "17",
+      "exact": true
+    },
+    {
+      "index": 1179,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1180,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1181,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1182,
+      "answer": "100",
+      "exact": false
+    },
+    {
+      "index": 1183,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1184,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1185,
+      "answer": "-6",
+      "exact": false
+    },
+    {
+      "index": 1186,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1187,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1188,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1189,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 1190,
+      "answer": "78",
+      "exact": false
+    },
+    {
+      "index": 1191,
+      "answer": "640",
+      "exact": false
+    },
+    {
+      "index": 1192,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 1193,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1194,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1195,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1196,
+      "answer": "15",
+      "exact": false
+    },
+    {
+      "index": 1197,
+      "answer": "60",
+      "exact": false
+    },
+    {
+      "index": 1198,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1199,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 1200,
+      "answer": "72",
+      "exact": false
+    },
+    {
+      "index": 1201,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 1202,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 1203,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1204,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1205,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1206,
+      "answer": "230",
+      "exact": false
+    },
+    {
+      "index": 1207,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1208,
+      "answer": "99",
+      "exact": false
+    },
+    {
+      "index": 1209,
+      "answer": "-1",
+      "exact": false
+    },
+    {
+      "index": 1210,
+      "answer": "288",
+      "exact": true
+    },
+    {
+      "index": 1211,
+      "answer": "14",
+      "exact": false
+    },
+    {
+      "index": 1212,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1213,
+      "answer": "-25",
+      "exact": false
+    },
+    {
+      "index": 1214,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1215,
+      "answer": "86",
+      "exact": false
+    },
+    {
+      "index": 1216,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1217,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1218,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 1219,
+      "answer": "100",
+      "exact": true
+    },
+    {
+      "index": 1220,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1221,
+      "answer": "18",
+      "exact": false
+    },
+    {
+      "index": 1222,
+      "answer": "1262",
+      "exact": false
+    },
+    {
+      "index": 1223,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1224,
+      "answer": "7",
+      "exact": false
+    },
+    {
+      "index": 1225,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1226,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 1227,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 1228,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1229,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1230,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1231,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1232,
+      "answer": "15",
+      "exact": true
+    },
+    {
+      "index": 1233,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 1234,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1235,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1236,
+      "answer": "-15",
+      "exact": false
+    },
+    {
+      "index": 1237,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1238,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1239,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1240,
+      "answer": "110",
+      "exact": false
+    },
+    {
+      "index": 1241,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 1242,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 1243,
+      "answer": "31",
+      "exact": false
+    },
+    {
+      "index": 1244,
+      "answer": "42",
+      "exact": false
+    },
+    {
+      "index": 1245,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1246,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1247,
+      "answer": "7",
+      "exact": true
+    },
+    {
+      "index": 1248,
+      "answer": "11",
+      "exact": false
+    },
+    {
+      "index": 1249,
+      "answer": "4",
+      "exact": false
+    },
+    {
+      "index": 1250,
+      "answer": "550",
+      "exact": false
+    },
+    {
+      "index": 1251,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1252,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1253,
+      "answer": "450",
+      "exact": false
+    },
+    {
+      "index": 1254,
+      "answer": "19",
+      "exact": false
+    },
+    {
+      "index": 1255,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1256,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1257,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1258,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 1259,
+      "answer": "240",
+      "exact": false
+    },
+    {
+      "index": 1260,
+      "answer": "210",
+      "exact": false
+    },
+    {
+      "index": 1261,
+      "answer": "-5",
+      "exact": false
+    },
+    {
+      "index": 1262,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1263,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1264,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 1265,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 1266,
+      "answer": "-3",
+      "exact": false
+    },
+    {
+      "index": 1267,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 1268,
+      "answer": "44",
+      "exact": false
+    },
+    {
+      "index": 1269,
+      "answer": "13",
+      "exact": false
+    },
+    {
+      "index": 1270,
+      "answer": "9000",
+      "exact": false
+    },
+    {
+      "index": 1271,
+      "answer": "54",
+      "exact": false
+    },
+    {
+      "index": 1272,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1273,
+      "answer": "35",
+      "exact": false
+    },
+    {
+      "index": 1274,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1275,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1276,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1277,
+      "answer": "28",
+      "exact": false
+    },
+    {
+      "index": 1278,
+      "answer": "799",
+      "exact": false
+    },
+    {
+      "index": 1279,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 1280,
+      "answer": "10",
+      "exact": false
+    },
+    {
+      "index": 1281,
+      "answer": "-4",
+      "exact": false
+    },
+    {
+      "index": 1282,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 1283,
+      "answer": "-15",
+      "exact": false
+    },
+    {
+      "index": 1284,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 1285,
+      "answer": "-63",
+      "exact": false
+    },
+    {
+      "index": 1286,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1287,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1288,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1289,
+      "answer": "-11",
+      "exact": false
+    },
+    {
+      "index": 1290,
+      "answer": "90",
+      "exact": true
+    },
+    {
+      "index": 1291,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1292,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1293,
+      "answer": "5000",
+      "exact": false
+    },
+    {
+      "index": 1294,
+      "answer": "44",
+      "exact": false
+    },
+    {
+      "index": 1295,
+      "answer": "3",
+      "exact": false
+    },
+    {
+      "index": 1296,
+      "answer": "30",
+      "exact": false
+    },
+    {
+      "index": 1297,
+      "answer": "-46",
+      "exact": false
+    },
+    {
+      "index": 1298,
+      "answer": "32",
+      "exact": false
+    },
+    {
+      "index": 1299,
+      "answer": "-40",
+      "exact": false
+    },
+    {
+      "index": 1300,
+      "answer": "0",
+      "exact": false
+    },
+    {
+      "index": 1301,
+      "answer": "2",
+      "exact": false
+    },
+    {
+      "index": 1302,
+      "answer": "5",
+      "exact": false
+    },
+    {
+      "index": 1303,
+      "answer": "87",
+      "exact": false
+    },
+    {
+      "index": 1304,
+      "answer": "3000",
+      "exact": false
+    },
+    {
+      "index": 1305,
+      "answer": "2595",
+      "exact": false
+    },
+    {
+      "index": 1306,
+      "answer": "29",
+      "exact": false
+    },
+    {
+      "index": 1307,
+      "answer": "40",
+      "exact": false
+    },
+    {
+      "index": 1308,
+      "answer": "30",
+      "exact": true
+    },
+    {
+      "index": 1309,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1310,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1311,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 1312,
+      "answer": "6",
+      "exact": false
+    },
+    {
+      "index": 1313,
+      "answer": "25",
+      "exact": false
+    },
+    {
+      "index": 1314,
+      "answer": null,
+      "exact": false
+    },
+    {
+      "index": 1315,
+      "answer": "1",
+      "exact": false
+    },
+    {
+      "index": 1316,
+      "answer": "483",
+      "exact": false
+    },
+    {
+      "index": 1317,
+      "answer": "90",
+      "exact": false
+    },
+    {
+      "index": 1318,
+      "answer": null,
+      "exact": false
+    }
+  ]
+}

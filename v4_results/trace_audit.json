@@ -1,0 +1,3638 @@
+{
+  "reasoning": {
+    "summary": {
+      "turns": 226,
+      "with_steps": 47,
+      "final_turns": 180,
+      "final_with_steps": 47,
+      "equations": 57,
+      "bad_equations": 0,
+      "correct_with_steps": 15,
+      "correct_without_steps": 5
+    },
+    "rows": [
+      {
+        "case": 0,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 1,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [
+          "5 * 9 = 45",
+          "2 * 1 = 2",
+          "45 + 2 = 47"
+        ],
+        "equations": 3,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 2,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [
+          "46 div 6 = 7"
+        ],
+        "equations": 1,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 3,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [
+          "2 * 12 = 24",
+          "2 * 24 = 48",
+          "48 div 4 = 12"
+        ],
+        "equations": 3,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 4,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [
+          "2 + 31 = 33",
+          "33 - 6 = 27",
+          "27 - 6 = 21"
+        ],
+        "equations": 3,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 5,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 6,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 7,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 8,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [
+          "6 * 4 = 24",
+          "1 * 7 = 7",
+          "24 + 7 = 31"
+        ],
+        "equations": 3,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 9,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [
+          "0 * 1 = 0",
+          "0 div 2 = 0",
+          "0 - 0 = 0"
+        ],
+        "equations": 3,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 10,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 11,
+        "turn": 1,
+        "final": true,
+        "category": "household",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 12,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [
+          "20 * 7 = 140",
+          "140 div 4 = 35"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 13,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [
+          "6 * 2 = 12",
+          "12 * 6 = 72"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 14,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [
+          "1 * 12 = 12",
+          "12 div 2 = 6"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 15,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 16,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [
+          "27 div 194 = 0",
+          "0 + 1 = 1"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 17,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 18,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 19,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [
+          "6 * 1 = 6",
+          "6 div 2 = 3"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 20,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [
+          "7 + 2 = 9",
+          "9 + 6 = 15",
+          "15 + 3 = 18"
+        ],
+        "equations": 3,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 21,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 22,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [
+          "3 * 5 = 15",
+          "15 * 3 = 45"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 23,
+        "turn": 1,
+        "final": true,
+        "category": "rates",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 24,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 25,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [
+          "100 - 25 = 75",
+          "48 * 75 = 3600",
+          "3600 div 100 = 36"
+        ],
+        "equations": 3,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 26,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 27,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 28,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 29,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [
+          "9 + 20 = 29"
+        ],
+        "equations": 1,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 30,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 31,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 32,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 33,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 34,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 35,
+        "turn": 1,
+        "final": true,
+        "category": "money",
+        "steps": [
+          "12 * 6 = 72",
+          "4 * 12 = 48",
+          "72 + 48 = 120"
+        ],
+        "equations": 3,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 36,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 37,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [
+          "Start in minutes from midnight 815",
+          "Shift in minutes 40",
+          "Clock position modulo 1440 855"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 38,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [
+          "Start in minutes from midnight 440",
+          "Shift in minutes 32",
+          "Clock position modulo 1440 472"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 39,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 40,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 41,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [
+          "Start in minutes from midnight 990",
+          "Shift in minutes 80",
+          "Clock position modulo 1440 1070"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 42,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 43,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [
+          "Start in minutes from midnight 670",
+          "Shift in minutes 65",
+          "Clock position modulo 1440 735"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 44,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 45,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [
+          "2 * 60 = 120"
+        ],
+        "equations": 1,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 46,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 47,
+        "turn": 1,
+        "final": true,
+        "category": "clock",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 48,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 49,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 50,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 51,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 52,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 53,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 54,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 55,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 56,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 57,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 58,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 59,
+        "turn": 1,
+        "final": true,
+        "category": "calendar",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 60,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [
+          "Forced position 1 → Line",
+          "Forced position 2 → Opal",
+          "Forced position 3 → Bram"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 61,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 62,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 63,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 64,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [
+          "Forced position 1 → Garlic"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 65,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 66,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 67,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 68,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [
+          "Forced position 1 → Anyone",
+          "Forced position 2 → Runner",
+          "Forced position 3 → Race"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 69,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [
+          "Forced position 3 → Ash"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 70,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [
+          "Forced position 1 → Uma",
+          "Forced position 2 → Hal",
+          "Forced position 3 → Ravi",
+          "Forced position 4 → Bess"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 71,
+        "turn": 1,
+        "final": true,
+        "category": "ordering",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 72,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [
+          "Forced position 3 → Noel"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 73,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 74,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [
+          "Forced position 1 → Cedar",
+          "Forced position 2 → Plank",
+          "Forced position 3 → Birch"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 75,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 76,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 77,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 78,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 79,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 80,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 81,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 82,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [
+          "Forced position 1 → Silk",
+          "Forced position 2 → Flew",
+          "Forced position 3 → My"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 83,
+        "turn": 1,
+        "final": true,
+        "category": "comparison",
+        "steps": [
+          "Scanned letters O n e",
+          "No letters matched."
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 84,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 85,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [
+          "Nora → Daughter",
+          "Bea → Son"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 86,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 87,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 88,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 89,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 90,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 91,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 92,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 93,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 94,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 95,
+        "turn": 1,
+        "final": true,
+        "category": "family",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 96,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 97,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 98,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 99,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 100,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 101,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 102,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 103,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [
+          "A → Clips",
+          "B → Gears"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 104,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 105,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 106,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 107,
+        "turn": 1,
+        "final": true,
+        "category": "tracking",
+        "steps": [
+          "Folder → Map",
+          "One → Bill"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 108,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [
+          "Net displacement east 0 and north 0",
+          "Final heading East"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 109,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [
+          "Net displacement east 0 and north 3",
+          "Final heading North"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 110,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [
+          "Horizontal offset east 0 and vertical offset north -1"
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 111,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 112,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 113,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [
+          "4 + 3 = 7",
+          "7 + 3 = 10"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 114,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 115,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 116,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [
+          "Horizontal offset east 3 and vertical offset north 4",
+          "Distance uses the square root of the sum of squared offsets."
+        ],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 117,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 118,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 119,
+        "turn": 1,
+        "final": true,
+        "category": "spatial",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 120,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 120,
+        "turn": 2,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 121,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 121,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 121,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 122,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 122,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 122,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 123,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 123,
+        "turn": 2,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 124,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 124,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 124,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 125,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 125,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 125,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 126,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 126,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 126,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 127,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 127,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 127,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 128,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 128,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 128,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 129,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 129,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 129,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 130,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 130,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 130,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 131,
+        "turn": 1,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 131,
+        "turn": 2,
+        "final": false,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 131,
+        "turn": 3,
+        "final": true,
+        "category": "reference",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 132,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 132,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 132,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 133,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 133,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 133,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 134,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 134,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 134,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 135,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 135,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 135,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 136,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 136,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 136,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 137,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 137,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 137,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 138,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 138,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 138,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 139,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 139,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 139,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 140,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 140,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 140,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 141,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 141,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 141,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 142,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 142,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 142,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 143,
+        "turn": 1,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 143,
+        "turn": 2,
+        "final": false,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 143,
+        "turn": 3,
+        "final": true,
+        "category": "correction",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 144,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 145,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 146,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 147,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 148,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 149,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 150,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 151,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 152,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 153,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 154,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 155,
+        "turn": 1,
+        "final": true,
+        "category": "logic",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 156,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 157,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 158,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 159,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 160,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 161,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 162,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 163,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [
+          "1 * 2 = 2",
+          "2 * 1 = 2"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 164,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 165,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 166,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 167,
+        "turn": 1,
+        "final": true,
+        "category": "conditions",
+        "steps": [
+          "4 * 2 = 8",
+          "8 * 6 = 48"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 168,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [
+          "23 div 6 = 3",
+          "3 + 1 = 4"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 169,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [
+          "32 + 23 = 55",
+          "55 + 60 = 115"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 170,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 171,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 172,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [
+          "2 + 35 = 37",
+          "37 + 50 = 87"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 173,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 174,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [
+          "6 div 1 = 6",
+          "6 + 0 = 6"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 175,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [
+          "25 + 30 = 55"
+        ],
+        "equations": 1,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 176,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [
+          "92 div 31 = 2"
+        ],
+        "equations": 1,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 177,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": true
+      },
+      {
+        "case": 178,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": false
+      },
+      {
+        "case": 179,
+        "turn": 1,
+        "final": true,
+        "category": "practical",
+        "steps": [
+          "2 + 3 = 5",
+          "5 + 1 = 6"
+        ],
+        "equations": 2,
+        "bad_equations": 0,
+        "ok": false
+      }
+    ]
+  },
+  "chat": {
+    "summary": {
+      "turns": 120,
+      "with_steps": 0,
+      "final_turns": 30,
+      "final_with_steps": 0,
+      "equations": 0,
+      "bad_equations": 0
+    },
+    "rows": [
+      {
+        "case": 0,
+        "turn": 1,
+        "final": false,
+        "category": "rainy weekend",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 0,
+        "turn": 2,
+        "final": false,
+        "category": "rainy weekend",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 0,
+        "turn": 3,
+        "final": false,
+        "category": "rainy weekend",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 0,
+        "turn": 4,
+        "final": true,
+        "category": "rainy weekend",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 1,
+        "turn": 1,
+        "final": false,
+        "category": "music nerves",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 1,
+        "turn": 2,
+        "final": false,
+        "category": "music nerves",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 1,
+        "turn": 3,
+        "final": false,
+        "category": "music nerves",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 1,
+        "turn": 4,
+        "final": true,
+        "category": "music nerves",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 2,
+        "turn": 1,
+        "final": false,
+        "category": "stray mitten",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 2,
+        "turn": 2,
+        "final": false,
+        "category": "stray mitten",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 2,
+        "turn": 3,
+        "final": false,
+        "category": "stray mitten",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 2,
+        "turn": 4,
+        "final": true,
+        "category": "stray mitten",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 3,
+        "turn": 1,
+        "final": false,
+        "category": "leftovers",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 3,
+        "turn": 2,
+        "final": false,
+        "category": "leftovers",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 3,
+        "turn": 3,
+        "final": false,
+        "category": "leftovers",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 3,
+        "turn": 4,
+        "final": true,
+        "category": "leftovers",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 4,
+        "turn": 1,
+        "final": false,
+        "category": "friendship",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 4,
+        "turn": 2,
+        "final": false,
+        "category": "friendship",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 4,
+        "turn": 3,
+        "final": false,
+        "category": "friendship",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 4,
+        "turn": 4,
+        "final": true,
+        "category": "friendship",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 5,
+        "turn": 1,
+        "final": false,
+        "category": "weekend project",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 5,
+        "turn": 2,
+        "final": false,
+        "category": "weekend project",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 5,
+        "turn": 3,
+        "final": false,
+        "category": "weekend project",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 5,
+        "turn": 4,
+        "final": true,
+        "category": "weekend project",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 6,
+        "turn": 1,
+        "final": false,
+        "category": "mistaken date",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 6,
+        "turn": 2,
+        "final": false,
+        "category": "mistaken date",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 6,
+        "turn": 3,
+        "final": false,
+        "category": "mistaken date",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 6,
+        "turn": 4,
+        "final": true,
+        "category": "mistaken date",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 7,
+        "turn": 1,
+        "final": false,
+        "category": "science explanation",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 7,
+        "turn": 2,
+        "final": false,
+        "category": "science explanation",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 7,
+        "turn": 3,
+        "final": false,
+        "category": "science explanation",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 7,
+        "turn": 4,
+        "final": true,
+        "category": "science explanation",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 8,
+        "turn": 1,
+        "final": false,
+        "category": "lost sketchbook",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 8,
+        "turn": 2,
+        "final": false,
+        "category": "lost sketchbook",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 8,
+        "turn": 3,
+        "final": false,
+        "category": "lost sketchbook",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 8,
+        "turn": 4,
+        "final": true,
+        "category": "lost sketchbook",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 9,
+        "turn": 1,
+        "final": false,
+        "category": "quiet company",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 9,
+        "turn": 2,
+        "final": false,
+        "category": "quiet company",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 9,
+        "turn": 3,
+        "final": false,
+        "category": "quiet company",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 9,
+        "turn": 4,
+        "final": true,
+        "category": "quiet company",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 10,
+        "turn": 1,
+        "final": false,
+        "category": "naming a plant",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 10,
+        "turn": 2,
+        "final": false,
+        "category": "naming a plant",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 10,
+        "turn": 3,
+        "final": false,
+        "category": "naming a plant",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 10,
+        "turn": 4,
+        "final": true,
+        "category": "naming a plant",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 11,
+        "turn": 1,
+        "final": false,
+        "category": "study routine",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 11,
+        "turn": 2,
+        "final": false,
+        "category": "study routine",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 11,
+        "turn": 3,
+        "final": false,
+        "category": "study routine",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 11,
+        "turn": 4,
+        "final": true,
+        "category": "study routine",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 12,
+        "turn": 1,
+        "final": false,
+        "category": "plain language",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 12,
+        "turn": 2,
+        "final": false,
+        "category": "plain language",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 12,
+        "turn": 3,
+        "final": false,
+        "category": "plain language",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 12,
+        "turn": 4,
+        "final": true,
+        "category": "plain language",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 13,
+        "turn": 1,
+        "final": false,
+        "category": "false premise",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 13,
+        "turn": 2,
+        "final": false,
+        "category": "false premise",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 13,
+        "turn": 3,
+        "final": false,
+        "category": "false premise",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 13,
+        "turn": 4,
+        "final": true,
+        "category": "false premise",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 14,
+        "turn": 1,
+        "final": false,
+        "category": "book choice",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 14,
+        "turn": 2,
+        "final": false,
+        "category": "book choice",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 14,
+        "turn": 3,
+        "final": false,
+        "category": "book choice",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 14,
+        "turn": 4,
+        "final": true,
+        "category": "book choice",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 15,
+        "turn": 1,
+        "final": false,
+        "category": "apology",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 15,
+        "turn": 2,
+        "final": false,
+        "category": "apology",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 15,
+        "turn": 3,
+        "final": false,
+        "category": "apology",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 15,
+        "turn": 4,
+        "final": true,
+        "category": "apology",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 16,
+        "turn": 1,
+        "final": false,
+        "category": "silly debate",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 16,
+        "turn": 2,
+        "final": false,
+        "category": "silly debate",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 16,
+        "turn": 3,
+        "final": false,
+        "category": "silly debate",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 16,
+        "turn": 4,
+        "final": true,
+        "category": "silly debate",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 17,
+        "turn": 1,
+        "final": false,
+        "category": "directions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 17,
+        "turn": 2,
+        "final": false,
+        "category": "directions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 17,
+        "turn": 3,
+        "final": false,
+        "category": "directions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 17,
+        "turn": 4,
+        "final": true,
+        "category": "directions",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 18,
+        "turn": 1,
+        "final": false,
+        "category": "poster wording",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 18,
+        "turn": 2,
+        "final": false,
+        "category": "poster wording",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 18,
+        "turn": 3,
+        "final": false,
+        "category": "poster wording",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 18,
+        "turn": 4,
+        "final": true,
+        "category": "poster wording",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 19,
+        "turn": 1,
+        "final": false,
+        "category": "memory test",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 19,
+        "turn": 2,
+        "final": false,
+        "category": "memory test",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 19,
+        "turn": 3,
+        "final": false,
+        "category": "memory test",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 19,
+        "turn": 4,
+        "final": true,
+        "category": "memory test",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 20,
+        "turn": 1,
+        "final": false,
+        "category": "photos",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 20,
+        "turn": 2,
+        "final": false,
+        "category": "photos",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 20,
+        "turn": 3,
+        "final": false,
+        "category": "photos",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 20,
+        "turn": 4,
+        "final": true,
+        "category": "photos",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 21,
+        "turn": 1,
+        "final": false,
+        "category": "respectful disagreement",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 21,
+        "turn": 2,
+        "final": false,
+        "category": "respectful disagreement",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 21,
+        "turn": 3,
+        "final": false,
+        "category": "respectful disagreement",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 21,
+        "turn": 4,
+        "final": true,
+        "category": "respectful disagreement",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 22,
+        "turn": 1,
+        "final": false,
+        "category": "new hobby",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 22,
+        "turn": 2,
+        "final": false,
+        "category": "new hobby",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 22,
+        "turn": 3,
+        "final": false,
+        "category": "new hobby",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 22,
+        "turn": 4,
+        "final": true,
+        "category": "new hobby",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 23,
+        "turn": 1,
+        "final": false,
+        "category": "ambiguous invitation",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 23,
+        "turn": 2,
+        "final": false,
+        "category": "ambiguous invitation",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 23,
+        "turn": 3,
+        "final": false,
+        "category": "ambiguous invitation",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 23,
+        "turn": 4,
+        "final": true,
+        "category": "ambiguous invitation",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 24,
+        "turn": 1,
+        "final": false,
+        "category": "creative constraint",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 24,
+        "turn": 2,
+        "final": false,
+        "category": "creative constraint",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 24,
+        "turn": 3,
+        "final": false,
+        "category": "creative constraint",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 24,
+        "turn": 4,
+        "final": true,
+        "category": "creative constraint",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 25,
+        "turn": 1,
+        "final": false,
+        "category": "small win",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 25,
+        "turn": 2,
+        "final": false,
+        "category": "small win",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 25,
+        "turn": 3,
+        "final": false,
+        "category": "small win",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 25,
+        "turn": 4,
+        "final": true,
+        "category": "small win",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 26,
+        "turn": 1,
+        "final": false,
+        "category": "honest uncertainty",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 26,
+        "turn": 2,
+        "final": false,
+        "category": "honest uncertainty",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 26,
+        "turn": 3,
+        "final": false,
+        "category": "honest uncertainty",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 26,
+        "turn": 4,
+        "final": true,
+        "category": "honest uncertainty",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 27,
+        "turn": 1,
+        "final": false,
+        "category": "explaining a mistake",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 27,
+        "turn": 2,
+        "final": false,
+        "category": "explaining a mistake",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 27,
+        "turn": 3,
+        "final": false,
+        "category": "explaining a mistake",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 27,
+        "turn": 4,
+        "final": true,
+        "category": "explaining a mistake",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 28,
+        "turn": 1,
+        "final": false,
+        "category": "playing a role",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 28,
+        "turn": 2,
+        "final": false,
+        "category": "playing a role",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 28,
+        "turn": 3,
+        "final": false,
+        "category": "playing a role",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 28,
+        "turn": 4,
+        "final": true,
+        "category": "playing a role",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 29,
+        "turn": 1,
+        "final": false,
+        "category": "moving day",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 29,
+        "turn": 2,
+        "final": false,
+        "category": "moving day",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 29,
+        "turn": 3,
+        "final": false,
+        "category": "moving day",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      },
+      {
+        "case": 29,
+        "turn": 4,
+        "final": true,
+        "category": "moving day",
+        "steps": [],
+        "equations": 0,
+        "bad_equations": 0,
+        "ok": null
+      }
+    ]
+  }
+}

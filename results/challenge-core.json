@@ -1,0 +1,993 @@
+{
+  "system": "core",
+  "sha256": "b86b0975456283651ab085eb0c3420a272ca6e848d7eac6fe2a041336238821e",
+  "all": {
+    "count": 110,
+    "correct": 106,
+    "accuracy": 0.9636363636363636
+  },
+  "by_category": {
+    "additive_sequence": {
+      "count": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "conjunction": {
+      "count": 12,
+      "correct": 12,
+      "accuracy": 1.0
+    },
+    "equations": {
+      "count": 14,
+      "correct": 14,
+      "accuracy": 1.0
+    },
+    "interleaved_sequence": {
+      "count": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "language_composition": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "median": {
+      "count": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "nested_capital": {
+      "count": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "nested_color": {
+      "count": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "nested_family": {
+      "count": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "open/additive_sequence": {
+      "count": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "open/equations": {
+      "count": 2,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "open/interleaved_sequence": {
+      "count": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "open/sorting": {
+      "count": 2,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "open/transfer": {
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "range": {
+      "count": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "semantic_roles": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "sorting": {
+      "count": 12,
+      "correct": 12,
+      "accuracy": 1.0
+    },
+    "transfer": {
+      "count": 10,
+      "correct": 10,
+      "accuracy": 1.0
+    },
+    "word_lists": {
+      "count": 12,
+      "correct": 12,
+      "accuracy": 1.0
+    }
+  },
+  "open": {
+    "count": 8,
+    "correct": 4,
+    "accuracy": 0.5
+  },
+  "records": [
+    {
+      "category": "sorting",
+      "prompt": "sort descending even: -11, 18, -5, -11, -12, -15, 18, 3, -42, 6",
+      "expected": "18 18 6 -12 -42",
+      "depth": 2,
+      "actual": "18 18 6 -12 -42",
+      "ok": true
+    },
+    {
+      "category": "nested_color",
+      "prompt": "Cody owns the bike. The kite is green. Elin owns the kite. The bike is yellow. What color is the object that Elin owns?",
+      "expected": "green",
+      "depth": 2,
+      "actual": "green",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "If something is tek and lisk then it is glen. tiv implies lisk. Nola is lisk. Milo is tiv. Milo is tek. Nola is jom. Is Milo glen?",
+      "expected": "yes",
+      "depth": 4,
+      "actual": "yes",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Nola is dov. If something is jom and dov then it is lisk. Milo is jom. Nola is wug. Milo is wug. Is Milo lisk?",
+      "expected": "unknown",
+      "depth": 0,
+      "actual": "unknown",
+      "ok": true
+    },
+    {
+      "category": "semantic_roles",
+      "prompt": "Patient: the lion follows the rabbit",
+      "expected": "the rabbit",
+      "depth": 1,
+      "actual": "the rabbit",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Suki is zag. Milo is lisk. If something is lisk and zag then it is tiv. Milo is nab. Suki is dov. nab implies zag. Is Milo tiv?",
+      "expected": "yes",
+      "depth": 4,
+      "actual": "yes",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Reverse: snail fern moon gem frost otter reed wren",
+      "expected": "wren reed otter frost gem moon fern snail",
+      "depth": 1,
+      "actual": "wren reed otter frost gem moon fern snail",
+      "ok": true
+    },
+    {
+      "category": "semantic_roles",
+      "prompt": "Agent: the young boys carried a box",
+      "expected": "the young boys",
+      "depth": 1,
+      "actual": "the young boys",
+      "ok": true
+    },
+    {
+      "category": "nested_family",
+      "prompt": "Bert is the parent of Cody. Rina is the parent of Bert. Cody is the parent of Elin. Who is the grandparent of Elin?",
+      "expected": "Bert",
+      "depth": 2,
+      "actual": "bert",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort descending: 34, 18, 8, 18, 5, -24, -11, 6, 3, -11",
+      "expected": "34 18 18 8 6 5 3 -11 -11 -24",
+      "depth": 1,
+      "actual": "34 18 18 8 6 5 3 -11 -11 -24",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort even: 18, 3, -11, -11, -20, -31, 8, 18, -27, 6",
+      "expected": "-20 6 8 18 18",
+      "depth": 2,
+      "actual": "-20 6 8 18 18",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Reverse: reed gem frost hawk wren moon",
+      "expected": "moon wren hawk frost gem reed",
+      "depth": 1,
+      "actual": "moon wren hawk frost gem reed",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Reverse: frost reed gem hawk ivy wren bee",
+      "expected": "bee wren ivy hawk gem reed frost",
+      "depth": 1,
+      "actual": "bee wren ivy hawk gem reed frost",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Lila has 45 pins. Seth has 23 pins. Lila gives Seth 4 pins. Seth gives Lila 2 pins. Lila gives Seth 5 pins. How many pins does Lila have?",
+      "expected": "38",
+      "depth": 3,
+      "actual": "38",
+      "ok": true
+    },
+    {
+      "category": "nested_capital",
+      "prompt": "Mira lives in Canada. Ana lives in Spain. What is the capital of the country where Ana lives?",
+      "expected": "Madrid",
+      "depth": 2,
+      "actual": "madrid",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 9(x - 7) = -7x + 1",
+      "expected": "4",
+      "depth": 4,
+      "actual": "4",
+      "ok": true
+    },
+    {
+      "category": "range",
+      "prompt": "range: -29, -12, -24, 32, -3, -37, 50, -42, -48",
+      "expected": "98",
+      "depth": 2,
+      "actual": "98",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Otis has 37 coins. Max has 15 coins. Otis gives Max 5 coins. Max gives Otis 4 coins. Otis gives Max 4 coins. How many coins does Max have?",
+      "expected": "20",
+      "depth": 3,
+      "actual": "20",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort unique descending odd: -11, 6, -5, 37, -26, 31, -11, 3, 18, 18",
+      "expected": "37 31 3 -5 -11",
+      "depth": 3,
+      "actual": "37 31 3 -5 -11",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Rotate left by 1: gem moon snail ivy hawk",
+      "expected": "moon snail ivy hawk gem",
+      "depth": 1,
+      "actual": "moon snail ivy hawk gem",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 3 * x - 13 = 4 * x - 21",
+      "expected": "8",
+      "depth": 3,
+      "actual": "8",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort unique descending: -25, 6, -11, -15, 3, -33, 18, -16, -11, 18",
+      "expected": "18 6 3 -11 -15 -16 -25 -33",
+      "depth": 2,
+      "actual": "18 6 3 -11 -15 -16 -25 -33",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 9(x - 7) = 5x - 99",
+      "expected": "-9",
+      "depth": 4,
+      "actual": "-9",
+      "ok": true
+    },
+    {
+      "category": "median",
+      "prompt": "median: -7, -15, -30, 48, -45, -29, -16",
+      "expected": "-16",
+      "depth": 2,
+      "actual": "-16",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Milo is dov. If something is tiv and fep then it is glen. Bert is fep. Bert is tiv. Milo is fep. Is Bert glen?",
+      "expected": "yes",
+      "depth": 3,
+      "actual": "yes",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Nola is lisk. If something is tiv and lisk then it is dov. Bert is tiv. Nola is zag. Bert is lisk. Is Bert dov?",
+      "expected": "yes",
+      "depth": 3,
+      "actual": "yes",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Kian has 35 pins. Otis has 16 pins. Kian gives Otis 6 pins. Otis gives Kian 8 pins. Kian gives Otis 5 pins. How many pins does Otis have?",
+      "expected": "19",
+      "depth": 3,
+      "actual": "19",
+      "ok": true
+    },
+    {
+      "category": "range",
+      "prompt": "range: 50, 14, -16, -6, 8",
+      "expected": "66",
+      "depth": 2,
+      "actual": "66",
+      "ok": true
+    },
+    {
+      "category": "interleaved_sequence",
+      "prompt": "What comes next: 5, 83, 9, 76, 13, 69, 17, 62, ?",
+      "expected": "21",
+      "depth": 2,
+      "actual": "21",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve -3 * x + 8 = 2 * x - 22",
+      "expected": "6",
+      "depth": 3,
+      "actual": "6",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Rotate left by 2: frost hawk snail ivy reed gem",
+      "expected": "snail ivy reed gem frost hawk",
+      "depth": 1,
+      "actual": "snail ivy reed gem frost hawk",
+      "ok": true
+    },
+    {
+      "category": "language_composition",
+      "prompt": "Present passive: Pam built the houses",
+      "expected": "the houses are built by Pam",
+      "depth": 2,
+      "actual": "the houses are built by pam",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Rotate left by 1: bee snail moon fern gem wren hawk reed",
+      "expected": "snail moon fern gem wren hawk reed bee",
+      "depth": 1,
+      "actual": "snail moon fern gem wren hawk reed bee",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Nola is lisk. Bert is dov. If something is nab and lisk then it is zag. Nola is dov. Bert is nab. Is Bert zag?",
+      "expected": "unknown",
+      "depth": 0,
+      "actual": "unknown",
+      "ok": true
+    },
+    {
+      "category": "interleaved_sequence",
+      "prompt": "What comes next: 2, 78, 9, 76, 16, 74, 23, 72, ?",
+      "expected": "30",
+      "depth": 2,
+      "actual": "30",
+      "ok": true
+    },
+    {
+      "category": "open/additive_sequence",
+      "prompt": "Give the missing next term: 8, 13, 21, 34, 55, 89, ?",
+      "expected": "144",
+      "depth": 2,
+      "actual": "144",
+      "ok": true
+    },
+    {
+      "category": "open/transfer",
+      "prompt": "Max has 39 pins. Seth has 22 pins. Max gives 4 pins to Seth. Seth gives 5 pins to Max. How many pins does Seth have?",
+      "expected": "21",
+      "depth": 2,
+      "actual": "21",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort unique even: -11, 6, -31, -34, 18, -11, 3, 42, -32, 18",
+      "expected": "-34 -32 6 18 42",
+      "depth": 3,
+      "actual": "-34 -32 6 18 42",
+      "ok": true
+    },
+    {
+      "category": "language_composition",
+      "prompt": "Past active: the bikes are taken by our students",
+      "expected": "our students took the bikes",
+      "depth": 2,
+      "actual": "our students took the bikes",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Nola is fep. Suki is jom. Suki is tek. If something is fep and tek then it is lisk. Nola is jom. Is Nola lisk?",
+      "expected": "unknown",
+      "depth": 0,
+      "actual": "unknown",
+      "ok": true
+    },
+    {
+      "category": "interleaved_sequence",
+      "prompt": "What comes next: 5, 84, 7, 81, 9, 78, 11, ?",
+      "expected": "75",
+      "depth": 2,
+      "actual": "75",
+      "ok": true
+    },
+    {
+      "category": "semantic_roles",
+      "prompt": "Agent: the window was opened by Marta",
+      "expected": "Marta",
+      "depth": 1,
+      "actual": "marta",
+      "ok": true
+    },
+    {
+      "category": "nested_capital",
+      "prompt": "Elin lives in Italy. Bert lives in Canada. What is the capital of the country where Elin lives?",
+      "expected": "Rome",
+      "depth": 2,
+      "actual": "rome",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Rotate right by 3: frost hawk fern reed coral gem",
+      "expected": "reed coral gem frost hawk fern",
+      "depth": 1,
+      "actual": "reed coral gem frost hawk fern",
+      "ok": true
+    },
+    {
+      "category": "open/equations",
+      "prompt": "Find the value of x if 4 * (x - 7) = 2 * x - 68",
+      "expected": "-20",
+      "depth": 4,
+      "actual": "unknown",
+      "ok": false
+    },
+    {
+      "category": "nested_color",
+      "prompt": "The boat is blue. Cody owns the kite. Mira owns the boat. The kite is yellow. What color is the object that Mira owns?",
+      "expected": "blue",
+      "depth": 2,
+      "actual": "blue",
+      "ok": true
+    },
+    {
+      "category": "open/interleaved_sequence",
+      "prompt": "Give the missing next term: 12, 73, 19, 65, 26, 57, 33, ?",
+      "expected": "49",
+      "depth": 2,
+      "actual": "49",
+      "ok": true
+    },
+    {
+      "category": "open/sorting",
+      "prompt": "Put the numbers in ascending order without duplicates: -11, -15, -3, 3, -11, 18, 6, 12, 41, 18",
+      "expected": "-15 -11 -3 3 6 12 18 41",
+      "depth": 2,
+      "actual": "error",
+      "ok": false
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 9x + 15 = -5x + 309",
+      "expected": "21",
+      "depth": 3,
+      "actual": "21",
+      "ok": true
+    },
+    {
+      "category": "interleaved_sequence",
+      "prompt": "What comes next: 3, 72, 11, 68, 19, 64, 27, 60, ?",
+      "expected": "35",
+      "depth": 2,
+      "actual": "35",
+      "ok": true
+    },
+    {
+      "category": "additive_sequence",
+      "prompt": "What comes next: 7, 13, 20, 33, 53, 86, ?",
+      "expected": "139",
+      "depth": 2,
+      "actual": "139",
+      "ok": true
+    },
+    {
+      "category": "language_composition",
+      "prompt": "Future passive: Zoe drew a flower",
+      "expected": "a flower will be drawn by Zoe",
+      "depth": 2,
+      "actual": "a flower will be drawn by zoe",
+      "ok": true
+    },
+    {
+      "category": "median",
+      "prompt": "median: -25, -19, -6, -32, 8, 23, 28, 47, 44",
+      "expected": "8",
+      "depth": 2,
+      "actual": "8",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 5 * x - 13 = 2 * x - 40",
+      "expected": "-9",
+      "depth": 3,
+      "actual": "-9",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Kian has 37 pears. Pia has 14 pears. Kian gives Pia 7 pears. How many pears does Kian have?",
+      "expected": "30",
+      "depth": 1,
+      "actual": "30",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Max has 40 coins. Seth has 25 coins. Max gives Seth 6 coins. Seth gives Max 4 coins. How many coins does Max have?",
+      "expected": "38",
+      "depth": 2,
+      "actual": "38",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "If something is fep and dov then it is nab. tek implies dov. Luca is jom. Milo is fep. Milo is tek. Luca is dov. Is Milo nab?",
+      "expected": "yes",
+      "depth": 4,
+      "actual": "yes",
+      "ok": true
+    },
+    {
+      "category": "nested_color",
+      "prompt": "The truck is red. Bert owns the kite. The kite is blue. Elin owns the truck. What color is the object that Bert owns?",
+      "expected": "blue",
+      "depth": 2,
+      "actual": "blue",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort: -35, -11, 18, -11, 3, 6, 39, 20, 18, 31",
+      "expected": "-35 -11 -11 3 6 18 18 20 31 39",
+      "depth": 1,
+      "actual": "-35 -11 -11 3 6 18 18 20 31 39",
+      "ok": true
+    },
+    {
+      "category": "range",
+      "prompt": "range: -41, 29, -25, 12, -27",
+      "expected": "70",
+      "depth": 2,
+      "actual": "70",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Rotate right by 1: snail ivy hawk reed otter bee wren",
+      "expected": "wren snail ivy hawk reed otter bee",
+      "depth": 1,
+      "actual": "wren snail ivy hawk reed otter bee",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Rotate right by 2: frost reed ivy wren gem fern coral snail",
+      "expected": "coral snail frost reed ivy wren gem fern",
+      "depth": 1,
+      "actual": "coral snail frost reed ivy wren gem fern",
+      "ok": true
+    },
+    {
+      "category": "median",
+      "prompt": "median: 15, -13, -45, -10, -24, 41, 25",
+      "expected": "-10",
+      "depth": 2,
+      "actual": "-10",
+      "ok": true
+    },
+    {
+      "category": "nested_capital",
+      "prompt": "Ana lives in Canada. Bert lives in Egypt. What is the capital of the country where Bert lives?",
+      "expected": "Cairo",
+      "depth": 2,
+      "actual": "cairo",
+      "ok": true
+    },
+    {
+      "category": "nested_family",
+      "prompt": "Cody is the parent of Mira. Troy is the parent of Emma. Emma is the parent of Cody. Who is the grandparent of Mira?",
+      "expected": "Emma",
+      "depth": 2,
+      "actual": "emma",
+      "ok": true
+    },
+    {
+      "category": "language_composition",
+      "prompt": "Future negate: the boys watch the birds",
+      "expected": "the boys will not watch the birds",
+      "depth": 2,
+      "actual": "the boys will not watch the birds",
+      "ok": true
+    },
+    {
+      "category": "semantic_roles",
+      "prompt": "Patient: Nora will visit the old teacher",
+      "expected": "the old teacher",
+      "depth": 1,
+      "actual": "the old teacher",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Milo is tek. Nola is tiv. If something is dov and fep then it is zag. Nola is dov. Milo is fep. tiv implies fep. Is Nola zag?",
+      "expected": "yes",
+      "depth": 4,
+      "actual": "yes",
+      "ok": true
+    },
+    {
+      "category": "range",
+      "prompt": "range: -11, -28, 17, -29, 32, -6, 6",
+      "expected": "61",
+      "depth": 2,
+      "actual": "61",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort unique descending even: -11, 31, -11, 3, 13, 18, 6, 18, 39, -20",
+      "expected": "18 6 -20",
+      "depth": 3,
+      "actual": "18 6 -20",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Kian has 37 coins. Pia has 26 coins. Kian gives Pia 7 coins. Pia gives Kian 5 coins. How many coins does Kian have?",
+      "expected": "35",
+      "depth": 2,
+      "actual": "35",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort odd: -32, 18, 3, -11, -11, -20, 34, 6, 18, 19",
+      "expected": "-11 -11 3 19",
+      "depth": 2,
+      "actual": "-11 -11 3 19",
+      "ok": true
+    },
+    {
+      "category": "open/equations",
+      "prompt": "Find the value of x if 2(x + 8) = -7x + 223",
+      "expected": "23",
+      "depth": 4,
+      "actual": "unknown",
+      "ok": false
+    },
+    {
+      "category": "median",
+      "prompt": "median: -34, -8, 25, -49, 37",
+      "expected": "-8",
+      "depth": 2,
+      "actual": "-8",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Rotate left by 3: fern coral gem otter snail hawk reed",
+      "expected": "otter snail hawk reed fern coral gem",
+      "depth": 1,
+      "actual": "otter snail hawk reed fern coral gem",
+      "ok": true
+    },
+    {
+      "category": "semantic_roles",
+      "prompt": "Patient: Vera was admired by Tim",
+      "expected": "Vera",
+      "depth": 1,
+      "actual": "vera",
+      "ok": true
+    },
+    {
+      "category": "additive_sequence",
+      "prompt": "What comes next: 6, 14, 20, 34, 54, 88, ?",
+      "expected": "142",
+      "depth": 2,
+      "actual": "142",
+      "ok": true
+    },
+    {
+      "category": "language_composition",
+      "prompt": "Past question: the artist paints the car",
+      "expected": "did the artist paint the car",
+      "depth": 2,
+      "actual": "did the artist paint the car",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "If something is dov and zag then it is wug. Milo is zag. Milo is dov. Bert is zag. Bert is glen. Is Milo wug?",
+      "expected": "yes",
+      "depth": 3,
+      "actual": "yes",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 2(x - 10) = 3x - 30",
+      "expected": "10",
+      "depth": 4,
+      "actual": "10",
+      "ok": true
+    },
+    {
+      "category": "additive_sequence",
+      "prompt": "What comes next: 4, 19, 23, 42, 65, 107, ?",
+      "expected": "172",
+      "depth": 2,
+      "actual": "172",
+      "ok": true
+    },
+    {
+      "category": "additive_sequence",
+      "prompt": "What comes next: 3, 17, 20, 37, 57, 94, ?",
+      "expected": "151",
+      "depth": 2,
+      "actual": "151",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Reverse: bee coral moon gem hawk",
+      "expected": "hawk gem moon coral bee",
+      "depth": 1,
+      "actual": "hawk gem moon coral bee",
+      "ok": true
+    },
+    {
+      "category": "nested_family",
+      "prompt": "Rina is the parent of Ana. Emma is the parent of Mira. Mira is the parent of Rina. Who is the grandparent of Ana?",
+      "expected": "Mira",
+      "depth": 2,
+      "actual": "mira",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort unique odd: 3, 6, -13, 25, -11, 32, 18, -11, 30, 18",
+      "expected": "-13 -11 3 25",
+      "depth": 3,
+      "actual": "-13 -11 3 25",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Nola is glen. If something is jom and glen then it is tiv. Nola is nab. Luca is jom. Luca is glen. Is Luca tiv?",
+      "expected": "yes",
+      "depth": 3,
+      "actual": "yes",
+      "ok": true
+    },
+    {
+      "category": "open/transfer",
+      "prompt": "Lila has 45 tickets. Max has 19 tickets. Lila gives 5 tickets to Max. Max gives 6 tickets to Lila. Lila gives 9 tickets to Max. How many tickets does Lila have?",
+      "expected": "37",
+      "depth": 3,
+      "actual": "37",
+      "ok": true
+    },
+    {
+      "category": "nested_color",
+      "prompt": "Ana owns the bike. The boat is yellow. The bike is blue. Rina owns the boat. What color is the object that Ana owns?",
+      "expected": "blue",
+      "depth": 2,
+      "actual": "blue",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort unique: -11, 18, 3, -30, -36, -31, 1, 18, -11, 6",
+      "expected": "-36 -31 -30 -11 1 3 6 18",
+      "depth": 2,
+      "actual": "-36 -31 -30 -11 1 3 6 18",
+      "ok": true
+    },
+    {
+      "category": "language_composition",
+      "prompt": "Past passive: my teacher sees a small mouse",
+      "expected": "a small mouse was seen by my teacher",
+      "depth": 2,
+      "actual": "a small mouse was seen by my teacher",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Kian has 46 pears. Lila has 23 pears. Kian gives Lila 8 pears. How many pears does Lila have?",
+      "expected": "31",
+      "depth": 1,
+      "actual": "31",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 4 * (x - 13) = 2 * x - 10",
+      "expected": "21",
+      "depth": 4,
+      "actual": "21",
+      "ok": true
+    },
+    {
+      "category": "open/sorting",
+      "prompt": "Put the numbers in ascending order: 36, 3, -11, 6, 6, 11, 6, -11, 18, 18",
+      "expected": "-11 -11 3 6 6 6 11 18 18 36",
+      "depth": 1,
+      "actual": "error",
+      "ok": false
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve -5 * (x + 8) = 4 * x - 220",
+      "expected": "20",
+      "depth": 4,
+      "actual": "20",
+      "ok": true
+    },
+    {
+      "category": "additive_sequence",
+      "prompt": "What comes next: 5, 15, 20, 35, 55, 90, ?",
+      "expected": "145",
+      "depth": 2,
+      "actual": "145",
+      "ok": true
+    },
+    {
+      "category": "interleaved_sequence",
+      "prompt": "What comes next: 10, 80, 13, 76, 16, 72, 19, ?",
+      "expected": "68",
+      "depth": 2,
+      "actual": "68",
+      "ok": true
+    },
+    {
+      "category": "nested_capital",
+      "prompt": "Emma lives in Canada. Mira lives in Japan. What is the capital of the country where Mira lives?",
+      "expected": "Tokyo",
+      "depth": 2,
+      "actual": "tokyo",
+      "ok": true
+    },
+    {
+      "category": "conjunction",
+      "prompt": "Bert is jom. Bert is dov. If something is dov and fep then it is tiv. Luca is jom. Luca is fep. Is Bert tiv?",
+      "expected": "unknown",
+      "depth": 0,
+      "actual": "unknown",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve -9 * (x + 8) = 3 * x - 12",
+      "expected": "-5",
+      "depth": 4,
+      "actual": "-5",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 2x - 7 = 4x - 19",
+      "expected": "6",
+      "depth": 3,
+      "actual": "6",
+      "ok": true
+    },
+    {
+      "category": "nested_family",
+      "prompt": "Elin is the parent of Bert. Ana is the parent of Elin. Rina is the parent of Ana. Who is the grandparent of Bert?",
+      "expected": "Ana",
+      "depth": 2,
+      "actual": "ana",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Max has 43 stones. Kian has 27 stones. Max gives Kian 5 stones. How many stones does Kian have?",
+      "expected": "32",
+      "depth": 1,
+      "actual": "32",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Seth has 43 stones. Lila has 14 stones. Seth gives Lila 6 stones. How many stones does Seth have?",
+      "expected": "37",
+      "depth": 1,
+      "actual": "37",
+      "ok": true
+    },
+    {
+      "category": "sorting",
+      "prompt": "sort descending odd: -11, 3, 18, 18, 38, 6, -16, 6, -4, -11",
+      "expected": "3 -11 -11",
+      "depth": 2,
+      "actual": "3 -11 -11",
+      "ok": true
+    },
+    {
+      "category": "word_lists",
+      "prompt": "Rotate right by 2: gem fern wren reed ivy",
+      "expected": "reed ivy gem fern wren",
+      "depth": 1,
+      "actual": "reed ivy gem fern wren",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve -5 * x - 7 = 7 * x - 187",
+      "expected": "15",
+      "depth": 3,
+      "actual": "15",
+      "ok": true
+    },
+    {
+      "category": "semantic_roles",
+      "prompt": "Agent: the blue cars will be washed by my students",
+      "expected": "my students",
+      "depth": 1,
+      "actual": "my students",
+      "ok": true
+    },
+    {
+      "category": "transfer",
+      "prompt": "Seth has 38 coins. Lila has 29 coins. Seth gives Lila 7 coins. Lila gives Seth 8 coins. How many coins does Lila have?",
+      "expected": "28",
+      "depth": 2,
+      "actual": "28",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 2x - 13 = -7x - 193",
+      "expected": "-20",
+      "depth": 3,
+      "actual": "-20",
+      "ok": true
+    },
+    {
+      "category": "equations",
+      "prompt": "Solve 4x + 8 = 7x + 74",
+      "expected": "-22",
+      "depth": 3,
+      "actual": "-22",
+      "ok": true
+    }
+  ]
+}

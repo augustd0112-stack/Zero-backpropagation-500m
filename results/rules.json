@@ -1,0 +1,2441 @@
+{
+  "system": "rules",
+  "params": null,
+  "lock_sha256": "56e82c99ea189cff7a4861f46960f6ffe55432cbfda78c650bffe3feab525917",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "numpy": "2.5.1",
+  "all": {
+    "count": 224,
+    "correct": 73,
+    "accuracy": 0.32589285714285715
+  },
+  "in_grammar_suite": {
+    "count": 192,
+    "correct": 73,
+    "accuracy": 0.3802083333333333
+  },
+  "open": {
+    "count": 32,
+    "correct": 0,
+    "accuracy": 0.0
+  },
+  "by_category": {
+    "arithmetic": {
+      "count": 20,
+      "correct": 16,
+      "accuracy": 0.8
+    },
+    "comparison": {
+      "count": 20,
+      "correct": 5,
+      "accuracy": 0.25
+    },
+    "composition": {
+      "count": 8,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "deduction": {
+      "count": 24,
+      "correct": 14,
+      "accuracy": 0.5833333333333334
+    },
+    "error_detection": {
+      "count": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    "grammar": {
+      "count": 4,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "induction": {
+      "count": 12,
+      "correct": 4,
+      "accuracy": 0.3333333333333333
+    },
+    "inventory": {
+      "count": 8,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "knowledge": {
+      "count": 16,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "language": {
+      "count": 16,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "location": {
+      "count": 16,
+      "correct": 2,
+      "accuracy": 0.125
+    },
+    "memory_color": {
+      "count": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    "memory_owner": {
+      "count": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    "open/composition": {
+      "count": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "open/induction": {
+      "count": 4,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "open/language": {
+      "count": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "open/math": {
+      "count": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "open/memory": {
+      "count": 4,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "open/reasoning": {
+      "count": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "planning": {
+      "count": 20,
+      "correct": 7,
+      "accuracy": 0.35
+    },
+    "verification": {
+      "count": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    }
+  },
+  "by_depth": {
+    "0": {
+      "count": 15,
+      "correct": 15,
+      "accuracy": 1.0
+    },
+    "1": {
+      "count": 78,
+      "correct": 30,
+      "accuracy": 0.38461538461538464
+    },
+    "2": {
+      "count": 25,
+      "correct": 6,
+      "accuracy": 0.24
+    },
+    "3": {
+      "count": 33,
+      "correct": 18,
+      "accuracy": 0.5454545454545454
+    },
+    "4": {
+      "count": 10,
+      "correct": 4,
+      "accuracy": 0.4
+    },
+    "5": {
+      "count": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "6": {
+      "count": 8,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "7": {
+      "count": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "8": {
+      "count": 4,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "9": {
+      "count": 3,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "10": {
+      "count": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    }
+  },
+  "per_million": null,
+  "runtime": {
+    "load_seconds": 0,
+    "total_seconds": 0.004109699999389704,
+    "median_ms": 0.01134999911300838,
+    "p95_ms": 0.056465006127837086,
+    "prompts_per_second": 54505.195034495046,
+    "input_tokens_per_second": 1667274.9838230358,
+    "process_before_bytes": 37355520,
+    "sampled_rss_bytes": 37396480,
+    "process_peak_working_set_bytes": 38064128
+  },
+  "records": [
+    {
+      "category": "deduction",
+      "prompt": "bogup implies paloz. matev is fakib. horak implies bogup. pelup is susub. volav implies susub. paloz implies makuz. All nemab are tesim. If something is susub then it is nemab. If something is tesim then it is tisez. If something is tisez then it is horak. makuz implies jusub. Is pelup jusub?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 9,
+      "input_tokens": 64,
+      "seconds": 0.00030169999809004366
+    },
+    {
+      "category": "language",
+      "prompt": "negate: the children drew the flowers",
+      "expected": "the children did not draw the flowers",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 7.800001185387373e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "begup implies zorob. kizak implies fitav. All zorob are zagib. numav is dozob. If something is fitav then it is begup. cibeb is fitav. Is cibeb dozob?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 34,
+      "seconds": 2.1400002879090607e-05
+    },
+    {
+      "category": "memory_owner",
+      "prompt": "mebaz has guzib. tumem has regoz. lebev has liniz. narab has juvob. Who has guzib?",
+      "expected": "mebaz",
+      "actual": "mebaz",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 20,
+      "seconds": 1.3699995179194957e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "What comes next: 6, 10, 17, 27, 40, ?",
+      "expected": "56",
+      "actual": "53",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 15,
+      "seconds": 3.2500000088475645e-05
+    },
+    {
+      "category": "planning",
+      "prompt": "kepem connects to nogik. mazem connects to kepem. cusub connects to vomuv. porez -> kogeb. nogik -> mogiv. kogeb -> zepuk. ganek -> cusub. nenez connects to lozik. kogeb -> porez. vomuv -> hazob. zepuk connects to mazem. rabam connects to bolom. porez connects to rabam. hazob connects to mogiv. bolom connects to ganek. Path from kogeb to mogiv?",
+      "expected": "kogeb zepuk mazem kepem nogik mogiv",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 5,
+      "input_tokens": 81,
+      "seconds": 4.600000102072954e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "satez is taller than devap. nunam is taller than lotip. lotip is taller than satez. fenok is shorter than dobav. Is devap taller than nunam?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 30,
+      "seconds": 1.799999881768599e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "takib is taller than cotep. vaseb is taller than takib. bigip is taller than puvaz. hozum is shorter than kinup. colib is shorter than cotep. hozum is taller than bitip. calev is shorter than putuv. bitip is taller than bigip. jolup is taller than futuk. vaseb is shorter than puvaz. jolup is shorter than colib. Is futuk shorter than kinup?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 10,
+      "input_tokens": 72,
+      "seconds": 3.970000398112461e-05
+    },
+    {
+      "category": "composition",
+      "prompt": "future active: the old car is washed by my students",
+      "expected": "my students will wash the old car",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 11,
+      "seconds": 5.699999746866524e-06
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Compute 120 * (151 - (197 + (34 - 120)))",
+      "expected": "4800",
+      "actual": "4800",
+      "ok": true,
+      "depth": 4,
+      "input_tokens": 16,
+      "seconds": 3.480000304989517e-05
+    },
+    {
+      "category": "open/reasoning",
+      "prompt": "All fens are rens. No rens are gray. Can a fen be gray?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 16,
+      "seconds": 9.399998816661537e-06
+    },
+    {
+      "category": "language",
+      "prompt": "passive: the children draw the flowers",
+      "expected": "the flowers are drawn by the children",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 4.7000066842883825e-06
+    },
+    {
+      "category": "composition",
+      "prompt": "future active: the flowers are drawn by the children",
+      "expected": "the children will draw the flowers",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 10,
+      "seconds": 4.999994416721165e-06
+    },
+    {
+      "category": "induction",
+      "prompt": "Next 15 18 21 24 27",
+      "expected": "30",
+      "actual": "30",
+      "ok": true,
+      "depth": 2,
+      "input_tokens": 6,
+      "seconds": 6.099995516706258e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "rolav implies vobov. All rakik are puvez. All puvez are rolav. If something is livev then it is rakik. fulom is tinek. pimuv is livev. pimuv is not tinek. jusib implies livev. Is pimuv tinek?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 44,
+      "seconds": 1.460000203223899e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Calculate 63 + 117 * 198 - 145.",
+      "expected": "23084",
+      "actual": "23084",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.2500000593718141e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "jurev implies pupiz. All liseb are kanek. All kulem are gelik. If something is hozum then it is kulem. pakem is pupiz. All pupiz are hozum. If something is gelik then it is liseb. All kanek are melum. buveb is dokuk. All melum are tasib. If something is tasib then it is bemik. Is pakem dokuk?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 68,
+      "seconds": 3.190000279573724e-05
+    },
+    {
+      "category": "open/language",
+      "prompt": "Reverse the letters in planet.",
+      "expected": "tenalp",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 6,
+      "seconds": 3.9000005926936865e-06
+    },
+    {
+      "category": "location",
+      "prompt": "lemup is inside herap. nigiz is inside lemup. jupum went to kokep. bokuz is inside fanap. herap is inside jupum. jupum went to lokom. Where is nigiz?",
+      "expected": "lokom",
+      "actual": "lemup",
+      "ok": false,
+      "depth": 4,
+      "input_tokens": 34,
+      "seconds": 2.099999983329326e-05
+    },
+    {
+      "category": "composition",
+      "prompt": "past passive: the girl takes your red books",
+      "expected": "your red books were taken by the girl",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 9,
+      "seconds": 4.5000051613897085e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "lenup connects to piguz. tibum connects to habez. fitob -> lenup. habez -> pezap. zuzok connects to jorip. pazuz -> porip. pezap -> nipep. jorip connects to gekub. fitob connects to giruz. viliv -> rusav. giruz connects to vekop. doteb -> gekub. piguz -> pazuz. giruz connects to fitob. vekop -> tibum. nipep connects to zuzok. porip -> doteb. Path from fitob to rusav?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 91,
+      "seconds": 4.6999994083307683e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "gunop is shorter than kigop. holov is shorter than gisob. Is kigop taller than gunop?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 18,
+      "seconds": 1.1200005246791989e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "zuruk is older than metub. zetum is older than fenok. fenok is older than nolip. batom is younger than metub. zigip is younger than dasap. nukok is younger than nolip. zigip is older than zetum. sivap is younger than norum. dasap is younger than sivap. batem is younger than hotez. norum is younger than batom. Is nukok younger than zuruk?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 10,
+      "input_tokens": 72,
+      "seconds": 3.930000093532726e-05
+    },
+    {
+      "category": "inventory",
+      "prompt": "Mira has 53 oranges. She gets 6 oranges. She gives away 6 oranges. How many oranges does Mira have left?",
+      "expected": "53",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 24,
+      "seconds": 1.2100004823878407e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "Next 3 12 48 192 768",
+      "expected": "3072",
+      "actual": "1344",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 6,
+      "seconds": 4.999994416721165e-06
+    },
+    {
+      "category": "memory_owner",
+      "prompt": "jebab has pokop. lagek has donub. libev has lamub. resab has maruk. betip has dosov. lolob has repev. dupak has gavuv. sepup has piroz. cenuz has fivak. hatom has lopiv. zegik has hosib. pigib has vizez. hetiv has nirak. fevum has kurab. bozoz has cupom. mezuk has felab. bovip has lukom. suraz has zitov. mumuv has vivam. zilek has magem. pevop has sivez. nazuk has mativ. guzov has geguk. homik has munik. goneb has mupiz. vuvev has babeb. jolim has pupub. tesep has sevoz. zakev has zolov. tinab has lupap. selab has cisup. kokik has cigap. rizop has fisip. dogoz has delab. bagip has jezuz. zekum has mezom. forem has zazam. jazip has pomaz. cutik has tekib. cutap has ratek. tosim has zakam. gamiz has nimav. zumob has votez. zilop has galik. sosib has homip. mitov has nabib. fumuk has hizuv. Who has pokop?",
+      "expected": "jebab",
+      "actual": "jebab",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 192,
+      "seconds": 0.00011190000077476725
+    },
+    {
+      "category": "open/composition",
+      "prompt": "If a box holds 4 pens and I have 3 full boxes, then lose 2 pens, how many pens remain?",
+      "expected": "10",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 23,
+      "seconds": 6.399997801054269e-06
+    },
+    {
+      "category": "composition",
+      "prompt": "past passive: the young teacher catches a ball",
+      "expected": "a ball was caught by the young teacher",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 9,
+      "seconds": 4.499997885432094e-06
+    },
+    {
+      "category": "language",
+      "prompt": "active: the old car was washed by my students",
+      "expected": "my students washed the old car",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 10,
+      "seconds": 4.499997885432094e-06
+    },
+    {
+      "category": "error_detection",
+      "prompt": "Compute 304 mod 0",
+      "expected": "error",
+      "actual": "error",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 4,
+      "seconds": 1.7300000763498247e-05
+    },
+    {
+      "category": "language",
+      "prompt": "question: my students wash the old car",
+      "expected": "do my students wash the old car",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 4.5000051613897085e-06
+    },
+    {
+      "category": "open/reasoning",
+      "prompt": "Ira is older than Jo but younger than Lin. Who is the oldest?",
+      "expected": "Lin",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 15,
+      "seconds": 8.000002708286047e-06
+    },
+    {
+      "category": "open/math",
+      "prompt": "Find the average of 14, 24, and 34.",
+      "expected": "24",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 11,
+      "seconds": 4.5000051613897085e-06
+    },
+    {
+      "category": "open/math",
+      "prompt": "What is the greatest common divisor of 30 and 70?",
+      "expected": "10",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 11,
+      "seconds": 5.199995939619839e-06
+    },
+    {
+      "category": "language",
+      "prompt": "negate: my students washed the old car",
+      "expected": "my students did not wash the old car",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 4.4000043999403715e-06
+    },
+    {
+      "category": "comparison",
+      "prompt": "tumik is faster than hasik. levom is slower than hasik. civem is slower than levom. tumik is slower than digop. vekub is slower than hotev. Is digop slower than hotev?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 36,
+      "seconds": 2.1100000594742596e-05
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the capital of Kenya?",
+      "expected": "Nairobi",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "famuz -> gurup. gurup connects to famuz. ravav -> gugub. gurup connects to dilam. beguv -> gosaz. capok connects to fabep. famuz connects to ravav. gugub connects to tibap. dilam connects to pezup. pezup connects to beguv. gosaz -> tibap. Path from famuz to tibap?",
+      "expected": "famuz ravav gugub tibap",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 61,
+      "seconds": 3.239999932702631e-05
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for chlorine?",
+      "expected": "Cl",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "location",
+      "prompt": "finom is inside bukuz. nakeb went to feruk. The datep is in the ratuk. The kegek is in the jenaz. vobov is inside kubik. tivim is inside kegek. The ratuk is in the nakeb. kubik is inside datep. jenaz is inside vobov. nakeb went to takob. Where is tivim?",
+      "expected": "takob",
+      "actual": "kegek",
+      "ok": false,
+      "depth": 8,
+      "input_tokens": 60,
+      "seconds": 2.2999993234407157e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "nesiv implies doguz. If something is kekuk then it is bariv. luvuk is josov. kukep is doguz. All hutop are kekuk. All doguz are hutop. Is kukep bariv?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 4,
+      "input_tokens": 35,
+      "seconds": 1.870000414783135e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Compute 106 * (34 - (110 + (124 - 106)))",
+      "expected": "-9964",
+      "actual": "-9964",
+      "ok": true,
+      "depth": 4,
+      "input_tokens": 16,
+      "seconds": 2.010000025620684e-05
+    },
+    {
+      "category": "memory_color",
+      "prompt": "sobok is white. dilov is red. What color is dilov?",
+      "expected": "red",
+      "actual": "red",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 13,
+      "seconds": 6.599999323952943e-06
+    },
+    {
+      "category": "location",
+      "prompt": "lirik is inside nomiv. gukek is inside devop. nomiv is inside vumem. Where is lirik?",
+      "expected": "vumem",
+      "actual": "nomiv",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 19,
+      "seconds": 1.1299998732283711e-05
+    },
+    {
+      "category": "error_detection",
+      "prompt": "Compute 304 / (17 - 17)",
+      "expected": "error",
+      "actual": "error",
+      "ok": true,
+      "depth": 2,
+      "input_tokens": 8,
+      "seconds": 1.170000177808106e-05
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the capital of Japan?",
+      "expected": "Tokyo",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "location",
+      "prompt": "huvup is inside hurak. The sisez is in the novek. jenok is inside sisez. hurak is inside jenok. domuz is inside kusop. novek is inside ravok. Where is huvup?",
+      "expected": "ravok",
+      "actual": "hurak",
+      "ok": false,
+      "depth": 5,
+      "input_tokens": 36,
+      "seconds": 2.0899999071843922e-05
+    },
+    {
+      "category": "planning",
+      "prompt": "narem -> golup. golup -> narem. hizub connects to jegav. narem connects to fugob. jegav -> fugob. golup connects to hizub. bobeb -> supob. Path from narem to fugob?",
+      "expected": "narem fugob",
+      "actual": "narem fugob",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 41,
+      "seconds": 1.6600002709310502e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "linap is younger than cuvim. depob is younger than zevub. nimeb is older than zevub. depob is older than zesov. Is zesov older than nimeb?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 30,
+      "seconds": 1.7300000763498247e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Calculate 141 + 141 * 60 - 190.",
+      "expected": "8411",
+      "actual": "8411",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.1399999493733048e-05
+    },
+    {
+      "category": "location",
+      "prompt": "The nasem is in the nomek. robip is inside catek. nomek went to tekok. nomek went to mapob. Where is nasem?",
+      "expected": "mapob",
+      "actual": "nomek",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 26,
+      "seconds": 1.4500001270789653e-05
+    },
+    {
+      "category": "memory_color",
+      "prompt": "dumiz is blue. lapik is pink. misav is orange. zunup is white. kagoz is blue. borim is yellow. masib is green. hazek is blue. What color is dumiz?",
+      "expected": "blue",
+      "actual": "blue",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 37,
+      "seconds": 2.4900000425986946e-05
+    },
+    {
+      "category": "open/language",
+      "prompt": "Put this in the past tense: the birds fly away.",
+      "expected": "the birds flew away",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 12,
+      "seconds": 4.699999408330768e-06
+    },
+    {
+      "category": "language",
+      "prompt": "question: the girl takes your red books",
+      "expected": "does the girl take your red books",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 4.199995601084083e-06
+    },
+    {
+      "category": "grammar",
+      "prompt": "correct: the mice was quiet",
+      "expected": "the mice were quiet",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 6,
+      "seconds": 3.6999990697950125e-06
+    },
+    {
+      "category": "open/memory",
+      "prompt": "A green cup sits next to a pink mug. What color is the mug?",
+      "expected": "pink",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 16,
+      "seconds": 8.800001523923129e-06
+    },
+    {
+      "category": "open/math",
+      "prompt": "What is 24 squared?",
+      "expected": "576",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 5,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "susiv implies hakap. zuviz implies zazov. All pukuk are bigiz. biguk is zazov. All bigiz are zutoz. biguk is not himam. tubiv is himam. If something is comak then it is fanab. zazov implies pukuk. All zutoz are susiv. All hakap are comak. Is biguk himam?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 58,
+      "seconds": 2.239999594166875e-05
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the capital of France?",
+      "expected": "Paris",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "open/memory",
+      "prompt": "Ava has a kite. She loans it to Ben. Who has the kite now?",
+      "expected": "Ben",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 17,
+      "seconds": 8.299997716676444e-06
+    },
+    {
+      "category": "open/memory",
+      "prompt": "The vase was red until I painted it blue. What color is the vase now?",
+      "expected": "blue",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 17,
+      "seconds": 7.100003131199628e-06
+    },
+    {
+      "category": "inventory",
+      "prompt": "Mira has 71 oranges. Mira buys 3 more oranges. She loses 9 oranges. She receives 8 more oranges. Mira gives away 5 oranges. How many oranges does Mira have left?",
+      "expected": "68",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 4,
+      "input_tokens": 36,
+      "seconds": 1.6699996194802225e-05
+    },
+    {
+      "category": "open/composition",
+      "prompt": "What is the first letter of the capital of France?",
+      "expected": "p",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 11,
+      "seconds": 4.599998646881431e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "tegoz is tiriv. cubav is zipuz. revak implies zipuz. Is cubav zipuz?",
+      "expected": "yes",
+      "actual": "yes",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 16,
+      "seconds": 8.299997716676444e-06
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "What is (141 minus 141) times (60 + 190)?",
+      "expected": "0",
+      "actual": "0",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 14,
+      "seconds": 1.460000203223899e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Evaluate -3607 / 34 + 110 % 124",
+      "expected": "4",
+      "actual": "4",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.5600002370774746e-05
+    },
+    {
+      "category": "language",
+      "prompt": "active: your red books were taken by the girl",
+      "expected": "the girl took your red books",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 10,
+      "seconds": 4.699999408330768e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "pemav is vetuz. jonom is fopop. jibap implies vetuz. vetuz implies fegak. Is pemav fegak?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 20,
+      "seconds": 1.6500001947861165e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "Next 19 76 304 1216 4864",
+      "expected": "19456",
+      "actual": "8512",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 6,
+      "seconds": 4.999994416721165e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "nosuv -> kosop. furek connects to razek. dugeb -> sitaz. turib -> ronuz. razek connects to cepoz. cepoz -> ronuz. peguv -> betav. fonap -> dugeb. kegiv connects to turib. letav connects to mutiv. mutiv -> furek. pisab connects to letav. fonap -> povum. dugeb connects to fonap. betav -> kegiv. sitaz -> peguv. povum connects to pisab. Path from dugeb to ronuz?",
+      "expected": "dugeb sitaz peguv betav kegiv turib ronuz",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 6,
+      "input_tokens": 91,
+      "seconds": 4.7900000936351717e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "nizob implies lisob. lurov is lisob. nilim is metov. If something is bipav then it is motuz. gusev implies bipav. If something is lisob then it is gusev. If something is cizaz then it is musok. All motuz are cizaz. Is lurov musok?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 6,
+      "input_tokens": 52,
+      "seconds": 2.4700006179045886e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "Next 14 21 32 47 66",
+      "expected": "89",
+      "actual": "85",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 6,
+      "seconds": 4.099994839634746e-06
+    },
+    {
+      "category": "composition",
+      "prompt": "future active: your red books are taken by the girl",
+      "expected": "the girl will take your red books",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 11,
+      "seconds": 4.800000169780105e-06
+    },
+    {
+      "category": "induction",
+      "prompt": "What comes next: 9, 36, 144, 576, 2304, ?",
+      "expected": "9216",
+      "actual": "4032",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 15,
+      "seconds": 5.000001692678779e-06
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for gold?",
+      "expected": "Au",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "What is (63 minus 117) times (198 + 145)?",
+      "expected": "-18522",
+      "actual": "-18522",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 14,
+      "seconds": 1.5099998563528061e-05
+    },
+    {
+      "category": "verification",
+      "prompt": "Is 16 * 19 - 47 > 256?",
+      "expected": "yes",
+      "actual": "yes",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 2.710000262595713e-05
+    },
+    {
+      "category": "open/memory",
+      "prompt": "Kai placed the ticket in a book. He put that book in a bag. Where is the book?",
+      "expected": "bag",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 21,
+      "seconds": 9.2999980552122e-06
+    },
+    {
+      "category": "inventory",
+      "prompt": "Owen has 65 pencils. Owen gives away 10 pencils. How many pencils does Owen have left?",
+      "expected": "55",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 19,
+      "seconds": 9.399998816661537e-06
+    },
+    {
+      "category": "comparison",
+      "prompt": "cokuz is older than misup. vabak is younger than povib. Is cokuz older than misup?",
+      "expected": "yes",
+      "actual": "yes",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 18,
+      "seconds": 9.499999578110874e-06
+    },
+    {
+      "category": "grammar",
+      "prompt": "correct: the brown dog play",
+      "expected": "the brown dog plays",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 6,
+      "seconds": 3.6999990697950125e-06
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for sodium?",
+      "expected": "Na",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "memory_color",
+      "prompt": "cigev is yellow. hiruv is white. sotok is black. rineb is black. herav is orange. sosov is red. dekom is yellow. mapaz is blue. rimav is orange. fogup is orange. turez is orange. dutov is blue. negaz is yellow. What color is cigev?",
+      "expected": "yellow",
+      "actual": "yellow",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 57,
+      "seconds": 3.9500002458225936e-05
+    },
+    {
+      "category": "memory_color",
+      "prompt": "cugaz is white. zegav is red. minik is black. riguk is black. tonok is yellow. votip is green. huzaz is orange. kunam is white. leniv is green. kunuz is black. lisiv is orange. nizik is pink. musib is blue. zegip is red. savem is pink. mizem is orange. ferop is pink. fuvak is black. lotom is orange. kaneb is red. kelom is orange. vagav is green. zerep is yellow. jasub is red. bovuz is red. cunop is yellow. What color is cugaz?",
+      "expected": "white",
+      "actual": "white",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 109,
+      "seconds": 7.48999955249019e-05
+    },
+    {
+      "category": "location",
+      "prompt": "The nugez is in the cugiz. gebom is inside jubiv. The rebiz is in the rekek. The rekek is in the gebom. futum is inside hagik. The jubiv is in the nugez. cugiz went to masiz. cugiz went to mubim. Where is rebiz?",
+      "expected": "mubim",
+      "actual": "rekek",
+      "ok": false,
+      "depth": 6,
+      "input_tokens": 52,
+      "seconds": 2.3300002794712782e-05
+    },
+    {
+      "category": "open/reasoning",
+      "prompt": "Mo is the mother of Ada. Ada is the mother of Ty. Who is Ty's maternal grandmother?",
+      "expected": "Mo",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 22,
+      "seconds": 1.1299998732283711e-05
+    },
+    {
+      "category": "planning",
+      "prompt": "tesov -> munup. bigab -> ronuz. pozuv -> fapoz. sitop connects to tilap. riluz -> nizap. casuk -> favaz. zunam connects to feviv. geneb -> casuk. subap connects to pobop. namom connects to navip. vapib connects to subap. bigab connects to tesov. pobop -> jatup. jatup -> gokuk. favaz connects to zunam. jegik -> geneb. munup -> riluz. fapoz connects to feviv. tesov connects to bigab. gokuk connects to pozuv. tilap -> jegik. vakem connects to sitop. lepoz connects to vapib. ronuz -> vakem. nizap -> lepoz. Path from bigab to navip?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 131,
+      "seconds": 6.920000305399299e-05
+    },
+    {
+      "category": "inventory",
+      "prompt": "Owen has 74 cards. He loses 2 cards. Owen finds 11 cards. He loses 7 cards. How many cards does Owen have left?",
+      "expected": "76",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 28,
+      "seconds": 1.309999788645655e-05
+    },
+    {
+      "category": "open/induction",
+      "prompt": "One more symbol of the repeating pattern red blue green red blue green?",
+      "expected": "red",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 14,
+      "seconds": 5.599998985417187e-06
+    },
+    {
+      "category": "error_detection",
+      "prompt": "Compute 100304 * 30017",
+      "expected": "error",
+      "actual": "3010825168",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 4,
+      "seconds": 1.0399999155197293e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "sapak is slower than cotum. dagiz is faster than hasoz. jobiz is slower than hasoz. dagiz is slower than jumab. Is jobiz faster than jumab?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 30,
+      "seconds": 1.68999977177009e-05
+    },
+    {
+      "category": "inventory",
+      "prompt": "Owen has 87 pencils. He loses 10 pencils. Owen gets 4 pencils. Owen gives away 6 pencils. How many pencils does Owen have left?",
+      "expected": "75",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 29,
+      "seconds": 1.4800003555137664e-05
+    },
+    {
+      "category": "location",
+      "prompt": "rivem went to mubup. vivem is inside lunab. rivem went to cosem. Where is rivem?",
+      "expected": "cosem",
+      "actual": "cosem",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 19,
+      "seconds": 6.800000846851617e-06
+    },
+    {
+      "category": "error_detection",
+      "prompt": "Compute (17 - 17) / 0",
+      "expected": "error",
+      "actual": "error",
+      "ok": true,
+      "depth": 2,
+      "input_tokens": 8,
+      "seconds": 1.2500000593718141e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "neziz implies folib. folib implies pumov. All donip are tikok. covib is folib. tikok implies rotip. ripeb is mobiz. If something is pumov then it is donip. Is covib rotip?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 5,
+      "input_tokens": 38,
+      "seconds": 2.130000211764127e-05
+    },
+    {
+      "category": "memory_owner",
+      "prompt": "cugoz has jinap. nozam has huzuv. kalam has kurem. janev has citep. tomep has jilep. juzip has nonuv. sisap has hipak. jovak has vavem. liliv has tutep. gemum has jasek. ponam has tokuz. sapiv has kakak. figiz has kemak. gapap has sinap. hitav has lilev. moboz has voloz. ponom has zuruk. kotaz has futiv. lubaz has ganim. guvip has dimap. polak has ferov. mukav has furab. hotib has juvam. tugim has tolum. bisum has zonab. famov has luzak. jesov has vonup. felok has dekuv. motez has topob. burip has hobov. mugab has zerub. latek has mebem. bagum has cekaz. zukob has kuvev. Who has sinap?",
+      "expected": "gapap",
+      "actual": "gapap",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 140,
+      "seconds": 6.10999995842576e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Evaluate -18123 / 151 + 197 % 34",
+      "expected": "-93",
+      "actual": "-93",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.340000017080456e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "What is (106 minus 34) times (110 + 124)?",
+      "expected": "16848",
+      "actual": "16848",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 14,
+      "seconds": 1.1900003300979733e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "dubob is lighter than fozaz. dubob is heavier than dipab. cezap is heavier than cogub. finop is lighter than nezob. cezap is lighter than parab. dipab is heavier than nipok. nipok is heavier than parab. Is fozaz lighter than cogub?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 6,
+      "input_tokens": 48,
+      "seconds": 2.6299996534362435e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Evaluate -7374 / 117 + 198 % 145",
+      "expected": "-10",
+      "actual": "-10",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.049999991664663e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "lasup is taller than suvop. lemub is shorter than botak. bebiz is shorter than mazum. cotop is shorter than lemub. lasup is shorter than cotop. Is botak shorter than mazum?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 36,
+      "seconds": 1.9700004486367106e-05
+    },
+    {
+      "category": "location",
+      "prompt": "hovaz is inside nepez. lozov is inside dalep. Where is lozov?",
+      "expected": "dalep",
+      "actual": "dalep",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 14,
+      "seconds": 5.800000508315861e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "dunuk -> ligeb. buvev -> zorub. susab -> lukiz. mukab -> pasam. dunuk connects to buvev. lukiz -> pasam. favoz connects to susab. buvev -> dunuk. zorub -> mukab. ligeb -> favoz. megav -> nesib. Path from buvev to pasam?",
+      "expected": "buvev zorub mukab pasam",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 61,
+      "seconds": 3.109999670414254e-05
+    },
+    {
+      "category": "open/composition",
+      "prompt": "How many letters are in the chemical symbol for iron?",
+      "expected": "2",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 11,
+      "seconds": 5.100002454128116e-06
+    },
+    {
+      "category": "memory_color",
+      "prompt": "dizup is green. bukok is black. katuv is orange. hopak is pink. danib is blue. bikaz is green. kamev is white. jugab is blue. tugeb is green. cezip is red. ciruk is white. letem is white. gabuk is red. kupev is black. sezav is white. mulim is black. linop is pink. fivup is yellow. napeb is white. jareb is blue. tutum is red. tutek is blue. nurab is red. pitev is pink. bibav is white. danap is yellow. dotum is black. nabam is orange. ponam is black. renop is yellow. gerak is red. jaziv is orange. dakok is orange. bamab is white. What color is jaziv?",
+      "expected": "orange",
+      "actual": "orange",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 141,
+      "seconds": 3.319999814266339e-05
+    },
+    {
+      "category": "verification",
+      "prompt": "Is 95 * 87 - 57 <= 8208?",
+      "expected": "yes",
+      "actual": "yes",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 10,
+      "seconds": 1.5400000847876072e-05
+    },
+    {
+      "category": "open/language",
+      "prompt": "Passive: the fox steals the bread.",
+      "expected": "the bread is stolen by the fox",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 4.399997123982757e-06
+    },
+    {
+      "category": "open/language",
+      "prompt": "What is the first letter in the word lantern?",
+      "expected": "l",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 10,
+      "seconds": 4.499997885432094e-06
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the capital of Canada?",
+      "expected": "Ottawa",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.5999983083456755e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "cekaz implies covok. All covok are hakez. totiv is keniv. delom is covok. Is delom hakez?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 21,
+      "seconds": 1.359999441774562e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "What is (120 minus 151) times (197 + 34)?",
+      "expected": "-7161",
+      "actual": "-7161",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 14,
+      "seconds": 1.2299999070819467e-05
+    },
+    {
+      "category": "open/math",
+      "prompt": "Solve for x: 3x + 10 = 82.",
+      "expected": "24",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 11,
+      "seconds": 3.9000005926936865e-06
+    },
+    {
+      "category": "comparison",
+      "prompt": "savup is lighter than vabub. hutap is lighter than pireb. Is pireb heavier than hutap?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 18,
+      "seconds": 1.0199997632298619e-05
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the capital of Peru?",
+      "expected": "Lima",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.4999975468963385e-06
+    },
+    {
+      "category": "grammar",
+      "prompt": "correct: she are happy",
+      "expected": "she is happy",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 5,
+      "seconds": 3.3000032999552786e-06
+    },
+    {
+      "category": "memory_owner",
+      "prompt": "hoboz has pomep. babok has rugoz. lenim has vamip. cuveb has kobom. nobim has gamik. mukuv has varop. torem has natez. cusem has gelop. nirip has tupez. jizuz has febub. hibom has fasez. fasob has tabom. bigib has keviz. pupav has kuviv. zomuk has pamoz. moluk has solim. kobup has ditum. notiv has jogev. tanek has hegup. colub has hubuz. zetov has mogob. junaz has rabek. javik has fanub. bamik has sepob. vateb has natak. jukab has movum. Who has pomep?",
+      "expected": "hoboz",
+      "actual": "hoboz",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 108,
+      "seconds": 6.349999603116885e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "tenev is younger than nizoz. kezik is older than kivub. hasum is older than catep. kivub is older than hasum. zesop is younger than tenev. caluv is younger than lamam. nizoz is younger than catep. Is kezik younger than zesop?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 6,
+      "input_tokens": 48,
+      "seconds": 2.6599998818710446e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "jamap implies nalim. zulob is telak. hizak is not telak. pilev implies jamap. runev implies pilev. If something is nalim then it is duzem. hizak is pilev. Is hizak telak?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 38,
+      "seconds": 1.8799997633323073e-05
+    },
+    {
+      "category": "language",
+      "prompt": "negate: the girl took your red books",
+      "expected": "the girl did not take your red books",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 4.4000043999403715e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "lisek -> vonup. kizep -> dapab. tituk connects to tesiz. zusam -> kizep. cuveb -> korub. pusam connects to zusam. dapab -> lusaz. korub connects to tituk. gebob connects to lisek. vonup connects to devez. kobiz connects to hegap. devez connects to lusaz. korub connects to cuveb. cuveb -> pusam. tesiz -> gebob. Path from cuveb to lusaz?",
+      "expected": "cuveb pusam zusam kizep dapab lusaz",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 5,
+      "input_tokens": 81,
+      "seconds": 4.2599996959324926e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "dipuv is slower than kinap. balup is slower than bapip. timoz is faster than jivik. jimub is slower than kimup. kimup is slower than jivik. balup is faster than sabam. vizim is slower than cunem. nukeb is slower than vizim. pasiv is slower than nukeb. jimub is faster than cunem. pasiv is faster than bapip. Is sabam slower than timoz?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 10,
+      "input_tokens": 72,
+      "seconds": 3.840000135824084e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "What comes next: 11, 44, 176, 704, 2816, ?",
+      "expected": "11264",
+      "actual": "4928",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 15,
+      "seconds": 6.100002792663872e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "If something is guviv then it is jinip. derov implies hepab. hepab implies mamuk. If something is nebek then it is guviv. savik is not vetam. If something is mamuk then it is veziv. If something is jinip then it is satav. savik is hepab. veziv implies nebek. sokup is vetam. Is savik vetam?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 65,
+      "seconds": 2.4599998141638935e-05
+    },
+    {
+      "category": "open/reasoning",
+      "prompt": "Nia and Lev both own bikes. Lev also owns a sled. Who owns both a bike and a sled?",
+      "expected": "Lev",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 22,
+      "seconds": 9.399998816661537e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "If something is kizup then it is gizop. If something is jubep then it is jisak. resuz is jubep. jokov implies leluv. If something is jisak then it is kizup. If something is gizop then it is lekib. lekib implies jokov. mukaz implies jubep. cosib is fekup. Is resuz leluv?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 7,
+      "input_tokens": 60,
+      "seconds": 2.7399997634347528e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "subtract 531 from 45",
+      "expected": "-486",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 4,
+      "seconds": 3.3999967854470015e-06
+    },
+    {
+      "category": "language",
+      "prompt": "negate: the young teacher caught a ball",
+      "expected": "the young teacher did not catch a ball",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 4.3000036384910345e-06
+    },
+    {
+      "category": "memory_color",
+      "prompt": "bakob is red. fubop is blue. zonam is orange. rokem is yellow. dolab is red. gitub is orange. dirop is red. hakub is black. kisab is pink. nupip is white. karik is green. tumap is white. kasep is pink. hiseb is black. robob is yellow. pokup is green. reviz is black. dabib is yellow. What color is hiseb?",
+      "expected": "black",
+      "actual": "black",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 77,
+      "seconds": 2.649999805726111e-05
+    },
+    {
+      "category": "memory_color",
+      "prompt": "lesob is green. zizep is red. debup is green. matom is black. What color is lesob?",
+      "expected": "green",
+      "actual": "green",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 21,
+      "seconds": 1.3900003978051245e-05
+    },
+    {
+      "category": "language",
+      "prompt": "active: a ball was caught by the young teacher",
+      "expected": "the young teacher caught a ball",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 10,
+      "seconds": 4.6000059228390455e-06
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Compute 141 * (141 - (60 + (190 - 141)))",
+      "expected": "4512",
+      "actual": "4512",
+      "ok": true,
+      "depth": 4,
+      "input_tokens": 16,
+      "seconds": 1.8699996871873736e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "fabev implies vakev. bumab is vakev. venap is cigom. Is bumab cigom?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 16,
+      "seconds": 1.1199997970834374e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Calculate 106 + 34 * 110 - 124.",
+      "expected": "3722",
+      "actual": "3722",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 9.499999578110874e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "regez -> veloz. demam -> sirek. canuk connects to jemam. segak connects to ketek. jemam connects to kuvaz. ketek connects to canuk. regez -> gonev. savoz connects to segak. veloz connects to demam. sirek connects to kuvaz. gonev connects to savoz. likob -> zobez. gonev -> regez. Path from regez to kuvaz?",
+      "expected": "regez veloz demam sirek kuvaz",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 4,
+      "input_tokens": 71,
+      "seconds": 3.7800004065502435e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "peliv is slower than fepov. filip is slower than venab. Is venab faster than filip?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 18,
+      "seconds": 1.0199997632298619e-05
+    },
+    {
+      "category": "location",
+      "prompt": "fobiz is inside litap. vavab is inside kovez. The satib is in the vasob. The litap is in the vavab. zigam is inside sabam. coliv is inside satib. kovez is inside coliv. vasob is inside rasop. rasop is inside mavoz. Where is fobiz?",
+      "expected": "mavoz",
+      "actual": "litap",
+      "ok": false,
+      "depth": 8,
+      "input_tokens": 53,
+      "seconds": 3.130000550299883e-05
+    },
+    {
+      "category": "language",
+      "prompt": "question: the children draw the flowers",
+      "expected": "do the children draw the flowers",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 4.29999636253342e-06
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the capital of Portugal?",
+      "expected": "Lisbon",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the capital of Ghana?",
+      "expected": "Accra",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.4999975468963385e-06
+    },
+    {
+      "category": "open/language",
+      "prompt": "Write the plural of goose.",
+      "expected": "geese",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 6,
+      "seconds": 3.5999983083456755e-06
+    },
+    {
+      "category": "comparison",
+      "prompt": "malob is heavier than muzum. cugov is lighter than juvup. sinem is lighter than muzum. sinem is heavier than rorom. malob is lighter than fapov. Is fapov lighter than juvup?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 36,
+      "seconds": 1.979999797185883e-05
+    },
+    {
+      "category": "verification",
+      "prompt": "Is 47 * 35 - 94 = 1552?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.3500000932253897e-05
+    },
+    {
+      "category": "inventory",
+      "prompt": "Owen has 56 oranges. He loses 8 oranges. How many oranges does Owen have left?",
+      "expected": "48",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 18,
+      "seconds": 9.900002623908222e-06
+    },
+    {
+      "category": "memory_color",
+      "prompt": "tazab is pink. kenum is blue. fopup is green. nulap is blue. gigev is green. takem is black. pugib is yellow. kigub is white. memuv is pink. gugab is pink. gilam is pink. coliz is orange. tegim is black. cobub is orange. zitev is orange. bokip is green. dokiz is blue. jitib is green. vupub is red. cegaz is red. vazez is pink. buseb is yellow. ninom is orange. nugip is yellow. tolav is yellow. gimez is yellow. silom is red. likov is black. varez is blue. jakik is black. nizip is blue. zogap is pink. dumeb is black. depik is green. nataz is blue. duvov is green. novub is yellow. jizav is pink. tasam is black. henav is yellow. risuk is yellow. loguv is blue. kuzav is yellow. metek is yellow. karuv is orange. vitam is orange. zamuz is orange. What color is tazab?",
+      "expected": "pink",
+      "actual": "pink",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 193,
+      "seconds": 0.0001320000010309741
+    },
+    {
+      "category": "location",
+      "prompt": "The dopep is in the nikuk. datob went to luvep. nikuk is inside datob. zilav is inside vikap. The kagoz is in the bubok. The bubok is in the dopep. datob went to neloz. Where is kagoz?",
+      "expected": "neloz",
+      "actual": "bubok",
+      "ok": false,
+      "depth": 5,
+      "input_tokens": 45,
+      "seconds": 1.569999585626647e-05
+    },
+    {
+      "category": "location",
+      "prompt": "humem is inside ramok. fepuz is inside merib. nikiv went to tutuk. The merib is in the humem. pupip is inside fepuz. ramok is inside gikiz. gikiz is inside nikiv. nukuz is inside pakuv. nikiv went to ketup. Where is pupip?",
+      "expected": "ketup",
+      "actual": "fepuz",
+      "ok": false,
+      "depth": 7,
+      "input_tokens": 51,
+      "seconds": 2.0799998310394585e-05
+    },
+    {
+      "category": "open/induction",
+      "prompt": "Next Fibonacci number after 3, 5, 8, 13, 21?",
+      "expected": "34",
+      "actual": "29",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 14,
+      "seconds": 5.699999746866524e-06
+    },
+    {
+      "category": "inventory",
+      "prompt": "Mira has 83 pencils. Mira finds 10 more pencils. Mira loses 7 pencils. She receives 5 more pencils. She loses 10 pencils. How many pencils does Mira have left?",
+      "expected": "81",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 4,
+      "input_tokens": 35,
+      "seconds": 1.7799997294787318e-05
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for tin?",
+      "expected": "Sn",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 4.099994839634746e-06
+    },
+    {
+      "category": "comparison",
+      "prompt": "neriv is lighter than vatop. vatop is lighter than fakip. linuz is lighter than neriv. takek is lighter than dakip. Is linuz heavier than fakip?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 30,
+      "seconds": 1.6699996194802225e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "pevak is taller than rilem. ropek is taller than finub. luluv is shorter than harap. pevak is shorter than sebab. ropek is shorter than jetim. jetim is shorter than tabev. tabev is shorter than rilem. Is sebab shorter than finub?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 6,
+      "input_tokens": 48,
+      "seconds": 2.7000001864507794e-05
+    },
+    {
+      "category": "verification",
+      "prompt": "Is 44 * 69 - 64 >= 2973?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 10,
+      "seconds": 1.4399993233382702e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "segak is lighter than mimop. hetav is heavier than gutez. sipub is lighter than rigoz. lusaz is heavier than kinab. jesek is lighter than segak. lusaz is lighter than jesek. mimop is lighter than zukik. zutev is heavier than zukik. gutez is heavier than nezeb. nezeb is heavier than zutev. tepep is lighter than kinab. Is tepep lighter than hetav?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 10,
+      "input_tokens": 72,
+      "seconds": 3.819999983534217e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "valuk implies cisak. cozip is lutok. cisak implies romak. romak implies ralim. fubep implies dazav. All donob are simak. All simak are valuk. nanov implies donob. ralim implies fubep. patev is donob. Is patev dazav?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 8,
+      "input_tokens": 46,
+      "seconds": 2.680000034160912e-05
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for lithium?",
+      "expected": "Li",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "risiv connects to povev. pebik -> rerav. gamem -> zumom. dukep connects to goliv. galuv -> jamum. bovek connects to buniv. buniv connects to furav. furav -> pebik. jamum connects to puliz. puliz connects to zumom. zeveb connects to gamem. buniv connects to bovek. rupim connects to gusiv. dinik connects to bobem. rerav connects to bisek. gusiv connects to galuv. bovek -> dinik. povev -> rupim. gerup -> depem. bisek connects to gerup. vupam -> risiv. depem connects to zeveb. bobem -> vupam. Path from buniv to zumom?",
+      "expected": "buniv furav pebik rerav bisek gerup depem zeveb gamem zumom",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 9,
+      "input_tokens": 121,
+      "seconds": 6.390000635292381e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Compute 63 * (117 - (198 + (145 - 63)))",
+      "expected": "-10269",
+      "actual": "-10269",
+      "ok": true,
+      "depth": 4,
+      "input_tokens": 16,
+      "seconds": 1.5700003132224083e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "figub is slower than jabop. jabop is slower than mabib. nuruv is slower than lotub. palav is slower than lekok. lotub is slower than ruvak. figub is faster than titum. ruvak is slower than titum. Is mabib slower than nuruv?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 6,
+      "input_tokens": 48,
+      "seconds": 2.59000007645227e-05
+    },
+    {
+      "category": "planning",
+      "prompt": "betom connects to havum. pogup connects to zelev. tatik -> logam. havum connects to titob. zusiv connects to hunek. betom connects to jalib. jalib connects to pogup. havum -> betom. zelev connects to halab. titob connects to zusiv. halab connects to tatik. hunek connects to logam. zonup connects to dabap. Path from havum to dabap?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 71,
+      "seconds": 3.819999983534217e-05
+    },
+    {
+      "category": "planning",
+      "prompt": "lesok -> pugub. cezib -> capek. boneb connects to murem. cezib -> runem. pugub -> nisub. cupum connects to nisub. runem connects to cupum. capek -> lesok. runem connects to cezib. Path from runem to murem?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 51,
+      "seconds": 2.8599999495781958e-05
+    },
+    {
+      "category": "grammar",
+      "prompt": "correct: these boys runs",
+      "expected": "these boys run",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 5,
+      "seconds": 3.6999990697950125e-06
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Evaluate -19884 / 141 + 60 % 190",
+      "expected": "-81",
+      "actual": "-81",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.4299999747890979e-05
+    },
+    {
+      "category": "open/composition",
+      "prompt": "All squares are rectangles. Rex is a square. How many sides does Rex have?",
+      "expected": "4",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 17,
+      "seconds": 9.699993825051934e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "moluk -> foseb. foseb -> sineb. konuz connects to cemam. mesoz connects to nibop. ligak -> liruv. roziv connects to palob. vopub -> mugok. liruv -> vopub. vipiz -> volum. ligak -> kukuv. mugok -> konuz. kukuv -> moluk. katov -> mesoz. rakez connects to pikem. liruv connects to ligak. nibop -> vipiz. cemam connects to rakez. sineb connects to katov. pikem -> volum. Path from liruv to volum?",
+      "expected": "liruv vopub mugok konuz cemam rakez pikem volum",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 7,
+      "input_tokens": 101,
+      "seconds": 5.149999924469739e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "What comes next: 6, 14, 24, 36, 50, ?",
+      "expected": "66",
+      "actual": "64",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 15,
+      "seconds": 5.199995939619839e-06
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the capital of Finland?",
+      "expected": "Helsinki",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.9000005926936865e-06
+    },
+    {
+      "category": "open/reasoning",
+      "prompt": "Sami has 8 shells. Bo has 3. Sami gives Bo 2 shells. How many shells does Bo now have?",
+      "expected": "5",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 23,
+      "seconds": 1.4500001270789653e-05
+    },
+    {
+      "category": "memory_owner",
+      "prompt": "jarim has rebum. jotek has povop. rukip has hezoz. gikav has reviv. tazak has sipev. pazim has hikub. nemim has hopem. sumob has nozeb. zozik has hetiz. lisek has zapoz. takap has runik. laviv has zotov. fokum has sunok. Who has rebum?",
+      "expected": "jarim",
+      "actual": "jarim",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 56,
+      "seconds": 3.3399999665562063e-05
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "add 262 and 59",
+      "expected": "321",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 4,
+      "seconds": 3.2999960239976645e-06
+    },
+    {
+      "category": "location",
+      "prompt": "hitop is inside futim. The vuziz is in the hekam. hekam is inside gobup. gobup is inside bupim. Where is vuziz?",
+      "expected": "bupim",
+      "actual": "hekam",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 26,
+      "seconds": 1.32000059238635e-05
+    },
+    {
+      "category": "verification",
+      "prompt": "Is 35 * 41 - 87 = 1348?",
+      "expected": "yes",
+      "actual": "yes",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.2300006346777081e-05
+    },
+    {
+      "category": "inventory",
+      "prompt": "Mira has 89 cards. She receives 5 cards. Mira loses 6 cards. How many cards does Mira have left?",
+      "expected": "88",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 23,
+      "seconds": 1.1099997209385037e-05
+    },
+    {
+      "category": "composition",
+      "prompt": "past passive: my students wash the old car",
+      "expected": "the old car was washed by my students",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 9,
+      "seconds": 4.499997885432094e-06
+    },
+    {
+      "category": "open/induction",
+      "prompt": "What comes next if we alternate adding 1 and doubling: 2, 3, 6, 7, 14, 15?",
+      "expected": "30",
+      "actual": "16",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 23,
+      "seconds": 6.000002031214535e-06
+    },
+    {
+      "category": "open/math",
+      "prompt": "How many minutes are there in 10 hours?",
+      "expected": "600",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 9,
+      "seconds": 4.5000051613897085e-06
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for oxygen?",
+      "expected": "O",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 4.0000013541430235e-06
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for silicon?",
+      "expected": "Si",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "error_detection",
+      "prompt": "Compute 2147483647 + 304",
+      "expected": "error",
+      "actual": "2147483951",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 4,
+      "seconds": 8.700000762473792e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "nupev implies begum. cokep is jenem. zesup is begum. All begum are holep. Is zesup jenem?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 21,
+      "seconds": 1.3800003216601908e-05
+    },
+    {
+      "category": "comparison",
+      "prompt": "cokim is younger than zikib. hebap is older than lotak. legek is younger than lotak. legek is older than cikav. jamuv is older than hebap. Is jamuv younger than zikib?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 36,
+      "seconds": 1.9400002202019095e-05
+    },
+    {
+      "category": "planning",
+      "prompt": "pekev -> vovam. pubaz -> nopiz. cibem -> cozak. batob -> fikom. fikom -> batob. muveb connects to rovom. remap -> tovap. nezep connects to remuz. fikom -> nuvom. remuz -> muveb. nopiz -> mozum. relem connects to givip. rovom -> zavuz. tolez connects to nezep. mozum -> relem. batob -> pubaz. tovap -> zatub. nuvom -> cibem. givip connects to remap. cozak connects to tolez. zavuz connects to zatub. Path from batob to zatub?",
+      "expected": "batob pubaz nopiz mozum relem givip remap tovap zatub",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 8,
+      "input_tokens": 111,
+      "seconds": 5.720000626752153e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "What comes next: 10, 18, 26, 34, 42, ?",
+      "expected": "50",
+      "actual": "50",
+      "ok": true,
+      "depth": 2,
+      "input_tokens": 15,
+      "seconds": 4.699999408330768e-06
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "divide 482 by 79",
+      "expected": "6",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 4,
+      "seconds": 3.1999952625483274e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "vilaz implies genov. If something is genov then it is fokuv. vosak is not feboz. All basop are losim. gepov implies basop. losim implies vilaz. vosak is basop. hipiz is feboz. fokuv implies lugak. Is vosak feboz?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 47,
+      "seconds": 2.2799998987466097e-05
+    },
+    {
+      "category": "memory_owner",
+      "prompt": "kulob has goniz. vemez has komib. Who has goniz?",
+      "expected": "kulob",
+      "actual": "kulob",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 12,
+      "seconds": 7.199996616691351e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "fasaz -> vemok. fupeb -> celev. celev connects to sipub. guliz connects to zosuk. lopup -> sipub. vemok -> lopup. vemok -> fasaz. fasaz connects to livok. livok connects to fupeb. Path from vemok to sipub?",
+      "expected": "vemok lopup sipub",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 51,
+      "seconds": 2.6599998818710446e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "If something is bigip then it is ruzom. All ruzom are latak. vopiz implies bozev. All latak are katup. If something is fotim then it is tolep. venek is tovom. All bozev are kogub. All kogub are fotim. lelim implies dukub. devov is dukub. All dukub are vopiz. All tolep are bigip. Is devov katup?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 10,
+      "input_tokens": 68,
+      "seconds": 3.650000144261867e-05
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for iron?",
+      "expected": "Fe",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 7,
+      "seconds": 3.999994078185409e-06
+    },
+    {
+      "category": "location",
+      "prompt": "The periz is in the putem. The conez is in the jotuk. The hakib is in the bemom. jotuk is inside periz. The bemom is in the conez. duvik is inside dunup. putem is inside zosep. Where is hakib?",
+      "expected": "zosep",
+      "actual": "bemom",
+      "ok": false,
+      "depth": 6,
+      "input_tokens": 47,
+      "seconds": 2.1699997887481004e-05
+    },
+    {
+      "category": "open/math",
+      "prompt": "What is 25 percent of 96?",
+      "expected": "24",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 7,
+      "seconds": 3.7999998312443495e-06
+    },
+    {
+      "category": "language",
+      "prompt": "make this sentence passive: the girl takes your red books",
+      "expected": "your red books are taken by the girl",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 11,
+      "seconds": 4.800000169780105e-06
+    },
+    {
+      "category": "open/composition",
+      "prompt": "Paths go from Zim to Pir and from Pir to Ulm. How many edges from Zim to Ulm?",
+      "expected": "2",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 20,
+      "seconds": 7.499998901039362e-06
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "multiply 763 by 19",
+      "expected": "14497",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 4,
+      "seconds": 3.2000025385059416e-06
+    },
+    {
+      "category": "composition",
+      "prompt": "future active: a ball is caught by the young teacher",
+      "expected": "the young teacher will catch a ball",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 11,
+      "seconds": 4.699999408330768e-06
+    },
+    {
+      "category": "location",
+      "prompt": "sagub went to potoz. The tiraz is in the sagub. fukuz is inside semuz. The cerep is in the tiraz. sagub went to ribiz. Where is cerep?",
+      "expected": "ribiz",
+      "actual": "tiraz",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 33,
+      "seconds": 1.080000220099464e-05
+    },
+    {
+      "category": "memory_owner",
+      "prompt": "zatov has zapem. raraz has dokap. jimem has gepek. miraz has busim. sasik has ditep. cukap has gokak. garab has namik. tanap has hamab. Who has namik?",
+      "expected": "garab",
+      "actual": "garab",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 36,
+      "seconds": 1.1200005246791989e-05
+    },
+    {
+      "category": "open/composition",
+      "prompt": "Pia is in Rome. Rome is in Italy. What country is Pia in?",
+      "expected": "Italy",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 16,
+      "seconds": 9.999996109399945e-06
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "Calculate 120 + 151 * 197 - 34.",
+      "expected": "29833",
+      "actual": "29833",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.189999602502212e-05
+    },
+    {
+      "category": "memory_owner",
+      "prompt": "jamov has disob. vosev has kisam. hunek has momuk. nezev has relim. sigom has dolub. hamez has guzuv. julup has pekiv. zonob has cageb. nelom has tikuk. gapiv has disak. kebuk has juzam. tusiv has fokoz. cegem has dotip. laliz has felik. desap has reniv. tanov has galum. tumup has tobak. tamib has hebem. Who has pekiv?",
+      "expected": "julup",
+      "actual": "julup",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 76,
+      "seconds": 3.4900003811344504e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "Next 18 26 34 42 50",
+      "expected": "58",
+      "actual": "58",
+      "ok": true,
+      "depth": 2,
+      "input_tokens": 6,
+      "seconds": 4.4000043999403715e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "pumub is dasem. zazuv implies gulov. pumub is not rutem. If something is dasem then it is zazuv. furiz is rutem. gokop implies dasem. Is pumub rutem?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 34,
+      "seconds": 1.550000160932541e-05
+    },
+    {
+      "category": "planning",
+      "prompt": "banov -> makav. jerav -> bimiv. tikap connects to femiv. foboz -> tinuz. kobop -> banov. vesom connects to susoz. bimiv connects to gasak. tikap connects to nuzum. nuzum connects to lokok. gasak -> papuk. zugem connects to zebiv. homep connects to zugem. sekob -> homep. susoz connects to jerav. zebiv -> kobop. lokok -> vesom. femiv connects to sekob. nuzum -> tikap. papuk -> jusik. jusik -> rimez. rimez -> makav. Path from tikap to tinuz?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 111,
+      "seconds": 5.980000423733145e-05
+    },
+    {
+      "category": "language",
+      "prompt": "active: the flowers were drawn by the children",
+      "expected": "the children drew the flowers",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 9,
+      "seconds": 4.900000931229442e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "lutom connects to ziboz. fatep connects to funob. funob connects to manaz. resip connects to lutom. jevob -> fatep. gakak -> sitev. ziboz connects to bolam. komaz -> hopaz. kepep connects to bapuk. sitev -> somuv. somuv connects to komaz. bolam -> kopiz. ceruk -> puruz. kerep -> bapuk. lutom -> resip. manaz -> kepep. resip -> gakak. kopiz connects to jevob. hopaz -> kerep. Path from resip to bapuk?",
+      "expected": "resip gakak sitev somuv komaz hopaz kerep bapuk",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 7,
+      "input_tokens": 101,
+      "seconds": 5.230000533629209e-05
+    },
+    {
+      "category": "location",
+      "prompt": "zesev is inside vokap. The supiv is in the zesev. The vokap is in the disep. livom is inside mosoz. disep is inside savem. Where is supiv?",
+      "expected": "savem",
+      "actual": "zesev",
+      "ok": false,
+      "depth": 4,
+      "input_tokens": 33,
+      "seconds": 1.6500001947861165e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "If something is ronip then it is fubub. moseb is cugum. If something is cugum then it is ronip. nalez is juloz. fipoz implies cugum. Is moseb juloz?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 34,
+      "seconds": 1.720000000204891e-05
+    },
+    {
+      "category": "verification",
+      "prompt": "Is 76 * 91 - 35 < 6880?",
+      "expected": "no",
+      "actual": "no",
+      "ok": true,
+      "depth": 3,
+      "input_tokens": 9,
+      "seconds": 1.359999441774562e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "Next 17 22 31 44 61",
+      "expected": "82",
+      "actual": "78",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 6,
+      "seconds": 4.1000021155923605e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "sozik -> moriv. negeb -> pimom. bopez -> detoz. fitap -> regam. canak connects to tonuz. fevek -> sozik. zigiz -> tazoz. moriv -> kebip. fitap -> zigiz. tazoz -> canak. sibuz connects to fatop. regam -> fitap. pimom -> nosev. nosev -> vivev. tonuz -> negeb. fatop connects to kipom. hamub connects to bonam. kebip connects to bopez. tivum connects to fevek. vivev connects to kipom. detoz connects to sibuz. cizev connects to tivum. regam connects to cizev. Path from fitap to kipom?",
+      "expected": "fitap zigiz tazoz canak tonuz negeb pimom nosev vivev kipom",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 9,
+      "input_tokens": 121,
+      "seconds": 6.310000026132911e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "tikup is kavaz. cizuz is muziz. kuzav implies muziz. Is cizuz muziz?",
+      "expected": "yes",
+      "actual": "yes",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 16,
+      "seconds": 8.299997716676444e-06
+    },
+    {
+      "category": "language",
+      "prompt": "make this sentence passive: my students wash the old car",
+      "expected": "the old car is washed by my students",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 11,
+      "seconds": 4.900000931229442e-06
+    },
+    {
+      "category": "open/induction",
+      "prompt": "What is the next prime after 29?",
+      "expected": "31",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 5.100002454128116e-06
+    },
+    {
+      "category": "composition",
+      "prompt": "past passive: the children draw the flowers",
+      "expected": "the flowers were drawn by the children",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 8,
+      "seconds": 4.3000036384910345e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "dezak connects to kisip. puzep connects to fenam. takep connects to parob. tazop -> rigak. pizub -> vurov. tetim connects to pazaz. viram connects to zabov. cubeb connects to tesek. rigak connects to dezak. pazaz -> nesez. parob -> vurov. lazuv connects to rebuk. jumek -> takep. ceveb -> tetim. zuvaz -> viram. ceveb connects to tazop. tesek connects to puzep. fenam -> zinav. zabov -> pizub. nilip -> dogez. dogez connects to jumek. kisip connects to nilip. nesez connects to cubeb. zinav -> zuvaz. tetim connects to ceveb. Path from ceveb to vurov?",
+      "expected": "ceveb tazop rigak dezak kisip nilip dogez jumek takep parob vurov",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 10,
+      "input_tokens": 131,
+      "seconds": 7.439999899361283e-05
+    },
+    {
+      "category": "deduction",
+      "prompt": "tisiz implies gibup. tezob is tisiz. sepup implies tisiz. rosiv is laluk. If something is gibup then it is ketem. Is tezob ketem?",
+      "expected": "yes",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 3,
+      "input_tokens": 29,
+      "seconds": 1.739999424898997e-05
+    },
+    {
+      "category": "language",
+      "prompt": "question: the young teacher catches a ball",
+      "expected": "does the young teacher catch a ball",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 4.4000043999403715e-06
+    },
+    {
+      "category": "planning",
+      "prompt": "lilav connects to nazik. nazik -> lilav. limim connects to tubum. huvob connects to limim. pimop connects to donuz. nazik -> tubum. lilav -> huvob. Path from nazik to tubum?",
+      "expected": "nazik tubum",
+      "actual": "nazik tubum",
+      "ok": true,
+      "depth": 1,
+      "input_tokens": 41,
+      "seconds": 1.3600001693703234e-05
+    },
+    {
+      "category": "language",
+      "prompt": "passive: the young teacher catches a ball",
+      "expected": "a ball is caught by the young teacher",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 8,
+      "seconds": 4.29999636253342e-06
+    },
+    {
+      "category": "open/reasoning",
+      "prompt": "No glims are swens. Tavi is a glim. Is Tavi a swen?",
+      "expected": "no",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 2,
+      "input_tokens": 15,
+      "seconds": 9.199997293762863e-06
+    },
+    {
+      "category": "deduction",
+      "prompt": "gobub implies pokav. jipip implies remoz. lipaz is sivok. fovak implies jorok. All feboz are gobub. If something is norob then it is lenem. pokav implies fovak. All lenem are hizuz. If something is remoz then it is norob. vutik is remoz. If something is hizuz then it is vamem. All vamem are feboz. Is vutik sivok?",
+      "expected": "unknown",
+      "actual": "unknown",
+      "ok": true,
+      "depth": 0,
+      "input_tokens": 70,
+      "seconds": 3.760000254260376e-05
+    },
+    {
+      "category": "induction",
+      "prompt": "What comes next: 8, 13, 18, 23, 28, ?",
+      "expected": "33",
+      "actual": "33",
+      "ok": true,
+      "depth": 2,
+      "input_tokens": 15,
+      "seconds": 4.800000169780105e-06
+    },
+    {
+      "category": "location",
+      "prompt": "mebok is inside vebub. The kubib is in the zokiz. The tubek is in the palev. The palev is in the milam. The milam is in the mebok. vimib is inside nugap. vebub is inside kubib. zokiz is inside regem. Where is tubek?",
+      "expected": "regem",
+      "actual": "palev",
+      "ok": false,
+      "depth": 7,
+      "input_tokens": 52,
+      "seconds": 2.4400003894697875e-05
+    },
+    {
+      "category": "open/language",
+      "prompt": "Which word is the verb in 'Maria opens windows'?",
+      "expected": "opens",
+      "actual": "unknown",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 12,
+      "seconds": 4.499997885432094e-06
+    },
+    {
+      "category": "error_detection",
+      "prompt": "Compute -2147483647 - 17",
+      "expected": "error",
+      "actual": "-2147483664",
+      "ok": false,
+      "depth": 1,
+      "input_tokens": 5,
+      "seconds": 1.0700001439545304e-05
+    }
+  ]
+}

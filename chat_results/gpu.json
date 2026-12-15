@@ -1,0 +1,128 @@
+{
+  "method": "Synthetic full history vs uint16 membership and masked copy oracle",
+  "scope": "Attention only. Indices start at zero for newest. Minus one means no hit.",
+  "seed": 3244619,
+  "turns": 13866,
+  "attention_parameters": 398111562,
+  "attention_sha256": "bff923e084a2d1451c0a18ddaeca3eda3c3fa719334c0f95ed0706af126335b1",
+  "widths": {
+    "24": 7421,
+    "41": 1,
+    "48": 6444
+  },
+  "inactive_word_slots": 178111,
+  "shift_count": 3,
+  "checks_per_backend": {
+    "scores": 138660,
+    "winners": 10,
+    "projected_bits": 7680,
+    "shifted_bits": 31947264
+  },
+  "cases": [
+    {
+      "case": "unique_oldest",
+      "expected_index": 13865,
+      "max_score": 51,
+      "positive_positions": 13812,
+      "score_sha256": "3a0b9ea30142058725261d21a90fa493147b5d12e4614a05796e3d888d2b5d5a"
+    },
+    {
+      "case": "sparse_head_mask",
+      "expected_index": 181,
+      "max_score": 32,
+      "positive_positions": 13427,
+      "score_sha256": "d3e0f27a3a99acfea1aa216cf33cc14234567bd5ab693bc5ed6dd116e44938c7"
+    },
+    {
+      "case": "repeated_keys_recent_tie",
+      "expected_index": 0,
+      "max_score": 51,
+      "positive_positions": 12997,
+      "score_sha256": "7916dcea8c238f2c31e5cf3645097a7a64292320e54f836d2b3db3e8ef5d819f"
+    },
+    {
+      "case": "all_heads_disabled",
+      "expected_index": -1,
+      "max_score": -1,
+      "positive_positions": 0,
+      "score_sha256": "70b8a374c92a369a9777d72c4abaf85c87f6f0ab0c2b79d203a55089d7a1f93a"
+    },
+    {
+      "case": "ignored_tail",
+      "expected_index": -1,
+      "max_score": -1,
+      "positive_positions": 0,
+      "score_sha256": "70b8a374c92a369a9777d72c4abaf85c87f6f0ab0c2b79d203a55089d7a1f93a"
+    },
+    {
+      "case": "before_width_drop",
+      "expected_index": 6443,
+      "max_score": 51,
+      "positive_positions": 2,
+      "score_sha256": "c725487257b531e4e103062e84d6e686d8e09fd5db536f755164452f32b69382"
+    },
+    {
+      "case": "after_shift_1",
+      "expected_index": 0,
+      "max_score": 51,
+      "positive_positions": 13812,
+      "score_sha256": "d26c3673861a1f6210187db0aee6047b4d64dd7825c832b19972cef224a95439"
+    },
+    {
+      "case": "after_width_drop",
+      "expected_index": -1,
+      "max_score": -1,
+      "positive_positions": 0,
+      "score_sha256": "70b8a374c92a369a9777d72c4abaf85c87f6f0ab0c2b79d203a55089d7a1f93a"
+    },
+    {
+      "case": "after_shift_2",
+      "expected_index": 1,
+      "max_score": 51,
+      "positive_positions": 13810,
+      "score_sha256": "00e753b5d40cd53fa0869cdcd0c5e243a0714493c65e0e8fdaf36b2f1d527369"
+    },
+    {
+      "case": "after_shift_3",
+      "expected_index": 2,
+      "max_score": 51,
+      "positive_positions": 13808,
+      "score_sha256": "0b667e4bb76d195538b0e8f93e2ed2f720e7cbdee8ea070593b8a59084436659"
+    }
+  ],
+  "cpu": {
+    "device": "turn.dll",
+    "mismatches": {
+      "scores": 0,
+      "winners": 0,
+      "projected_bits": 0,
+      "shifted_bits": 0
+    }
+  },
+  "devices": [
+    {
+      "board": "AMD Radeon AI PRO R9700",
+      "device": "gfx1201",
+      "driver": "3686.0 (PAL,LC)",
+      "mismatches": {
+        "scores": 0,
+        "winners": 0,
+        "projected_bits": 0,
+        "shifted_bits": 0
+      }
+    },
+    {
+      "board": "AMD Radeon RX 7900 XT",
+      "device": "gfx1100",
+      "driver": "3686.0 (PAL,LC)",
+      "mismatches": {
+        "scores": 0,
+        "winners": 0,
+        "projected_bits": 0,
+        "shifted_bits": 0
+      }
+    }
+  ],
+  "passed": true,
+  "elapsed_seconds": 1.8603035999985877
+}

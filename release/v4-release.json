@@ -1,0 +1,39 @@
+{
+  "model": "Zero-backpropagation-500m V4",
+  "archive": "Zero-backpropagation-500m-V4.zip",
+  "bytes": 423822651,
+  "files_verified": 141,
+  "sha256": "ab5b0305049b7241212174a1eba2d4c599f7f70973cc088237f9e278fb3a42ac",
+  "app_sha256": "28c66b4fc67de4420db9e77fc399d9dd8768152c0659e43d3148fcf4058f1fd8",
+  "weights_sha256": "37c8606db2b92819fff016c9714d4d78df7467dea4d47ae817a9581e709c4b4b",
+  "smoke": [
+    {
+      "content": "Hi, Wrenley! How is your day going?",
+      "reasoning_content": ""
+    },
+    {
+      "content": "You asked me to call you Wrenley.",
+      "reasoning_content": ""
+    },
+    {
+      "content": "70",
+      "reasoning_content": "8 + 2 = 10\n10 * 7 = 70\nInverse arithmetic check passed."
+    },
+    {
+      "content": "",
+      "reasoning_content": "8 + 2 = 10\n10 * 7 = 70\nInverse arithmetic check passed."
+    },
+    {
+      "content": "",
+      "reasoning_content": ""
+    },
+    {
+      "content": "I don't know your name yet. What should I call you?",
+      "reasoning_content": ""
+    },
+    {
+      "content": "I am Zero-backpropagation-500m V4. I can follow a topic, remember details and work through ideas. What is on your mind?",
+      "reasoning_content": ""
+    }
+  ]
+}

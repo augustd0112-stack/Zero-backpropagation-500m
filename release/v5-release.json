@@ -1,0 +1,40 @@
+{
+  "model": "Zero-backpropagation-500m V5",
+  "archive": "Zero-backpropagation-500m-V5.zip",
+  "bytes": 450782118,
+  "files_verified": 190,
+  "sha256": "1e98ff417afd6f95f7165775b0293d5e56f27c71d534db8453be5d9146e04343",
+  "app_sha256": "2b823ed73d8b7c98729a5a917eb6c96b5ae64f14c258afa9b09659367823cf02",
+  "weights_sha256": "d8493af2d257fa4b17dbada3986d44cf1b4d8b4cc3573bd715fd3f5310af1b38",
+  "baseline_sha256": "37c8606db2b92819fff016c9714d4d78df7467dea4d47ae817a9581e709c4b4b",
+  "smoke": [
+    {
+      "content": "Hi, Wrenley! How is your day going?",
+      "reasoning_content": ""
+    },
+    {
+      "content": "You asked me to call you Wrenley.",
+      "reasoning_content": ""
+    },
+    {
+      "content": "70",
+      "reasoning_content": "8 + 2 = 10\n10 * 7 = 70\nInverse arithmetic check passed."
+    },
+    {
+      "content": "",
+      "reasoning_content": "8 + 2 = 10\n10 * 7 = 70\nInverse arithmetic check passed."
+    },
+    {
+      "content": "",
+      "reasoning_content": ""
+    },
+    {
+      "content": "I don't know your name yet. What should I call you?",
+      "reasoning_content": ""
+    },
+    {
+      "content": "I am Zero-backpropagation-500m V5. I can follow a topic, remember details and work through ideas. What is on your mind?",
+      "reasoning_content": ""
+    }
+  ]
+}

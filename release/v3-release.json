@@ -1,0 +1,17 @@
+{
+  "model": "Zero-backpropagation-500m V3",
+  "archive": "Zero-backpropagation-500m-V3.zip",
+  "bytes": 389261866,
+  "files_verified": 117,
+  "sha256": "b4e8065f751be147c6d9c09f8b5e3ad0580825212b2fb974089334344880d483",
+  "app_sha256": "e0213920f58c04758db22823eb297cd0682b5d83b3956c65dbbdf5df28d098b7",
+  "weights_sha256": "ed76af9e66edf48a9079806afc2d544221252f8b4941ff617ff0bb88fd9dc8f9",
+  "smoke": [
+    "Nice to meet you, Rowan! How is your day going?",
+    "25",
+    "50",
+    "You asked me to call you Rowan.",
+    "I don't know your name yet. What should I call you?",
+    "I am Zero-backpropagation-500m V3. I can follow a topic, remember details and work through ideas. What is on your mind?"
+  ]
+}

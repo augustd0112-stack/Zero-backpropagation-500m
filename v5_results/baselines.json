@@ -1,0 +1,3263 @@
+{
+  "rules": {
+    "correct": 2,
+    "n": 180,
+    "invalid": 0,
+    "cases": [
+      {
+        "index": 0,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 1,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "household",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 13,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 21,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "rates",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 24,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "money",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "clock",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 49,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "calendar",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "ordering",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 73,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 74,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 76,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "comparison",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "family",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 98,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "tracking",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "spatial",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 120,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 124,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 125,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 126,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 127,
+        "category": "reference",
+        "actual": "21",
+        "ok": false
+      },
+      {
+        "index": 128,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "reference",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 137,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 138,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 140,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 142,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "correction",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": true
+      },
+      {
+        "index": 146,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 148,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": true
+      },
+      {
+        "index": 151,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 157,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 165,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "conditions",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 170,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 174,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 176,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 177,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "practical",
+        "actual": "unknown",
+        "ok": false
+      }
+    ]
+  },
+  "small": {
+    "correct": 15,
+    "n": 180,
+    "invalid": 0,
+    "cases": [
+      {
+        "index": 0,
+        "category": "household",
+        "actual": "26",
+        "ok": true
+      },
+      {
+        "index": 1,
+        "category": "household",
+        "actual": "I'm not sure about many jars stay cupboard yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "household",
+        "actual": "40",
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "household",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "household",
+        "actual": "4",
+        "ok": true
+      },
+      {
+        "index": 5,
+        "category": "household",
+        "actual": "I'm not sure about forks many forks own yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "household",
+        "actual": "14",
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "household",
+        "actual": "8",
+        "ok": true
+      },
+      {
+        "index": 8,
+        "category": "household",
+        "actual": "15",
+        "ok": true
+      },
+      {
+        "index": 9,
+        "category": "household",
+        "actual": "41",
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "household",
+        "actual": "47",
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "household",
+        "actual": "312",
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "rates",
+        "actual": "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?",
+        "ok": false
+      },
+      {
+        "index": 13,
+        "category": "rates",
+        "actual": "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?",
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "rates",
+        "actual": "9",
+        "ok": true
+      },
+      {
+        "index": 15,
+        "category": "rates",
+        "actual": "-2",
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "rates",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "rates",
+        "actual": "One thing about drawing is that the gap between two fingers is a shape you can draw too. Which interests you more, the shapes or the character of the lines?",
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "rates",
+        "actual": "35",
+        "ok": true
+      },
+      {
+        "index": 19,
+        "category": "rates",
+        "actual": "61",
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "rates",
+        "actual": "-2",
+        "ok": false
+      },
+      {
+        "index": 21,
+        "category": "rates",
+        "actual": "1",
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "rates",
+        "actual": "1",
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "rates",
+        "actual": "17",
+        "ok": false
+      },
+      {
+        "index": 24,
+        "category": "money",
+        "actual": "13",
+        "ok": true
+      },
+      {
+        "index": 25,
+        "category": "money",
+        "actual": "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?",
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "money",
+        "actual": "I'm not sure about price orange cents rate yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "money",
+        "actual": "I'm not sure about many dollars pay tax yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "money",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "money",
+        "actual": "I'm not sure about total many dollars share yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "money",
+        "actual": "3500",
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "money",
+        "actual": "-12",
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "money",
+        "actual": "100",
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "money",
+        "actual": "26",
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "money",
+        "actual": "78",
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "money",
+        "actual": "29",
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "clock",
+        "actual": "23:28",
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "clock",
+        "actual": "38",
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "clock",
+        "actual": "One thing about daily routines is that a particular song can mark the shift from one part of a day to another. Which interests you more, a peaceful start or a satisfying end to the day?",
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "clock",
+        "actual": "One thing about urban transit is that a transit diagram can stretch a short distance to make a busy junction readable. Which interests you more, short trips or a map that makes sense at a glance?",
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "clock",
+        "actual": "56",
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "clock",
+        "actual": "One thing about everyday sounds is that the same footsteps sound different on carpet and a wooden floor. Which interests you more, a single clear sound or the layers in the background?",
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "clock",
+        "actual": "One thing about running is that runners can keep the same speed with different combinations of stride length and rhythm. Which interests you more, finding a steady rhythm or the changing scenery?",
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "clock",
+        "actual": "120",
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "clock",
+        "actual": "How do you feel about the result?",
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "clock",
+        "actual": "17 minutes",
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "clock",
+        "actual": "Between interviews and fit, which fits your priorities better, the topic or the chemistry between speakers?",
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "clock",
+        "actual": "I'm not sure about half ring HH MM yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "calendar",
+        "actual": "I'm not sure about month yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 49,
+        "category": "calendar",
+        "actual": "Friday",
+        "ok": true
+      },
+      {
+        "index": 50,
+        "category": "calendar",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "calendar",
+        "actual": "Tuesday",
+        "ok": true
+      },
+      {
+        "index": 52,
+        "category": "calendar",
+        "actual": "61",
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "calendar",
+        "actual": "I'm not sure about months later month show yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "calendar",
+        "actual": "One thing about traditions is that a recipe can carry a family custom across several generations. Which interests you more, the stories behind them or the way people make them their own?",
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "calendar",
+        "actual": "I'm not sure about starts wednesday many Saturdays yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "calendar",
+        "actual": "I'm not sure about six days friday week yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "calendar",
+        "actual": "One thing about photography is that a puddle can put the whole skyline at your feet. Which interests you more, the light or the moment you capture?",
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "calendar",
+        "actual": "One thing about daily routines is that a particular song can mark the shift from one part of a day to another. Which interests you more, a peaceful start or a satisfying end to the day?",
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "calendar",
+        "actual": "I'm not sure about year leap number february yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "ordering",
+        "actual": "I'm not sure about al order spoke al yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "ordering",
+        "actual": "I'm not sure about counter fifth number front yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "ordering",
+        "actual": "One thing about gardening is that a garden can change color through the year without anything new being planted. Which interests you more, the colors or the way things change over time?",
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "ordering",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "ordering",
+        "actual": "I don't know your name yet. What should I call you?",
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "ordering",
+        "actual": "Between follows and song, which fits your priorities better, a melody you remember or a beat you can feel?",
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "ordering",
+        "actual": "I'm not sure about steps Jo walks front yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "ordering",
+        "actual": "Between red and green, which fits your priorities better, bold contrasts or subtle changes in shade?",
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "ordering",
+        "actual": "I don't have your friend yet. What should I remember about between?",
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "ordering",
+        "actual": "Wren",
+        "ok": true
+      },
+      {
+        "index": 70,
+        "category": "ordering",
+        "actual": "One thing about breakfast is that a food served at breakfast in one home might be supper in another. Which interests you more, a familiar routine or a chance to try a new flavor?",
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "ordering",
+        "actual": "Park",
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "comparison",
+        "actual": "Yes",
+        "ok": false
+      },
+      {
+        "index": 73,
+        "category": "comparison",
+        "actual": "I'm not sure about many coins red green yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 74,
+        "category": "comparison",
+        "actual": "Meters",
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "comparison",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 76,
+        "category": "comparison",
+        "actual": "I don't have your friend yet. What should I remember about years?",
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "comparison",
+        "actual": "I'm not sure about per pen give letter yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "comparison",
+        "actual": "48",
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "comparison",
+        "actual": "Tan",
+        "ok": true
+      },
+      {
+        "index": 80,
+        "category": "comparison",
+        "actual": "I'm not sure about 98 seconds finished least yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "comparison",
+        "actual": "23",
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "comparison",
+        "actual": "44",
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "comparison",
+        "actual": "I'm not sure about quieter bass instrument loudest yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "family",
+        "actual": "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?",
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "family",
+        "actual": "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?",
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "family",
+        "actual": "One thing about relationships is that remembering a small preference can show someone that you were listening. Which interests you more, the little signs of care or the things people can talk about openly?",
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "family",
+        "actual": "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?",
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "family",
+        "actual": "I don't have your friend yet. What should I remember about father?",
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "family",
+        "actual": "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?",
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "family",
+        "actual": "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?",
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "family",
+        "actual": "8",
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "family",
+        "actual": "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?",
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "family",
+        "actual": "Between niece and aunt, which fits your priorities better, the little signs of care or the things people can talk about openly?",
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "family",
+        "actual": "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?",
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "family",
+        "actual": "Hey, can we talk about the man waving? Let me know when you have a minute.",
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "tracking",
+        "actual": "Between stairs and porch, which fits your priorities better, the everyday routines or the stories people pass down?",
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "tracking",
+        "actual": "Tim",
+        "ok": true
+      },
+      {
+        "index": 98,
+        "category": "tracking",
+        "actual": "Red",
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "tracking",
+        "actual": "11",
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "tracking",
+        "actual": "Between open and closed, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "tracking",
+        "actual": "I'm not sure about holds ring give letter yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "tracking",
+        "actual": "Between holding and white, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "tracking",
+        "actual": "One thing about a room of your own is that the direction a chair faces can change which part of a room feels central. Which interests you more, the atmosphere or the way the space works?",
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "tracking",
+        "actual": "Between once and off, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "tracking",
+        "actual": "One thing about cooking is that a thin slice and a thick chunk of the same vegetable can feel quite different. Which interests you more, following a recipe or making something your own?",
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "tracking",
+        "actual": "11",
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "tracking",
+        "actual": "Lee",
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "spatial",
+        "actual": "I'm not sure about facing south compass direction yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "spatial",
+        "actual": "I'm not sure about left two number under yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "spatial",
+        "actual": "I'm not sure about pond direction pond store yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "spatial",
+        "actual": "Between bike and left, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "spatial",
+        "actual": "I'm not sure about stop give floor number yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "spatial",
+        "actual": "I'm not sure about steps turning direction facing yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "spatial",
+        "actual": "Between below and mirror, which fits your priorities better, the light or the moment you capture?",
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "spatial",
+        "actual": "Between fewest and blocks, which fits your priorities better, the busy streets or the quiet corners?",
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "spatial",
+        "actual": "Between outside and box, which fits your priorities better, the quiet or the feeling of doing things together?",
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "spatial",
+        "actual": "One thing about robotics is that a robot can use the same wheel motion to move and estimate distance. Which interests you more, lifelike movement or solving practical tasks?",
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "spatial",
+        "actual": "I can see why you feel that way. The first sign of new growth can make a long wait worthwhile.",
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "spatial",
+        "actual": "One thing about geometry is that two rectangles can share a perimeter while enclosing different areas. Which interests you more, the shapes you can see or the relationships you can prove?",
+        "ok": false
+      },
+      {
+        "index": 120,
+        "category": "reference",
+        "actual": "A detail about fruit is that the outside of a fruit gives only a hint of the pattern inside. What matters more to you, the sweetness or the fresh sharp flavors?",
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "reference",
+        "actual": "Pip, Ziggy, or Scout.",
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "reference",
+        "actual": "I'm still getting a sense of 36 meters long 24. Could you give me an example?",
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "reference",
+        "actual": "Hey, I keep thinking about the sentence. Glad we got to share that.",
+        "ok": false
+      },
+      {
+        "index": 124,
+        "category": "reference",
+        "actual": "What about the pace of a rally? One possibility is that a change of direction can lead to an opening on the other side of the court.",
+        "ok": false
+      },
+      {
+        "index": 125,
+        "category": "reference",
+        "actual": "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?",
+        "ok": false
+      },
+      {
+        "index": 126,
+        "category": "reference",
+        "actual": "What would change if Tess worked differently?",
+        "ok": false
+      },
+      {
+        "index": 127,
+        "category": "reference",
+        "actual": "For drawing, as an experiment, you could draw a shoe without lifting your pencil.",
+        "ok": false
+      },
+      {
+        "index": 128,
+        "category": "reference",
+        "actual": "For put spade, I'd start with a version you could test in a day. What would it need to do first?",
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "reference",
+        "actual": "One thing about birds is that a bird can repeat a recognizable phrase with tiny variations each time. Which would you pick, the songs or the different ways they fly?",
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "reference",
+        "actual": "I see. What happened next with plain Vic picked spotted?",
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "reference",
+        "actual": "7",
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "correction",
+        "actual": "For reading, as an experiment, you could choose a book and imagine a different opening scene.",
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "correction",
+        "actual": "Where does month come in with festival planned august?",
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "correction",
+        "actual": "Blue",
+        "ok": true
+      },
+      {
+        "index": 135,
+        "category": "correction",
+        "actual": "To keep costs down, you could use a local text file and the tools already installed. What should the first working version do?",
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "correction",
+        "actual": "For spell corrected, I'd start with a version you could test in a day. What would it need to do first?",
+        "ok": false
+      },
+      {
+        "index": 137,
+        "category": "correction",
+        "actual": "A lot of work all at once can make getting started the hardest part.",
+        "ok": false
+      },
+      {
+        "index": 138,
+        "category": "correction",
+        "actual": "One thing about playing guitar is that the same note can sound different on two different strings. Which would you pick, the chord changes or the strumming pattern?",
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "correction",
+        "actual": "What about finding a convincing answer? One possibility is that a counterexample can lead to a sharper definition of an everyday idea.",
+        "ok": false
+      },
+      {
+        "index": 140,
+        "category": "correction",
+        "actual": "Where does direction come in with west end field?",
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "correction",
+        "actual": "What about the sweetness? One way to explore it is to arrange an imaginary fruit bowl from tart to sweet.",
+        "ok": false
+      },
+      {
+        "index": 142,
+        "category": "correction",
+        "actual": "-42",
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "correction",
+        "actual": "So there's a connection between play open saturday and open. How does that work?",
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "logic",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "logic",
+        "actual": "Between barred and unknown, which fits your priorities better, a quiet conversation or doing something alongside another person?",
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "logic",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "logic",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 148,
+        "category": "logic",
+        "actual": "30",
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "logic",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "logic",
+        "actual": "Between only and facts, which fits your priorities better, finding an answer or seeing what the answer makes you wonder next?",
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "logic",
+        "actual": "6",
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "logic",
+        "actual": "Between ring and reply, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "logic",
+        "actual": "One thing about flavor is that the aroma of a fruit is part of what makes its flavor recognizable. Which interests you more, the first taste or the flavors that linger?",
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "logic",
+        "actual": "41",
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "logic",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "conditions",
+        "actual": "Between hikes and qualify, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 157,
+        "category": "conditions",
+        "actual": "Hey, can we talk about the pencil longer? Let me know when you have a minute.",
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "conditions",
+        "actual": "0",
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "conditions",
+        "actual": "Between warm and cold, which fits your priorities better, the sweetness or the fresh sharp flavors?",
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "conditions",
+        "actual": "Between ticket and valid, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "conditions",
+        "actual": "2",
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "conditions",
+        "actual": "Between fast and slow, which fits your priorities better, finding patterns or handling unfamiliar examples?",
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "conditions",
+        "actual": "Between Lee and reply, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "conditions",
+        "actual": "7",
+        "ok": true
+      },
+      {
+        "index": 165,
+        "category": "conditions",
+        "actual": "I'd start by asking what happened. Then explain how the change affected you.",
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "conditions",
+        "actual": "Between level and qualify, which fits your priorities better, clear directions or the thrill of getting lost?",
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "conditions",
+        "actual": "Hey, can we talk about the room? Let me know when you have a minute.",
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "practical",
+        "actual": "74",
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "practical",
+        "actual": "14",
+        "ok": false
+      },
+      {
+        "index": 170,
+        "category": "practical",
+        "actual": "For sandwiches, you could sketch a sandwich that holds together from the first bite. What would you change first?",
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "practical",
+        "actual": "19",
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "practical",
+        "actual": "Between bike and bus, which fits your priorities better, frequent service or stops close to every destination?",
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "practical",
+        "actual": "I don't have your goal yet. What should I remember about posts?",
+        "ok": false
+      },
+      {
+        "index": 174,
+        "category": "practical",
+        "actual": "23",
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "practical",
+        "actual": "7",
+        "ok": true
+      },
+      {
+        "index": 176,
+        "category": "practical",
+        "actual": "I don't have your goal yet. What should I remember about row?",
+        "ok": false
+      },
+      {
+        "index": 177,
+        "category": "practical",
+        "actual": "16",
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "practical",
+        "actual": "27",
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "practical",
+        "actual": "44",
+        "ok": false
+      }
+    ]
+  },
+  "random_small": {
+    "correct": 0,
+    "n": 180,
+    "invalid": 180,
+    "cases": [
+      {
+        "index": 0,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 1,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "household",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 13,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 21,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "rates",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 24,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "money",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "clock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 49,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "calendar",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "ordering",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 73,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 74,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 76,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "family",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 98,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "tracking",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "spatial",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 120,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 124,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 125,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 126,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 127,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 128,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "reference",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 137,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 138,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 140,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 142,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "correction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 148,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 157,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 165,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "conditions",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 170,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 174,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 176,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 177,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "practical",
+        "actual": null,
+        "ok": false
+      }
+    ]
+  }
+}

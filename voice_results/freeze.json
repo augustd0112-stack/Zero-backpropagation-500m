@@ -1,0 +1,92 @@
+{
+  "sha256": {
+    "dialogue_v2/compile_listener.py": "8a5ca8d054f63364a81f0019c9c4cc5dd8f26823f79e192d6beaf6db164f32f6",
+    "dialogue_v2/conversation.py": "98c017c1099adcda5115951af3458b6b4863875bb6cf6a0078105c51a6928d16",
+    "chat_results/freeze.json": "f6672438ecbbdf8ae85c91f788bcb26e27dcb65bdf39ad964eaacaeda61b037b",
+    "turn.dll": "87dc7d2af25fb1faf796a3491328f7991c9024ca4dbe4920ac4537d756374e53",
+    "compare_chat.py": "e2e9756b6825bd14d251dfc36537359f8251aa738323969b2e65352e1e71bee7",
+    "voice_blind.py": "5aa46fd783f6b8bcf41127d4ae3007d38ba1e5fab89f4108cbef5039f9171bc8",
+    "models/listener-500m.npz": "62164a59ce0318af0dc364505aae4709958f14c81ddb5be0ecb0287bc72b77c9",
+    "models/listener-small.npz": "a3579da12b982b779254b64f4d09e74d085a210e8d8f70b4656f0d52fc6b2644"
+  },
+  "models": {
+    "listener-500m": {
+      "version": 1,
+      "size": 26298204,
+      "ticks": 1157,
+      "sections": {
+        "arithmetic": 200225,
+        "language": 115027,
+        "list_processing": 180565,
+        "clause_encoder": 68252,
+        "edge_memory": 569451,
+        "associative_attention": 89614291,
+        "reachability_and_proof": 7728826,
+        "relational_readout": 2885485,
+        "decoder": 58039,
+        "dialogue_encoder": 55454,
+        "retrieval_keys": 136,
+        "dialogue_generator": 502112,
+        "turn_attention_and_registers": 398022137
+      },
+      "parameters": 500000000,
+      "neurons": 25909717,
+      "synapses": 75680499,
+      "registers": 387647,
+      "profile": "listener-500m",
+      "edges": 576,
+      "recall": 26167099,
+      "turns": 13553,
+      "threshold_parameters": 101977863,
+      "history_words": 487357,
+      "lexicon_size": 6992,
+      "output_slots": 65,
+      "widths": {
+        "48": 6753,
+        "37": 1,
+        "24": 6799
+      },
+      "conversation_bits": 1914,
+      "persistent_graph_bits": 43216,
+      "archive_bytes": 222279553
+    },
+    "listener-small": {
+      "version": 1,
+      "size": 481987,
+      "ticks": 101,
+      "sections": {
+        "arithmetic": 200225,
+        "language": 115027,
+        "list_processing": 180565,
+        "clause_encoder": 68252,
+        "edge_memory": 47259,
+        "associative_attention": 650515,
+        "reachability_and_proof": 67262,
+        "relational_readout": 241905,
+        "decoder": 42287,
+        "dialogue_encoder": 52690,
+        "retrieval_keys": 136,
+        "dialogue_generator": 361442,
+        "turn_attention_and_registers": 3762528
+      },
+      "parameters": 5790093,
+      "neurons": 464412,
+      "synapses": 1546418,
+      "registers": 16735,
+      "profile": "listener-small",
+      "edges": 48,
+      "recall": 411747,
+      "turns": 96,
+      "threshold_parameters": 2027565,
+      "history_words": 4608,
+      "lexicon_size": 6992,
+      "output_slots": 65,
+      "widths": {
+        "48": 96
+      },
+      "conversation_bits": 1914,
+      "persistent_graph_bits": 3616,
+      "archive_bytes": 4150580
+    }
+  }
+}

@@ -1,0 +1,1580 @@
+{
+  "model": "models/v3-500m.npz",
+  "model_sha256": "ed76af9e66edf48a9079806afc2d544221252f8b4941ff617ff0bb88fd9dc8f9",
+  "script_sha256": "3d0164e3046735ac5e17f400b9cb3513cf26ec581464c0637e5c241c333763c2",
+  "cases_sha256": "c817e36973b1a849cd90bcba89d59ffc5a8556f69858a8e12817146113b41543",
+  "seed": 265343479878582,
+  "protocol": [
+    "Synthetic post-freeze test of selected grammar families. No fitting.",
+    "Eight samples per task and depth. Single turn with reset per prompt.",
+    "Exact entire reply ignoring case and exterior whitespace only.",
+    "Expression depth is binary tree height. Integer intermediates have absolute value below 2**30.",
+    "Boolean values, correct age option positions and deduction labels are balanced at each depth.",
+    "Age depth counts shuffled edges. Age variants share facts, endpoints and expected names.",
+    "Deduction depth counts rules after the initial given. One extra rule has the opposite conclusion."
+  ],
+  "total": {
+    "correct": 128,
+    "total": 160
+  },
+  "tasks": {
+    "age": {
+      "correct": 32,
+      "total": 32,
+      "by_depth": {
+        "2": {
+          "correct": 8,
+          "total": 8
+        },
+        "4": {
+          "correct": 8,
+          "total": 8
+        },
+        "8": {
+          "correct": 8,
+          "total": 8
+        },
+        "16": {
+          "correct": 8,
+          "total": 8
+        }
+      }
+    },
+    "age_reworded": {
+      "correct": 0,
+      "total": 32,
+      "by_depth": {
+        "2": {
+          "correct": 0,
+          "total": 8
+        },
+        "4": {
+          "correct": 0,
+          "total": 8
+        },
+        "8": {
+          "correct": 0,
+          "total": 8
+        },
+        "16": {
+          "correct": 0,
+          "total": 8
+        }
+      }
+    },
+    "boolean": {
+      "correct": 32,
+      "total": 32,
+      "by_depth": {
+        "2": {
+          "correct": 8,
+          "total": 8
+        },
+        "4": {
+          "correct": 8,
+          "total": 8
+        },
+        "8": {
+          "correct": 8,
+          "total": 8
+        },
+        "16": {
+          "correct": 8,
+          "total": 8
+        }
+      }
+    },
+    "deduction": {
+      "correct": 32,
+      "total": 32,
+      "by_depth": {
+        "2": {
+          "correct": 8,
+          "total": 8
+        },
+        "4": {
+          "correct": 8,
+          "total": 8
+        },
+        "8": {
+          "correct": 8,
+          "total": 8
+        },
+        "16": {
+          "correct": 8,
+          "total": 8
+        }
+      }
+    },
+    "integer": {
+      "correct": 32,
+      "total": 32,
+      "by_depth": {
+        "2": {
+          "correct": 8,
+          "total": 8
+        },
+        "4": {
+          "correct": 8,
+          "total": 8
+        },
+        "8": {
+          "correct": 8,
+          "total": 8
+        },
+        "16": {
+          "correct": 8,
+          "total": 8
+        }
+      }
+    }
+  },
+  "paired_age": {
+    "both": 0,
+    "original_only": 32,
+    "reworded_only": 0,
+    "neither": 0
+  },
+  "cases": [
+    {
+      "task": "integer",
+      "depth": 2,
+      "rep": 0,
+      "prompt": "Evaluate ((8 + 5) - (17 * 2))",
+      "expected": "-21",
+      "reply": "-21",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 2,
+      "rep": 0,
+      "prompt": "Evaluate ((False xor True) xor True)",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 2,
+      "rep": 0,
+      "prompt": "Zdfmpifxq is younger than Zutnerckq. Zdfmpifxq is older than Zssdwzuqq. Who is older, Zutnerckq or Zssdwzuqq?",
+      "expected": "Zutnerckq",
+      "reply": "Zutnerckq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 2,
+      "rep": 0,
+      "prompt": "Zdfmpifxq is younger than Zutnerckq. Zdfmpifxq is older than Zssdwzuqq. Which of Zutnerckq and Zssdwzuqq is older?",
+      "expected": "Zutnerckq",
+      "reply": "I'm not sure about Zssdwzuqq Zutnerckq Zssdwzuqq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 2,
+      "rep": 0,
+      "prompt": "If something is Znjwtblpq then it is Zdtaetyvq. If something is Zdtaetyvq then it is Zeewshlkq. Zadtryrwq is Znjwtblpq. If something is Zstiecxaq then it is not Zeewshlkq. Is Zadtryrwq Zeewshlkq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 2,
+      "rep": 1,
+      "prompt": "Evaluate (11 - (16 + 4))",
+      "expected": "-9",
+      "reply": "-9",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 2,
+      "rep": 1,
+      "prompt": "Evaluate ((True xor False) and True)",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 2,
+      "rep": 1,
+      "prompt": "Zsnbnsycq is older than Zbneebpsq. Zlrnxifbq is older than Zsnbnsycq. Who is older, Zbneebpsq or Zlrnxifbq?",
+      "expected": "Zlrnxifbq",
+      "reply": "Zlrnxifbq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 2,
+      "rep": 1,
+      "prompt": "Zsnbnsycq is older than Zbneebpsq. Zlrnxifbq is older than Zsnbnsycq. Which of Zbneebpsq and Zlrnxifbq is older?",
+      "expected": "Zlrnxifbq",
+      "reply": "I'm not sure about Zsnbnsycq Zbneebpsq Zlrnxifbq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 2,
+      "rep": 1,
+      "prompt": "If something is Zpkoykncq then it is Znejyoiyq. If something is Znejyoiyq then it is not Zholyiutq. Zrvdamlrq is Zpkoykncq. If something is Zvvxkiciq then it is Zholyiutq. Is Zrvdamlrq Zholyiutq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 2,
+      "rep": 2,
+      "prompt": "Evaluate ((18 - 12) * (15 + 2))",
+      "expected": "102",
+      "reply": "102",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 2,
+      "rep": 2,
+      "prompt": "Evaluate ((True xor True) xor (False xor False))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 2,
+      "rep": 2,
+      "prompt": "Zvrnnykwq is younger than Zjrvyntaq. Zvrnnykwq is older than Zrqjbaguq. Who is older, Zjrvyntaq or Zrqjbaguq?",
+      "expected": "Zjrvyntaq",
+      "reply": "Zjrvyntaq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 2,
+      "rep": 2,
+      "prompt": "Zvrnnykwq is younger than Zjrvyntaq. Zvrnnykwq is older than Zrqjbaguq. Which of Zjrvyntaq and Zrqjbaguq is older?",
+      "expected": "Zjrvyntaq",
+      "reply": "I'm not sure about Zrqjbaguq Zjrvyntaq Zrqjbaguq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 2,
+      "rep": 2,
+      "prompt": "Zopyjgezq is Zohgualcq. If something is Zxbeyfljq then it is Zzryekwoq. If something is Zclpktjjq then it is not Zzryekwoq. If something is Zohgualcq then it is Zxbeyfljq. Is Zopyjgezq Zzryekwoq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 2,
+      "rep": 3,
+      "prompt": "Evaluate ((17 - 7) - 10)",
+      "expected": "0",
+      "reply": "0",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 2,
+      "rep": 3,
+      "prompt": "Evaluate ((True xor False) or True)",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 2,
+      "rep": 3,
+      "prompt": "Zzgpjivyq is older than Zgtamcfyq. Zayapzhdq is younger than Zgtamcfyq. Who is older, Zayapzhdq or Zzgpjivyq?",
+      "expected": "Zzgpjivyq",
+      "reply": "Zzgpjivyq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 2,
+      "rep": 3,
+      "prompt": "Zzgpjivyq is older than Zgtamcfyq. Zayapzhdq is younger than Zgtamcfyq. Which of Zayapzhdq and Zzgpjivyq is older?",
+      "expected": "Zzgpjivyq",
+      "reply": "I'm not sure about Zgtamcfyq Zayapzhdq Zzgpjivyq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 2,
+      "rep": 3,
+      "prompt": "Zdpvasloq is Ziplpgnuq. If something is Zwiddpyaq then it is not Zsjkzkpqq. If something is Ziplpgnuq then it is Zwiddpyaq. If something is Zkuypbzzq then it is Zsjkzkpqq. Is Zdpvasloq Zsjkzkpqq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 2,
+      "rep": 4,
+      "prompt": "Evaluate (10 + (14 - 3))",
+      "expected": "21",
+      "reply": "21",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 2,
+      "rep": 4,
+      "prompt": "Evaluate ((False and True) and (True and True))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 2,
+      "rep": 4,
+      "prompt": "Zbpoxvuqq is older than Znroxpfiq. Zwtkmqetq is older than Zbpoxvuqq. Who is older, Zwtkmqetq or Znroxpfiq?",
+      "expected": "Zwtkmqetq",
+      "reply": "Zwtkmqetq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 2,
+      "rep": 4,
+      "prompt": "Zbpoxvuqq is older than Znroxpfiq. Zwtkmqetq is older than Zbpoxvuqq. Which of Zwtkmqetq and Znroxpfiq is older?",
+      "expected": "Zwtkmqetq",
+      "reply": "I'm not sure about Zbpoxvuqq Zwtkmqetq Znroxpfiq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 2,
+      "rep": 4,
+      "prompt": "If something is Zhlpfxcsq then it is not Zavlmuruq. Zopwmnvjq is Zzbpuffuq. If something is Zdkfyrpiq then it is Zavlmuruq. If something is Zzbpuffuq then it is Zdkfyrpiq. Is Zopwmnvjq Zavlmuruq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 2,
+      "rep": 5,
+      "prompt": "Evaluate ((18 + 9) * 1)",
+      "expected": "27",
+      "reply": "27",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 2,
+      "rep": 5,
+      "prompt": "Evaluate ((False and True) xor (True or False))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 2,
+      "rep": 5,
+      "prompt": "Zpbnxcgdq is older than Zcgjwwqcq. Zpbnxcgdq is younger than Zfzndtbfq. Who is older, Zcgjwwqcq or Zfzndtbfq?",
+      "expected": "Zfzndtbfq",
+      "reply": "Zfzndtbfq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 2,
+      "rep": 5,
+      "prompt": "Zpbnxcgdq is older than Zcgjwwqcq. Zpbnxcgdq is younger than Zfzndtbfq. Which of Zcgjwwqcq and Zfzndtbfq is older?",
+      "expected": "Zfzndtbfq",
+      "reply": "I'm not sure about Zfzndtbfq Zcgjwwqcq Zfzndtbfq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 2,
+      "rep": 5,
+      "prompt": "Zkokpltrq is Zbfczbuyq. If something is Zgxkxmcaq then it is not Zvcplbvfq. If something is Zybeyjthq then it is Zvcplbvfq. If something is Zbfczbuyq then it is Zgxkxmcaq. Is Zkokpltrq Zvcplbvfq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 2,
+      "rep": 6,
+      "prompt": "Evaluate (2 * (4 + 11))",
+      "expected": "30",
+      "reply": "30",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 2,
+      "rep": 6,
+      "prompt": "Evaluate (True xor (False xor True))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 2,
+      "rep": 6,
+      "prompt": "Zdbfqoeqq is older than Zlofgvzoq. Zgyegszlq is older than Zdbfqoeqq. Who is older, Zgyegszlq or Zlofgvzoq?",
+      "expected": "Zgyegszlq",
+      "reply": "Zgyegszlq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 2,
+      "rep": 6,
+      "prompt": "Zdbfqoeqq is older than Zlofgvzoq. Zgyegszlq is older than Zdbfqoeqq. Which of Zgyegszlq and Zlofgvzoq is older?",
+      "expected": "Zgyegszlq",
+      "reply": "I'm not sure about Zdbfqoeqq Zgyegszlq Zlofgvzoq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 2,
+      "rep": 6,
+      "prompt": "If something is Zporvhpwq then it is Zftlqffoq. Zaigdgfnq is Zfkzaifxq. If something is Zfkzaifxq then it is Zporvhpwq. If something is Zwusyvezq then it is not Zftlqffoq. Is Zaigdgfnq Zftlqffoq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 2,
+      "rep": 7,
+      "prompt": "Evaluate ((6 - 15) - (1 - 4))",
+      "expected": "-6",
+      "reply": "-6",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 2,
+      "rep": 7,
+      "prompt": "Evaluate ((True or False) and (True xor False))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 2,
+      "rep": 7,
+      "prompt": "Zvfznxthq is older than Zowwbubeq. Zykrotcvq is younger than Zowwbubeq. Who is older, Zykrotcvq or Zvfznxthq?",
+      "expected": "Zvfznxthq",
+      "reply": "Zvfznxthq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 2,
+      "rep": 7,
+      "prompt": "Zvfznxthq is older than Zowwbubeq. Zykrotcvq is younger than Zowwbubeq. Which of Zykrotcvq and Zvfznxthq is older?",
+      "expected": "Zvfznxthq",
+      "reply": "I'm not sure about Zowwbubeq Zykrotcvq Zvfznxthq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 2,
+      "rep": 7,
+      "prompt": "If something is Zvusuvfyq then it is Zvuajejgq. Zfadxxlrq is Zwpghidaq. If something is Znshztpdq then it is not Zvuajejgq. If something is Zwpghidaq then it is Znshztpdq. Is Zfadxxlrq Zvuajejgq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 4,
+      "rep": 0,
+      "prompt": "Evaluate (((14 * 14) - (13 * 13)) + (((9 + 14) - (13 - 7)) - 8))",
+      "expected": "36",
+      "reply": "36",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 4,
+      "rep": 0,
+      "prompt": "Evaluate (False xor (((True or True) and (False and True)) and (True and (True and False))))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 4,
+      "rep": 0,
+      "prompt": "Zxphrwinq is older than Zwjoezozq. Zjpwodafq is older than Zxphrwinq. Zppxlfpdq is younger than Zpyezkwwq. Zpyezkwwq is younger than Zwjoezozq. Who is older, Zjpwodafq or Zppxlfpdq?",
+      "expected": "Zjpwodafq",
+      "reply": "Zjpwodafq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 4,
+      "rep": 0,
+      "prompt": "Zxphrwinq is older than Zwjoezozq. Zjpwodafq is older than Zxphrwinq. Zppxlfpdq is younger than Zpyezkwwq. Zpyezkwwq is younger than Zwjoezozq. Which of Zjpwodafq and Zppxlfpdq is older?",
+      "expected": "Zjpwodafq",
+      "reply": "I'm not sure about Zwjoezozq Zjpwodafq Zppxlfpdq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 4,
+      "rep": 0,
+      "prompt": "If something is Ztofxylqq then it is Zvxfvnnsq. If something is Zvxfvnnsq then it is Zflbcrpjq. If something is Zflbcrpjq then it is Zippkokmq. If something is Zippkokmq then it is Zbnjwuolq. Zvxplzsoq is Ztofxylqq. If something is Zwfqsgwaq then it is not Zbnjwuolq. Is Zvxplzsoq Zbnjwuolq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 4,
+      "rep": 1,
+      "prompt": "Evaluate ((9 + (8 + 12)) - (((19 - 4) - 13) + ((7 + 15) + (5 - 7))))",
+      "expected": "7",
+      "reply": "7",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 4,
+      "rep": 1,
+      "prompt": "Evaluate ((((True or True) xor (True and True)) or ((False and True) or True)) xor False)",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 4,
+      "rep": 1,
+      "prompt": "Zifeqksiq is younger than Zvykwfyhq. Zqhcifjjq is older than Zxplgbdcq. Zxplgbdcq is older than Zuthucbhq. Zvykwfyhq is younger than Zuthucbhq. Who is older, Zifeqksiq or Zqhcifjjq?",
+      "expected": "Zqhcifjjq",
+      "reply": "Zqhcifjjq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 4,
+      "rep": 1,
+      "prompt": "Zifeqksiq is younger than Zvykwfyhq. Zqhcifjjq is older than Zxplgbdcq. Zxplgbdcq is older than Zuthucbhq. Zvykwfyhq is younger than Zuthucbhq. Which of Zifeqksiq and Zqhcifjjq is older?",
+      "expected": "Zqhcifjjq",
+      "reply": "I'm not sure about Zuthucbhq Zifeqksiq Zqhcifjjq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 4,
+      "rep": 1,
+      "prompt": "If something is Zelpmxsoq then it is Zhmzgmbhq. Zfpihvitq is Zowvggjgq. If something is Zuoyaiesq then it is Zykaybcgq. If something is Zowvggjgq then it is Zgxcwdtmq. If something is Zgxcwdtmq then it is Zuoyaiesq. If something is Zykaybcgq then it is not Zhmzgmbhq. Is Zfpihvitq Zhmzgmbhq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 4,
+      "rep": 2,
+      "prompt": "Evaluate (((4 - 15) * (17 - 13)) - (((13 + 16) - (8 * 14)) * 13))",
+      "expected": "1035",
+      "reply": "1035",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 4,
+      "rep": 2,
+      "prompt": "Evaluate ((((False and False) xor False) xor (False xor False)) or (False and False))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 4,
+      "rep": 2,
+      "prompt": "Zztryhtdq is older than Zkacdzwcq. Zzrlbrfyq is older than Zztryhtdq. Ztdqiozbq is older than Zvmtnniwq. Zkacdzwcq is older than Ztdqiozbq. Who is older, Zzrlbrfyq or Zvmtnniwq?",
+      "expected": "Zzrlbrfyq",
+      "reply": "Zzrlbrfyq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 4,
+      "rep": 2,
+      "prompt": "Zztryhtdq is older than Zkacdzwcq. Zzrlbrfyq is older than Zztryhtdq. Ztdqiozbq is older than Zvmtnniwq. Zkacdzwcq is older than Ztdqiozbq. Which of Zzrlbrfyq and Zvmtnniwq is older?",
+      "expected": "Zzrlbrfyq",
+      "reply": "I'm not sure about Ztdqiozbq Zzrlbrfyq Zvmtnniwq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 4,
+      "rep": 2,
+      "prompt": "If something is Zzyfvytvq then it is Zpmtvivdq. If something is Ztpqcxsqq then it is not Zxpbvrzrq. Zpwrzsxeq is Zzyfvytvq. If something is Zpmtvivdq then it is Ztguesddq. If something is Ztguesddq then it is Zbkpvegjq. If something is Zbkpvegjq then it is Zxpbvrzrq. Is Zpwrzsxeq Zxpbvrzrq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 4,
+      "rep": 3,
+      "prompt": "Evaluate (((4 * 11) - ((1 * 5) * (14 - 18))) - (8 + 17))",
+      "expected": "39",
+      "reply": "39",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 4,
+      "rep": 3,
+      "prompt": "Evaluate (True or (((True and False) or True) xor (False and True)))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 4,
+      "rep": 3,
+      "prompt": "Zurwfdwnq is older than Zfhzgbgjq. Zhagwqpsq is younger than Zkixlqzeq. Zkixlqzeq is younger than Znfriuieq. Zhagwqpsq is older than Zurwfdwnq. Who is older, Zfhzgbgjq or Znfriuieq?",
+      "expected": "Znfriuieq",
+      "reply": "Znfriuieq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 4,
+      "rep": 3,
+      "prompt": "Zurwfdwnq is older than Zfhzgbgjq. Zhagwqpsq is younger than Zkixlqzeq. Zkixlqzeq is younger than Znfriuieq. Zhagwqpsq is older than Zurwfdwnq. Which of Zfhzgbgjq and Znfriuieq is older?",
+      "expected": "Znfriuieq",
+      "reply": "I'm not sure about Zurwfdwnq Zfhzgbgjq Znfriuieq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 4,
+      "rep": 3,
+      "prompt": "If something is Ziuvedrfq then it is Zatvetbvq. If something is Zpvgcbijq then it is not Ziuogurdq. If something is Zatvetbvq then it is Zpvgcbijq. If something is Zlekmktcq then it is Ziuogurdq. Zxlskcdlq is Zducbjxjq. If something is Zducbjxjq then it is Ziuvedrfq. Is Zxlskcdlq Ziuogurdq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 4,
+      "rep": 4,
+      "prompt": "Evaluate ((8 + (8 + 9)) - (((4 + 11) + (8 * 10)) - ((18 * 6) - 16)))",
+      "expected": "22",
+      "reply": "22",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 4,
+      "rep": 4,
+      "prompt": "Evaluate ((((False xor False) or (True xor True)) xor (True and False)) or (True and (False and False)))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 4,
+      "rep": 4,
+      "prompt": "Zoedmvriq is younger than Ztqatldcq. Znydaujpq is older than Ztqatldcq. Zgaqgrjzq is younger than Zdddzmflq. Zgaqgrjzq is older than Znydaujpq. Who is older, Zdddzmflq or Zoedmvriq?",
+      "expected": "Zdddzmflq",
+      "reply": "Zdddzmflq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 4,
+      "rep": 4,
+      "prompt": "Zoedmvriq is younger than Ztqatldcq. Znydaujpq is older than Ztqatldcq. Zgaqgrjzq is younger than Zdddzmflq. Zgaqgrjzq is older than Znydaujpq. Which of Zdddzmflq and Zoedmvriq is older?",
+      "expected": "Zdddzmflq",
+      "reply": "I'm not sure about Znydaujpq Zdddzmflq Zoedmvriq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 4,
+      "rep": 4,
+      "prompt": "Zhefhpssq is Zhbiiydwq. If something is Zcwtwybrq then it is Zuqehpssq. If something is Zepubdhnq then it is not Zeqgmhgfq. If something is Zmtumeshq then it is Zcwtwybrq. If something is Zhbiiydwq then it is Zmtumeshq. If something is Zuqehpssq then it is Zeqgmhgfq. Is Zhefhpssq Zeqgmhgfq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 4,
+      "rep": 5,
+      "prompt": "Evaluate ((((4 * 18) - 1) - (15 - (8 - 18))) - ((10 - 11) - (6 - 4)))",
+      "expected": "49",
+      "reply": "49",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 4,
+      "rep": 5,
+      "prompt": "Evaluate (((False xor (False and False)) xor True) and ((False xor False) xor True))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 4,
+      "rep": 5,
+      "prompt": "Zldybvwkq is older than Zncjhisrq. Zydgvunsq is older than Zldybvwkq. Zncjhisrq is older than Zxsjytvqq. Zxsjytvqq is older than Zgheqsjbq. Who is older, Zgheqsjbq or Zydgvunsq?",
+      "expected": "Zydgvunsq",
+      "reply": "Zydgvunsq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 4,
+      "rep": 5,
+      "prompt": "Zldybvwkq is older than Zncjhisrq. Zydgvunsq is older than Zldybvwkq. Zncjhisrq is older than Zxsjytvqq. Zxsjytvqq is older than Zgheqsjbq. Which of Zgheqsjbq and Zydgvunsq is older?",
+      "expected": "Zydgvunsq",
+      "reply": "I'm not sure about Zgheqsjbq Zgheqsjbq Zydgvunsq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 4,
+      "rep": 5,
+      "prompt": "If something is Ztytnmsbq then it is Zzzlymgqq. If something is Zdaohqouq then it is Ztytnmsbq. If something is Zxwjctxsq then it is Zzzwwqznq. If something is Zzzlymgqq then it is not Zzzwwqznq. If something is Zzwayqzhq then it is Zdaohqouq. Zlsjpvxhq is Zzwayqzhq. Is Zlsjpvxhq Zzzwwqznq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 4,
+      "rep": 6,
+      "prompt": "Evaluate ((((18 * 15) * 12) * (12 * (1 - 16))) * (4 + 18))",
+      "expected": "-12830400",
+      "reply": "-12830400",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 4,
+      "rep": 6,
+      "prompt": "Evaluate ((False or ((False and True) xor (False or False))) or (True xor True))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 4,
+      "rep": 6,
+      "prompt": "Zreaoweoq is older than Zelvivkzq. Zgorxximq is older than Zzenceuqq. Zgorxximq is younger than Zelvivkzq. Zzenceuqq is older than Ztvtwicvq. Who is older, Zreaoweoq or Ztvtwicvq?",
+      "expected": "Zreaoweoq",
+      "reply": "Zreaoweoq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 4,
+      "rep": 6,
+      "prompt": "Zreaoweoq is older than Zelvivkzq. Zgorxximq is older than Zzenceuqq. Zgorxximq is younger than Zelvivkzq. Zzenceuqq is older than Ztvtwicvq. Which of Zreaoweoq and Ztvtwicvq is older?",
+      "expected": "Zreaoweoq",
+      "reply": "I'm not sure about Ztvtwicvq Zreaoweoq Ztvtwicvq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 4,
+      "rep": 6,
+      "prompt": "If something is Zqjuxwnlq then it is Zhuqzahpq. If something is Zucbwehxq then it is not Zvkcnywhq. If something is Zhuqzahpq then it is Zvkcnywhq. If something is Zuygkppbq then it is Zqjuxwnlq. If something is Zpktjoflq then it is Zuygkppbq. Zwuwycliq is Zpktjoflq. Is Zwuwycliq Zvkcnywhq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 4,
+      "rep": 7,
+      "prompt": "Evaluate ((11 + ((12 - 9) - 7)) - 16)",
+      "expected": "-9",
+      "reply": "-9",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 4,
+      "rep": 7,
+      "prompt": "Evaluate ((True and ((True xor False) or True)) or False)",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 4,
+      "rep": 7,
+      "prompt": "Ztxcrnsqq is older than Zcjtkuexq. Ztxcrnsqq is younger than Zwkteicqq. Zixjvxsyq is older than Zwkteicqq. Znadqjmeq is younger than Zcjtkuexq. Who is older, Znadqjmeq or Zixjvxsyq?",
+      "expected": "Zixjvxsyq",
+      "reply": "Zixjvxsyq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 4,
+      "rep": 7,
+      "prompt": "Ztxcrnsqq is older than Zcjtkuexq. Ztxcrnsqq is younger than Zwkteicqq. Zixjvxsyq is older than Zwkteicqq. Znadqjmeq is younger than Zcjtkuexq. Which of Znadqjmeq and Zixjvxsyq is older?",
+      "expected": "Zixjvxsyq",
+      "reply": "I'm not sure about Zcjtkuexq Znadqjmeq Zixjvxsyq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 4,
+      "rep": 7,
+      "prompt": "If something is Zqbxbjftq then it is Zxhuunhlq. If something is Zvohskaeq then it is Zrezdkllq. If something is Zbjylhonq then it is Zqbxbjftq. If something is Zxhuunhlq then it is Zwhunjlyq. If something is Zwhunjlyq then it is not Zrezdkllq. Zqjhacbqq is Zbjylhonq. Is Zqjhacbqq Zrezdkllq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 8,
+      "rep": 0,
+      "prompt": "Evaluate ((((8 * (((16 + 13) * (2 - 11)) + (((13 - 12) - (8 + 18)) + 11))) * (10 * 11)) + 12) * ((5 * 9) + (13 * 14)))",
+      "expected": "-54931276",
+      "reply": "-54931276",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 8,
+      "rep": 0,
+      "prompt": "Evaluate ((((((True or False) xor (False or True)) xor (((True xor False) or ((False xor False) and (False or False))) or ((False or True) or (True and True)))) or False) or ((True xor False) xor (False or True))) and (False xor False))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 8,
+      "rep": 0,
+      "prompt": "Zvmsyjxcq is older than Zwcxiozlq. Zvmsyjxcq is younger than Zgzfxcvjq. Zcnlbgcvq is younger than Zwcxiozlq. Zluwxayhq is older than Ztsxaiymq. Zluwxayhq is younger than Zgkqfvopq. Zgzfxcvjq is younger than Zqngklgpq. Zlcvwdyjq is younger than Ztsxaiymq. Zqngklgpq is younger than Zlcvwdyjq. Who is older, Zgkqfvopq or Zcnlbgcvq?",
+      "expected": "Zgkqfvopq",
+      "reply": "Zgkqfvopq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 8,
+      "rep": 0,
+      "prompt": "Zvmsyjxcq is older than Zwcxiozlq. Zvmsyjxcq is younger than Zgzfxcvjq. Zcnlbgcvq is younger than Zwcxiozlq. Zluwxayhq is older than Ztsxaiymq. Zluwxayhq is younger than Zgkqfvopq. Zgzfxcvjq is younger than Zqngklgpq. Zlcvwdyjq is younger than Ztsxaiymq. Zqngklgpq is younger than Zlcvwdyjq. Which of Zgkqfvopq and Zcnlbgcvq is older?",
+      "expected": "Zgkqfvopq",
+      "reply": "I'm not sure about Zlcvwdyjq Zgkqfvopq Zcnlbgcvq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 8,
+      "rep": 0,
+      "prompt": "If something is Zbqgszajq then it is Zfnnnxgqq. If something is Zxirmvvzq then it is Zmpcmnmfq. If something is Zqcsygojq then it is not Zqwsgrzpq. If something is Zmpcmnmfq then it is Zqwsgrzpq. Zyrgoqmuq is Zpkhtzcsq. If something is Zumrweavq then it is Zxirmvvzq. If something is Zfnnnxgqq then it is Zszrbfdeq. If something is Ziwzwfkwq then it is Zbqgszajq. If something is Zszrbfdeq then it is Zumrweavq. If something is Zpkhtzcsq then it is Ziwzwfkwq. Is Zyrgoqmuq Zqwsgrzpq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 8,
+      "rep": 1,
+      "prompt": "Evaluate ((19 + (8 * 7)) + ((((7 - (14 * 15)) * ((15 * 4) * (((10 - 1) * 7) - (17 - (8 + 2))))) - (17 - 3)) + (1 * 9)))",
+      "expected": "-682010",
+      "reply": "-682010",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 8,
+      "rep": 1,
+      "prompt": "Evaluate (((True or True) and ((((((True and True) or True) xor (True or True)) and (False and False)) xor ((True xor False) or (True or True))) xor (True xor True))) or ((False xor False) or (True and False)))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 8,
+      "rep": 1,
+      "prompt": "Zkmwuqxeq is older than Ztmxdbgeq. Zceoyzesq is younger than Zvmtzxpeq. Znxeyhdpq is younger than Zgrwbldeq. Zlzsomejq is older than Zhyzndhkq. Ztmxdbgeq is older than Zsczbzdyq. Zceoyzesq is older than Zkmwuqxeq. Znxeyhdpq is older than Zvmtzxpeq. Zhyzndhkq is older than Zgrwbldeq. Who is older, Zsczbzdyq or Zlzsomejq?",
+      "expected": "Zlzsomejq",
+      "reply": "Zlzsomejq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 8,
+      "rep": 1,
+      "prompt": "Zkmwuqxeq is older than Ztmxdbgeq. Zceoyzesq is younger than Zvmtzxpeq. Znxeyhdpq is younger than Zgrwbldeq. Zlzsomejq is older than Zhyzndhkq. Ztmxdbgeq is older than Zsczbzdyq. Zceoyzesq is older than Zkmwuqxeq. Znxeyhdpq is older than Zvmtzxpeq. Zhyzndhkq is older than Zgrwbldeq. Which of Zsczbzdyq and Zlzsomejq is older?",
+      "expected": "Zlzsomejq",
+      "reply": "I'm not sure about Zgrwbldeq Zsczbzdyq Zlzsomejq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 8,
+      "rep": 1,
+      "prompt": "If something is Zljcwgjjq then it is Zmmyunjfq. If something is Zqbrzqhzq then it is Zmdaqpvdq. If something is Zxmurrfyq then it is Zqfezoglq. If something is Zqoqpxflq then it is Zljcwgjjq. If something is Zyztfkucq then it is Zarmhhdpq. If something is Zmdaqpvdq then it is not Zarmhhdpq. If something is Zqfezoglq then it is Znaldxftq. Zbhogxdwq is Zxmurrfyq. If something is Znaldxftq then it is Zqoqpxflq. If something is Zmmyunjfq then it is Zqbrzqhzq. Is Zbhogxdwq Zarmhhdpq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 8,
+      "rep": 2,
+      "prompt": "Evaluate (((3 * 19) * (2 * 14)) - ((((6 - 14) * (14 - 12)) * (15 - ((((7 - 17) - (5 - 2)) - (14 - 6)) * 9))) - (3 * 15)))",
+      "expected": "4905",
+      "reply": "4905",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 8,
+      "rep": 2,
+      "prompt": "Evaluate ((False xor False) and ((True or (((((True and False) xor (True or False)) and ((False and False) xor (False and True))) or True) and (False and (True or False)))) xor False))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 8,
+      "rep": 2,
+      "prompt": "Zaoloyhzq is younger than Ztpggsctq. Zklclnqbq is younger than Zepjvrxmq. Zaoloyhzq is older than Zvtekojkq. Zsylfkqnq is younger than Zsitxlarq. Ztpggsctq is younger than Zmyickkyq. Zvtekojkq is older than Zepjvrxmq. Zznidqliq is older than Zsitxlarq. Zklclnqbq is older than Zznidqliq. Who is older, Zmyickkyq or Zsylfkqnq?",
+      "expected": "Zmyickkyq",
+      "reply": "Zmyickkyq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 8,
+      "rep": 2,
+      "prompt": "Zaoloyhzq is younger than Ztpggsctq. Zklclnqbq is younger than Zepjvrxmq. Zaoloyhzq is older than Zvtekojkq. Zsylfkqnq is younger than Zsitxlarq. Ztpggsctq is younger than Zmyickkyq. Zvtekojkq is older than Zepjvrxmq. Zznidqliq is older than Zsitxlarq. Zklclnqbq is older than Zznidqliq. Which of Zmyickkyq and Zsylfkqnq is older?",
+      "expected": "Zmyickkyq",
+      "reply": "I'm not sure about Zznidqliq Zmyickkyq Zsylfkqnq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 8,
+      "rep": 2,
+      "prompt": "If something is Zpyhjvhwq then it is Zhwwggztq. If something is Zkbxkxsvq then it is Zliksoqeq. If something is Zjutarsxq then it is Zkofvbwbq. If something is Zsalqitnq then it is not Zdpaarilq. If something is Zkofvbwbq then it is Zkbxkxsvq. Zujazduzq is Zjutarsxq. If something is Zbnudvrjq then it is Zpyhjvhwq. If something is Zliksoqeq then it is Ztomdigvq. If something is Zhwwggztq then it is Zdpaarilq. If something is Ztomdigvq then it is Zbnudvrjq. Is Zujazduzq Zdpaarilq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 8,
+      "rep": 3,
+      "prompt": "Evaluate ((((8 - 11) + (((16 * (4 + 6)) * (((7 - 6) * (19 * 17)) * (9 + 4))) + ((15 + 16) + (2 - 10)))) * (11 + 18)) - 1)",
+      "expected": "19483939",
+      "reply": "19483939",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 8,
+      "rep": 3,
+      "prompt": "Evaluate (((False or False) or ((True or False) xor (((True and True) and False) and (True and ((False xor (True and True)) xor (False and True)))))) or (True xor True))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 8,
+      "rep": 3,
+      "prompt": "Zshnyhowq is older than Zmkbwyjgq. Zdbbmyczq is older than Znohuutyq. Zrsvszydq is younger than Zrinjtlsq. Zdxzrpgwq is younger than Zmkbwyjgq. Zpwxivikq is older than Zshnyhowq. Zdbbmyczq is younger than Zlgqrngoq. Zdxzrpgwq is older than Zlgqrngoq. Znohuutyq is older than Zrinjtlsq. Who is older, Zrsvszydq or Zpwxivikq?",
+      "expected": "Zpwxivikq",
+      "reply": "Zpwxivikq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 8,
+      "rep": 3,
+      "prompt": "Zshnyhowq is older than Zmkbwyjgq. Zdbbmyczq is older than Znohuutyq. Zrsvszydq is younger than Zrinjtlsq. Zdxzrpgwq is younger than Zmkbwyjgq. Zpwxivikq is older than Zshnyhowq. Zdbbmyczq is younger than Zlgqrngoq. Zdxzrpgwq is older than Zlgqrngoq. Znohuutyq is older than Zrinjtlsq. Which of Zrsvszydq and Zpwxivikq is older?",
+      "expected": "Zpwxivikq",
+      "reply": "I'm not sure about Zrinjtlsq Zrsvszydq Zpwxivikq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 8,
+      "rep": 3,
+      "prompt": "If something is Zibrxvxiq then it is Zsaawjezq. If something is Ztugtmofq then it is not Zeqxymypq. If something is Zhogqbyrq then it is Zzicegygq. If something is Zvzxrsgoq then it is Zvyoobtaq. If something is Zwgldzwdq then it is Zeqxymypq. If something is Zldznqqrq then it is Zvzxrsgoq. If something is Zvyoobtaq then it is Ztugtmofq. Zhscnooaq is Zhogqbyrq. If something is Zsaawjezq then it is Zldznqqrq. If something is Zzicegygq then it is Zibrxvxiq. Is Zhscnooaq Zeqxymypq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 8,
+      "rep": 4,
+      "prompt": "Evaluate (((1 - (14 - 2)) * ((((14 * 5) * ((11 * (15 + 14)) * 13)) + ((2 + 19) * (12 * 15))) + ((16 * 11) - 2))) - 15)",
+      "expected": "-3236699",
+      "reply": "-3236699",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 8,
+      "rep": 4,
+      "prompt": "Evaluate (((True and (((True and True) and (((True or False) or (True and False)) or ((True xor True) or (False and False)))) xor ((True and True) xor (True and False)))) and (False or False)) and (True or False))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 8,
+      "rep": 4,
+      "prompt": "Zesadsbvq is older than Zjxnuostq. Zfklhppjq is older than Zowjxzqpq. Zkwrampkq is older than Znqmotrtq. Zkwrampkq is younger than Zyvtomjuq. Zjxnuostq is older than Zyvtomjuq. Znqmotrtq is older than Zfklhppjq. Zesadsbvq is younger than Zlsjzbexq. Zowjxzqpq is older than Zsfvosfkq. Who is older, Zlsjzbexq or Zsfvosfkq?",
+      "expected": "Zlsjzbexq",
+      "reply": "Zlsjzbexq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 8,
+      "rep": 4,
+      "prompt": "Zesadsbvq is older than Zjxnuostq. Zfklhppjq is older than Zowjxzqpq. Zkwrampkq is older than Znqmotrtq. Zkwrampkq is younger than Zyvtomjuq. Zjxnuostq is older than Zyvtomjuq. Znqmotrtq is older than Zfklhppjq. Zesadsbvq is younger than Zlsjzbexq. Zowjxzqpq is older than Zsfvosfkq. Which of Zlsjzbexq and Zsfvosfkq is older?",
+      "expected": "Zlsjzbexq",
+      "reply": "I'm not sure about Zsfvosfkq Zlsjzbexq Zsfvosfkq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 8,
+      "rep": 4,
+      "prompt": "If something is Zvnswjdaq then it is not Zwulqnlwq. If something is Zekmwfsdq then it is Zvptmngzq. If something is Zigmdrejq then it is Ziyzsimbq. If something is Zvyzaxybq then it is Zwulqnlwq. If something is Zvptmngzq then it is Zvyzaxybq. If something is Zvvntpwvq then it is Zjoxqwapq. Zwavdfiaq is Zvvntpwvq. If something is Zjoxqwapq then it is Zdacnalfq. If something is Zdacnalfq then it is Zigmdrejq. If something is Ziyzsimbq then it is Zekmwfsdq. Is Zwavdfiaq Zwulqnlwq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 8,
+      "rep": 5,
+      "prompt": "Evaluate (7 - ((10 + 8) + (((11 - 11) + (19 + 18)) * (6 * ((15 * ((18 + 4) + 18)) * 16)))))",
+      "expected": "-2131211",
+      "reply": "-2131211",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 8,
+      "rep": 5,
+      "prompt": "Evaluate ((((((((True and False) or (True or True)) or (True xor False)) and (True and False)) and (False xor False)) and ((True or True) and False)) xor ((True or True) xor (True or False))) xor ((True or True) xor (False and True)))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 8,
+      "rep": 5,
+      "prompt": "Zrbnvwctq is older than Zmyguqluq. Zcnxxngcq is younger than Zxhyxsguq. Zkdqilozq is older than Zxhyxsguq. Zrbnvwctq is younger than Zdhjxvjiq. Zhajrblsq is younger than Zkhkuwlnq. Zhajrblsq is older than Zxmjqxgrq. Zmyguqluq is older than Zkdqilozq. Zkhkuwlnq is younger than Zcnxxngcq. Who is older, Zxmjqxgrq or Zdhjxvjiq?",
+      "expected": "Zdhjxvjiq",
+      "reply": "Zdhjxvjiq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 8,
+      "rep": 5,
+      "prompt": "Zrbnvwctq is older than Zmyguqluq. Zcnxxngcq is younger than Zxhyxsguq. Zkdqilozq is older than Zxhyxsguq. Zrbnvwctq is younger than Zdhjxvjiq. Zhajrblsq is younger than Zkhkuwlnq. Zhajrblsq is older than Zxmjqxgrq. Zmyguqluq is older than Zkdqilozq. Zkhkuwlnq is younger than Zcnxxngcq. Which of Zxmjqxgrq and Zdhjxvjiq is older?",
+      "expected": "Zdhjxvjiq",
+      "reply": "I'm not sure about Zcnxxngcq Zxmjqxgrq Zdhjxvjiq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 8,
+      "rep": 5,
+      "prompt": "If something is Zasarmifq then it is Zeoqfibpq. If something is Zdsodosrq then it is Zkbqzkisq. If something is Zkbqzkisq then it is Zasarmifq. If something is Zqijeplaq then it is Zfbqgazsq. If something is Zkhgumnoq then it is Ztzskeuxq. If something is Zkkouoxnq then it is Zkhgumnoq. If something is Ztzskeuxq then it is Zggdtogaq. If something is Zggdtogaq then it is Zdsodosrq. If something is Zeoqfibpq then it is not Zfbqgazsq. Zlaxwznmq is Zkkouoxnq. Is Zlaxwznmq Zfbqgazsq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 8,
+      "rep": 6,
+      "prompt": "Evaluate (9 - ((((12 + (((17 - 4) + (3 * 9)) - ((17 - 2) - 7))) * (18 * 13)) - (15 + (16 * 7))) + (18 * 8)))",
+      "expected": "-10304",
+      "reply": "-10304",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 8,
+      "rep": 6,
+      "prompt": "Evaluate (((True or False) and (False and True)) and ((True xor True) or ((((False xor ((True xor True) xor False)) or ((False or True) and (False xor True))) or ((True or True) xor True)) or (False or False))))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 8,
+      "rep": 6,
+      "prompt": "Ztwrupxcq is older than Zkzdzkadq. Zenvqazbq is older than Zedzzausq. Zifagazmq is older than Zenvqazbq. Ztwrupxcq is younger than Zedzzausq. Zbdlwlhuq is older than Zifagazmq. Ziamnoukq is older than Zycbfvuqq. Ztbcdrmnq is older than Ziamnoukq. Zycbfvuqq is older than Zbdlwlhuq. Who is older, Ztbcdrmnq or Zkzdzkadq?",
+      "expected": "Ztbcdrmnq",
+      "reply": "Ztbcdrmnq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 8,
+      "rep": 6,
+      "prompt": "Ztwrupxcq is older than Zkzdzkadq. Zenvqazbq is older than Zedzzausq. Zifagazmq is older than Zenvqazbq. Ztwrupxcq is younger than Zedzzausq. Zbdlwlhuq is older than Zifagazmq. Ziamnoukq is older than Zycbfvuqq. Ztbcdrmnq is older than Ziamnoukq. Zycbfvuqq is older than Zbdlwlhuq. Which of Ztbcdrmnq and Zkzdzkadq is older?",
+      "expected": "Ztbcdrmnq",
+      "reply": "I'm not sure about Zbdlwlhuq Ztbcdrmnq Zkzdzkadq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 8,
+      "rep": 6,
+      "prompt": "If something is Ztbngnvnq then it is Znyksulyq. If something is Zeikvxcoq then it is Zezuyrgxq. Zctvutrrq is Zrjqvuqcq. If something is Zrjqvuqcq then it is Zwjszgshq. If something is Zezuyrgxq then it is Zdjhhxriq. If something is Zgpoaiqkq then it is Zeikvxcoq. If something is Zdjhhxriq then it is Ztbngnvnq. If something is Zwjszgshq then it is Zgpoaiqkq. If something is Znyksulyq then it is Zdfmkxhlq. If something is Zssxrkdhq then it is not Zdfmkxhlq. Is Zctvutrrq Zdfmkxhlq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 8,
+      "rep": 7,
+      "prompt": "Evaluate (7 + (((15 + ((16 + 4) + (((2 * 13) + (13 - 11)) - ((8 - 6) * (13 + 14))))) + ((3 - 5) - (16 - 19))) + (6 - 1)))",
+      "expected": "22",
+      "reply": "22",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 8,
+      "rep": 7,
+      "prompt": "Evaluate ((False or False) xor (((False xor False) or True) or (((True xor False) or (False and True)) and ((True xor (False xor False)) or (((True or (True and False)) or (True or True)) xor False)))))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 8,
+      "rep": 7,
+      "prompt": "Zyyjakptq is younger than Zvtelzgcq. Zfpacsbbq is older than Zwkmxczmq. Zyyjakptq is older than Zfpacsbbq. Zvtelzgcq is younger than Zcxndqtmq. Zobbamiqq is older than Zmdsobrcq. Zmdsobrcq is older than Zcxndqtmq. Zyngonvdq is younger than Zwkmxczmq. Zqxljwweq is older than Zobbamiqq. Who is older, Zyngonvdq or Zqxljwweq?",
+      "expected": "Zqxljwweq",
+      "reply": "Zqxljwweq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 8,
+      "rep": 7,
+      "prompt": "Zyyjakptq is younger than Zvtelzgcq. Zfpacsbbq is older than Zwkmxczmq. Zyyjakptq is older than Zfpacsbbq. Zvtelzgcq is younger than Zcxndqtmq. Zobbamiqq is older than Zmdsobrcq. Zmdsobrcq is older than Zcxndqtmq. Zyngonvdq is younger than Zwkmxczmq. Zqxljwweq is older than Zobbamiqq. Which of Zyngonvdq and Zqxljwweq is older?",
+      "expected": "Zqxljwweq",
+      "reply": "I'm not sure about Zobbamiqq Zyngonvdq Zqxljwweq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 8,
+      "rep": 7,
+      "prompt": "If something is Zwbeyohxq then it is Zvyxrjzqq. If something is Zlirbbipq then it is Zkgdtntaq. If something is Zkgdtntaq then it is Zlcobzzvq. Zpmhmxaoq is Zlirbbipq. If something is Ztukkhswq then it is Zwbeyohxq. If something is Zvyxrjzqq then it is Zgaddlvvq. If something is Zqtxezhtq then it is Ztukkhswq. If something is Zlcobzzvq then it is Zqtxezhtq. If something is Zziyfyweq then it is Zxiwskhmq. If something is Zgaddlvvq then it is not Zxiwskhmq. Is Zpmhmxaoq Zxiwskhmq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 16,
+      "rep": 0,
+      "prompt": "Evaluate (((17 + 13) * (9 - (14 + ((((((12 * ((8 + ((((19 * 12) + 1) - (9 - (3 * 17))) + (8 + 10))) - 17)) + (15 + 3)) + 12) + ((6 * 11) - (1 * 17))) - 6) - 16)))) + (6 - 17))",
+      "expected": "-102671",
+      "reply": "-102671",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 16,
+      "rep": 0,
+      "prompt": "Evaluate ((((False or False) or (False or True)) xor ((False xor True) xor (((True and True) or (False xor False)) xor (((False xor (True or (((True and True) or (((((False xor (True or False)) xor True) or (False and False)) xor ((False xor False) or False)) xor ((True and True) and (False and True)))) and False))) xor (True or False)) and True)))) and (True and (True xor True)))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 16,
+      "rep": 0,
+      "prompt": "Zhklczilq is younger than Zcctoxvgq. Zvnfaabqq is older than Zjlxfawmq. Zqnczukhq is older than Zbahdqedq. Zvnfaabqq is younger than Zkzchpqdq. Zqeztutoq is younger than Zlnryxlrq. Zlsiqyveq is older than Zlnryxlrq. Zvzlhpfoq is older than Zylmbqvcq. Zsfxflqsq is younger than Zeysvtkrq. Zcctoxvgq is younger than Zsfxflqsq. Zeysvtkrq is younger than Zrqtyuoyq. Zhklczilq is older than Zlsiqyveq. Zbahdqedq is older than Zkzchpqdq. Zhcdujgoq is younger than Zjlxfawmq. Zdpqsopyq is younger than Zhcdujgoq. Zqnczukhq is younger than Zylmbqvcq. Zrqtyuoyq is younger than Zdpqsopyq. Who is older, Zvzlhpfoq or Zqeztutoq?",
+      "expected": "Zvzlhpfoq",
+      "reply": "Zvzlhpfoq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 16,
+      "rep": 0,
+      "prompt": "Zhklczilq is younger than Zcctoxvgq. Zvnfaabqq is older than Zjlxfawmq. Zqnczukhq is older than Zbahdqedq. Zvnfaabqq is younger than Zkzchpqdq. Zqeztutoq is younger than Zlnryxlrq. Zlsiqyveq is older than Zlnryxlrq. Zvzlhpfoq is older than Zylmbqvcq. Zsfxflqsq is younger than Zeysvtkrq. Zcctoxvgq is younger than Zsfxflqsq. Zeysvtkrq is younger than Zrqtyuoyq. Zhklczilq is older than Zlsiqyveq. Zbahdqedq is older than Zkzchpqdq. Zhcdujgoq is younger than Zjlxfawmq. Zdpqsopyq is younger than Zhcdujgoq. Zqnczukhq is younger than Zylmbqvcq. Zrqtyuoyq is younger than Zdpqsopyq. Which of Zvzlhpfoq and Zqeztutoq is older?",
+      "expected": "Zvzlhpfoq",
+      "reply": "I'm not sure about Zdpqsopyq Zvzlhpfoq Zqeztutoq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 16,
+      "rep": 0,
+      "prompt": "If something is Zzsfccyiq then it is Ztppxgnoq. If something is Zkouugulq then it is Zoywrrxbq. If something is Zjgrvchgq then it is Zzsfccyiq. If something is Zploqgiaq then it is Zlpdorwlq. If something is Zoywrrxbq then it is Zwsstwkqq. If something is Zlpdorwlq then it is Zgulovewq. If something is Zcwaevrqq then it is Zgwuffqtq. If something is Zgwuffqtq then it is Zqurucxqq. If something is Ztppxgnoq then it is Zcwaevrqq. If something is Zpaqdqzoq then it is Zizgobuqq. If something is Zxukchudq then it is Zkouugulq. If something is Zqurucxqq then it is Zrlwczwiq. If something is Zwkyyvdbq then it is Zploqgiaq. If something is Zizgobuqq then it is Zjgrvchgq. If something is Zrlwczwiq then it is Zwkyyvdbq. Zinaeelkq is Zpaqdqzoq. If something is Zxrabmetq then it is not Zwsstwkqq. If something is Zgulovewq then it is Zxukchudq. Is Zinaeelkq Zwsstwkqq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 16,
+      "rep": 1,
+      "prompt": "Evaluate (((((7 + 14) + (12 * 4)) - (((5 - 16) * ((14 - (((15 + 11) * 9) - (((12 * 1) - ((13 + (((12 + 15) - (19 - (3 - 5))) * (2 * 2))) - 12)) - (10 - 11)))) * ((9 + 8) + (5 + 13)))) - (2 + 19))) * 1) * (1 - 9))",
+      "expected": "713840",
+      "reply": "713840",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 16,
+      "rep": 1,
+      "prompt": "Evaluate ((((False or True) xor (True xor True)) or ((True and True) or (((False and False) or (((True xor False) xor (False or True)) xor ((True xor False) and (((True or False) or False) or (((False and True) and (False and False)) or ((((False or (False xor False)) and (True and (((False or True) or (False or False)) or False))) or (True or True)) or True)))))) xor (True or False)))) and True)",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 16,
+      "rep": 1,
+      "prompt": "Zngqproxq is younger than Zwfgluixq. Zdsiskerq is older than Zaczfwcrq. Zaczfwcrq is older than Zaknamzfq. Zyfpilyqq is older than Zxcuxwdhq. Zxlsngjlq is younger than Zxcuxwdhq. Zytqmvfxq is younger than Zxlnlbveq. Znzxdnesq is older than Zwfgluixq. Zoasoywrq is younger than Zhcdqablq. Zxlsngjlq is older than Zxlnlbveq. Zjfhtfjjq is younger than Znqrphldq. Zdsiskerq is younger than Zngqproxq. Zaknamzfq is older than Zhcdqablq. Zoasoywrq is older than Zpvqginrq. Znzxdnesq is younger than Zytqmvfxq. Zjfhtfjjq is older than Zyfpilyqq. Zgpedzusq is younger than Zpvqginrq. Who is older, Zgpedzusq or Znqrphldq?",
+      "expected": "Znqrphldq",
+      "reply": "Znqrphldq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 16,
+      "rep": 1,
+      "prompt": "Zngqproxq is younger than Zwfgluixq. Zdsiskerq is older than Zaczfwcrq. Zaczfwcrq is older than Zaknamzfq. Zyfpilyqq is older than Zxcuxwdhq. Zxlsngjlq is younger than Zxcuxwdhq. Zytqmvfxq is younger than Zxlnlbveq. Znzxdnesq is older than Zwfgluixq. Zoasoywrq is younger than Zhcdqablq. Zxlsngjlq is older than Zxlnlbveq. Zjfhtfjjq is younger than Znqrphldq. Zdsiskerq is younger than Zngqproxq. Zaknamzfq is older than Zhcdqablq. Zoasoywrq is older than Zpvqginrq. Znzxdnesq is younger than Zytqmvfxq. Zjfhtfjjq is older than Zyfpilyqq. Zgpedzusq is younger than Zpvqginrq. Which of Zgpedzusq and Znqrphldq is older?",
+      "expected": "Znqrphldq",
+      "reply": "I'm not sure about Zpvqginrq Zgpedzusq Znqrphldq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 16,
+      "rep": 1,
+      "prompt": "If something is Zmittxdbq then it is Zbqsnnufq. If something is Zqjpwitvq then it is Zmittxdbq. If something is Zpvdnssyq then it is Zqjpwitvq. If something is Zcrzdbomq then it is Zbrtjgtkq. If something is Zqqpgrpbq then it is Zpvdnssyq. If something is Zssxwxiuq then it is not Zcuskafcq. If something is Zbkmvencq then it is Zogzrmhkq. If something is Zogzrmhkq then it is Zhcqkqktq. If something is Zbqhjqwdq then it is Ztzjyxywq. If something is Zhcqkqktq then it is Zqqpgrpbq. If something is Ztzjyxywq then it is Zclonlwaq. If something is Zbqsnnufq then it is Zssxwxiuq. If something is Zbrtjgtkq then it is Zfgbvyxgq. If something is Zfgbvyxgq then it is Zbkmvencq. Zjzpobcrq is Zbqhjqwdq. If something is Zurmzlixq then it is Zcuskafcq. If something is Zobyfezyq then it is Zcrzdbomq. If something is Zclonlwaq then it is Zobyfezyq. Is Zjzpobcrq Zcuskafcq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 16,
+      "rep": 2,
+      "prompt": "Evaluate (((((2 + (1 * 9)) * ((((14 + 7) - (16 - 4)) * ((19 + (11 - 2)) + (3 - ((((((((17 + 5) * (2 - 1)) - 18) - (8 * 17)) - 1) * (12 * 17)) + (12 * 19)) - ((6 - 13) + (13 + 7)))))) + (1 + (9 + 4)))) + (10 * 8)) * (3 * 14)) - 7)",
+      "expected": "112059605",
+      "reply": "112059605",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 16,
+      "rep": 2,
+      "prompt": "Evaluate ((False and True) or ((False and True) and (False and (((True or True) and ((False or False) or ((True xor True) or (((((((False and False) or (True and ((False and False) or (False xor True)))) and (False or (True or True))) xor (False xor True)) xor True) and ((True and False) or (True xor True))) and (True and False))))) and False))))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 16,
+      "rep": 2,
+      "prompt": "Zjwekmiwq is older than Zvhdygwrq. Zkfhsfepq is older than Zloopsbvq. Zwdpahgeq is older than Ztiljzllq. Zbpnsowuq is older than Zjwekmiwq. Zznwbdpkq is older than Zjbfmjdmq. Zhstxatkq is younger than Zloopsbvq. Zvhdygwrq is older than Zkfhsfepq. Zhdstyfxq is younger than Zhstxatkq. Ztiljzllq is older than Zbpnsowuq. Zmljhhhrq is younger than Zhdstyfxq. Zchnjfceq is younger than Zdjptulaq. Ziaerrqgq is older than Zdjptulaq. Zchnjfceq is older than Zjrhddodq. Zmljhhhrq is older than Zznwbdpkq. Zjrhddodq is older than Zwdpahgeq. Zjbfmjdmq is older than Zazzapfdq. Who is older, Ziaerrqgq or Zazzapfdq?",
+      "expected": "Ziaerrqgq",
+      "reply": "Ziaerrqgq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 16,
+      "rep": 2,
+      "prompt": "Zjwekmiwq is older than Zvhdygwrq. Zkfhsfepq is older than Zloopsbvq. Zwdpahgeq is older than Ztiljzllq. Zbpnsowuq is older than Zjwekmiwq. Zznwbdpkq is older than Zjbfmjdmq. Zhstxatkq is younger than Zloopsbvq. Zvhdygwrq is older than Zkfhsfepq. Zhdstyfxq is younger than Zhstxatkq. Ztiljzllq is older than Zbpnsowuq. Zmljhhhrq is younger than Zhdstyfxq. Zchnjfceq is younger than Zdjptulaq. Ziaerrqgq is older than Zdjptulaq. Zchnjfceq is older than Zjrhddodq. Zmljhhhrq is older than Zznwbdpkq. Zjrhddodq is older than Zwdpahgeq. Zjbfmjdmq is older than Zazzapfdq. Which of Ziaerrqgq and Zazzapfdq is older?",
+      "expected": "Ziaerrqgq",
+      "reply": "I'm not sure about Zazzapfdq Ziaerrqgq Zazzapfdq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 16,
+      "rep": 2,
+      "prompt": "If something is Zlmhzmisq then it is Zfdfiaktq. If something is Zkvtvsdyq then it is Zxhidxwuq. Zqjmuepjq is Zsqvbodfq. If something is Zsqvbodfq then it is Zsbfqafuq. If something is Zowepkjyq then it is Zwviskweq. If something is Zmwyapdoq then it is Zwvwmqrrq. If something is Zpcpskeuq then it is Zzydakcwq. If something is Zsbfqafuq then it is Zusnpmpiq. If something is Zbuxvjhbq then it is Zuiifnvuq. If something is Zwviskweq then it is Zucvjtdsq. If something is Zyhohelbq then it is Zowepkjyq. If something is Zxhidxwuq then it is Zbuxvjhbq. If something is Zusnpmpiq then it is Zyhohelbq. If something is Zuiifnvuq then it is Zmwyapdoq. If something is Zucvjtdsq then it is Zlmhzmisq. If something is Zwvwmqrrq then it is Zpcpskeuq. If something is Zmmpgyarq then it is not Zzydakcwq. If something is Zfdfiaktq then it is Zkvtvsdyq. Is Zqjmuepjq Zzydakcwq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 16,
+      "rep": 3,
+      "prompt": "Evaluate ((18 + 13) + (3 + ((16 + (((13 + 17) * 5) + ((15 - 18) + ((((4 + 12) - 9) + (((5 * 13) + ((((((15 * 18) * (4 + 16)) + (6 * 9)) * (14 * 8)) * (18 * (6 * 9))) - 7)) - 6)) - ((3 * 1) + 2))))) - ((16 - 8) + (17 - 13)))))",
+      "expected": "593744495",
+      "reply": "593744495",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 16,
+      "rep": 3,
+      "prompt": "Evaluate (((True xor (True and True)) xor (((False and (False xor True)) and ((True and False) or (((((True and (((((True or True) and ((False or True) or (True and False))) and True) and (False xor True)) and ((True or True) and True))) xor True) and (False or True)) xor True) and (True xor True)))) xor False)) xor True)",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 16,
+      "rep": 3,
+      "prompt": "Zyzzppfbq is older than Zdassjwcq. Zidyvpldq is younger than Zqdpmkqoq. Zedamhtyq is older than Zlymbdqiq. Zlymbdqiq is older than Znvfrgrtq. Zndtnzwyq is younger than Zmxnzlkwq. Zxvkwafwq is older than Zedamhtyq. Zgjqzoywq is older than Zmxnzlkwq. Zbtzzjoxq is older than Zxvkwafwq. Zzcxaiepq is older than Zfcdgqroq. Zgjqzoywq is younger than Zwfezjwuq. Zqdpmkqoq is younger than Zaqksulbq. Zfcdgqroq is older than Zyzzppfbq. Zndtnzwyq is older than Zbtzzjoxq. Zwhzfjewq is younger than Zidyvpldq. Zwhzfjewq is older than Zzcxaiepq. Zdassjwcq is older than Zwfezjwuq. Who is older, Znvfrgrtq or Zaqksulbq?",
+      "expected": "Zaqksulbq",
+      "reply": "Zaqksulbq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 16,
+      "rep": 3,
+      "prompt": "Zyzzppfbq is older than Zdassjwcq. Zidyvpldq is younger than Zqdpmkqoq. Zedamhtyq is older than Zlymbdqiq. Zlymbdqiq is older than Znvfrgrtq. Zndtnzwyq is younger than Zmxnzlkwq. Zxvkwafwq is older than Zedamhtyq. Zgjqzoywq is older than Zmxnzlkwq. Zbtzzjoxq is older than Zxvkwafwq. Zzcxaiepq is older than Zfcdgqroq. Zgjqzoywq is younger than Zwfezjwuq. Zqdpmkqoq is younger than Zaqksulbq. Zfcdgqroq is older than Zyzzppfbq. Zndtnzwyq is older than Zbtzzjoxq. Zwhzfjewq is younger than Zidyvpldq. Zwhzfjewq is older than Zzcxaiepq. Zdassjwcq is older than Zwfezjwuq. Which of Znvfrgrtq and Zaqksulbq is older?",
+      "expected": "Zaqksulbq",
+      "reply": "I'm not sure about Zwfezjwuq Znvfrgrtq Zaqksulbq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 16,
+      "rep": 3,
+      "prompt": "If something is Zsxwgjiqq then it is Zkjijxgdq. If something is Zzibtrqhq then it is Zifoykvrq. If something is Zkconuvrq then it is Zogbmgydq. If something is Zdbtdmipq then it is Zsxwgjiqq. If something is Zusdhsmwq then it is Zbdkfpzkq. If something is Zkjijxgdq then it is not Ziirkbsyq. If something is Zcegqqzpq then it is Zqwcssorq. If something is Zbdkfpzkq then it is Zvgqubuoq. If something is Zatvhezbq then it is Ziqnfildq. If something is Zifoykvrq then it is Zdbtdmipq. If something is Zogbmgydq then it is Zkkpwwuuq. If something is Zlphpccjq then it is Ziirkbsyq. If something is Zvorzgyeq then it is Zusdhsmwq. If something is Ziqnfildq then it is Zvorzgyeq. Zfnoarwcq is Zatvhezbq. If something is Zkkpwwuuq then it is Zcegqqzpq. If something is Zqwcssorq then it is Zzibtrqhq. If something is Zvgqubuoq then it is Zkconuvrq. Is Zfnoarwcq Ziirkbsyq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 16,
+      "rep": 4,
+      "prompt": "Evaluate (((((13 + 11) - (11 - (((((((13 + (2 * 4)) - (11 + ((((1 + 12) - (4 + 10)) + ((15 - 9) + (15 * 11))) + (10 + 15)))) - 11) + (1 * (10 * 3))) + 10) - ((18 + 3) - (13 * 10))) * ((6 + 12) + (15 + 14))))) - ((16 - 3) - (1 + 2))) * (7 - 10)) - ((4 - 11) - 13))",
+      "expected": "6638",
+      "reply": "6638",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 16,
+      "rep": 4,
+      "prompt": "Evaluate (True xor (((((((True xor (False xor True)) and ((True and True) or (((False or True) and (True and False)) and (((((True and False) or (False xor ((True or True) and True))) and (False or False)) xor (True xor (True xor True))) xor False)))) and ((True and False) xor False)) and ((True and False) and (False or True))) xor False) or ((False or True) or (True and True))) or False))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 16,
+      "rep": 4,
+      "prompt": "Zwhqoigvq is older than Ztiyyajrq. Zzazfnzwq is older than Zneiewqzq. Zwhqoigvq is younger than Zsssdryqq. Zguqxqssq is older than Ztxjespwq. Ztxjespwq is older than Zvxamwjfq. Zqycegpyq is older than Zguqxqssq. Zdcxfjfkq is younger than Zvxamwjfq. Zdcxfjfkq is older than Zzjlkyqnq. Zzazfnzwq is younger than Zfkeuowkq. Zsssdryqq is younger than Zxlkxuxxq. Ztiyyajrq is older than Zqycegpyq. Zneiewqzq is older than Zxlkxuxxq. Zfkeuowkq is younger than Ziizizkoq. Ziizizkoq is younger than Znfnefbtq. Zbxkbfksq is younger than Zzjlkyqnq. Zgzbwkjwq is younger than Zbxkbfksq. Who is older, Znfnefbtq or Zgzbwkjwq?",
+      "expected": "Znfnefbtq",
+      "reply": "Znfnefbtq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 16,
+      "rep": 4,
+      "prompt": "Zwhqoigvq is older than Ztiyyajrq. Zzazfnzwq is older than Zneiewqzq. Zwhqoigvq is younger than Zsssdryqq. Zguqxqssq is older than Ztxjespwq. Ztxjespwq is older than Zvxamwjfq. Zqycegpyq is older than Zguqxqssq. Zdcxfjfkq is younger than Zvxamwjfq. Zdcxfjfkq is older than Zzjlkyqnq. Zzazfnzwq is younger than Zfkeuowkq. Zsssdryqq is younger than Zxlkxuxxq. Ztiyyajrq is older than Zqycegpyq. Zneiewqzq is older than Zxlkxuxxq. Zfkeuowkq is younger than Ziizizkoq. Ziizizkoq is younger than Znfnefbtq. Zbxkbfksq is younger than Zzjlkyqnq. Zgzbwkjwq is younger than Zbxkbfksq. Which of Znfnefbtq and Zgzbwkjwq is older?",
+      "expected": "Znfnefbtq",
+      "reply": "I'm not sure about Zbxkbfksq Znfnefbtq Zgzbwkjwq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 16,
+      "rep": 4,
+      "prompt": "If something is Zvmbqilwq then it is Zrvtaxuiq. If something is Zugxjrseq then it is Zdxttqhwq. If something is Zpjkfvkrq then it is Zfsaevakq. If something is Zculyzfdq then it is Zmsankrvq. If something is Zjhliqkoq then it is Zssdyyuhq. If something is Zssdyyuhq then it is Zvhspwinq. If something is Zxjlwyiqq then it is Zpjkfvkrq. Zjybrwnrq is Zodburieq. If something is Zfsaevakq then it is Zfrsplwaq. If something is Zdxttqhwq then it is Zvgmdtwzq. If something is Zwrfpunmq then it is Zugxjrseq. If something is Zrvtaxuiq then it is Zhlunmbzq. If something is Zvgmdtwzq then it is Zvmbqilwq. If something is Zvhspwinq then it is Zxjlwyiqq. If something is Zodburieq then it is Zwrfpunmq. If something is Zefkqprnq then it is not Zmsankrvq. If something is Zfrsplwaq then it is Zculyzfdq. If something is Zhlunmbzq then it is Zjhliqkoq. Is Zjybrwnrq Zmsankrvq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 16,
+      "rep": 5,
+      "prompt": "Evaluate ((13 - 1) + (((7 - 15) * (19 * 12)) - (((1 - (18 + ((5 - 12) + ((4 + (16 - 15)) - ((((2 - (13 * 14)) + ((8 * (11 + 5)) + (3 * (((10 - 15) + (8 - 17)) + (3 * 12))))) + ((2 - 3) - 15)) + ((15 - 18) + (13 * 17))))))) - (17 * 14)) - 18)))",
+      "expected": "-1757",
+      "reply": "-1757",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 16,
+      "rep": 5,
+      "prompt": "Evaluate ((True and ((((((True xor True) or (True and True)) or (((True and True) or False) or (False xor ((False and (True or False)) and (False and (((True or False) and ((True xor True) or (((False and True) xor False) or False))) or True)))))) xor False) xor ((False or False) and (False xor True))) xor False)) or False)",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 16,
+      "rep": 5,
+      "prompt": "Zwnvkjpeq is older than Zodhkmpoq. Zodksmloq is younger than Zoizuaotq. Zuxagkayq is older than Zoizuaotq. Zxetmndtq is younger than Zdfsynrpq. Zvvtvsztq is younger than Zyjjznfeq. Zfoygcsuq is older than Zmgzwnjnq. Zyjjznfeq is younger than Znvgfixkq. Zodhkmpoq is older than Zxfzlfewq. Zxfzlfewq is older than Znvgfixkq. Zyjoqejjq is younger than Zodksmloq. Zxjtuesuq is older than Zdfsynrpq. Zxetmndtq is older than Zdydxwzpq. Zfoygcsuq is younger than Zwvdsnopq. Zxjtuesuq is younger than Zvvtvsztq. Zwnvkjpeq is younger than Zyjoqejjq. Zmgzwnjnq is older than Zuxagkayq. Who is older, Zdydxwzpq or Zwvdsnopq?",
+      "expected": "Zwvdsnopq",
+      "reply": "Zwvdsnopq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 16,
+      "rep": 5,
+      "prompt": "Zwnvkjpeq is older than Zodhkmpoq. Zodksmloq is younger than Zoizuaotq. Zuxagkayq is older than Zoizuaotq. Zxetmndtq is younger than Zdfsynrpq. Zvvtvsztq is younger than Zyjjznfeq. Zfoygcsuq is older than Zmgzwnjnq. Zyjjznfeq is younger than Znvgfixkq. Zodhkmpoq is older than Zxfzlfewq. Zxfzlfewq is older than Znvgfixkq. Zyjoqejjq is younger than Zodksmloq. Zxjtuesuq is older than Zdfsynrpq. Zxetmndtq is older than Zdydxwzpq. Zfoygcsuq is younger than Zwvdsnopq. Zxjtuesuq is younger than Zvvtvsztq. Zwnvkjpeq is younger than Zyjoqejjq. Zmgzwnjnq is older than Zuxagkayq. Which of Zdydxwzpq and Zwvdsnopq is older?",
+      "expected": "Zwvdsnopq",
+      "reply": "I'm not sure about Zuxagkayq Zdydxwzpq Zwvdsnopq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 16,
+      "rep": 5,
+      "prompt": "If something is Ziedkxclq then it is Zzpegczxq. If something is Zgbwsuhhq then it is Ziknuqliq. If something is Zitunxtoq then it is Zkzvdvlgq. If something is Zggmpdmtq then it is not Zzpegczxq. If something is Zodybvzrq then it is Zcgzjfsfq. If something is Zaytpliqq then it is Zympsqesq. If something is Zpketnzgq then it is Zemflnmeq. If something is Zbikbztvq then it is Zrydmkhsq. Zytlvfvgq is Zaytpliqq. If something is Zegdkrvzq then it is Zvsyexquq. If something is Zkzvdvlgq then it is Zggmpdmtq. If something is Zcgzjfsfq then it is Zpketnzgq. If something is Ziknuqliq then it is Zbikbztvq. If something is Zympsqesq then it is Zegdkrvzq. If something is Zncivrftq then it is Zodybvzrq. If something is Zrydmkhsq then it is Zitunxtoq. If something is Zemflnmeq then it is Zgbwsuhhq. If something is Zvsyexquq then it is Zncivrftq. Is Zytlvfvgq Zzpegczxq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 16,
+      "rep": 6,
+      "prompt": "Evaluate ((((12 - 19) + (11 + 18)) - ((15 + 3) * (((14 * 15) - (13 - 8)) - ((((11 * 14) - ((18 * 11) + ((14 * 5) - ((((11 * (((3 - 7) - (14 - 16)) * (4 * (16 + 5)))) * 11) * (9 - (11 - 2))) * (5 + 16))))) * (7 - 13)) + (2 + 17))))) + 10)",
+      "expected": "8996",
+      "reply": "8996",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 16,
+      "rep": 6,
+      "prompt": "Evaluate (True and ((True and ((((False and ((True xor True) xor (((((False xor False) and ((False xor False) xor (True or ((True or True) xor (True xor True))))) and (False or (True xor False))) and (True or (False and True))) xor (True xor True)))) xor (True and False)) xor (False xor True)) or ((True or True) and (False xor True)))) xor (False or True)))",
+      "expected": "False",
+      "reply": "False",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 16,
+      "rep": 6,
+      "prompt": "Zohgbkseq is younger than Zkquhxzoq. Zvptshjdq is younger than Zxvrnqzqq. Zvcghlydq is older than Zfwrbkilq. Zgdupilaq is younger than Zdtmqypiq. Ztlbqxadq is older than Zaciqqvrq. Zyklojdiq is younger than Zfwrbkilq. Ztlbqxadq is younger than Zyklojdiq. Zrhmxobaq is older than Zdtmqypiq. Zohgbkseq is older than Zxvrnqzqq. Zkquhxzoq is younger than Zrhhbwkwq. Zjnzgwyzq is older than Zvsfapjqq. Zvptshjdq is older than Zjnzgwyzq. Zrhmxobaq is younger than Zaciqqvrq. Zgtxcgxmq is older than Zfyheawcq. Zvsfapjqq is older than Zgtxcgxmq. Zfyheawcq is older than Zvcghlydq. Who is older, Zrhhbwkwq or Zgdupilaq?",
+      "expected": "Zrhhbwkwq",
+      "reply": "Zrhhbwkwq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 16,
+      "rep": 6,
+      "prompt": "Zohgbkseq is younger than Zkquhxzoq. Zvptshjdq is younger than Zxvrnqzqq. Zvcghlydq is older than Zfwrbkilq. Zgdupilaq is younger than Zdtmqypiq. Ztlbqxadq is older than Zaciqqvrq. Zyklojdiq is younger than Zfwrbkilq. Ztlbqxadq is younger than Zyklojdiq. Zrhmxobaq is older than Zdtmqypiq. Zohgbkseq is older than Zxvrnqzqq. Zkquhxzoq is younger than Zrhhbwkwq. Zjnzgwyzq is older than Zvsfapjqq. Zvptshjdq is older than Zjnzgwyzq. Zrhmxobaq is younger than Zaciqqvrq. Zgtxcgxmq is older than Zfyheawcq. Zvsfapjqq is older than Zgtxcgxmq. Zfyheawcq is older than Zvcghlydq. Which of Zrhhbwkwq and Zgdupilaq is older?",
+      "expected": "Zrhhbwkwq",
+      "reply": "I'm not sure about Zvcghlydq Zrhhbwkwq Zgdupilaq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 16,
+      "rep": 6,
+      "prompt": "If something is Zluojxddq then it is Zybaqxkzq. If something is Zlwwrgtsq then it is Zluojxddq. If something is Ztyeqfrgq then it is Zsnexcbyq. If something is Ztvoldifq then it is Zzgsryfjq. If something is Zachfubnq then it is Zhepbyxzq. If something is Zzfozlktq then it is Zeybxzmlq. If something is Zjuryfyfq then it is Zachfubnq. If something is Zhepbyxzq then it is Ztrhslrqq. If something is Ztrhslrqq then it is Zrbxtmxoq. Zjjgovdvq is Zjuryfyfq. If something is Zzpanvisq then it is Zzfozlktq. If something is Zqupnuwwq then it is Zzpanvisq. If something is Zrbxtmxoq then it is Zqupnuwwq. If something is Zeybxzmlq then it is Ztyeqfrgq. If something is Zfmigbygq then it is Zlwwrgtsq. If something is Zsnexcbyq then it is Ztvoldifq. If something is Zgqhpwzzq then it is not Zybaqxkzq. If something is Zzgsryfjq then it is Zfmigbygq. Is Zjjgovdvq Zybaqxkzq?",
+      "expected": "yes",
+      "reply": "Yes",
+      "ok": true
+    },
+    {
+      "task": "integer",
+      "depth": 16,
+      "rep": 7,
+      "prompt": "Evaluate (((((2 * 11) + (4 * 18)) + (((((((10 + 12) + (17 - 18)) + ((19 + ((13 * 15) - ((((16 - 2) - (15 * 15)) + ((1 + (12 * 9)) - 8)) - (1 - (1 * 9))))) + 3)) - ((11 + 10) * 15)) - 5) + ((18 * 8) + (8 * 17))) - 1)) * 17) * ((1 * 17) - 18))",
+      "expected": "-6681",
+      "reply": "-6681",
+      "ok": true
+    },
+    {
+      "task": "boolean",
+      "depth": 16,
+      "rep": 7,
+      "prompt": "Evaluate (True xor (((((True and ((False and False) xor (((False xor (True or (False or ((((True xor False) or (True or True)) xor (True xor (False and True))) or ((True xor False) or True))))) or ((False and True) or (True or False))) xor ((True xor False) xor (True or True))))) and True) and (True and False)) xor (True or True)) xor (False xor (False xor True))))",
+      "expected": "True",
+      "reply": "True",
+      "ok": true
+    },
+    {
+      "task": "age",
+      "depth": 16,
+      "rep": 7,
+      "prompt": "Zogoqbafq is older than Zthcebbbq. Zzzddsqsq is older than Zzztbifiq. Zzopbkyrq is older than Zfxwuxkiq. Zlflvokxq is younger than Zthcebbbq. Zbuldvsqq is younger than Zlflvokxq. Zkkvculeq is younger than Zscqhbfrq. Zzztbifiq is older than Zogoqbafq. Zscqhbfrq is younger than Zemaqgoaq. Zkkvculeq is older than Zzopbkyrq. Zwdeblwsq is older than Zosabaopq. Zrorufnpq is younger than Zfxwuxkiq. Zwdeblwsq is younger than Zrorufnpq. Zvnozvebq is younger than Zbuldvsqq. Zemaqgoaq is younger than Zlckanqwq. Zbwiasjzq is older than Zzzddsqsq. Zbwiasjzq is younger than Zosabaopq. Who is older, Zvnozvebq or Zlckanqwq?",
+      "expected": "Zlckanqwq",
+      "reply": "Zlckanqwq",
+      "ok": true
+    },
+    {
+      "task": "age_reworded",
+      "depth": 16,
+      "rep": 7,
+      "prompt": "Zogoqbafq is older than Zthcebbbq. Zzzddsqsq is older than Zzztbifiq. Zzopbkyrq is older than Zfxwuxkiq. Zlflvokxq is younger than Zthcebbbq. Zbuldvsqq is younger than Zlflvokxq. Zkkvculeq is younger than Zscqhbfrq. Zzztbifiq is older than Zogoqbafq. Zscqhbfrq is younger than Zemaqgoaq. Zkkvculeq is older than Zzopbkyrq. Zwdeblwsq is older than Zosabaopq. Zrorufnpq is younger than Zfxwuxkiq. Zwdeblwsq is younger than Zrorufnpq. Zvnozvebq is younger than Zbuldvsqq. Zemaqgoaq is younger than Zlckanqwq. Zbwiasjzq is older than Zzzddsqsq. Zbwiasjzq is younger than Zosabaopq. Which of Zvnozvebq and Zlckanqwq is older?",
+      "expected": "Zlckanqwq",
+      "reply": "I'm not sure about Zosabaopq Zvnozvebq Zlckanqwq older yet. What would you like me to know about it?",
+      "ok": false
+    },
+    {
+      "task": "deduction",
+      "depth": 16,
+      "rep": 7,
+      "prompt": "If something is Zmqjubffq then it is Zsrmoqbqq. If something is Zmqbqdhfq then it is Znqrhrabq. If something is Zrkbbgifq then it is not Zvdqwhdfq. If something is Zcvidjrhq then it is Zbgexrawq. If something is Zdtbutdoq then it is Zjqbaslbq. If something is Zexeyympq then it is Zbzjnsfeq. If something is Zvtzecyfq then it is Zdtbutdoq. Ziqvohicq is Zmqbqdhfq. If something is Zbgexrawq then it is Zexeyympq. If something is Zjqbaslbq then it is Zsuyalkvq. If something is Zmfyrtjoq then it is Zordtpenq. If something is Zbzjnsfeq then it is Zmfyrtjoq. If something is Zqthcksoq then it is Zcvidjrhq. If something is Zordtpenq then it is Zvtzecyfq. If something is Zsrmoqbqq then it is Zqthcksoq. If something is Zsuyalkvq then it is Zrkbbgifq. If something is Zwejizknq then it is Zvdqwhdfq. If something is Znqrhrabq then it is Zmqjubffq. Is Ziqvohicq Zvdqwhdfq?",
+      "expected": "no",
+      "reply": "No",
+      "ok": true
+    }
+  ]
+}

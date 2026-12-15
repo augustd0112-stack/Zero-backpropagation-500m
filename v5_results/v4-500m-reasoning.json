@@ -1,0 +1,2524 @@
+{
+  "summary": {
+    "correct": 11,
+    "n": 180,
+    "seconds": 1.7493147000000135,
+    "workers": 6,
+    "load_seconds": 1.6508152000001246,
+    "model_sha256": "37c8606db2b92819fff016c9714d4d78df7467dea4d47ae817a9581e709c4b4b",
+    "parameters": 500000000,
+    "peak_bytes": 1593946112
+  },
+  "categories": {
+    "calendar": {
+      "correct": 2,
+      "n": 12
+    },
+    "clock": {
+      "correct": 0,
+      "n": 12
+    },
+    "comparison": {
+      "correct": 0,
+      "n": 12
+    },
+    "conditions": {
+      "correct": 1,
+      "n": 12
+    },
+    "correction": {
+      "correct": 0,
+      "n": 12
+    },
+    "family": {
+      "correct": 0,
+      "n": 12
+    },
+    "household": {
+      "correct": 4,
+      "n": 12
+    },
+    "logic": {
+      "correct": 0,
+      "n": 12
+    },
+    "money": {
+      "correct": 2,
+      "n": 12
+    },
+    "ordering": {
+      "correct": 1,
+      "n": 12
+    },
+    "practical": {
+      "correct": 0,
+      "n": 12
+    },
+    "rates": {
+      "correct": 0,
+      "n": 12
+    },
+    "reference": {
+      "correct": 0,
+      "n": 12
+    },
+    "spatial": {
+      "correct": 0,
+      "n": 12
+    },
+    "tracking": {
+      "correct": 1,
+      "n": 12
+    }
+  },
+  "depths": {
+    "1": {
+      "correct": 1,
+      "n": 5
+    },
+    "2": {
+      "correct": 6,
+      "n": 41
+    },
+    "3": {
+      "correct": 3,
+      "n": 116
+    },
+    "4": {
+      "correct": 1,
+      "n": 18
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "household",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "We used all but 9 of the 35 napkins at breakfast. How many did we use?"
+      ],
+      "replies": [
+        "26"
+      ],
+      "key": "26"
+    },
+    {
+      "index": 1,
+      "category": "household",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "There are four full rows of six jars in my cupboard. I empty one row and take one more jar. How many jars stay in the cupboard?"
+      ],
+      "replies": [
+        "I'm not sure about many jars stay cupboard yet. What would you like me to know about it?"
+      ],
+      "key": "17"
+    },
+    {
+      "index": 2,
+      "category": "household",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "After I gave away a dozen eggs I still had 40. How many eggs did I start with?"
+      ],
+      "replies": [
+        "40"
+      ],
+      "key": "52"
+    },
+    {
+      "index": 3,
+      "category": "household",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I found 22 puzzle pieces under the couch and half that many under the rug. I need 46 to finish. How many am I still missing?"
+      ],
+      "replies": [
+        "22"
+      ],
+      "key": "13"
+    },
+    {
+      "index": 4,
+      "category": "household",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "We have 49 photos for the album. Each page holds nine. Once I've filled as many pages as possible, how many photos are left over?"
+      ],
+      "replies": [
+        "4"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 5,
+      "category": "household",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "There are 7 forks in the dishwasher. That's one third of all our forks. How many forks do we own?"
+      ],
+      "replies": [
+        "I'm not sure about forks many forks own yet. What would you like me to know about it?"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 6,
+      "category": "household",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A bowl held 20 cherries. I ate five, then set aside one fifth of the remaining cherries for my sister. How many are left for everyone else?"
+      ],
+      "replies": [
+        "14"
+      ],
+      "key": "12"
+    },
+    {
+      "index": 7,
+      "category": "household",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "I put away 3 stacks of dinner plates and 5 stacks of saucers. How many stacks did I put away in all?"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 8,
+      "category": "household",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "I had 38 seed packets. I used eight and split the rest evenly between two drawers. How many went into each drawer?"
+      ],
+      "replies": [
+        "15"
+      ],
+      "key": "15"
+    },
+    {
+      "index": 9,
+      "category": "household",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "A laundry basket and its contents weigh 37 pounds together. The empty basket weighs 4 pounds. How many pounds of laundry are in it?"
+      ],
+      "replies": [
+        "41"
+      ],
+      "key": "33"
+    },
+    {
+      "index": 10,
+      "category": "household",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "I made 11 little gift bags with 4 sweets apiece. I set three bags aside for neighbors, then put one of those back with mine. I ate a sweet from each bag I kept. How many sweets remain in the bags I kept?"
+      ],
+      "replies": [
+        "47"
+      ],
+      "key": "27"
+    },
+    {
+      "index": 11,
+      "category": "household",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "We need 28 matching tiles. We have 11 and can buy more only in packs of 4. How many packs should we buy at minimum?"
+      ],
+      "replies": [
+        "312"
+      ],
+      "key": "5"
+    },
+    {
+      "index": 12,
+      "category": "rates",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A ferry makes eight crossings a day. How many crossings does it make in a week?"
+      ],
+      "replies": [
+        "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+      ],
+      "key": "56"
+    },
+    {
+      "index": 13,
+      "category": "rates",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I'm 18 pages into a novel. If I read 8 pages every 10 minutes for half an hour, how many pages will I have read in all?"
+      ],
+      "replies": [
+        "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+      ],
+      "key": "42"
+    },
+    {
+      "index": 14,
+      "category": "rates",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A machine seals 72 envelopes in 6 minutes. At that pace, how many minutes will it need to seal 108?"
+      ],
+      "replies": [
+        "One thing about machine learning is that a pattern can fit every example so far and still miss the next one. Which interests you more, finding patterns or handling unfamiliar examples?"
+      ],
+      "key": "9"
+    },
+    {
+      "index": 15,
+      "category": "rates",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I use 2 scoops of cocoa for every 3 cups of milk. How many scoops go with seven and a half cups at that ratio?"
+      ],
+      "replies": [
+        "-2"
+      ],
+      "key": "5"
+    },
+    {
+      "index": 16,
+      "category": "rates",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A candle started at 30 cm tall. It gets 4 cm shorter every two hours. How tall in cm is it after eight hours?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "14"
+    },
+    {
+      "index": 17,
+      "category": "rates",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Two artists work for an hour. One draws 5 faces every ten minutes and the other draws 4 in the same time. How many faces do they draw altogether?"
+      ],
+      "replies": [
+        "One thing about drawing is that the gap between two fingers is a shape you can draw too. Which interests you more, the shapes or the character of the lines?"
+      ],
+      "key": "54"
+    },
+    {
+      "index": 18,
+      "category": "rates",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "We went 140 miles in 4 hours, stops included. What was our average speed in miles per hour?"
+      ],
+      "replies": [
+        "I'm not sure about speed miles per hour yet. What would you like me to know about it?"
+      ],
+      "key": "35"
+    },
+    {
+      "index": 19,
+      "category": "rates",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A robot scans 9 shelves per minute. How many more shelves can it scan in four minutes than another robot that scans 25 shelves total in that time?"
+      ],
+      "replies": [
+        "61"
+      ],
+      "key": "11"
+    },
+    {
+      "index": 20,
+      "category": "rates",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Each of three matching sprinklers uses 2 liters a minute. How many minutes can I run all three on a 48 liter tank?"
+      ],
+      "replies": [
+        "-2"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 21,
+      "category": "rates",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I use a quarter cup of oats per serving. How many servings can I make with four cups?"
+      ],
+      "replies": [
+        "1"
+      ],
+      "key": "16"
+    },
+    {
+      "index": 22,
+      "category": "rates",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "A cart moves 3 meters a second for 8 seconds. It then doubles its speed for 3 seconds and rolls back 2 meters. How many meters ahead of the start is it?"
+      ],
+      "replies": [
+        "1"
+      ],
+      "key": "40"
+    },
+    {
+      "index": 23,
+      "category": "rates",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The line for the slide has 17 people. Every minute exactly five leave and three join. After how many minutes will just five people be in line?"
+      ],
+      "replies": [
+        "17"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 24,
+      "category": "money",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "My wallet has two five dollar bills and three singles worth one dollar each. How many dollars is that?"
+      ],
+      "replies": [
+        "13"
+      ],
+      "key": "13"
+    },
+    {
+      "index": 25,
+      "category": "money",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The bookstore took 5 dollars off my order and charged me 46 dollars for three equally priced books altogether. What was the original price per book in dollars?"
+      ],
+      "replies": [
+        "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+      ],
+      "key": "17"
+    },
+    {
+      "index": 26,
+      "category": "money",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A bag of five oranges costs 2 dollars. What's the price of one orange in cents at that rate?"
+      ],
+      "replies": [
+        "I'm not sure about price orange cents rate yet. What would you like me to know about it?"
+      ],
+      "key": "40"
+    },
+    {
+      "index": 27,
+      "category": "money",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A backpack normally costs 35 dollars. The shop is taking 20 percent off. How many dollars will I pay before tax?"
+      ],
+      "replies": [
+        "I'm not sure about many dollars pay tax yet. What would you like me to know about it?"
+      ],
+      "key": "28"
+    },
+    {
+      "index": 28,
+      "category": "money",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "It costs 9 dollars to rent the skates and 4 dollars for each hour on the ice. How many full hours does a 34 dollar budget allow?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 29,
+      "category": "money",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Three of us share a taxi equally. The fare is 50 dollars and we tip 7 dollars total. How many dollars is my share?"
+      ],
+      "replies": [
+        "I'm not sure about total many dollars share yet. What would you like me to know about it?"
+      ],
+      "key": "19"
+    },
+    {
+      "index": 30,
+      "category": "money",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I gave the cashier a dollar for a postcard costing 35 cents. How many cents should come back?"
+      ],
+      "replies": [
+        "3500"
+      ],
+      "key": "65"
+    },
+    {
+      "index": 31,
+      "category": "money",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "We sold 12 programs at 3 dollars each and 5 posters at 4 dollars each. Printing everything cost 32 dollars. How many dollars did we clear?"
+      ],
+      "replies": [
+        "-12"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 32,
+      "category": "money",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "A pair of shoes dropped from 54 dollars to 46. How many dollars did the price fall?"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 33,
+      "category": "money",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "For a 60 dollar day trip, I already have 18 dollars. If I save the rest evenly over three weeks, how many dollars must I save per week?"
+      ],
+      "replies": [
+        "26"
+      ],
+      "key": "14"
+    },
+    {
+      "index": 34,
+      "category": "money",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Cafe A wants 7 dollars per sandwich. Cafe B offers three for 19 dollars. How many dollars cheaper is buying three at B than at A?"
+      ],
+      "replies": [
+        "78"
+      ],
+      "key": "2"
+    },
+    {
+      "index": 35,
+      "category": "money",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Dad paid half of a 74 dollar repair bill. I paid the other half plus the entire 8 dollar delivery charge. How many dollars did I spend?"
+      ],
+      "replies": [
+        "29"
+      ],
+      "key": "45"
+    },
+    {
+      "index": 36,
+      "category": "clock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "It's 23:53 and my timer has 25 minutes left. When will it go off? Use 24-hour HH:MM."
+      ],
+      "replies": [
+        "23:28"
+      ],
+      "key": "00:18"
+    },
+    {
+      "index": 37,
+      "category": "clock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My class starts at 10:05 and ends at 11:00. We spend the last 12 minutes cleaning up. How many minutes do we have before cleanup?"
+      ],
+      "replies": [
+        "-2"
+      ],
+      "key": "43"
+    },
+    {
+      "index": 38,
+      "category": "clock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "How would a clock set to 24-hour time display a quarter to five in the afternoon? Use HH:MM."
+      ],
+      "replies": [
+        "One thing about daily routines is that a particular song can mark the shift from one part of a day to another. Which interests you more, a peaceful start or a satisfying end to the day?"
+      ],
+      "key": "16:45"
+    },
+    {
+      "index": 39,
+      "category": "clock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The last tram left at 6:48 pm. They run every half hour. If I reach the stop at 6:58 pm, how many minutes will I wait?"
+      ],
+      "replies": [
+        "One thing about urban transit is that a transit diagram can stretch a short distance to make a busy junction readable. Which interests you more, short trips or a map that makes sense at a glance?"
+      ],
+      "key": "20"
+    },
+    {
+      "index": 40,
+      "category": "clock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My shift starts at 08:15. I need 25 minutes to cycle there and 8 to change. What's the latest I can set off in HH:MM?"
+      ],
+      "replies": [
+        "56"
+      ],
+      "key": "07:42"
+    },
+    {
+      "index": 41,
+      "category": "clock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "We listened to a podcast from 11:40 am to 1:15 pm with one ten minute pause. How many minutes of audio did we hear?"
+      ],
+      "replies": [
+        "One thing about everyday sounds is that the same footsteps sound different on carpet and a wooden floor. Which interests you more, a single clear sound or the layers in the background?"
+      ],
+      "key": "85"
+    },
+    {
+      "index": 42,
+      "category": "clock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "At noon my wall clock was running six minutes slow. Ten minutes later, what did it show? Give HH:MM."
+      ],
+      "replies": [
+        "One thing about running is that runners can keep the same speed with different combinations of stride length and rhythm. Which interests you more, finding a steady rhythm or the changing scenery?"
+      ],
+      "key": "12:04"
+    },
+    {
+      "index": 43,
+      "category": "clock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My playlist is two and a half hours long. How many minutes is that?"
+      ],
+      "replies": [
+        "120"
+      ],
+      "key": "150"
+    },
+    {
+      "index": 44,
+      "category": "clock",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "The first act starts at 17:50 and runs for 35 minutes. After a 15 minute interval the second act runs for half an hour. Give the finish time in HH:MM."
+      ],
+      "replies": [
+        "How do you feel about the result?"
+      ],
+      "key": "19:10"
+    },
+    {
+      "index": 45,
+      "category": "clock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I finished at 5:13 pm and was due at 5:30 pm. How many minutes early was I?"
+      ],
+      "replies": [
+        "17 minutes"
+      ],
+      "key": "17"
+    },
+    {
+      "index": 46,
+      "category": "clock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "There are 70 minutes left in the session. With 14 minute interviews and two minutes between interviews, how many complete interviews can I fit in?"
+      ],
+      "replies": [
+        "Between interviews and fit, which fits your priorities better, the topic or the chemistry between speakers?"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 47,
+      "category": "clock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I set a 40 minute timer at 08:55. Halfway through, I cut the remaining time in half. What time will it ring in HH:MM?"
+      ],
+      "replies": [
+        "I'm not sure about half ring HH MM yet. What would you like me to know about it?"
+      ],
+      "key": "09:25"
+    },
+    {
+      "index": 48,
+      "category": "calendar",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which month comes right before May?"
+      ],
+      "replies": [
+        "I'm not sure about month yet. What would you like me to know about it?"
+      ],
+      "key": "April"
+    },
+    {
+      "index": 49,
+      "category": "calendar",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Our flight is two weeks and one day after a Thursday. What day of the week will we fly?"
+      ],
+      "replies": [
+        "Friday"
+      ],
+      "key": "Friday"
+    },
+    {
+      "index": 50,
+      "category": "calendar",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "If the first Sunday in March falls on the 3rd, what day number in March is the third Sunday?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "17"
+    },
+    {
+      "index": 51,
+      "category": "calendar",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Yesterday was the day before Monday. What day of the week is tomorrow?"
+      ],
+      "replies": [
+        "Tuesday"
+      ],
+      "key": "Tuesday"
+    },
+    {
+      "index": 52,
+      "category": "calendar",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A fair opens on April 28 and closes at the end of May 3. April has 30 days. Counting both dates, how many days does the fair run?"
+      ],
+      "replies": [
+        "One thing about fairness is that splitting something equally can give different benefits to people with different needs. Which interests you more, equal shares or attention to different needs?"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 53,
+      "category": "calendar",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The first rehearsal was in October. The show took place four months later. Which month was the show in?"
+      ],
+      "replies": [
+        "I'm not sure about months later month show yet. What would you like me to know about it?"
+      ],
+      "key": "February"
+    },
+    {
+      "index": 54,
+      "category": "calendar",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My package is due on Monday. If it takes two extra working days, which day will it arrive? We work Monday through Friday with no holidays."
+      ],
+      "replies": [
+        "One thing about traditions is that a recipe can carry a family custom across several generations. Which interests you more, the stories behind them or the way people make them their own?"
+      ],
+      "key": "Wednesday"
+    },
+    {
+      "index": 55,
+      "category": "calendar",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A 31 day month starts on a Wednesday. How many Saturdays are in it?"
+      ],
+      "replies": [
+        "I'm not sure about starts wednesday many Saturdays yet. What would you like me to know about it?"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 56,
+      "category": "calendar",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I have a lesson every six days. The next one is Friday. On what day of the week was the previous one?"
+      ],
+      "replies": [
+        "I'm not sure about six days friday week yet. What would you like me to know about it?"
+      ],
+      "key": "Saturday"
+    },
+    {
+      "index": 57,
+      "category": "calendar",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I post a photo on June 1 and every four days after that. What day number in June is my third post?"
+      ],
+      "replies": [
+        "One thing about photography is that a puddle can put the whole skyline at your feet. Which interests you more, the light or the moment you capture?"
+      ],
+      "key": "9"
+    },
+    {
+      "index": 58,
+      "category": "calendar",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "We arrive Friday afternoon and stay nine nights. What day of the week is checkout the morning after our last night?"
+      ],
+      "replies": [
+        "One thing about daily routines is that a particular song can mark the shift from one part of a day to another. Which interests you more, a peaceful start or a satisfying end to the day?"
+      ],
+      "key": "Sunday"
+    },
+    {
+      "index": 59,
+      "category": "calendar",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "It's March 1 in a year with no leap day. What was yesterday's day number in February?"
+      ],
+      "replies": [
+        "I'm not sure about year leap number February yet. What would you like me to know about it?"
+      ],
+      "key": "28"
+    },
+    {
+      "index": 60,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The final three speakers were Cam, Nia and Al, in that order. Who spoke just before Al?"
+      ],
+      "replies": [
+        "I'm not sure about al order spoke al yet. What would you like me to know about it?"
+      ],
+      "key": "Nia"
+    },
+    {
+      "index": 61,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Twelve people are waiting at the counter. I'm fifth from the back. What number am I from the front?"
+      ],
+      "replies": [
+        "I'm not sure about counter fifth number front yet. What would you like me to know about it?"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 62,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Left to right, the pots hold mint, rose, fern and basil. I reverse the whole row. Which plant is third from the left now?"
+      ],
+      "replies": [
+        "One thing about gardening is that a garden can change color through the year without anything new being planted. Which interests you more, the colors or the way things change over time?"
+      ],
+      "key": "rose"
+    },
+    {
+      "index": 63,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Bev finished later than Omar. Cal finished before both of them but behind Lin. Who took third place among the four?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "Omar"
+    },
+    {
+      "index": 64,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My name is seventh on a list. Two names above mine get erased. What's my position now as a number?"
+      ],
+      "replies": [
+        "I don't know your name yet. What should I call you?"
+      ],
+      "key": "5"
+    },
+    {
+      "index": 65,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "We have a song, a story and a dance. The story can't be first or last, and the song opens the show. What follows the song?"
+      ],
+      "replies": [
+        "Between follows and song, which fits your priorities better, a melody you remember or a beat you can feel?"
+      ],
+      "key": "story"
+    },
+    {
+      "index": 66,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "In line from front to back are Max, Lou, Kai and Jo. Lou steps out. Jo walks to the front. Who's at the back now?"
+      ],
+      "replies": [
+        "I'm not sure about steps Jo walks front yet. What would you like me to know about it?"
+      ],
+      "key": "Kai"
+    },
+    {
+      "index": 67,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A red book sits immediately above a blue one in a stack. A green book is immediately under the blue one. Which color lies between red and green?"
+      ],
+      "replies": [
+        "Between red and green, which fits your priorities better, bold contrasts or subtle changes in shade?"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 68,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I'm on the ninth step from the bottom. My friend is on the thirteenth. How many steps lie strictly between us?"
+      ],
+      "replies": [
+        "I don't have your friend yet. What should I remember about between?"
+      ],
+      "key": "3"
+    },
+    {
+      "index": 69,
+      "category": "ordering",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "The race order was Sol, Pat, May, Wren, from first to last. Wren passed May, then Pat passed Sol. Nobody else changed places. Who came third?"
+      ],
+      "replies": [
+        "Wren"
+      ],
+      "key": "Wren"
+    },
+    {
+      "index": 70,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The words are tower, toast and today. Which comes first in alphabetical order?"
+      ],
+      "replies": [
+        "One thing about breakfast is that a food served at breakfast in one home might be supper in another. Which interests you more, a familiar routine or a chance to try a new flavor?"
+      ],
+      "key": "toast"
+    },
+    {
+      "index": 71,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I stop at the library before the museum and after the cafe. The park comes after the museum. Which of those four stops is next to last?"
+      ],
+      "replies": [
+        "Park"
+      ],
+      "key": "museum"
+    },
+    {
+      "index": 72,
+      "category": "comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Tia woke up earlier than Clem. Bo slept later than Clem. Who woke up first?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "Tia"
+    },
+    {
+      "index": 73,
+      "category": "comparison",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The red jar has 12 more coins than the blue one. The green jar has 5 more than the blue one. How many more coins does red have than green?"
+      ],
+      "replies": [
+        "I'm not sure about many coins red green yet. What would you like me to know about it?"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 74,
+      "category": "comparison",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My first route was 2 km. The second was 1800 meters. Was the second route longer or shorter?"
+      ],
+      "replies": [
+        "Meters"
+      ],
+      "key": "shorter"
+    },
+    {
+      "index": 75,
+      "category": "comparison",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Hal collected 9 cards on each of four days. Zoe collected 40 and lost four. Who has more of those cards now? Answer Hal, Zoe or equal."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "equal"
+    },
+    {
+      "index": 76,
+      "category": "comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My sister is 16 and I'm 10. How many years older than me will she be in five years? Use whole years."
+      ],
+      "replies": [
+        "I don't have your friend yet. What should I remember about years?"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 77,
+      "category": "comparison",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Store A charges 18 dollars for 6 pens, B charges 10 for 5 and C charges 20 for 8. Which has the lowest price per pen? Give its letter."
+      ],
+      "replies": [
+        "I'm not sure about per pen give letter yet. What would you like me to know about it?"
+      ],
+      "key": "B"
+    },
+    {
+      "index": 78,
+      "category": "comparison",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I have 28 beads and Val has 20. How many should I hand Val so we'll have the same number?"
+      ],
+      "replies": [
+        "20"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 79,
+      "category": "comparison",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The tan rug is wider than the gray one. The white rug is narrower than the gray one but wider than the black one. Which color rug is widest?"
+      ],
+      "replies": [
+        "One thing about color is that two different shades of blue can suggest two different times of day. Which interests you more, bold contrasts or subtle changes in shade?"
+      ],
+      "key": "tan"
+    },
+    {
+      "index": 80,
+      "category": "comparison",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Ivy ran the course in 96 seconds, Jill took a minute and a half, and Zac took 98 seconds. Who finished in the least time?"
+      ],
+      "replies": [
+        "I'm not sure about 98 seconds finished least yet. What would you like me to know about it?"
+      ],
+      "key": "Jill"
+    },
+    {
+      "index": 81,
+      "category": "comparison",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Today's high was 23 degrees and yesterday's was 12. How many degrees warmer was today's high?"
+      ],
+      "replies": [
+        "23"
+      ],
+      "key": "11"
+    },
+    {
+      "index": 82,
+      "category": "comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "One tank holds 60 liters and is half full. A second holds 44 liters and is three quarters full. How many more liters of water are in the second?"
+      ],
+      "replies": [
+        "44"
+      ],
+      "key": "3"
+    },
+    {
+      "index": 83,
+      "category": "comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The drum is louder than the flute but quieter than the bass. Which instrument is loudest?"
+      ],
+      "replies": [
+        "I'm not sure about quieter bass instrument loudest yet. What would you like me to know about it?"
+      ],
+      "key": "bass"
+    },
+    {
+      "index": 84,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I call my father Dad. What's the standard one-word relationship of Dad's mother to me?"
+      ],
+      "replies": [
+        "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?"
+      ],
+      "key": "grandmother"
+    },
+    {
+      "index": 85,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Drew and I are sisters. Drew has a son called Tom. Tom is my what?"
+      ],
+      "replies": [
+        "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+      ],
+      "key": "nephew"
+    },
+    {
+      "index": 86,
+      "category": "family",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Fay is Ed's sister and Ed is the father of twins. What do we call Fay's relationship to either twin?"
+      ],
+      "replies": [
+        "One thing about relationships is that remembering a small preference can show someone that you were listening. Which interests you more, the little signs of care or the things people can talk about openly?"
+      ],
+      "key": "aunt"
+    },
+    {
+      "index": 87,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I'm the youngest of five children and we all share the same parents. How many older siblings do I have?"
+      ],
+      "replies": [
+        "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 88,
+      "category": "family",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I'm a girl with one brother. We're our parents' only children. What am I to my brother's father?"
+      ],
+      "replies": [
+        "I don't have your friend yet. What should I remember about father?"
+      ],
+      "key": "daughter"
+    },
+    {
+      "index": 89,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A man points to a boy and says, 'His mother is my daughter.' What is the boy to the man?"
+      ],
+      "replies": [
+        "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?"
+      ],
+      "key": "grandson"
+    },
+    {
+      "index": 90,
+      "category": "family",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Rae's mom and my dad are sister and brother. In one common word, what is Rae to me?"
+      ],
+      "replies": [
+        "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+      ],
+      "key": "cousin"
+    },
+    {
+      "index": 91,
+      "category": "family",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My parents have three sons and four daughters. I'm one of the boys. How many brothers do I have?"
+      ],
+      "replies": [
+        "3"
+      ],
+      "key": "2"
+    },
+    {
+      "index": 92,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "What is the usual family term for the brother of my mother?"
+      ],
+      "replies": [
+        "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?"
+      ],
+      "key": "uncle"
+    },
+    {
+      "index": 93,
+      "category": "family",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Ada is Rob's daughter. Mel is Rob's sister. Which word describes Ada's relationship to Mel, niece or aunt?"
+      ],
+      "replies": [
+        "Between niece and aunt, which fits your priorities better, the little signs of care or the things people can talk about openly?"
+      ],
+      "key": "niece"
+    },
+    {
+      "index": 94,
+      "category": "family",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "We have the same parents, and Jill is their only daughter. I'm their son. What is Jill to me?"
+      ],
+      "replies": [
+        "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?"
+      ],
+      "key": "sister"
+    },
+    {
+      "index": 95,
+      "category": "family",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The man waving is the father of the woman who is my mother. What's the standard one-word relationship of that man to me?"
+      ],
+      "replies": [
+        "Hey, can we talk about the man waving? Let me know when you have a minute."
+      ],
+      "key": "grandfather"
+    },
+    {
+      "index": 96,
+      "category": "tracking",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I leave a parcel in a basket by the stairs. Mom carries the whole basket to the porch and brings just the empty basket back. Where's the parcel, stairs or porch?"
+      ],
+      "replies": [
+        "Between stairs and porch, which fits your priorities better, the everyday routines or the stories people pass down?"
+      ],
+      "key": "porch"
+    },
+    {
+      "index": 97,
+      "category": "tracking",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Sue passes a microphone to Tim and a book to Ray. Ray gives Sue the book back. Who has the microphone?"
+      ],
+      "replies": [
+        "Tim"
+      ],
+      "key": "Tim"
+    },
+    {
+      "index": 98,
+      "category": "tracking",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I store my key in the red bag. I move everything from red to green and put my phone in the red bag. Which color bag holds the key?"
+      ],
+      "replies": [
+        "I don't have your favorite color yet. What should I remember about key?"
+      ],
+      "key": "green"
+    },
+    {
+      "index": 99,
+      "category": "tracking",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Five lamps are off. I turn them all on, switch off two, then turn one of the two back on and a different lit one off. How many are lit?"
+      ],
+      "replies": [
+        "One thing about game consoles is that one shared screen can show several views of the same game world. Which interests you more, ease of use or a varied game library?"
+      ],
+      "key": "3"
+    },
+    {
+      "index": 100,
+      "category": "tracking",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "I close both doors to the garage and reopen only the small one. Is the big one open or closed?"
+      ],
+      "replies": [
+        "Between open and closed, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "closed"
+    },
+    {
+      "index": 101,
+      "category": "tracking",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Boxes A, B and C hold a ring, a pin and a watch respectively. I trade the contents of A and B, then of B and C. Which box holds the ring now? Give its letter."
+      ],
+      "replies": [
+        "I'm not sure about holds ring give letter yet. What would you like me to know about it?"
+      ],
+      "key": "C"
+    },
+    {
+      "index": 102,
+      "category": "tracking",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Maya gives Len her blue cap in exchange for Len's white cap. Len hands the blue cap to Kim. Who's wearing or holding the white one now?"
+      ],
+      "replies": [
+        "Between holding and white, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "Maya"
+    },
+    {
+      "index": 103,
+      "category": "tracking",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My suitcase is in the hall with my sweater inside. I take out the sweater and hang it in the bedroom. Where's the suitcase?"
+      ],
+      "replies": [
+        "One thing about a room of your own is that the direction a chair faces can change which part of a room feels central. Which interests you more, the atmosphere or the way the space works?"
+      ],
+      "key": "hall"
+    },
+    {
+      "index": 104,
+      "category": "tracking",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The sign starts lit. Each tap of the button switches it between on and off. I tap twice, wait a minute, then tap once more. Is it on or off?"
+      ],
+      "replies": [
+        "Between once and off, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "off"
+    },
+    {
+      "index": 105,
+      "category": "tracking",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I move my stamp from a desk to a tray. I leave the stamp on the desk again before carrying the empty tray to the kitchen. Where did the stamp end up?"
+      ],
+      "replies": [
+        "One thing about cooking is that a thin slice and a thick chunk of the same vegetable can feel quite different. Which interests you more, following a recipe or making something your own?"
+      ],
+      "key": "desk"
+    },
+    {
+      "index": 106,
+      "category": "tracking",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My backpack has six books. I take out two, put three new ones in and move the backpack upstairs. How many books are inside?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 107,
+      "category": "tracking",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Lee hands a baton to Paz, who passes it to Ari. Ari hands it back to Lee, who hands it to Paz again. Who has it now?"
+      ],
+      "replies": [
+        "Lee"
+      ],
+      "key": "Paz"
+    },
+    {
+      "index": 108,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I'm facing south. Which compass direction is on my right?"
+      ],
+      "replies": [
+        "I'm not sure about facing south compass direction yet. What would you like me to know about it?"
+      ],
+      "key": "west"
+    },
+    {
+      "index": 109,
+      "category": "spatial",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My marker starts on square 10 of a number line. I slide it five units left and two right. Which number is under it?"
+      ],
+      "replies": [
+        "I'm not sure about left two number under yet. What would you like me to know about it?"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 110,
+      "category": "spatial",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The store is directly west of the inn, which is directly west of the pond. Which direction is the pond from the store?"
+      ],
+      "replies": [
+        "I'm not sure about pond direction pond store yet. What would you like me to know about it?"
+      ],
+      "key": "east"
+    },
+    {
+      "index": 111,
+      "category": "spatial",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My bike is on my right as I face the street. I turn to face the opposite way without moving my feet. Which side is my bike on now? Say left or right."
+      ],
+      "replies": [
+        "Between bike and left, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "left"
+    },
+    {
+      "index": 112,
+      "category": "spatial",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The lift goes from floor 3 up 11 floors, then down 2. The floors are numbered consecutively. Where does it stop? Give the floor number."
+      ],
+      "replies": [
+        "I'm not sure about stop give floor number yet. What would you like me to know about it?"
+      ],
+      "key": "12"
+    },
+    {
+      "index": 113,
+      "category": "spatial",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I face west and turn a quarter turn clockwise. I walk backward a few steps without turning. Which direction am I facing?"
+      ],
+      "replies": [
+        "I'm not sure about steps turning direction facing yet. What would you like me to know about it?"
+      ],
+      "key": "north"
+    },
+    {
+      "index": 114,
+      "category": "spatial",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My photo is hung lower than the clock but higher than the mirror. Is the clock above or below the mirror?"
+      ],
+      "replies": [
+        "Between below and mirror, which fits your priorities better, the light or the moment you capture?"
+      ],
+      "key": "above"
+    },
+    {
+      "index": 115,
+      "category": "spatial",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "I walk five blocks east and four north. Going home, I can walk only along north-south or east-west streets on the same grid. What's the fewest blocks back?"
+      ],
+      "replies": [
+        "Between fewest and blocks, which fits your priorities better, the busy streets or the quiet corners?"
+      ],
+      "key": "9"
+    },
+    {
+      "index": 116,
+      "category": "spatial",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A box sits entirely inside a tent. A shoe lies outside the tent. Is the shoe inside or outside the box?"
+      ],
+      "replies": [
+        "Between outside and box, which fits your priorities better, the quiet or the feeling of doing things together?"
+      ],
+      "key": "outside"
+    },
+    {
+      "index": 117,
+      "category": "spatial",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A robot moves 6 tiles north, 8 south and 1 north. In which compass direction is it from its starting tile?"
+      ],
+      "replies": [
+        "One thing about robotics is that a robot can use the same wheel motion to move and estimate distance. Which interests you more, lifelike movement or solving practical tasks?"
+      ],
+      "key": "south"
+    },
+    {
+      "index": 118,
+      "category": "spatial",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A garden is 6 meters by 8 meters with four right angles. How long is the straight diagonal path between opposite corners in meters?"
+      ],
+      "replies": [
+        "I can see why you feel that way. The first sign of new growth can make a long wait worthwhile."
+      ],
+      "key": "10"
+    },
+    {
+      "index": 119,
+      "category": "spatial",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "I start facing north, turn right, turn right again and make a final quarter turn clockwise. All three turns are right angles. Which direction am I facing?"
+      ],
+      "replies": [
+        "One thing about geometry is that two rectangles can share a perimeter while enclosing different areas. Which interests you more, the shapes you can see or the relationships you can prove?"
+      ],
+      "key": "west"
+    },
+    {
+      "index": 120,
+      "category": "reference",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I could have a plum or a peach.",
+        "I went with the former. Which fruit did I choose?"
+      ],
+      "replies": [
+        "Tell me a little more about the peach.",
+        "A detail about fruit is that the outside of a fruit gives only a hint of the pattern inside. What matters more to you, the sweetness or the fresh sharp flavors?"
+      ],
+      "key": "plum"
+    },
+    {
+      "index": 121,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Moss is my dog and Flax is my cat.",
+        "The dog knocked a pillow off the couch.",
+        "Which pet did it? Give the name."
+      ],
+      "replies": [
+        "Does your cat do that often?",
+        "Is that typical for your dog?",
+        "I don't have your pet yet. What should I remember about give?"
+      ],
+      "key": "Moss"
+    },
+    {
+      "index": 122,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "There are two ropes, one 36 meters long and the other 24.",
+        "I cut the longer one exactly in half.",
+        "How many meters is either new piece?"
+      ],
+      "replies": [
+        "You mentioned 36 meters long 24. What would you like me to know about it?",
+        "Tell me a little more about the longer one exactly.",
+        "I'm still getting a sense of 36 meters long 24. Could you give me an example?"
+      ],
+      "key": "18"
+    },
+    {
+      "index": 123,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Here's a sentence to remember. 'Soft rain fell overnight.'",
+        "Which single word in that sentence is the noun?"
+      ],
+      "replies": [
+        "I see. What is on your mind?",
+        "Hey, I keep thinking about the sentence. Glad we got to share that."
+      ],
+      "key": "rain"
+    },
+    {
+      "index": 124,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I have tennis on Monday and swimming on Thursday.",
+        "The one that involves a racket got canceled.",
+        "What day was the canceled lesson scheduled for?"
+      ],
+      "replies": [
+        "What was the water like?",
+        "It hurts to feel left out. Did they say what happened?",
+        "What about the pace of a rally? One possibility is that a change of direction can lead to an opening on the other side of the court."
+      ],
+      "key": "Monday"
+    },
+    {
+      "index": 125,
+      "category": "reference",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "We picked red, gold and navy in that order.",
+        "What was the middle color again?"
+      ],
+      "replies": [
+        "Go on. How did that come up?",
+        "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?"
+      ],
+      "key": "gold"
+    },
+    {
+      "index": 126,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Dana called Tess to ask for directions.",
+        "The caller couldn't find the park.",
+        "Who couldn't find the park?"
+      ],
+      "replies": [
+        "So you call it Tess. How would you describe it to someone who has never seen it?",
+        "What did you see along the way?",
+        "What would change if Tess worked differently?"
+      ],
+      "key": "Dana"
+    },
+    {
+      "index": 127,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My first sketch took 9 minutes and my second took 15.",
+        "The next one took four minutes less than the second.",
+        "How many minutes did the third one take?"
+      ],
+      "replies": [
+        "First attempts can be unpredictable. What surprised you about it?",
+        "What stood out about the second?",
+        "For drawing, as an experiment, you could draw a shoe without lifting your pencil."
+      ],
+      "key": "11"
+    },
+    {
+      "index": 128,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I keep my rake in the shed and my boots in the cellar.",
+        "The spade goes where the rake is.",
+        "Where should I put the spade?"
+      ],
+      "replies": [
+        "Tell me a little more about the cellar.",
+        "Tell me a little more about the rake.",
+        "For put spade, I'd start with a version you could test in a day. What would it need to do first?"
+      ],
+      "key": "shed"
+    },
+    {
+      "index": 129,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The verbs I'm practicing are jump, fly and sing.",
+        "Take the second verb.",
+        "What's its simple past tense for a bird in flight?"
+      ],
+      "replies": [
+        "Which part are you working on?",
+        "What stood out about the second verb?",
+        "One thing about birds is that a bird can repeat a recognizable phrase with tiny variations each time. Which would you pick, the songs or the different ways they fly?"
+      ],
+      "key": "flew"
+    },
+    {
+      "index": 130,
+      "category": "reference",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Ada chose a striped scarf. Bo chose a plain one. Vic picked a spotted one.",
+        "The person who chose stripes got a matching hat.",
+        "Who got the hat?"
+      ],
+      "replies": [
+        "What caught your eye about the striped scarf?",
+        "How did that go with the matching hat?",
+        "I see. What happened next with plain Vic picked spotted?"
+      ],
+      "key": "Ada"
+    },
+    {
+      "index": 131,
+      "category": "reference",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "The window table seats 3. The table by the door seats 5.",
+        "We're using seven tables of the larger kind.",
+        "Every seat has a napkin. How many napkins for those seven tables, one per seat?"
+      ],
+      "replies": [
+        "Tell me a little more about the door seats.",
+        "Tell me a little more about the larger.",
+        "7"
+      ],
+      "key": "35"
+    },
+    {
+      "index": 132,
+      "category": "correction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I checked out 15 books and brought 4 back.",
+        "Oops, I only returned two of them.",
+        "How many of those books do I still have?"
+      ],
+      "replies": [
+        "What has kept you reading?",
+        "Does it remind you of another book?",
+        "For reading, as an experiment, you could choose a book and imagine a different opening scene."
+      ],
+      "key": "13"
+    },
+    {
+      "index": 133,
+      "category": "correction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The festival was planned for August.",
+        "They moved it two months earlier.",
+        "Which month is it in now?"
+      ],
+      "replies": [
+        "How did that go with the festival?",
+        "Is that what you expected with the festival?",
+        "Where does month come in with festival planned August?"
+      ],
+      "key": "June"
+    },
+    {
+      "index": 134,
+      "category": "correction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The invitations have blue borders and green stars.",
+        "Please switch the stars to purple.",
+        "What color should the borders be?"
+      ],
+      "replies": [
+        "What do you look for first in the night sky?",
+        "What would you want to see up close?",
+        "One thing about geography is that a mountain range can guide the paths of rivers on both sides. Which would you pick, the shape of the land or where people choose to live?"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 135,
+      "category": "correction",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "I need four tickets at 6 dollars each and one program at 5 dollars.",
+        "Actually it's five tickets and the program costs just a dollar.",
+        "What's the new total in dollars?"
+      ],
+      "replies": [
+        "To keep costs down, I'd use a local text file and the tools already installed. What should the first working version do?",
+        "That changes the picture. What are you leaning toward now?",
+        "To keep costs down, you could use a local text file and the tools already installed. What should the first working version do?"
+      ],
+      "key": "31"
+    },
+    {
+      "index": 136,
+      "category": "correction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My teacher's last name is Hill.",
+        "I got the vowel wrong. Replace the i with an a.",
+        "How do I spell the corrected last name?"
+      ],
+      "replies": [
+        "What was class like today?",
+        "What stood out about the vowel?",
+        "For spell corrected, I'd start with a version you could test in a day. What would it need to do first?"
+      ],
+      "key": "Hall"
+    },
+    {
+      "index": 137,
+      "category": "correction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Our plane was due at 13:45.",
+        "There's an 18 minute delay.",
+        "Give me the new arrival time in HH:MM."
+      ],
+      "replies": [
+        "What still needs doing?",
+        "What is due first?",
+        "A lot of work all at once can make getting started the hardest part."
+      ],
+      "key": "14:03"
+    },
+    {
+      "index": 138,
+      "category": "correction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I wrote down Liam for drums and Sara for guitar.",
+        "Swap those two assignments.",
+        "Who is playing guitar now?"
+      ],
+      "replies": [
+        "What are you playing at the moment?",
+        "Which part feels natural to play?",
+        "One thing about playing guitar is that the same note can sound different on two different strings. Which would you pick, the chord changes or the strumming pattern?"
+      ],
+      "key": "Liam"
+    },
+    {
+      "index": 139,
+      "category": "correction",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "I thought we'd need eight napkins for each of three tables.",
+        "Make it five tables instead.",
+        "Wait, four napkins per table will do. How many napkins total now?"
+      ],
+      "replies": [
+        "Go on. How did that come up?",
+        "That changes things. How do you feel about that now?",
+        "What about finding a convincing answer? One possibility is that a counterexample can lead to a sharper definition of an everyday idea."
+      ],
+      "key": "20"
+    },
+    {
+      "index": 140,
+      "category": "correction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I'll wait at the west end of the field.",
+        "Actually, meet me at the opposite end.",
+        "Which end is that? Give the compass direction."
+      ],
+      "replies": [
+        "Tell me a little more about the field.",
+        "Tell me a little more about the opposite.",
+        "Where does direction come in with west end field?"
+      ],
+      "key": "east"
+    },
+    {
+      "index": 141,
+      "category": "correction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My shopping list has milk, oats and apples.",
+        "Cross off the apples and add a kiwi. What's the only fruit on my list now?"
+      ],
+      "replies": [
+        "Tell me a little more about your shopping list.",
+        "What about the sweetness? One way to explore it is to arrange an imaginary fruit bowl from tart to sweet."
+      ],
+      "key": "kiwi"
+    },
+    {
+      "index": 142,
+      "category": "correction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I had 45 minutes for the test.",
+        "The teacher added five minutes.",
+        "I've used 42 minutes so far. How many are left?"
+      ],
+      "replies": [
+        "How did it compare with what you expected?",
+        "What was class like today?",
+        "-42"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 143,
+      "category": "correction",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Our play was going to open on Saturday.",
+        "It moved one day earlier.",
+        "It moved up another day after that.",
+        "What day of the week does it open now?"
+      ],
+      "replies": [
+        "One way to get started is to record the cues and leave a pause for each of your lines. Which bit feels hardest to remember?",
+        "Is the plan still flexible?",
+        "Leaving a little time unplanned can make a day feel more like a break.",
+        "So there's a connection between play open saturday and open. How does that work?"
+      ],
+      "key": "Thursday"
+    },
+    {
+      "index": 144,
+      "category": "logic",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Every visitor signed the book. Joe was a visitor. Did Joe sign? Answer yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 145,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Only members can borrow a canoe. I am a member. Based on that rule alone, am I definitely allowed to borrow one, definitely barred, or is it unknown? Answer allowed, barred or unknown."
+      ],
+      "replies": [
+        "Between barred and unknown, which fits your priorities better, a quiet conversation or doing something alongside another person?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 146,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Every tulip in the vase is yellow. One flower in the vase is pink and has no yellow. Could it be one of those tulips? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 147,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Kim, Nat and Phil each picked a different number from 1, 2 and 3. Nat picked 2. Phil picked the smallest. Who picked 3?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "Kim"
+    },
+    {
+      "index": 148,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "In a class of 24, all students play soccer or tennis or both. If 13 play soccer and 17 play tennis, how many play both?"
+      ],
+      "replies": [
+        "30"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 149,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "All zibs are flims. No flim has a tail. Must every zib be tailless? Answer yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 150,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "At least one book on the desk is in Spanish. There are five books there, including a novel. Is that novel in Spanish? Give yes, no or unknown using only these facts."
+      ],
+      "replies": [
+        "Between only and facts, which fits your priorities better, finding an answer or seeing what the answer makes you wonder next?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 151,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I have lots of socks in each of three colors. What's the fewest socks I must pull out without looking to be sure two are the same color?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 152,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Exactly one of the two bells rang at noon. The small bell rang at noon. Did the large bell also ring then? Reply yes or no."
+      ],
+      "replies": [
+        "Between ring and reply, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 153,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The only possible flavors are peach, lime and cherry. Mine has four letters and ends in e. Which flavor is it?"
+      ],
+      "replies": [
+        "One thing about flavor is that the aroma of a fruit is part of what makes its flavor recognizable. Which interests you more, the first taste or the flavors that linger?"
+      ],
+      "key": "lime"
+    },
+    {
+      "index": 154,
+      "category": "logic",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "In a group of 20 people, 8 like jazz and 9 like folk. Four like both. How many like neither?"
+      ],
+      "replies": [
+        "One thing about jazz is that a solo can quote a familiar tune for just a few notes. Which interests you more, the groove or the conversation between players?"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 155,
+      "category": "logic",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Whenever the red light flashes, the bell rings. Whenever the bell rings, the dog barks. The red light just flashed. Do the rules imply the dog barks? Say yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 156,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "To earn a patch you need at least 12 points and two completed hikes. I've got exactly 12 points and finished two hikes. Do I qualify? Say yes or no."
+      ],
+      "replies": [
+        "Between hikes and qualify, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 157,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I need a pencil longer than 10 cm but no longer than 14 cm. A measures 10, B measures 14 and C measures 15, all in cm. Which one works? Give its letter."
+      ],
+      "replies": [
+        "Hey, can we talk about the pencil longer? Let me know when you have a minute."
+      ],
+      "key": "B"
+    },
+    {
+      "index": 158,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "At the rink the first 30 minutes are free. Each additional 15 minutes costs 3 dollars. How many dollars is a 90 minute visit?"
+      ],
+      "replies": [
+        "1440"
+      ],
+      "key": "12"
+    },
+    {
+      "index": 159,
+      "category": "conditions",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Serve the fruit warm only if the oven is free. Otherwise serve it cold. The oven is busy. Should I serve it warm or cold?"
+      ],
+      "replies": [
+        "Between warm and cold, which fits your priorities better, the sweetness or the fresh sharp flavors?"
+      ],
+      "key": "cold"
+    },
+    {
+      "index": 160,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A ticket is valid only on weekdays before 5 pm. It's exactly 5 pm on Wednesday. Is the ticket valid now? Answer yes or no."
+      ],
+      "replies": [
+        "Between ticket and valid, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 161,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Every full set of three finished puzzles earns two points. How many points do 14 finished puzzles earn?"
+      ],
+      "replies": [
+        "2"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 162,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The machine goes fast when just one button is pressed and slow otherwise. Both buttons are pressed. Is it fast or slow?"
+      ],
+      "replies": [
+        "Between fast and slow, which fits your priorities better, finding patterns or handling unfamiliar examples?"
+      ],
+      "key": "slow"
+    },
+    {
+      "index": 163,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "We go for a walk if it's dry and either Pat or Lee can come. It's dry, Pat is busy and Lee can come. Do we go? Reply yes or no."
+      ],
+      "replies": [
+        "Between Lee and reply, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 164,
+      "category": "conditions",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "I get a stamp for every lap, up to seven stamps per day. I run five laps in the morning and four that afternoon. How many stamps do I get today?"
+      ],
+      "replies": [
+        "7"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 165,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "For up to five travelers we take a car. For more we take a van. Two of our eight travelers cancel. Should we take the car or van?"
+      ],
+      "replies": [
+        "I'd start by asking what happened. Then explain how the change affected you."
+      ],
+      "key": "van"
+    },
+    {
+      "index": 166,
+      "category": "conditions",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A password in my word puzzle must begin and end with the same letter and have exactly six letters. Does the word level qualify? Say yes or no."
+      ],
+      "replies": [
+        "Between level and qualify, which fits your priorities better, clear directions or the thrill of getting lost?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 167,
+      "category": "conditions",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "I need a room with at least 20 seats and a screen, for under 50 dollars. A has 24 seats and no screen for 35 dollars. B and C both have screens. B has 28 seats for 50 dollars, C has 20 for 45. Which room works? Give the letter."
+      ],
+      "replies": [
+        "Hey, can we talk about the room? Let me know when you have a minute."
+      ],
+      "key": "C"
+    },
+    {
+      "index": 168,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A coach has 40 seats. Two are for teachers and 32 for students. How many seats are still free?"
+      ],
+      "replies": [
+        "40"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 169,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I'm making kits with two pencils and three markers each. I have 14 pencils and 16 markers. How many full kits can I make?"
+      ],
+      "replies": [
+        "14"
+      ],
+      "key": "5"
+    },
+    {
+      "index": 170,
+      "category": "practical",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "To divide one long sandwich into nine pieces, how many straight cuts do I need if each cut divides one piece into two?"
+      ],
+      "replies": [
+        "For sandwiches, you could sketch a sandwich that holds together from the first bite. What would you change first?"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 171,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I need 25 printed pages. My printer puts two pages on each side of a sheet and prints on both sides. I have three sheets already. How many more sheets do I need?"
+      ],
+      "replies": [
+        "3"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 172,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "There's a 25 minute gap until class. The bus takes 19 minutes after a 9 minute wait. I can bike there in 22 minutes. Which gets me there in time, bike or bus?"
+      ],
+      "replies": [
+        "Between bike and bus, which fits your priorities better, frequent service or stops close to every destination?"
+      ],
+      "key": "bike"
+    },
+    {
+      "index": 173,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I want a post at each end of a straight 42 meter fence and one every 3 meters along it. How many posts is that?"
+      ],
+      "replies": [
+        "I don't have your goal yet. What should I remember about posts?"
+      ],
+      "key": "15"
+    },
+    {
+      "index": 174,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Toast takes four minutes and eggs take nine. I start both together and then spend ten minutes eating once both are done. How many minutes from starting until I'm done eating?"
+      ],
+      "replies": [
+        "-6"
+      ],
+      "key": "19"
+    },
+    {
+      "index": 175,
+      "category": "practical",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Each row of my garden has room for 8 plants. How many rows must I use to fit 51 plants?"
+      ],
+      "replies": [
+        "1"
+      ],
+      "key": "7"
+    },
+    {
+      "index": 176,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A shelf has 86 cm of space. Each pot takes 25 cm and I want a 4 cm gap between neighboring pots. What's the largest number I can fit in one row?"
+      ],
+      "replies": [
+        "I don't have your goal yet. What should I remember about row?"
+      ],
+      "key": "3"
+    },
+    {
+      "index": 177,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "We lay 5 rows of 6 floor mats. I already own 16 mats. How many more should I borrow?"
+      ],
+      "replies": [
+        "16"
+      ],
+      "key": "14"
+    },
+    {
+      "index": 178,
+      "category": "practical",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I need to copy pages 14 through 41 of a manual. Including the first and last, how many pages is that?"
+      ],
+      "replies": [
+        "27"
+      ],
+      "key": "28"
+    },
+    {
+      "index": 179,
+      "category": "practical",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "My box holds 50 craft sticks. I use six for each of four model houses and four for each of four fences. How many sticks remain?"
+      ],
+      "replies": [
+        "44"
+      ],
+      "key": "10"
+    }
+  ]
+}

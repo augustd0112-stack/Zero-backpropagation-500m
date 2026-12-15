@@ -1,0 +1,26 @@
+{
+  "model": "Offline  \u00b7  5,733,969 parameters",
+  "turns": [
+    [
+      "Hi, my name is Wrenley.",
+      "Hi, Wrenley! How is your day going?"
+    ],
+    [
+      "I like taking photos.",
+      "What draws you to taking photos, the light or the moment you capture?"
+    ],
+    [
+      "the first one",
+      "Let's focus on the light. One possibility is that a change in viewpoint can lead to a different story about the same place."
+    ],
+    [
+      "what is my name?",
+      "You asked me to call you Wrenley."
+    ],
+    [
+      "What is 87 + 6?",
+      "93"
+    ]
+  ],
+  "after_reset": "I don't know your name yet. What should I call you?"
+}

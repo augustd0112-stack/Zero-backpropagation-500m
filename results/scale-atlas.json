@@ -1,0 +1,142 @@
+[
+  {
+    "task": "shuffled proof",
+    "depth": 16,
+    "edges": 29,
+    "tokens": 120,
+    "expected": "yes",
+    "answer": "yes",
+    "correct": true,
+    "seconds": 0.16462859999592183
+  },
+  {
+    "task": "shuffled proof",
+    "depth": 48,
+    "edges": 61,
+    "tokens": 248,
+    "expected": "yes",
+    "answer": "yes",
+    "correct": true,
+    "seconds": 0.35097310000128346
+  },
+  {
+    "task": "shuffled proof",
+    "depth": 100,
+    "edges": 113,
+    "tokens": 456,
+    "expected": "yes",
+    "answer": "yes",
+    "correct": true,
+    "seconds": 0.6421843999996781
+  },
+  {
+    "task": "shuffled proof",
+    "depth": 250,
+    "edges": 263,
+    "tokens": 1056,
+    "expected": "yes",
+    "answer": "yes",
+    "correct": true,
+    "seconds": 1.4611044000048423
+  },
+  {
+    "task": "shuffled proof",
+    "depth": 490,
+    "edges": 503,
+    "tokens": 2016,
+    "expected": "yes",
+    "answer": "yes",
+    "correct": true,
+    "seconds": 2.8092261999991024
+  },
+  {
+    "task": "cyclic planning",
+    "depth": 8,
+    "edges": 24,
+    "tokens": 126,
+    "expected": "itemgv itemob itemsm itemny itemsq itempd itemtg itemqz itemff",
+    "answer": "itemgv itemob itemsm itemny itemsq itempd itemtg itemqz itemff",
+    "correct": true,
+    "seconds": 0.16751079999812646
+  },
+  {
+    "task": "cyclic planning",
+    "depth": 24,
+    "edges": 72,
+    "tokens": 366,
+    "expected": "itemwa itemsi itemcp itemtj itemvt itemnw itemeg itemjc itemwk itemgy itemgp itempq itemgo itemlp itemeu itemsp itemxa itemgf itemhc itemhn itemit itemwf itemrr itemlu itemhj",
+    "answer": "itemwa itemsi itemcp itemtj itemvt itemnw itemeg itemjc itemwk itemgy itemgp itempq itemgo itemlp itemeu itemsp itemxa itemgf itemhc itemhn itemit itemwf itemrr itemlu itemhj",
+    "correct": true,
+    "seconds": 0.4003718999956618
+  },
+  {
+    "task": "cyclic planning",
+    "depth": 48,
+    "edges": 144,
+    "tokens": 726,
+    "expected": "itemho itemmv itemhx itemwd itemju itemgz itemlk itemvs itemuz itemem itemvq itembv itemmp itempk itemey itemvr itemvj itemhf itemou itemnf itemqa itemsg itemjw itemnk itemrj itemef itempd itemtt itemit itemrf itemjs itemiz itemge itemvx itemez itemrr itemrw itemoo itemep itemkm itemln itemuk itemiu itemfy itemrg itemtb itemnn itemaa itemwq",
+    "answer": "itemho itemmv itemhx itemwd itemju itemgz itemlk itemvs itemuz itemem itemvq itembv itemmp itempk itemey itemvr itemvj itemhf itemou itemnf itemqa itemsg itemjw itemnk itemrj itemef itempd itemtt itemit itemrf itemjs itemiz itemge itemvx itemez itemrr itemrw itemoo itemep itemkm itemln itemuk itemiu itemfy itemrg itemtb itemnn itemaa itemwq",
+    "correct": true,
+    "seconds": 0.7703228000027593
+  },
+  {
+    "task": "cyclic planning",
+    "depth": 64,
+    "edges": 192,
+    "tokens": 966,
+    "expected": "itemce itemid itempi itemes itemew itemnj itemec itembu itemjy itemvw itemnm itemtt itemse itemuh itemux itemwv itemhw itemjj itemms itempt itemna itemgs itemto itemhp itemlt itemjw itemlf itemcv itemst itemup itemil itemof itemvs itemwj itembl itemgy itemmd itemhc itemcz itemtm itemhu itemrq itembv itembh itemjm itemtq itemfp itembn itemsm itemfk itemqv itemwt itemkw itemtr itemnr itemot itemgt itemcd itemtx itemsa itemmb itemvi itemeu itemtf itemie",
+    "answer": "itemce itemid itempi itemes itemew itemnj itemec itembu itemjy itemvw itemnm itemtt itemse itemuh itemux itemwv itemhw itemjj itemms itempt itemna itemgs itemto itemhp itemlt itemjw itemlf itemcv itemst itemup itemil itemof itemvs itemwj itembl itemgy itemmd itemhc itemcz itemtm itemhu itemrq itembv itembh itemjm itemtq itemfp itembn itemsm itemfk itemqv itemwt itemkw itemtr itemnr itemot itemgt itemcd itemtx itemsa itemmb itemvi itemeu itemtf itemie",
+    "correct": true,
+    "seconds": 0.99392120000266
+  },
+  {
+    "task": "cyclic planning",
+    "depth": 65,
+    "edges": 195,
+    "tokens": 981,
+    "expected": "itemup itemvn itemgu itemna itemdc itemtv itemji itemnz itemph itemuq itemra itemcx itemlj itemre itemlr itemvq itemvv itemwy itemic itemgn itemau itemhe itempy itemfn itemlx itemta itemib itemlv itemgf itemsa itempp itemnc itemah itembf itemco itemak itemqw itemri itemly itemim itemve itemnu itemee itemej itemdv itemcn itemcu itemrs itemld itemtf itemot itemfi itemoa itemtz itembw itemsi itemvk itemho itemmb itemns itemvg itemhg itempk itemil itemjn itembq",
+    "answer": "unknown",
+    "correct": false,
+    "seconds": 0.9977295999997295
+  },
+  {
+    "task": "two query turns",
+    "depth": 1,
+    "edges": 48,
+    "tokens": 205,
+    "expected": "purple",
+    "answer": "purple",
+    "correct": true,
+    "seconds": 0.16414090000034776
+  },
+  {
+    "task": "two query turns",
+    "depth": 1,
+    "edges": 160,
+    "tokens": 653,
+    "expected": "purple",
+    "answer": "purple",
+    "correct": true,
+    "seconds": 0.39205930000025546
+  },
+  {
+    "task": "two query turns",
+    "depth": 1,
+    "edges": 384,
+    "tokens": 1549,
+    "expected": "purple",
+    "answer": "purple",
+    "correct": true,
+    "seconds": 0.8518288999985089
+  },
+  {
+    "task": "two query turns",
+    "depth": 1,
+    "edges": 576,
+    "tokens": 2317,
+    "expected": "purple",
+    "answer": "purple",
+    "correct": true,
+    "seconds": 1.297139900001639
+  }
+]

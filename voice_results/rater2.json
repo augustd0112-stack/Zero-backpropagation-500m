@@ -1,0 +1,346 @@
+{
+  "sha256": "d341c215b1c64d96499262c6979bf7178ab5b488b86ad7958d3ee6f879226809",
+  "rubric": "Score each reply in its dialogue context. 0 = unrelated, incoherent or a serious misreading. 1 = broadly plausible but generic, weakly related or awkward. 2 = meaningfully responsive, natural and appropriate in context. Prefer the stronger conversation overall, accounting for repetition and lost context.",
+  "dialogues": [
+    {
+      "id": "D01",
+      "A": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A asks about the good morning. Both mistake a reflection on kindness for a request about comedy."
+    },
+    {
+      "id": "D02",
+      "A": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A stays with the sweater and other projects longer. Neither answers the choice about finishing."
+    },
+    {
+      "id": "D03",
+      "A": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A follows the correction about the mango sauce and remembers the dad. B switches to programming."
+    },
+    {
+      "id": "D04",
+      "A": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A at least follows the ride home. Both miss why the pebble might be special."
+    },
+    {
+      "id": "D05",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "pick": "B",
+      "why": "B invites the speaker to talk about missing the sister. Both misread personal space as astronomy."
+    },
+    {
+      "id": "D06",
+      "A": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "Both ask a good follow-up about disliking open endings. A also picks up on the ambivalence."
+    },
+    {
+      "id": "D07",
+      "A": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A keeps the story going with generic prompts. B repeats a tangent about a familiar room."
+    },
+    {
+      "id": "D08",
+      "A": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A follows the lunch story loosely despite getting the timing wrong. B keeps changing subjects."
+    },
+    {
+      "id": "D09",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "pick": "A",
+      "why": "A asks about the walk and follows the discovery. B loses the setting entirely before chess comes up."
+    },
+    {
+      "id": "D10",
+      "A": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A asks naturally how the speaker got around the forgotten word. B repeatedly returns to generic family topics."
+    },
+    {
+      "id": "D11",
+      "A": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "pick": "A",
+      "why": "A asks about the miniature laundromat. B recognizes the space limit but loses the scene."
+    },
+    {
+      "id": "D12",
+      "A": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A invites more about the fair. B misunderstands the event as a question about fairness."
+    },
+    {
+      "id": "D13",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B gives the speaker room to tell the mystery and acknowledges the doubts. A focuses on piano technique."
+    },
+    {
+      "id": "D14",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A opens with a usable follow-up. Both ignore the explicit request to skip advice."
+    },
+    {
+      "id": "D15",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pick": "B",
+      "why": "B loosely tracks the finds, roommate and memories. A treats cleaning as a prototype and then changes topics."
+    },
+    {
+      "id": "D16",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "pick": "B",
+      "why": "B invites more detail about fog and its appeal. A diverts to routines. Both miss the direct weather question."
+    },
+    {
+      "id": "D17",
+      "A": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A follows the friends and plants with awkward questions. B repeats an unrelated point about traditions."
+    },
+    {
+      "id": "D18",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks how the habit started and returns to the older scraps. A drifts into fiction."
+    },
+    {
+      "id": "D19",
+      "A": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "pick": "A",
+      "why": "A tracks the switch to a live performance. B garbles who the friend is. Both acknowledge the nerves."
+    },
+    {
+      "id": "D20",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks about the seating and how the win felt. A sticks to cooking after the kitchen is mentioned."
+    }
+  ]
+}

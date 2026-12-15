@@ -1,0 +1,1390 @@
+{
+  "counts": {
+    "seed": 35,
+    "math": 6,
+    "induction": 2,
+    "ledger": 1,
+    "syntax": 164,
+    "order": 3,
+    "logic": 16,
+    "proof": 1,
+    "comparison": 14,
+    "route": 14,
+    "location": 14,
+    "memory": 3,
+    "composition": 4,
+    "knowledge": 5,
+    "fallback": 1
+  },
+  "errors": [
+    {
+      "category": "math",
+      "prompt": "7 * (-5+3) - 4/2",
+      "expected": "-16",
+      "actual": "unknown"
+    },
+    {
+      "category": "math",
+      "prompt": "Is 25 >= 7 * 4?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "math",
+      "prompt": "solve 4x + 5 = 17",
+      "expected": "3",
+      "actual": "unknown"
+    },
+    {
+      "category": "math",
+      "prompt": "3/0",
+      "expected": "error",
+      "actual": "unknown"
+    },
+    {
+      "category": "math",
+      "prompt": "3 * (15 + 7",
+      "expected": "error",
+      "actual": "unknown"
+    },
+    {
+      "category": "induction",
+      "prompt": "what comes next: 1, 4, 9, 16, 25?",
+      "expected": "36",
+      "actual": "unknown"
+    },
+    {
+      "category": "induction",
+      "prompt": "next: 81, 27, 9, 3",
+      "expected": "1",
+      "actual": "unknown"
+    },
+    {
+      "category": "ledger",
+      "prompt": "Zia has 9 tickets. Kit has 4 tickets. Zia gives Kit 3 tickets. How many tickets does Kit have?",
+      "expected": "7",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive past: They chase the mouse.",
+      "expected": "the mouse was chased by them",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "future negative: he built a cart",
+      "expected": "he will not build a cart",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "question: Mira eats the apple",
+      "expected": "does mira eat the apple",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "correct: The boys is tired.",
+      "expected": "the boys are tired",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the book was written by her",
+      "expected": "she wrote the book",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "pluralize: the mouse",
+      "expected": "the mice",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "patient: Ada built a raft",
+      "expected": "a raft",
+      "actual": "unknown"
+    },
+    {
+      "category": "order",
+      "prompt": "sort: 2 -4 1 10",
+      "expected": "-4 1 2 10",
+      "actual": "unknown"
+    },
+    {
+      "category": "order",
+      "prompt": "reverse: over the moon",
+      "expected": "moon the over",
+      "actual": "unknown"
+    },
+    {
+      "category": "order",
+      "prompt": "range: 44 10 -1 8",
+      "expected": "45",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "Em is a bird. All birds are animals. Is Em an animal?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "Em is a bird. No birds are fish. Is Em a fish?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "Joe is small. Joe is happy. If something is happy and small then it is glad. Is Joe glad?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "proof",
+      "prompt": "Avo is blue. Blue implies small. Small implies bright. Why is Avo bright?",
+      "expected": "avo is blue. blue implies small. small implies bright. therefore avo is bright.",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "Tao is taller than Ivy. Ivy is taller than Viv. Is Viv shorter than Tao?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "Meg is older than Kim. Kim is older than Sam. Who is younger, Meg or Sam?",
+      "expected": "sam",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "Q -> R. R -> S. S -> X. X -> Q. Q -> S. Path from Q to X?",
+      "expected": "q s x",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "S -> R. Path from S to S?",
+      "expected": "s",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "The pen is in a box. The box is in the shed. Where is the pen?",
+      "expected": "shed",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "Rem went to Dover. She moved to Vienna. Where is Rem?",
+      "expected": "vienna",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "Paul took the ring. Paul went to Athens. Where is the ring?",
+      "expected": "athens",
+      "actual": "unknown"
+    },
+    {
+      "category": "memory",
+      "prompt": "Ada has a book. Ada gave the book to Mei. Who has the book?",
+      "expected": "mei",
+      "actual": "unknown"
+    },
+    {
+      "category": "memory",
+      "prompt": "The cup is blue. The cup is now green. What color is the cup?",
+      "expected": "green",
+      "actual": "unknown"
+    },
+    {
+      "category": "memory",
+      "prompt": "Bea is red. What color is Bea? Kay is blue. What color is Bea?",
+      "expected": "red",
+      "actual": "unknown"
+    },
+    {
+      "category": "composition",
+      "prompt": "Liv is the parent of Mel. Mel is the parent of Vi. Who is the grandparent of Vi?",
+      "expected": "liv",
+      "actual": "unknown"
+    },
+    {
+      "category": "composition",
+      "prompt": "The disk is blue. Ben has the disk. Who owns the blue object?",
+      "expected": "ben",
+      "actual": "unknown"
+    },
+    {
+      "category": "composition",
+      "prompt": "Ava owns key. Key is purple. What color is the object that Ava owns?",
+      "expected": "purple",
+      "actual": "unknown"
+    },
+    {
+      "category": "composition",
+      "prompt": "Eva lives in Rome. Rome is in Italy. What is the capital of the country where Eva lives?",
+      "expected": "rome",
+      "actual": "unknown"
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What is the symbol for potassium?",
+      "expected": "k",
+      "actual": "unknown"
+    },
+    {
+      "category": "knowledge",
+      "prompt": "Which element has atomic number 11?",
+      "expected": "sodium",
+      "actual": "unknown"
+    },
+    {
+      "category": "knowledge",
+      "prompt": "Is Athens the capital of Japan?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "knowledge",
+      "prompt": "Which country has Tokyo as capital?",
+      "expected": "japan",
+      "actual": "unknown"
+    },
+    {
+      "category": "knowledge",
+      "prompt": "What continent is Paris located in?",
+      "expected": "europe",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "past: the hidden owl flies",
+      "expected": "the hidden owl flew",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "present: i was here",
+      "expected": "i am here",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "present: you were careful",
+      "expected": "you are careful",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "present: my neighbors went home",
+      "expected": "my neighbors go home",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "past: the girl who loves dogs goes home",
+      "expected": "the girl who loves dogs went home",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "future: we bought blue balloons",
+      "expected": "we will buy blue balloons",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: the teacher rewards the children",
+      "expected": "the children are rewarded by the teacher",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "make this sentence passive: a big cat chased us.",
+      "expected": "we were chased by a big cat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "past passive: milo sees her",
+      "expected": "she was seen by milo",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the new plan was made by me",
+      "expected": "i made the new plan",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: we will have finished the puzzle",
+      "expected": "the puzzle will have been finished by us",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: i was being followed by them",
+      "expected": "they were following me",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "negate: i am very happy",
+      "expected": "i am not very happy",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "negate: he didn't tell me",
+      "expected": "he told me",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "negative: she can sing",
+      "expected": "she cannot sing",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "positive: he won't eat the cake",
+      "expected": "he will eat the cake",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "question: we're looking at them",
+      "expected": "are we looking at them",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "question: she has seen the moon",
+      "expected": "has she seen the moon",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "question: she has a little kitten",
+      "expected": "does she have a little kitten",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "question: he's been sleeping",
+      "expected": "has he been sleeping",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "past question: he sings",
+      "expected": "did he sing",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "perfect: they swim",
+      "expected": "they have swum",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "progressive: he swims",
+      "expected": "he is swimming",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "simple: my friend has been waiting",
+      "expected": "my friend waits",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "future negative perfect: she walks",
+      "expected": "she will not have walked",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "negative passive question: she carried a box",
+      "expected": "was a box not carried by her",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active statement: was he helped by us?",
+      "expected": "we helped him",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "statement: does a lion sleep?",
+      "expected": "a lion sleeps",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "declarative: is the baby asleep?",
+      "expected": "the baby is asleep",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "ask who: many students enjoy singing",
+      "expected": "who enjoys singing",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "ask when: the train arrived yesterday",
+      "expected": "when did the train arrive",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "ask where: they are standing on a bridge",
+      "expected": "where are they standing",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "ask what: she has built a machine",
+      "expected": "what has she built",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "ask whom: mike likes her",
+      "expected": "whom does mike like",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "correct: the horse near the cars run",
+      "expected": "the horse near the cars runs",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "correct: the dogs near the door sleeps",
+      "expected": "the dogs near the door sleep",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "correct: he have a orange",
+      "expected": "he has an orange",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "correct: he has went home",
+      "expected": "he has gone home",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "correct: this children is happy",
+      "expected": "these children are happy",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "correct: those child eat an banana",
+      "expected": "that child eats a banana",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "pluralize: a new story",
+      "expected": "new stories",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "pluralize: the baby cries",
+      "expected": "the babies cry",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "singularize: these mice are hungry",
+      "expected": "this mouse is hungry",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "subject: a box was moved by the child",
+      "expected": "a box",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "object: a child threw a ball",
+      "expected": "a ball",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "agent: a box was moved by the child",
+      "expected": "the child",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "patient: a box was moved by the child",
+      "expected": "a box",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "extract the agent: a child threw a ball",
+      "expected": "a child",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "identify the verb: xyla has been making music",
+      "expected": "make",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoa draws the green boat",
+      "expected": "the green boat is drawn by qornoa",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is drawn by qornoa",
+      "expected": "qornoa draws the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoa fixes the green boat",
+      "expected": "the green boat is fixed by qornoa",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is fixed by qornoa",
+      "expected": "qornoa fixes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoa takes the green boat",
+      "expected": "the green boat is taken by qornoa",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is taken by qornoa",
+      "expected": "qornoa takes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornob draws the green boats",
+      "expected": "the green boats are drawn by qornob",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are drawn by qornob",
+      "expected": "qornob draws the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornob fixes the green boats",
+      "expected": "the green boats are fixed by qornob",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are fixed by qornob",
+      "expected": "qornob fixes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornob takes the green boats",
+      "expected": "the green boats are taken by qornob",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are taken by qornob",
+      "expected": "qornob takes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoc draws the green boat",
+      "expected": "the green boat is drawn by qornoc",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is drawn by qornoc",
+      "expected": "qornoc draws the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoc fixes the green boat",
+      "expected": "the green boat is fixed by qornoc",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is fixed by qornoc",
+      "expected": "qornoc fixes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoc takes the green boat",
+      "expected": "the green boat is taken by qornoc",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is taken by qornoc",
+      "expected": "qornoc takes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornod draws the green boats",
+      "expected": "the green boats are drawn by qornod",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are drawn by qornod",
+      "expected": "qornod draws the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornod fixes the green boats",
+      "expected": "the green boats are fixed by qornod",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are fixed by qornod",
+      "expected": "qornod fixes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornod takes the green boats",
+      "expected": "the green boats are taken by qornod",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are taken by qornod",
+      "expected": "qornod takes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoe draws the green boat",
+      "expected": "the green boat is drawn by qornoe",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is drawn by qornoe",
+      "expected": "qornoe draws the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoe fixes the green boat",
+      "expected": "the green boat is fixed by qornoe",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is fixed by qornoe",
+      "expected": "qornoe fixes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoe takes the green boat",
+      "expected": "the green boat is taken by qornoe",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is taken by qornoe",
+      "expected": "qornoe takes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornof draws the green boats",
+      "expected": "the green boats are drawn by qornof",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are drawn by qornof",
+      "expected": "qornof draws the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornof fixes the green boats",
+      "expected": "the green boats are fixed by qornof",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are fixed by qornof",
+      "expected": "qornof fixes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornof takes the green boats",
+      "expected": "the green boats are taken by qornof",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are taken by qornof",
+      "expected": "qornof takes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornog draws the green boat",
+      "expected": "the green boat is drawn by qornog",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is drawn by qornog",
+      "expected": "qornog draws the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornog fixes the green boat",
+      "expected": "the green boat is fixed by qornog",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is fixed by qornog",
+      "expected": "qornog fixes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornog takes the green boat",
+      "expected": "the green boat is taken by qornog",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is taken by qornog",
+      "expected": "qornog takes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoh draws the green boats",
+      "expected": "the green boats are drawn by qornoh",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are drawn by qornoh",
+      "expected": "qornoh draws the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoh fixes the green boats",
+      "expected": "the green boats are fixed by qornoh",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are fixed by qornoh",
+      "expected": "qornoh fixes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoh takes the green boats",
+      "expected": "the green boats are taken by qornoh",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are taken by qornoh",
+      "expected": "qornoh takes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoi draws the green boat",
+      "expected": "the green boat is drawn by qornoi",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is drawn by qornoi",
+      "expected": "qornoi draws the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoi fixes the green boat",
+      "expected": "the green boat is fixed by qornoi",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is fixed by qornoi",
+      "expected": "qornoi fixes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoi takes the green boat",
+      "expected": "the green boat is taken by qornoi",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is taken by qornoi",
+      "expected": "qornoi takes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoj draws the green boats",
+      "expected": "the green boats are drawn by qornoj",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are drawn by qornoj",
+      "expected": "qornoj draws the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoj fixes the green boats",
+      "expected": "the green boats are fixed by qornoj",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are fixed by qornoj",
+      "expected": "qornoj fixes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoj takes the green boats",
+      "expected": "the green boats are taken by qornoj",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are taken by qornoj",
+      "expected": "qornoj takes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornok draws the green boat",
+      "expected": "the green boat is drawn by qornok",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is drawn by qornok",
+      "expected": "qornok draws the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornok fixes the green boat",
+      "expected": "the green boat is fixed by qornok",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is fixed by qornok",
+      "expected": "qornok fixes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornok takes the green boat",
+      "expected": "the green boat is taken by qornok",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is taken by qornok",
+      "expected": "qornok takes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornol draws the green boats",
+      "expected": "the green boats are drawn by qornol",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are drawn by qornol",
+      "expected": "qornol draws the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornol fixes the green boats",
+      "expected": "the green boats are fixed by qornol",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are fixed by qornol",
+      "expected": "qornol fixes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornol takes the green boats",
+      "expected": "the green boats are taken by qornol",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are taken by qornol",
+      "expected": "qornol takes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornom draws the green boat",
+      "expected": "the green boat is drawn by qornom",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is drawn by qornom",
+      "expected": "qornom draws the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornom fixes the green boat",
+      "expected": "the green boat is fixed by qornom",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is fixed by qornom",
+      "expected": "qornom fixes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornom takes the green boat",
+      "expected": "the green boat is taken by qornom",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is taken by qornom",
+      "expected": "qornom takes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornon draws the green boats",
+      "expected": "the green boats are drawn by qornon",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are drawn by qornon",
+      "expected": "qornon draws the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornon fixes the green boats",
+      "expected": "the green boats are fixed by qornon",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are fixed by qornon",
+      "expected": "qornon fixes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornon takes the green boats",
+      "expected": "the green boats are taken by qornon",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are taken by qornon",
+      "expected": "qornon takes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoo draws the green boat",
+      "expected": "the green boat is drawn by qornoo",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is drawn by qornoo",
+      "expected": "qornoo draws the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoo fixes the green boat",
+      "expected": "the green boat is fixed by qornoo",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is fixed by qornoo",
+      "expected": "qornoo fixes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornoo takes the green boat",
+      "expected": "the green boat is taken by qornoo",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boat is taken by qornoo",
+      "expected": "qornoo takes the green boat",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornop draws the green boats",
+      "expected": "the green boats are drawn by qornop",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are drawn by qornop",
+      "expected": "qornop draws the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornop fixes the green boats",
+      "expected": "the green boats are fixed by qornop",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are fixed by qornop",
+      "expected": "qornop fixes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "passive: qornop takes the green boats",
+      "expected": "the green boats are taken by qornop",
+      "actual": "unknown"
+    },
+    {
+      "category": "syntax",
+      "prompt": "active: the green boats are taken by qornop",
+      "expected": "qornop takes the green boats",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "A is in B. B is in C. Where is A?",
+      "expected": "c",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "A connects to B. B connects to C. Path from A to C?",
+      "expected": "a b c",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodesk connects to nodeeb. Path from nodesk to nodeeb?",
+      "expected": "nodesk nodeeb",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodesk implies nodeeb. Is nodesk nodeeb?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodesk is taller than nodeeb. Is nodeeb taller than nodesk?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodesk is in nodeeb. Where is nodesk?",
+      "expected": "nodeeb",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodegl connects to nodeiw. nodenc connects to nodegl. Path from nodenc to nodeiw?",
+      "expected": "nodenc nodegl nodeiw",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodegl implies nodeiw. nodenc implies nodegl. Is nodenc nodeiw?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodegl is taller than nodeiw. nodenc is taller than nodegl. Is nodeiw taller than nodenc?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodenc is in nodegl. nodegl is in nodeiw. Where is nodenc?",
+      "expected": "nodeiw",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodeja connects to nodefj. nodedl connects to nodeja. nodefj connects to nodeli. Path from nodedl to nodeli?",
+      "expected": "nodedl nodeja nodefj nodeli",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodeja implies nodefj. nodefj implies nodeli. nodedl implies nodeja. Is nodedl nodeli?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodefj is taller than nodeli. nodeja is taller than nodefj. nodedl is taller than nodeja. Is nodeli taller than nodedl?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodefj is in nodeli. nodeja is in nodefj. nodedl is in nodeja. Where is nodedl?",
+      "expected": "nodeli",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodept connects to nodefl. nodemn connects to nodeop. nodeer connects to nodemn. nodeop connects to nodept. Path from nodeer to nodefl?",
+      "expected": "nodeer nodemn nodeop nodept nodefl",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodemn implies nodeop. nodeer implies nodemn. nodept implies nodefl. nodeop implies nodept. Is nodeer nodefl?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodeer is taller than nodemn. nodemn is taller than nodeop. nodeop is taller than nodept. nodept is taller than nodefl. Is nodefl taller than nodeer?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodeop is in nodept. nodemn is in nodeop. nodept is in nodefl. nodeer is in nodemn. Where is nodeer?",
+      "expected": "nodefl",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodect connects to nodehq. nodegq connects to nodegp. nodebl connects to nodect. nodeeb connects to noderu. nodehq connects to nodekv. nodeno connects to nodegq. noderu connects to nodeno. nodegp connects to nodebl. Path from nodeeb to nodekv?",
+      "expected": "nodeeb noderu nodeno nodegq nodegp nodebl nodect nodehq nodekv",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodect implies nodehq. noderu implies nodeno. nodeno implies nodegq. nodehq implies nodekv. nodegp implies nodebl. nodeeb implies noderu. nodebl implies nodect. nodegq implies nodegp. Is nodeeb nodekv?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodegp is taller than nodebl. nodebl is taller than nodect. noderu is taller than nodeno. nodeeb is taller than noderu. nodeno is taller than nodegq. nodect is taller than nodehq. nodehq is taller than nodekv. nodegq is taller than nodegp. Is nodekv taller than nodeeb?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodehq is in nodekv. nodebl is in nodect. noderu is in nodeno. nodegq is in nodegp. nodegp is in nodebl. nodect is in nodehq. nodeeb is in noderu. nodeno is in nodegq. Where is nodeeb?",
+      "expected": "nodekv",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodeip connects to nodeea. nodeoe connects to nodeop. nodeiy connects to nodedh. nodejg connects to nodejp. nodeea connects to nodefq. nodejp connects to nodeip. nodeop connects to nodemx. nodedh connects to nodeqp. nodefm connects to nodeey. nodemx connects to nodejg. nodeey connects to nodecn. nodeqp connects to nodefm. nodecn connects to nodeoe. Path from nodeiy to nodefq?",
+      "expected": "nodeiy nodedh nodeqp nodefm nodeey nodecn nodeoe nodeop nodemx nodejg nodejp nodeip nodeea nodefq",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodecn implies nodeoe. nodeip implies nodeea. nodeea implies nodefq. nodeoe implies nodeop. nodeey implies nodecn. nodeqp implies nodefm. nodefm implies nodeey. nodejp implies nodeip. nodeop implies nodemx. nodedh implies nodeqp. nodeiy implies nodedh. nodejg implies nodejp. nodemx implies nodejg. Is nodeiy nodefq?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodejp is taller than nodeip. nodeip is taller than nodeea. nodecn is taller than nodeoe. nodeiy is taller than nodedh. nodeea is taller than nodefq. nodeoe is taller than nodeop. nodefm is taller than nodeey. nodeey is taller than nodecn. nodemx is taller than nodejg. nodedh is taller than nodeqp. nodejg is taller than nodejp. nodeqp is taller than nodefm. nodeop is taller than nodemx. Is nodefq taller than nodeiy?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodemx is in nodejg. nodedh is in nodeqp. nodeea is in nodefq. nodejp is in nodeip. nodeip is in nodeea. nodeop is in nodemx. nodeoe is in nodeop. nodeqp is in nodefm. nodecn is in nodeoe. nodefm is in nodeey. nodejg is in nodejp. nodeiy is in nodedh. nodeey is in nodecn. Where is nodeiy?",
+      "expected": "nodefq",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodeoz connects to nodere. nodeja connects to nodefc. nodere connects to nodebw. nodemf connects to nodeoz. nodecu connects to nodecx. nodeor connects to nodekl. nodetf connects to nodebq. nodebj connects to nodemf. nodery connects to nodeja. nodemd connects to nodehv. nodejj connects to nodedg. nodesz connects to nodemd. nodecx connects to nodeor. nodebw connects to nodecu. nodebq connects to nodeby. nodefc connects to nodebj. nodegu connects to nodery. nodeby connects to nodegu. nodedg connects to nodesz. nodehv connects to nodetf. Path from nodejj to nodekl?",
+      "expected": "nodejj nodedg nodesz nodemd nodehv nodetf nodebq nodeby nodegu nodery nodeja nodefc nodebj nodemf nodeoz nodere nodebw nodecu nodecx nodeor nodekl",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodefc implies nodebj. nodehv implies nodetf. nodebq implies nodeby. nodetf implies nodebq. nodeor implies nodekl. nodeja implies nodefc. nodeoz implies nodere. nodedg implies nodesz. nodemd implies nodehv. nodebj implies nodemf. nodeby implies nodegu. nodemf implies nodeoz. nodere implies nodebw. nodejj implies nodedg. nodebw implies nodecu. nodecu implies nodecx. nodegu implies nodery. nodesz implies nodemd. nodery implies nodeja. nodecx implies nodeor. Is nodejj nodekl?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodedg is taller than nodesz. nodecx is taller than nodeor. nodebq is taller than nodeby. nodehv is taller than nodetf. nodejj is taller than nodedg. nodere is taller than nodebw. nodeor is taller than nodekl. nodeby is taller than nodegu. nodegu is taller than nodery. nodesz is taller than nodemd. nodecu is taller than nodecx. nodebj is taller than nodemf. nodefc is taller than nodebj. nodebw is taller than nodecu. nodetf is taller than nodebq. nodemf is taller than nodeoz. nodeja is taller than nodefc. nodery is taller than nodeja. nodeoz is taller than nodere. nodemd is taller than nodehv. Is nodekl taller than nodejj?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodeja is in nodefc. nodecu is in nodecx. nodegu is in nodery. nodeoz is in nodere. nodesz is in nodemd. nodery is in nodeja. nodebj is in nodemf. nodefc is in nodebj. nodebq is in nodeby. nodehv is in nodetf. nodeby is in nodegu. nodetf is in nodebq. nodejj is in nodedg. nodemd is in nodehv. nodemf is in nodeoz. nodeor is in nodekl. nodebw is in nodecu. nodedg is in nodesz. nodecx is in nodeor. nodere is in nodebw. Where is nodejj?",
+      "expected": "nodekl",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodeev connects to nodecf. nodece connects to nodedo. nodeoi connects to nodekw. nodebx connects to nodeoy. nodecf connects to nodeib. nodeaa connects to nodejz. nodeqq connects to nodejf. nodehf connects to nodebx. nodecv connects to nodeev. nodega connects to nodesz. nodebp connects to nodedf. nodeer connects to nodenx. nodejy connects to nodeoi. nodejz connects to nodece. nodekt connects to nodega. nodedf connects to nodekq. nodecw connects to nodejy. nodefp connects to nodekt. nodefc connects to nodefl. nodejf connects to nodehf. nodehk connects to nodecw. nodebl connects to nodeer. nodefl connects to nodeqq. nodesz connects to nodebp. nodekw connects to nodecv. nodeoy connects to nodebl. nodekq connects to nodenb. nodecc connects to nodeaa. nodenb connects to nodecc. nodeib connects to nodefc. nodedo connects to nodehk. Path from nodefp to nodenx?",
+      "expected": "nodefp nodekt nodega nodesz nodebp nodedf nodekq nodenb nodecc nodeaa nodejz nodece nodedo nodehk nodecw nodejy nodeoi nodekw nodecv nodeev nodecf nodeib nodefc nodefl nodeqq nodejf nodehf nodebx nodeoy nodebl nodeer nodenx",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodece implies nodedo. nodehk implies nodecw. nodehf implies nodebx. nodeev implies nodecf. nodeoi implies nodekw. nodecf implies nodeib. nodecc implies nodeaa. nodeqq implies nodejf. nodebl implies nodeer. nodeaa implies nodejz. nodefl implies nodeqq. nodejz implies nodece. nodega implies nodesz. nodekw implies nodecv. nodejy implies nodeoi. nodedf implies nodekq. nodejf implies nodehf. nodenb implies nodecc. nodebx implies nodeoy. nodebp implies nodedf. nodefc implies nodefl. nodekt implies nodega. nodecv implies nodeev. nodekq implies nodenb. nodeer implies nodenx. nodeoy implies nodebl. nodecw implies nodejy. nodesz implies nodebp. nodeib implies nodefc. nodefp implies nodekt. nodedo implies nodehk. Is nodefp nodenx?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodebx is taller than nodeoy. nodesz is taller than nodebp. nodeer is taller than nodenx. nodehf is taller than nodebx. nodefp is taller than nodekt. nodejy is taller than nodeoi. nodekq is taller than nodenb. nodebl is taller than nodeer. nodeoy is taller than nodebl. nodehk is taller than nodecw. nodedo is taller than nodehk. nodeaa is taller than nodejz. nodefc is taller than nodefl. nodeib is taller than nodefc. nodece is taller than nodedo. nodebp is taller than nodedf. nodedf is taller than nodekq. nodecf is taller than nodeib. nodecc is taller than nodeaa. nodekw is taller than nodecv. nodekt is taller than nodega. nodefl is taller than nodeqq. nodeqq is taller than nodejf. nodega is taller than nodesz. nodeoi is taller than nodekw. nodecv is taller than nodeev. nodejz is taller than nodece. nodejf is taller than nodehf. nodenb is taller than nodecc. nodecw is taller than nodejy. nodeev is taller than nodecf. Is nodenx taller than nodefp?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodeoy is in nodebl. nodejz is in nodece. nodekq is in nodenb. nodeaa is in nodejz. nodebp is in nodedf. nodecc is in nodeaa. nodenb is in nodecc. nodekt is in nodega. nodeib is in nodefc. nodehk is in nodecw. nodebx is in nodeoy. nodega is in nodesz. nodefp is in nodekt. nodejy is in nodeoi. nodedf is in nodekq. nodesz is in nodebp. nodecw is in nodejy. nodeer is in nodenx. nodecf is in nodeib. nodedo is in nodehk. nodeoi is in nodekw. nodece is in nodedo. nodejf is in nodehf. nodeev is in nodecf. nodebl is in nodeer. nodeqq is in nodejf. nodehf is in nodebx. nodekw is in nodecv. nodecv is in nodeev. nodefl is in nodeqq. nodefc is in nodefl. Where is nodefp?",
+      "expected": "nodenx",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "nodefw connects to nodecj. nodegh connects to nodeak. nodeef connects to nodeaj. nodefn connects to nodefg. nodefa connects to nodepj. noderf connects to nodebf. nodeqn connects to nodeej. nodegi connects to nodefz. nodenm connects to nodefa. nodefz connects to nodepy. nodejr connects to nodele. nodesw connects to nodenm. nodeqb connects to nodegi. nodeaj connects to nodegh. nodeei connects to nodegj. nodemb connects to nodesg. nodecp connects to nodeoq. nodedx connects to nodeef. nodefp connects to nodegu. nodegu connects to nodesw. nodele connects to noderf. nodelm connects to nodesj. nodejp connects to nodeji. nodeil connects to nodefn. nodepl connects to nodelm. nodejq connects to nodejp. nodesj connects to nodejq. nodebf connects to nodelp. nodeak connects to nodemb. nodepj connects to nodepl. nodegj connects to nodeeq. nodeeq connects to nodejr. nodecj connects to nodeqb. nodeju connects to nodecp. nodelp connects to nodefp. nodefg connects to nodedx. nodeji connects to nodefw. nodesg connects to nodeju. nodepy connects to nodeil. nodeej connects to nodeei. Path from nodeqn to nodeoq?",
+      "expected": "nodeqn nodeej nodeei nodegj nodeeq nodejr nodele noderf nodebf nodelp nodefp nodegu nodesw nodenm nodefa nodepj nodepl nodelm nodesj nodejq nodejp nodeji nodefw nodecj nodeqb nodegi nodefz nodepy nodeil nodefn nodefg nodedx nodeef nodeaj nodegh nodeak nodemb nodesg nodeju nodecp nodeoq",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodejp implies nodeji. nodepl implies nodelm. nodepj implies nodepl. nodelm implies nodesj. nodedx implies nodeef. nodeaj implies nodegh. nodefa implies nodepj. nodejq implies nodejp. nodegh implies nodeak. nodegj implies nodeeq. nodelp implies nodefp. nodepy implies nodeil. nodefz implies nodepy. nodefn implies nodefg. nodegu implies nodesw. nodeej implies nodeei. nodecp implies nodeoq. nodecj implies nodeqb. nodefg implies nodedx. noderf implies nodebf. nodeil implies nodefn. nodeju implies nodecp. nodesj implies nodejq. nodeeq implies nodejr. nodeqb implies nodegi. nodeji implies nodefw. nodebf implies nodelp. nodefw implies nodecj. nodesw implies nodenm. nodejr implies nodele. nodegi implies nodefz. nodemb implies nodesg. nodeak implies nodemb. nodefp implies nodegu. nodesg implies nodeju. nodeei implies nodegj. nodeef implies nodeaj. nodele implies noderf. nodeqn implies nodeej. nodenm implies nodefa. Is nodeqn nodeoq?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodeak is taller than nodemb. nodeil is taller than nodefn. nodecp is taller than nodeoq. nodeei is taller than nodegj. nodeju is taller than nodecp. nodegj is taller than nodeeq. nodejq is taller than nodejp. nodesw is taller than nodenm. nodefa is taller than nodepj. noderf is taller than nodebf. nodelm is taller than nodesj. nodefg is taller than nodedx. nodedx is taller than nodeef. nodegi is taller than nodefz. nodele is taller than noderf. nodelp is taller than nodefp. nodecj is taller than nodeqb. nodejr is taller than nodele. nodeji is taller than nodefw. nodeef is taller than nodeaj. nodepj is taller than nodepl. nodegu is taller than nodesw. nodepy is taller than nodeil. nodepl is taller than nodelm. nodenm is taller than nodefa. nodeqb is taller than nodegi. nodesg is taller than nodeju. nodesj is taller than nodejq. nodefp is taller than nodegu. nodeej is taller than nodeei. nodefz is taller than nodepy. nodemb is taller than nodesg. nodeqn is taller than nodeej. nodegh is taller than nodeak. nodeaj is taller than nodegh. nodefw is taller than nodecj. nodejp is taller than nodeji. nodebf is taller than nodelp. nodeeq is taller than nodejr. nodefn is taller than nodefg. Is nodeoq taller than nodeqn?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodecp is in nodeoq. nodele is in noderf. nodelp is in nodefp. nodeei is in nodegj. nodepl is in nodelm. nodecj is in nodeqb. nodelm is in nodesj. nodeqb is in nodegi. nodedx is in nodeef. nodeak is in nodemb. nodebf is in nodelp. nodesw is in nodenm. nodegh is in nodeak. nodejq is in nodejp. nodegj is in nodeeq. nodefp is in nodegu. nodeju is in nodecp. nodejr is in nodele. nodeji is in nodefw. nodefa is in nodepj. nodenm is in nodefa. nodeej is in nodeei. nodefn is in nodefg. nodemb is in nodesg. nodefz is in nodepy. nodepj is in nodepl. nodejp is in nodeji. nodepy is in nodeil. nodeeq is in nodejr. nodeqn is in nodeej. nodegu is in nodesw. nodegi is in nodefz. noderf is in nodebf. nodeef is in nodeaj. nodefw is in nodecj. nodesg is in nodeju. nodefg is in nodedx. nodeaj is in nodegh. nodeil is in nodefn. nodesj is in nodejq. Where is nodeqn?",
+      "expected": "nodeoq",
+      "actual": "unknown"
+    },
+    {
+      "category": "route",
+      "prompt": "noderb connects to nodefe. nodedb connects to nodegm. nodeow connects to nodens. nodesx connects to nodehe. nodecq connects to noderb. nodeco connects to nodegy. nodefe connects to nodeow. nodejz connects to nodesn. nodetb connects to nodead. nodeeb connects to nodeip. nodegy connects to nodefu. nodeas connects to nodegg. nodeip connects to nodemt. nodect connects to noderk. nodead connects to nodeco. nodeqd connects to nodeeo. nodeiz connects to nodesx. nodeok connects to nodeoe. nodehe connects to nodeau. nodedz connects to nodeem. nodeea connects to nodeji. nodesn connects to nodeoi. nodenf connects to nodejz. nodemo connects to nodeas. nodemx connects to nodemo. nodefu connects to nodemd. noderu connects to nodenf. nodeoi connects to nodeqz. nodegm connects to nodeqd. nodemf connects to nodeeb. nodeeo connects to nodecq. nodecf connects to nodect. nodeji connects to nodemx. nodeqz connects to nodetb. nodeac connects to nodedi. nodeau connects to noderu. nodefq connects to nodecf. nodemd connects to nodeac. nodemt connects to nodefi. nodens connects to nodeiz. nodedi connects to nodebd. nodegg connects to nodedb. nodeoe connects to nodefq. nodeca connects to nodeea. nodebd connects to nodemf. nodeem connects to nodeca. noderk connects to nodedz. Path from nodeok to nodefi?",
+      "expected": "nodeok nodeoe nodefq nodecf nodect noderk nodedz nodeem nodeca nodeea nodeji nodemx nodemo nodeas nodegg nodedb nodegm nodeqd nodeeo nodecq noderb nodefe nodeow nodens nodeiz nodesx nodehe nodeau noderu nodenf nodejz nodesn nodeoi nodeqz nodetb nodead nodeco nodegy nodefu nodemd nodeac nodedi nodebd nodemf nodeeb nodeip nodemt nodefi",
+      "actual": "unknown"
+    },
+    {
+      "category": "logic",
+      "prompt": "nodeac implies nodedi. nodeiz implies nodesx. nodect implies noderk. nodetb implies nodead. nodemd implies nodeac. nodegm implies nodeqd. nodeas implies nodegg. nodefu implies nodemd. nodeoi implies nodeqz. nodeem implies nodeca. nodeeb implies nodeip. nodeqz implies nodetb. nodemt implies nodefi. nodesx implies nodehe. nodeca implies nodeea. nodeji implies nodemx. nodens implies nodeiz. nodefe implies nodeow. noderk implies nodedz. noderb implies nodefe. nodefq implies nodecf. nodeok implies nodeoe. nodebd implies nodemf. nodesn implies nodeoi. nodegg implies nodedb. nodedz implies nodeem. nodeqd implies nodeeo. nodeco implies nodegy. nodenf implies nodejz. nodeip implies nodemt. nodedi implies nodebd. nodehe implies nodeau. nodegy implies nodefu. nodeau implies noderu. nodeoe implies nodefq. nodemx implies nodemo. nodead implies nodeco. noderu implies nodenf. nodemo implies nodeas. nodemf implies nodeeb. nodejz implies nodesn. nodecf implies nodect. nodecq implies noderb. nodeeo implies nodecq. nodedb implies nodegm. nodeea implies nodeji. nodeow implies nodens. Is nodeok nodefi?",
+      "expected": "yes",
+      "actual": "unknown"
+    },
+    {
+      "category": "comparison",
+      "prompt": "nodeca is taller than nodeea. nodeqz is taller than nodetb. nodemd is taller than nodeac. nodens is taller than nodeiz. nodeem is taller than nodeca. nodegg is taller than nodedb. nodemt is taller than nodefi. nodeok is taller than nodeoe. nodecf is taller than nodect. nodeoe is taller than nodefq. nodefe is taller than nodeow. nodect is taller than noderk. nodeiz is taller than nodesx. nodeac is taller than nodedi. nodemo is taller than nodeas. nodegy is taller than nodefu. nodeeo is taller than nodecq. nodejz is taller than nodesn. nodemx is taller than nodemo. noderk is taller than nodedz. nodegm is taller than nodeqd. noderb is taller than nodefe. nodetb is taller than nodead. nodeqd is taller than nodeeo. nodeip is taller than nodemt. nodebd is taller than nodemf. nodemf is taller than nodeeb. nodecq is taller than noderb. nodedz is taller than nodeem. nodeeb is taller than nodeip. nodeoi is taller than nodeqz. nodeow is taller than nodens. nodedi is taller than nodebd. nodeco is taller than nodegy. nodesn is taller than nodeoi. nodenf is taller than nodejz. noderu is taller than nodenf. nodeea is taller than nodeji. nodehe is taller than nodeau. nodedb is taller than nodegm. nodeji is taller than nodemx. nodefu is taller than nodemd. nodead is taller than nodeco. nodeas is taller than nodegg. nodefq is taller than nodecf. nodeau is taller than noderu. nodesx is taller than nodehe. Is nodefi taller than nodeok?",
+      "expected": "no",
+      "actual": "unknown"
+    },
+    {
+      "category": "location",
+      "prompt": "nodeem is in nodeca. noderb is in nodefe. nodebd is in nodemf. nodetb is in nodead. nodehe is in nodeau. nodedz is in nodeem. nodefq is in nodecf. nodemf is in nodeeb. nodemx is in nodemo. nodens is in nodeiz. nodeco is in nodegy. nodeas is in nodegg. nodeow is in nodens. nodeip is in nodemt. nodeea is in nodeji. nodesn is in nodeoi. nodeok is in nodeoe. nodejz is in nodesn. nodefe is in nodeow. noderk is in nodedz. nodeji is in nodemx. nodect is in noderk. noderu is in nodenf. nodead is in nodeco. nodemt is in nodefi. nodeoi is in nodeqz. nodedi is in nodebd. nodeac is in nodedi. nodeqd is in nodeeo. nodeoe is in nodefq. nodecq is in noderb. nodeqz is in nodetb. nodeeo is in nodecq. nodesx is in nodehe. nodecf is in nodect. nodenf is in nodejz. nodeau is in noderu. nodeiz is in nodesx. nodegy is in nodefu. nodegg is in nodedb. nodegm is in nodeqd. nodefu is in nodemd. nodemd is in nodeac. nodeeb is in nodeip. nodedb is in nodegm. nodemo is in nodeas. nodeca is in nodeea. Where is nodeok?",
+      "expected": "nodefi",
+      "actual": "unknown"
+    }
+  ],
+  "capacity": []
+}

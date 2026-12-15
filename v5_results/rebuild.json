@@ -1,0 +1,61 @@
+{
+  "inputs": [
+    "circuits.py",
+    "arithmetic.py",
+    "language.py",
+    "knowledge.py",
+    "build.py",
+    "order.py",
+    "engine.py",
+    "chat_tech.py",
+    "chat_world.py",
+    "chat_tech_more.py",
+    "chat_world_more.py",
+    "dialogue_v5/algebra.py",
+    "dialogue_v5/associations.py",
+    "dialogue_v5/bindings.py",
+    "dialogue_v5/chat5.py",
+    "dialogue_v5/chat5_coach.py",
+    "dialogue_v5/chat5_events.py",
+    "dialogue_v5/chat_compile.py",
+    "dialogue_v5/choices.py",
+    "dialogue_v5/civiltime.py",
+    "dialogue_v5/clockmath.py",
+    "dialogue_v5/compile_v5.py",
+    "dialogue_v5/conversation.py",
+    "dialogue_v5/conversation_plan.py",
+    "dialogue_v5/correspondence.py",
+    "dialogue_v5/discourse.py",
+    "dialogue_v5/equations.py",
+    "dialogue_v5/frames.py",
+    "dialogue_v5/graph.py",
+    "dialogue_v5/graph_grammar.py",
+    "dialogue_v5/imagination.py",
+    "dialogue_v5/layout.py",
+    "dialogue_v5/letters.py",
+    "dialogue_v5/measure.py",
+    "dialogue_v5/navigation.py",
+    "dialogue_v5/notebook.py",
+    "dialogue_v5/quantities.py",
+    "dialogue_v5/ranking.py",
+    "dialogue_v5/reactions.py",
+    "dialogue_v5/responsive.py",
+    "dialogue_v5/scope.py",
+    "dialogue_v5/semantic_math.py",
+    "dialogue_v5/spatial.py",
+    "dialogue_v5/stacks.py",
+    "dialogue_v5/witness.py"
+  ],
+  "results": {
+    "v5-small": {
+      "rebuilt": "0ef7ca23aebfdc6fa9b12d52f66900faca0cb25d9ec2038d641522455be33050",
+      "release": "0ef7ca23aebfdc6fa9b12d52f66900faca0cb25d9ec2038d641522455be33050",
+      "match": true
+    },
+    "v5-500m": {
+      "rebuilt": "d8493af2d257fa4b17dbada3986d44cf1b4d8b4cc3573bd715fd3f5310af1b38",
+      "release": "d8493af2d257fa4b17dbada3986d44cf1b4d8b4cc3573bd715fd3f5310af1b38",
+      "match": true
+    }
+  }
+}

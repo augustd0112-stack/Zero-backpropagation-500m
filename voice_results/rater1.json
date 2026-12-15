@@ -1,0 +1,346 @@
+{
+  "sha256": "d341c215b1c64d96499262c6979bf7178ab5b488b86ad7958d3ee6f879226809",
+  "rubric": "Score each reply in its own conversation. 0 means unrelated, incoherent, or a serious misreading. 1 means broadly plausible but generic, weakly related, or awkward. 2 means meaningfully responsive, natural, and appropriate in context. Prefer the stronger whole conversation, penalizing repetition and context loss. Allow ties.",
+  "dialogues": [
+    {
+      "id": "D01",
+      "A": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A asks what made Monday stand out. Both mistake the closing reflection for a question about comedy."
+    },
+    {
+      "id": "D02",
+      "A": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A stays with the sweater longer. B jumps to philosophy, and neither answers the choice."
+    },
+    {
+      "id": "D03",
+      "A": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A invents a first try but follows the sauce and dad. B veers into programming and loses who is persuading whom."
+    },
+    {
+      "id": "D04",
+      "A": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A repeats the ride home awkwardly but asks about it. B shifts to furniture. Both miss why the pebble matters."
+    },
+    {
+      "id": "D05",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "pick": "B",
+      "why": "B asks about missing the sister's chatter. A misidentifies the relationship. Both mistake personal space for astronomy."
+    },
+    {
+      "id": "D06",
+      "A": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "Both ask a good follow-up about disliking open endings. A notices ambivalence where B assumes a success."
+    },
+    {
+      "id": "D07",
+      "A": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A gives generic follow-ups that leave room for the story. B treats the cart as a plan and repeats the listening fact. Neither names the bird."
+    },
+    {
+      "id": "D08",
+      "A": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A follows the aunt and invites more of the story, though it gets the timing wrong. B drifts from food to abstract hope."
+    },
+    {
+      "id": "D09",
+      "A": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "pick": "A",
+      "why": "A loosely follows the detour and courtyard. B jumps to rooms and books, then repeats chess trivia. Both dodge the invitation to make a move."
+    },
+    {
+      "id": "D10",
+      "A": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A naturally asks how the speaker got around the missing word. B keeps returning to family life and mistakes the nickname."
+    },
+    {
+      "id": "D11",
+      "A": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "B": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "pick": "A",
+      "why": "A invites details about the laundromat. B notices limited space but carries forward a misreading of the tin. Both end on astronomy."
+    },
+    {
+      "id": "D12",
+      "A": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A opens with a natural invitation about the fair. B confuses it with fairness. Both echo backpack and miss the closing question."
+    },
+    {
+      "id": "D13",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B gives the mystery some room and acknowledges the doubts. A offers piano exercises and misreads the friend. Neither supplies a theory."
+    },
+    {
+      "id": "D14",
+      "A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A offers a more conversational opening and notices the desired role, though its optimism is misplaced. Both give unwanted advice."
+    },
+    {
+      "id": "D15",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pick": "B",
+      "why": "B follows the discoveries and picks up on nostalgia, though it confuses the desk with the keepsake. A treats tidying as a design project."
+    },
+    {
+      "id": "D16",
+      "A": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "B": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "pick": "B",
+      "why": "B engages with the fog and returns to its appeal. A starts with unrelated routine suggestions. Both misread the question about their own preference."
+    },
+    {
+      "id": "D17",
+      "A": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "B": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "pick": "A",
+      "why": "A tracks the friends and cactus despite generic questions. B repeats a point about generations. Neither plays along with assigning a job."
+    },
+    {
+      "id": "D18",
+      "A": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B invites the origin of the habit and loosely follows the older scraps. A pivots to fiction. Both scramble the storage choices."
+    },
+    {
+      "id": "D19",
+      "A": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "B": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "pick": "A",
+      "why": "A follows the switch to live music better. B mistakes the plan for a name. Both acknowledge stress but miss the question about feeling nervous for a friend."
+    },
+    {
+      "id": "D20",
+      "A": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "pick": "B",
+      "why": "B follows the seating and asks how the win felt. A gets stuck on recipes. Both miss the team name and the joke."
+    }
+  ]
+}

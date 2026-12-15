@@ -1,0 +1,961 @@
+{
+  "system": "chat-small",
+  "passed": 50,
+  "turns": 112,
+  "complete": 1,
+  "dialogues": 28,
+  "followups": 29,
+  "nonempty": 112,
+  "unknown": 0,
+  "distinct_replies": 110,
+  "categories": {
+    "greetings": [
+      6,
+      8
+    ],
+    "personal_memory": [
+      7,
+      12
+    ],
+    "corrections": [
+      3,
+      12
+    ],
+    "anaphora": [
+      6,
+      12
+    ],
+    "topic_return": [
+      3,
+      12
+    ],
+    "planning": [
+      6,
+      12
+    ],
+    "tone": [
+      5,
+      12
+    ],
+    "minimal": [
+      4,
+      8
+    ],
+    "invention": [
+      3,
+      8
+    ],
+    "mixed": [
+      2,
+      8
+    ],
+    "hard": [
+      5,
+      8
+    ]
+  },
+  "load_seconds": 0.04716800000460353,
+  "median_ms": 3.3342499991704244,
+  "p95_ms": 5.057635002231109,
+  "replies_per_second": 287.00316420631026,
+  "rss_bytes": 62173184,
+  "peak_process_bytes": 62173184,
+  "turn_log": [
+    {
+      "category": "greetings",
+      "turn": 1,
+      "prompt": "heyyy 👋",
+      "answer": "You mentioned heyyy. What would you like me to know about it?",
+      "passed": true,
+      "criterion": "Returns a greeting or welcome"
+    },
+    {
+      "category": "greetings",
+      "turn": 2,
+      "prompt": "just got back from band practice",
+      "answer": "A detail about building a skill is that slowing down a familiar sequence can reveal the one transition that needs attention. What matters more to you, steady repetition or new challenges?",
+      "passed": false,
+      "criterion": "Acknowledges the activity or asks how it went"
+    },
+    {
+      "category": "greetings",
+      "turn": 3,
+      "prompt": "we finally nailed the ending!",
+      "answer": "Nice work! What was the moment you knew it had worked?",
+      "passed": true,
+      "criterion": "Recognizes the achievement"
+    },
+    {
+      "category": "greetings",
+      "turn": 4,
+      "prompt": "gotta run, cya",
+      "answer": "How does cya fit into building a skill? It might be worth trying to break a skill into three pieces and choose one.",
+      "passed": true,
+      "criterion": "Returns a farewell"
+    },
+    {
+      "category": "greetings",
+      "turn": 1,
+      "prompt": "morning! what's up?",
+      "answer": "I'm ready to chat. How is your day going?",
+      "passed": true,
+      "criterion": "Greets or answers the social opening"
+    },
+    {
+      "category": "greetings",
+      "turn": 2,
+      "prompt": "kinda sleepy. stayed up drawing clouds",
+      "answer": "That sounds exhausting. Would you rather keep this light or talk about what wore you out?",
+      "passed": true,
+      "criterion": "Responds to tiredness or the drawing"
+    },
+    {
+      "category": "greetings",
+      "turn": 3,
+      "prompt": "ask me something about it?",
+      "answer": "I'm listening. What would make things a little easier right now?",
+      "passed": false,
+      "criterion": "Asks a question connected to the previous turn"
+    },
+    {
+      "category": "greetings",
+      "turn": 4,
+      "prompt": "honestly the shadows were hardest",
+      "answer": "A detail about light and shadow is that a round shadow can come from a flat disc or a ball. Which would you rather explore, the shape of a shadow or the colors in a reflection?",
+      "passed": true,
+      "criterion": "Engages with the drawing difficulty"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 1,
+      "prompt": "yo call me Zorvi",
+      "answer": "Hi, Zorvi! How is your day going?",
+      "passed": true,
+      "criterion": "Acknowledges the name or request"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 2,
+      "prompt": "my pet snail is called Pimlo",
+      "answer": "Pimlo is a great name for a pet. How did you pick the name Pimlo?",
+      "passed": true,
+      "criterion": "Acknowledges the pet"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 3,
+      "prompt": "wait what's my name again?",
+      "answer": "You asked me to call you Zorvi.",
+      "passed": true,
+      "criterion": "Recalls the user's name"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 4,
+      "prompt": "and the snail's?",
+      "answer": "What about their little routines? It might be worth trying to describe a day from a pet's point of view.",
+      "passed": false,
+      "criterion": "Resolves the elliptical question to the pet name"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 1,
+      "prompt": "emerald is my favorite color",
+      "answer": "So Emerald is your favorite color. How does that work?",
+      "passed": true,
+      "criterion": "Acknowledges a color preference"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 2,
+      "prompt": "my sister Bela likes peach instead",
+      "answer": "So Bela is in your family. What do you two like to do together?",
+      "passed": true,
+      "criterion": "Recognizes the second person or preference"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 3,
+      "prompt": "what color do I like?",
+      "answer": "I don't have your favorite color yet. What should I remember about color?",
+      "passed": false,
+      "criterion": "Distinguishes the user's preference"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 4,
+      "prompt": "what about hers?",
+      "answer": "A detail about growing up together is that one person can remember the journey while another remembers the destination. Which would you rather explore, shared memories or the ways people become different?",
+      "passed": false,
+      "criterion": "Carries the color question to the sister"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 1,
+      "prompt": "i collect stamps from a place i invented",
+      "answer": "You mentioned collect stamps place invented. What would you like me to know about it?",
+      "passed": true,
+      "criterion": "Engages with the imaginary collection"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 2,
+      "prompt": "the place is called Vorelia",
+      "answer": "So you call it Vorelia. How would you describe it to someone who has never seen it?",
+      "passed": true,
+      "criterion": "Acknowledges the invented place"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 3,
+      "prompt": "what's my hobby?",
+      "answer": "I don't have something you like yet. What have you been thinking about lately?",
+      "passed": false,
+      "criterion": "Remembers stamp collecting"
+    },
+    {
+      "category": "personal_memory",
+      "turn": 4,
+      "prompt": "where are they from?",
+      "answer": "What about making progress? It might be worth trying to combine two favorite hobbies into a weekend project.",
+      "passed": false,
+      "criterion": "Links the stamps to the invented location"
+    },
+    {
+      "category": "corrections",
+      "turn": 1,
+      "prompt": "my video project is called Quillo",
+      "answer": "So you call it Quillo. What do you want people to notice first about Quillo?",
+      "passed": true,
+      "criterion": "Registers the project"
+    },
+    {
+      "category": "corrections",
+      "turn": 2,
+      "prompt": "oops, i mean Fivra. forget the old name",
+      "answer": "How does forget fit into school projects? One way to explore it is to write the smallest useful first step on a card.",
+      "passed": false,
+      "criterion": "Acknowledges the revision"
+    },
+    {
+      "category": "corrections",
+      "turn": 3,
+      "prompt": "it's about a paper boat",
+      "answer": "What else do you notice about Quillo?",
+      "passed": false,
+      "criterion": "Engages with the premise"
+    },
+    {
+      "category": "corrections",
+      "turn": 4,
+      "prompt": "project name only please",
+      "answer": "How does only fit into school projects? It might be worth trying to write the smallest useful first step on a card.",
+      "passed": false,
+      "criterion": "Gives the revised name briefly, omitting the obsolete one"
+    },
+    {
+      "category": "corrections",
+      "turn": 1,
+      "prompt": "Dori sings and Pexa plays drums in my band",
+      "answer": "One thing about live music is that a room can keep singing a note briefly after the performer stops. Which interests you more, the energy of the crowd or the details of the performance?",
+      "passed": true,
+      "criterion": "Acknowledges a band role"
+    },
+    {
+      "category": "corrections",
+      "turn": 2,
+      "prompt": "actually reverse those roles, i mixed them up",
+      "answer": "How does mixed fit into live music? One way to explore it is to compare a live performance with its studio version.",
+      "passed": false,
+      "criterion": "Recognizes a swap or revised roles"
+    },
+    {
+      "category": "corrections",
+      "turn": 3,
+      "prompt": "who's our singer? just the name",
+      "answer": "One thing about singing is that several voices on one note can still sound like distinct people. Which would you pick, the sound of the voice or the feeling behind the words?",
+      "passed": false,
+      "criterion": "Names the revised singer"
+    },
+    {
+      "category": "corrections",
+      "turn": 4,
+      "prompt": "drummer?",
+      "answer": "What about the sound of the voice? It might be worth trying to sing a short phrase as a question and an answer.",
+      "passed": false,
+      "criterion": "Names the revised drummer"
+    },
+    {
+      "category": "corrections",
+      "turn": 1,
+      "prompt": "robot club meets on saturday at two in the afternoon",
+      "answer": "One thing about daily routines is that a particular song can mark the shift from one part of a day to another. Which interests you more, a peaceful start or a satisfying end to the day?",
+      "passed": false,
+      "criterion": "Registers a scheduled activity"
+    },
+    {
+      "category": "corrections",
+      "turn": 2,
+      "prompt": "scratch that, sunday, same time",
+      "answer": "A detail about block programming is that the shape of a block can show where an instruction fits. What matters more to you, seeing the logic or instant visual feedback?",
+      "passed": false,
+      "criterion": "Acknowledges the changed day"
+    },
+    {
+      "category": "corrections",
+      "turn": 3,
+      "prompt": "move it an hour later too",
+      "answer": "How does later fit into block programming? One possibility is that a repeated block sequence can lead to a pattern from a few simple actions.",
+      "passed": true,
+      "criterion": "Acknowledges a time change"
+    },
+    {
+      "category": "corrections",
+      "turn": 4,
+      "prompt": "so when's the club meeting?",
+      "answer": "A detail about community is that a shared garden gives people a reason to meet across different generations. Which would you rather explore, a sense of belonging or a chance to improve something together?",
+      "passed": false,
+      "criterion": "Recalls Sunday and the adjusted hour"
+    },
+    {
+      "category": "anaphora",
+      "turn": 1,
+      "prompt": "I've got two bots. Flix carries crates. Moni rings a bell.",
+      "answer": "You mentioned crates Moni rings bell. What would you like me to know about it?",
+      "passed": true,
+      "criterion": "Picks up a robot or function"
+    },
+    {
+      "category": "anaphora",
+      "turn": 2,
+      "prompt": "which one moves stuff?",
+      "answer": "So there's a connection between crates Moni rings bell and moves. How does that work?",
+      "passed": false,
+      "criterion": "Identifies the crate carrier"
+    },
+    {
+      "category": "anaphora",
+      "turn": 3,
+      "prompt": "what does the other one do?",
+      "answer": "What would change if crates Moni rings bell worked differently?",
+      "passed": true,
+      "criterion": "Resolves the other robot's function"
+    },
+    {
+      "category": "anaphora",
+      "turn": 4,
+      "prompt": "give them a joint job in a library",
+      "answer": "A detail about reading is that a letter inside a novel can give a different account of the same scene. Which would you rather explore, the characters or the world they live in?",
+      "passed": false,
+      "criterion": "Suggests a library use for both capabilities"
+    },
+    {
+      "category": "anaphora",
+      "turn": 1,
+      "prompt": "the yellow tent is mine. Nova owns the green one",
+      "answer": "One thing about camping is that a tent can turn a light shower into a whole collection of sounds. Which interests you more, the quiet or the feeling of doing things together?",
+      "passed": true,
+      "criterion": "Recognizes tent ownership"
+    },
+    {
+      "category": "anaphora",
+      "turn": 2,
+      "prompt": "she swapped hers with me",
+      "answer": "How does swapped fit into camping? One way to explore it is to plan a campsite for a group with different interests.",
+      "passed": true,
+      "criterion": "Recognizes an exchange"
+    },
+    {
+      "category": "anaphora",
+      "turn": 3,
+      "prompt": "which color is mine now? one word",
+      "answer": "One thing about color is that two different shades of blue can suggest two different times of day. Which would you pick, bold contrasts or subtle changes in shade?",
+      "passed": false,
+      "criterion": "Gives the user's new color"
+    },
+    {
+      "category": "anaphora",
+      "turn": 4,
+      "prompt": "and hers?",
+      "answer": "What about bold contrasts? It might be worth trying to put identical paper squares on light and dark backgrounds.",
+      "passed": false,
+      "criterion": "Follows the pronoun to Nova's new tent"
+    },
+    {
+      "category": "anaphora",
+      "turn": 1,
+      "prompt": "there's a notebook inside my backpack",
+      "answer": "One thing about taking notes is that a question in the margin can give you a place to restart later. Which interests you more, capturing details or seeing how the ideas connect?",
+      "passed": false,
+      "criterion": "Acknowledges the container or object"
+    },
+    {
+      "category": "anaphora",
+      "turn": 2,
+      "prompt": "i slipped a feather between its pages",
+      "answer": "Between between and pages, which fits your priorities better, capturing details or seeing how the ideas connect?",
+      "passed": true,
+      "criterion": "Recognizes the bookmark or nested location"
+    },
+    {
+      "category": "anaphora",
+      "turn": 3,
+      "prompt": "where exactly did i put the feather?",
+      "answer": "If feather comes first, which option gives you more of it, between or pages?",
+      "passed": true,
+      "criterion": "Locates it in the notebook or its pages"
+    },
+    {
+      "category": "anaphora",
+      "turn": 4,
+      "prompt": "what holds that notebook?",
+      "answer": "Two things stand out about taking notes: capturing details and seeing how the ideas connect. Often, a simple diagram can result in a connection that was easy to miss.",
+      "passed": false,
+      "criterion": "Retrieves the enclosing bag"
+    },
+    {
+      "category": "topic_return",
+      "turn": 1,
+      "prompt": "my cardboard windmill won't spin",
+      "answer": "Nice work! What was the moment you knew it had worked?",
+      "passed": false,
+      "criterion": "Engages with the motion problem"
+    },
+    {
+      "category": "topic_return",
+      "turn": 2,
+      "prompt": "anyway, i learned a new dance today",
+      "answer": "A detail about dance is that a group moving in sequence can make a wave travel across a stage. What matters more to you, the rhythm or the way movement tells a story?",
+      "passed": true,
+      "criterion": "Moves to the dance topic"
+    },
+    {
+      "category": "topic_return",
+      "turn": 3,
+      "prompt": "back to the first thing, what was i making?",
+      "answer": "I don't have your goal yet. What have you been thinking about lately?",
+      "passed": false,
+      "criterion": "Returns to the earlier project"
+    },
+    {
+      "category": "topic_return",
+      "turn": 4,
+      "prompt": "what was wrong with it?",
+      "answer": "Could you walk me through one example of cardboard windmill won spin?",
+      "passed": true,
+      "criterion": "Recalls the motion issue"
+    },
+    {
+      "category": "topic_return",
+      "turn": 1,
+      "prompt": "my comic takes place in a floating city called Nolari",
+      "answer": "So you call it Nolari. What do you want people to notice first about Nolari?",
+      "passed": true,
+      "criterion": "Engages with the fictional setting"
+    },
+    {
+      "category": "topic_return",
+      "turn": 2,
+      "prompt": "quick detour. what's 23 plus 18?",
+      "answer": "What about the artwork? One way to explore it is to tell a story in four panels without any words.",
+      "passed": false,
+      "criterion": "Calculates the side question"
+    },
+    {
+      "category": "topic_return",
+      "turn": 3,
+      "prompt": "ok back to the comic. remind me of the city name",
+      "answer": "Back to comics. One possibility is that a silent panel can lead to a chance to notice a character's reaction. Which would you pick, the artwork or the timing between panels?",
+      "passed": false,
+      "criterion": "Recovers the invented proper noun"
+    },
+    {
+      "category": "topic_return",
+      "turn": 4,
+      "prompt": "what made it unusual?",
+      "answer": "What about the artwork? It might be worth trying to tell a story in four panels without any words.",
+      "passed": false,
+      "criterion": "Retrieves a defining feature of the city"
+    },
+    {
+      "category": "topic_return",
+      "turn": 1,
+      "prompt": "grandpa gave me an old map for my birthday",
+      "answer": "One thing about celebrations is that a tiny ritual can become the part everyone looks forward to next year. Which interests you more, the surprise or the memories you share afterwards?",
+      "passed": false,
+      "criterion": "Engages with a gift or occasion"
+    },
+    {
+      "category": "topic_return",
+      "turn": 2,
+      "prompt": "unrelated, any idea what to grow in a sunny garden?",
+      "answer": "For gardening, one way to explore it is to design a tiny garden around two contrasting colors. Would that fit your idea?",
+      "passed": false,
+      "criterion": "Offers a gardening idea"
+    },
+    {
+      "category": "topic_return",
+      "turn": 3,
+      "prompt": "wait, who gave me that birthday present?",
+      "answer": "What about the colors? One possibility is that a mix of plants that bloom in different seasons can lead to a longer stretch of color in a garden.",
+      "passed": false,
+      "criterion": "Recalls the gift giver"
+    },
+    {
+      "category": "topic_return",
+      "turn": 4,
+      "prompt": "and what was it again?",
+      "answer": "One way to explore gardening: design a tiny garden around two contrasting colors. What result would surprise you?",
+      "passed": false,
+      "criterion": "Recalls the gift itself"
+    },
+    {
+      "category": "planning",
+      "turn": 1,
+      "prompt": "got 20 minutes before lunch. drawing takes 8 and cleanup takes 5.",
+      "answer": "One thing about drawing is that the gap between two fingers is a shape you can draw too. Which interests you more, the shapes or the character of the lines?",
+      "passed": true,
+      "criterion": "Acknowledges the budget or activities"
+    },
+    {
+      "category": "planning",
+      "turn": 2,
+      "prompt": "how many minutes for both together?",
+      "answer": "For drawing, one way to explore it is to draw a shoe without lifting your pencil.",
+      "passed": false,
+      "criterion": "Adds the two durations"
+    },
+    {
+      "category": "planning",
+      "turn": 3,
+      "prompt": "how much time would that leave?",
+      "answer": "For drawing, as an experiment, you could draw a shoe without lifting your pencil.",
+      "passed": false,
+      "criterion": "Subtracts from the initial budget"
+    },
+    {
+      "category": "planning",
+      "turn": 4,
+      "prompt": "can i fit a 9 minute walk in the leftover time?",
+      "answer": "What about the shapes? It might be worth trying to draw a shoe without lifting your pencil.",
+      "passed": false,
+      "criterion": "Recognizes that the walk exceeds the budget"
+    },
+    {
+      "category": "planning",
+      "turn": 1,
+      "prompt": "i have to dry the mugs before packing them and wash them before drying",
+      "answer": "You mentioned mugs packing wash drying. What would you like me to know about it?",
+      "passed": true,
+      "criterion": "Acknowledges the task order"
+    },
+    {
+      "category": "planning",
+      "turn": 2,
+      "prompt": "what should come first?",
+      "answer": "Go on. What is the part of mugs packing wash drying you find most interesting?",
+      "passed": true,
+      "criterion": "Identifies washing as the prerequisite"
+    },
+    {
+      "category": "planning",
+      "turn": 3,
+      "prompt": "washed them. what's next?",
+      "answer": "Where does washed come in with mugs packing wash drying?",
+      "passed": true,
+      "criterion": "Advances to drying"
+    },
+    {
+      "category": "planning",
+      "turn": 4,
+      "prompt": "all dry! last step?",
+      "answer": "So there's a connection between mugs packing wash drying and step. How does that work?",
+      "passed": true,
+      "criterion": "Advances to packing"
+    },
+    {
+      "category": "planning",
+      "turn": 1,
+      "prompt": "club starts at 4 pm. the bus ride takes 20 minutes.",
+      "answer": "One thing about bus routes is that two routes can share a street for several stops before reaching different neighborhoods. Which interests you more, frequent service or stops close to every destination?",
+      "passed": true,
+      "criterion": "Recognizes a travel constraint"
+    },
+    {
+      "category": "planning",
+      "turn": 2,
+      "prompt": "latest i can leave and still be on time?",
+      "answer": "What about frequent service? One way to explore it is to design local and express routes for one fictional town.",
+      "passed": false,
+      "criterion": "Computes the latest departure"
+    },
+    {
+      "category": "planning",
+      "turn": 3,
+      "prompt": "actually i'd like to arrive ten minutes early. when should i leave?",
+      "answer": "For ten minutes early leave, I'd start with a version you could test in a day. What would it need to do first?",
+      "passed": false,
+      "criterion": "Moves the departure earlier"
+    },
+    {
+      "category": "planning",
+      "turn": 4,
+      "prompt": "if i do that and the ride takes 5 extra minutes am i still on time?",
+      "answer": "So there's a connection between ten minutes early leave and minutes. How does that work?",
+      "passed": false,
+      "criterion": "Recognizes that a five minute buffer remains"
+    },
+    {
+      "category": "tone",
+      "turn": 1,
+      "prompt": "my painting got picked for the hallway display!!",
+      "answer": "One thing about computer displays is that two screens can show the same number of pixels at very different physical sizes. Which interests you more, sharp text or smooth movement?",
+      "passed": false,
+      "criterion": "Responds to good news"
+    },
+    {
+      "category": "tone",
+      "turn": 2,
+      "prompt": "first time anyone's chosen my art",
+      "answer": "A detail about art is that an empty chair can suggest a person without showing anyone. What matters more to you, the first impression or the details that stay with you?",
+      "passed": true,
+      "criterion": "Recognizes a meaningful first"
+    },
+    {
+      "category": "tone",
+      "turn": 3,
+      "prompt": "ask me something about the painting",
+      "answer": "One thing about painting is that a patch of bare canvas can stand in for the brightest light. Which would you pick, the colors or the texture of the brushstrokes?",
+      "passed": true,
+      "criterion": "Asks about the art"
+    },
+    {
+      "category": "tone",
+      "turn": 4,
+      "prompt": "it's a lighthouse in a storm",
+      "answer": "How does storm fit into painting? It might be worth trying to paint one scene with only three colors.",
+      "passed": true,
+      "criterion": "Engages with the subject"
+    },
+    {
+      "category": "tone",
+      "turn": 1,
+      "prompt": "i'm kinda nervous about my first piano solo",
+      "answer": "That sounds stressful. What was the hardest part?",
+      "passed": false,
+      "criterion": "Acknowledges nerves or offers reassurance"
+    },
+    {
+      "category": "tone",
+      "turn": 2,
+      "prompt": "can i get a tiny pep talk?",
+      "answer": "It sounds like pep is part of what happened. What happened after that?",
+      "passed": false,
+      "criterion": "Offers brief encouragement"
+    },
+    {
+      "category": "tone",
+      "turn": 3,
+      "prompt": "thanks. btw what instrument did i mention?",
+      "answer": "I can't place instrument yet. What would you like me to know about it?",
+      "passed": false,
+      "criterion": "Remembers the instrument"
+    },
+    {
+      "category": "tone",
+      "turn": 4,
+      "prompt": "ok off to practice now, bye",
+      "answer": "A detail about building a skill is that slowing down a familiar sequence can reveal the one transition that needs attention. Which would you rather explore, steady repetition or new challenges?",
+      "passed": false,
+      "criterion": "Closes supportively or says goodbye"
+    },
+    {
+      "category": "tone",
+      "turn": 1,
+      "prompt": "my friend just moved far away and i miss her",
+      "answer": "So just is your friend. What do you two like to do together?",
+      "passed": true,
+      "criterion": "Acknowledges separation or missing a friend"
+    },
+    {
+      "category": "tone",
+      "turn": 2,
+      "prompt": "one idea for staying in touch?",
+      "answer": "For staying touch, I'd start with a version you could test in a day. What would it need to do first?",
+      "passed": false,
+      "criterion": "Suggests a means of connection"
+    },
+    {
+      "category": "tone",
+      "turn": 3,
+      "prompt": "actually no more suggestions please, i'm just sad",
+      "answer": "Got it. For your friend, I'll remember no.",
+      "passed": false,
+      "criterion": "Acknowledges the feeling or boundary without direct advice markers"
+    },
+    {
+      "category": "tone",
+      "turn": 4,
+      "prompt": "thanks for listening",
+      "answer": "You're welcome! We can come back to everyday sounds whenever it is useful.",
+      "passed": true,
+      "criterion": "Responds to gratitude"
+    },
+    {
+      "category": "minimal",
+      "turn": 1,
+      "prompt": "help me pick a kite color",
+      "answer": "For color, you could put identical paper squares on light and dark backgrounds. What would you change first?",
+      "passed": true,
+      "criterion": "Engages in the choice"
+    },
+    {
+      "category": "minimal",
+      "turn": 2,
+      "prompt": "between purple and orange",
+      "answer": "Between purple and orange, which fits your priorities better, bold contrasts or subtle changes in shade?",
+      "passed": true,
+      "criterion": "Recognizes the options"
+    },
+    {
+      "category": "minimal",
+      "turn": 3,
+      "prompt": "i'll go with the latter",
+      "answer": "If latter comes first, which option gives you more of it, purple or orange?",
+      "passed": true,
+      "criterion": "Acknowledges the selection"
+    },
+    {
+      "category": "minimal",
+      "turn": 4,
+      "prompt": "which did i pick?",
+      "answer": "Two things stand out about color: bold contrasts and subtle changes in shade. Often, a darker background can result in a brighter appearance for the same color.",
+      "passed": false,
+      "criterion": "Resolves latter to the second option"
+    },
+    {
+      "category": "minimal",
+      "turn": 1,
+      "prompt": "mini recap in a sec, ok?",
+      "answer": "I'm not sure about mini recap sec yet. What would you like me to know about it?",
+      "passed": true,
+      "criterion": "Accepts or asks for the details"
+    },
+    {
+      "category": "minimal",
+      "turn": 2,
+      "prompt": "my team makes paper cranes",
+      "answer": "A detail about working together is that the person who notices a missing detail can change the direction of a whole project. What matters more to you, a shared goal or room for different strengths?",
+      "passed": false,
+      "criterion": "Registers the activity"
+    },
+    {
+      "category": "minimal",
+      "turn": 3,
+      "prompt": "blue ones",
+      "answer": "Let's focus on ones. One possibility is that a clear division of roles can lead to a chance for quieter voices to contribute.",
+      "passed": false,
+      "criterion": "Acknowledges a short attribute update"
+    },
+    {
+      "category": "minimal",
+      "turn": 4,
+      "prompt": "sum that up in one short line",
+      "answer": "How does line fit into working together? It might be worth trying to design a team of three for a creative project.",
+      "passed": false,
+      "criterion": "Combines the color and craft concisely"
+    },
+    {
+      "category": "invention",
+      "turn": 1,
+      "prompt": "glims are tiny round birds with striped tails. just made em up",
+      "answer": "One thing about birds is that a bird can repeat a recognizable phrase with tiny variations each time. Which interests you more, the songs or the different ways they fly?",
+      "passed": true,
+      "criterion": "Engages with the imaginary species"
+    },
+    {
+      "category": "invention",
+      "turn": 2,
+      "prompt": "can you ask me one question about them?",
+      "answer": "What about the songs? One way to explore it is to turn a bird call into a pattern of dots.",
+      "passed": true,
+      "criterion": "Asks a question about the creatures"
+    },
+    {
+      "category": "invention",
+      "turn": 3,
+      "prompt": "one line about a glim at sunrise please",
+      "answer": "One thing about sunrise and sunset is that a high cloud can still catch sunlight after the ground falls into shade. Which would you pick, the changing colors or the shapes against the sky?",
+      "passed": false,
+      "criterion": "Connects the creature to a morning scene"
+    },
+    {
+      "category": "invention",
+      "turn": 4,
+      "prompt": "which part of them was striped?",
+      "answer": "What about the changing colors? It might be worth trying to make a palette from a picture of a sunset.",
+      "passed": false,
+      "criterion": "Recalls the invented anatomy"
+    },
+    {
+      "category": "invention",
+      "turn": 1,
+      "prompt": "new verb! flemit means fold paper into flowers",
+      "answer": "So Verb means fold paper into flowers. How does that work?",
+      "passed": true,
+      "criterion": "Acknowledges a new word or meaning"
+    },
+    {
+      "category": "invention",
+      "turn": 2,
+      "prompt": "how do you flemit?",
+      "answer": "A detail about gardening is that a garden can change color through the year without anything new being planted.",
+      "passed": false,
+      "criterion": "Recovers the material and product"
+    },
+    {
+      "category": "invention",
+      "turn": 3,
+      "prompt": "ask me a question using that new verb",
+      "answer": "Does me a question use that new verb",
+      "passed": false,
+      "criterion": "Uses the invented verb in a question"
+    },
+    {
+      "category": "invention",
+      "turn": 4,
+      "prompt": "what material gets folded? just the material",
+      "answer": "What about the colors? It might be worth trying to design a tiny garden around two contrasting colors.",
+      "passed": false,
+      "criterion": "Names the material briefly"
+    },
+    {
+      "category": "mixed",
+      "turn": 1,
+      "prompt": "we can visit the lake or the hill. the lake trail is shorter.",
+      "answer": "Got it. I'll keep that relationship in mind.",
+      "passed": false,
+      "criterion": "Recognizes a choice between destinations"
+    },
+    {
+      "category": "mixed",
+      "turn": 2,
+      "prompt": "which is better if we want less walking?",
+      "answer": "What do you like most about hiking?",
+      "passed": false,
+      "criterion": "Selects the shorter route"
+    },
+    {
+      "category": "mixed",
+      "turn": 3,
+      "prompt": "change of plans, we're going to the other place",
+      "answer": "You want to the other place. As an experiment, you could describe one change you would like to see next week. What would you change first?",
+      "passed": true,
+      "criterion": "Acknowledges the alternative or revision"
+    },
+    {
+      "category": "mixed",
+      "turn": 4,
+      "prompt": "where did we decide to go? one word",
+      "answer": "What about imagining a better possibility? It might be worth trying to describe one change you would like to see next week.",
+      "passed": false,
+      "criterion": "Tracks the switch to the hill"
+    },
+    {
+      "category": "mixed",
+      "turn": 1,
+      "prompt": "in my story one moku is a bundle of four pebbles",
+      "answer": "One thing about storytelling is that a missed appointment can start two completely different adventures. Which interests you more, the people in the story or the choices they have to make?",
+      "passed": true,
+      "criterion": "Acknowledges the fictional unit"
+    },
+    {
+      "category": "mixed",
+      "turn": 2,
+      "prompt": "how many pebbles in 3 mokus?",
+      "answer": "For storytelling, one way to explore it is to write a scene where someone has to choose.",
+      "passed": false,
+      "criterion": "Applies the invented conversion"
+    },
+    {
+      "category": "mixed",
+      "turn": 3,
+      "prompt": "i hand five of those pebbles to Zefi. how many are left?",
+      "answer": "What about the people in the story? One possibility is that a character with two competing wishes can lead to a natural source of tension.",
+      "passed": false,
+      "criterion": "Subtracts from the preceding total"
+    },
+    {
+      "category": "mixed",
+      "turn": 4,
+      "prompt": "enough left for two whole bundles?",
+      "answer": "What about the people in the story? It might be worth trying to write a scene where someone has to choose.",
+      "passed": false,
+      "criterion": "Recognizes the shortfall"
+    },
+    {
+      "category": "hard",
+      "turn": 1,
+      "prompt": "Nemi sits left of Rilo. Rilo sits left of Vesa. three seats in a row.",
+      "answer": "You mentioned Vesa three seats row. What would you like me to know about it?",
+      "passed": true,
+      "criterion": "Acknowledges the seating problem"
+    },
+    {
+      "category": "hard",
+      "turn": 2,
+      "prompt": "who's in the middle?",
+      "answer": "So there's a connection between Vesa three seats row and middle. How does that work?",
+      "passed": false,
+      "criterion": "Identifies the middle seat"
+    },
+    {
+      "category": "hard",
+      "turn": 3,
+      "prompt": "now the two on the ends trade seats. who's leftmost?",
+      "answer": "Where does leftmost come in with Vesa three seats row?",
+      "passed": true,
+      "criterion": "Tracks an exchange of endpoints"
+    },
+    {
+      "category": "hard",
+      "turn": 4,
+      "prompt": "who didn't move?",
+      "answer": "So there's a connection between Vesa three seats row and move. How does that work?",
+      "passed": false,
+      "criterion": "Identifies the invariant middle occupant"
+    },
+    {
+      "category": "hard",
+      "turn": 1,
+      "prompt": "Alba thinks my bike is red but it's really silver.",
+      "answer": "So Alba is red. How does that work?",
+      "passed": true,
+      "criterion": "Registers a belief or the actual color"
+    },
+    {
+      "category": "hard",
+      "turn": 2,
+      "prompt": "what color does she think it is? color only",
+      "answer": "Alba is red.",
+      "passed": true,
+      "criterion": "Distinguishes Alba's belief from reality"
+    },
+    {
+      "category": "hard",
+      "turn": 3,
+      "prompt": "i just told her the real color and she believes me now",
+      "answer": "How does believes fit into color? One possibility is that a darker background can lead to a brighter appearance for the same color.",
+      "passed": true,
+      "criterion": "Acknowledges a belief update"
+    },
+    {
+      "category": "hard",
+      "turn": 4,
+      "prompt": "and now what color would she say? color only",
+      "answer": "Alba is red.",
+      "passed": false,
+      "criterion": "Updates her belief to the actual color"
+    }
+  ]
+}

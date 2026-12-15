@@ -1,0 +1,184 @@
+{
+  "source": "chat_results/casual.json",
+  "source_sha256": "11c69b5df74610007af97f58405663a7dbd734257eb5e5118223072ba54bc848",
+  "reviewer": "One AI assistant acting as a qualitative reviewer. The reviewer also contributed to evaluation tools and UI work on this project. This was an unblinded reading of the supplied transcripts, with no human ratings or second reviewer.",
+  "method": "Each rating corresponds to the reply at the same position in that conversation, in original order. Judgments consider the user message and preceding turns. A natural response to a simple conversational invitation can earn full credit. A shared word alone earns no credit when the response misreads the intended meaning. These are subjective judgments on a small sample. Adjacent turns are related.",
+  "scale": {
+    "0": "Unrelated or incoherent",
+    "1": "Generic or weakly related",
+    "2": "Meaningfully responsive"
+  },
+  "summary": {
+    "conversations": 16,
+    "replies": 80,
+    "counts": {
+      "0": 38,
+      "1": 37,
+      "2": 5
+    },
+    "mean_out_of_2": 0.5875,
+    "conversations_with_a_2": 4
+  },
+  "dialogues": {
+    "after school": {
+      "ratings": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "rationale": "The greeting and project references are loosely relevant. The replies drift into room design, mistake a verb for a friend's name and miss the joke."
+    },
+    "a small victory": {
+      "ratings": [
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "rationale": "The opening assumes success too early. Baking and loaf shape get partial credit. The brother is misidentified, but the final congratulations and question fit the user's pride."
+    },
+    "an unpopular opinion": {
+      "ratings": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "rationale": "The opening invitation is apt. Breakfast questions miss the cereal preference. Taking a figure of speech literally derails two turns into astronomy."
+    },
+    "returning to a name": {
+      "ratings": [
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "rationale": "The first two replies welcome Fig and correctly link the pronoun to her. The flute and household noise are lost. The final music tangent misses the sleeping cat."
+    },
+    "mixed feelings": {
+      "ratings": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "rationale": "The first reply invents a friend's name. Broad references to happiness and tradition miss the conflicting feelings and the loss of shared lunches."
+    },
+    "imaginary shop": {
+      "ratings": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rationale": "The replies mistake a creative premise for distress and a real incident. Repeated listening exercises and broken questions never engage the shop, jars or shopkeeper."
+    },
+    "changing interests": {
+      "ratings": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "rationale": "The first replies stay near fantasy and sketching. A continuous line is loosely relevant. The model mistakes a roof's personality for human identity and misses the final connection."
+    },
+    "slow weekend": {
+      "ratings": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rationale": "The model tracks Sunday and books at a broad level. Echoes and generic reading questions miss the humor about only browsing book covers."
+    },
+    "a correction": {
+      "ratings": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "rationale": "Shared memories and dog preferences are loosely related. The model never acknowledges the revised names and loses the card, matching hats and recipient."
+    },
+    "daydreams": {
+      "ratings": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "rationale": "Sea creatures and a cardboard challenge derail the imagined home. The rain preference and peaceful morning receive limited acknowledgment."
+    },
+    "finding a hobby": {
+      "ratings": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "rationale": "Pottery is broadly linked to sculpture. The sleepy frog is mistaken for the user's fatigue. A generic follow-up fits weakly but the decision to keep the bowl is missed."
+    },
+    "quiet company": {
+      "ratings": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "rationale": "The greeting prompts more talk despite the user's reluctance. Offering to keep things light responds well to tiredness. Later music suggestions overlook the quiet mood."
+    },
+    "shared memory": {
+      "ratings": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "rationale": "Family and an old photograph are briefly recognized. The replies miss the flour and cookie story and turn the cookie's shape into a literal dinosaur discussion."
+    },
+    "a friendly debate": {
+      "ratings": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rationale": "The opening stays near buses but substitutes route planning for seating. The model never recognizes that the two preferences work together."
+    },
+    "creative plans": {
+      "ratings": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "rationale": "The replies weakly connect a magazine, street and story through fragments. A philosophy tangent loses the proposed title and mascot."
+    },
+    "a change of plans": {
+      "ratings": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rationale": "Generic snack questions are loosely associated with picnics. The replies miss the rain, the move indoors and the brother's paper sun."
+    }
+  }
+}

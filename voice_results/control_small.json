@@ -1,0 +1,497 @@
+{
+  "summary": {
+    "model": "small",
+    "parameters": 5790093,
+    "load_seconds": 0.03910069999983534,
+    "median_ms": 3.1289500038838014,
+    "p95_ms": 4.119999997783452,
+    "throughput": 319.6091818838012,
+    "peak_wset": 63434752,
+    "rss": 63062016,
+    "turns": 80,
+    "equal_to_full": 80,
+    "recall_110": "I can't place kervinox yet. What would you like me to know about it?"
+  },
+  "output": [
+    {
+      "dialogue": "D01",
+      "turn": 1,
+      "reply": "Hi! I'm ready to chat. How is your day going?",
+      "same": true
+    },
+    {
+      "dialogue": "D01",
+      "turn": 2,
+      "reply": "So you actually had a pretty good morning for a monday. What stood out about the monday?",
+      "same": true
+    },
+    {
+      "dialogue": "D01",
+      "turn": 3,
+      "reply": "How is it going with your name?",
+      "same": true
+    },
+    {
+      "dialogue": "D01",
+      "turn": 4,
+      "reply": "A detail about comedy is that a perfectly ordinary line can become funny the third time it comes back. Which would you rather explore, the surprise or the timing?",
+      "same": true
+    },
+    {
+      "dialogue": "D02",
+      "turn": 1,
+      "reply": "Go on. How did that come up?",
+      "same": true
+    },
+    {
+      "dialogue": "D02",
+      "turn": 2,
+      "reply": "How is it going with the sweater?",
+      "same": true
+    },
+    {
+      "dialogue": "D02",
+      "turn": 3,
+      "reply": "That could be worth trying. What part appeals to you most?",
+      "same": true
+    },
+    {
+      "dialogue": "D02",
+      "turn": 4,
+      "reply": "Between sleeve and give, which fits your priorities better, finding a convincing answer or discovering a better question?",
+      "same": true
+    },
+    {
+      "dialogue": "D03",
+      "turn": 1,
+      "reply": "Getting there on a first try is a big deal! What would you do differently the next time?",
+      "same": true
+    },
+    {
+      "dialogue": "D03",
+      "turn": 2,
+      "reply": "I can picture the mango sauce now. Did you manage to keep a straight face?",
+      "same": true
+    },
+    {
+      "dialogue": "D03",
+      "turn": 3,
+      "reply": "How is it going with your dad?",
+      "same": true
+    },
+    {
+      "dialogue": "D03",
+      "turn": 4,
+      "reply": "For family life, I'd explore the stories people pass down first. Often, an old photograph can result in a story about a place you know well.",
+      "same": true
+    },
+    {
+      "dialogue": "D04",
+      "turn": 1,
+      "reply": "One thing about travel is that a local bakery can reveal what a neighborhood is like early in the morning. Which interests you more, the places you visit or the people you meet?",
+      "same": true
+    },
+    {
+      "dialogue": "D04",
+      "turn": 2,
+      "reply": "How does pebble fit into travel? One way to explore it is to plan a day in a new city around one interest.",
+      "same": true
+    },
+    {
+      "dialogue": "D04",
+      "turn": 3,
+      "reply": "I can picture your last ride home. What stood out about your last ride home?",
+      "same": true
+    },
+    {
+      "dialogue": "D04",
+      "turn": 4,
+      "reply": "I don't have something you like yet. What should I remember about odd?",
+      "same": true
+    },
+    {
+      "dialogue": "D05",
+      "turn": 1,
+      "reply": "What did your sister think?",
+      "same": true
+    },
+    {
+      "dialogue": "D05",
+      "turn": 2,
+      "reply": "Sounds like the whole room made an impression. Do you think you will do it again?",
+      "same": true
+    },
+    {
+      "dialogue": "D05",
+      "turn": 3,
+      "reply": "There's a memory tied to her talking. What do you miss most about it?",
+      "same": true
+    },
+    {
+      "dialogue": "D05",
+      "turn": 4,
+      "reply": "A detail about astronomy is that looking farther into space also means seeing light from farther back in time. Which would you rather explore, the sheer distances or the things you can see from home?",
+      "same": true
+    },
+    {
+      "dialogue": "D06",
+      "turn": 1,
+      "reply": "I'm not sure about take endings leave hanging yet. What would you like me to know about it?",
+      "same": true
+    },
+    {
+      "dialogue": "D06",
+      "turn": 2,
+      "reply": "What is it about them that doesn't work for you?",
+      "same": true
+    },
+    {
+      "dialogue": "D06",
+      "turn": 3,
+      "reply": "Both feelings make sense together. Which feeling is stronger right now?",
+      "same": true
+    },
+    {
+      "dialogue": "D06",
+      "turn": 4,
+      "reply": "We could start small with perception. It might be worth trying to describe a familiar object without saying what it does.",
+      "same": true
+    },
+    {
+      "dialogue": "D07",
+      "turn": 1,
+      "reply": "I can picture your latest weird hobby now. What happened?",
+      "same": true
+    },
+    {
+      "dialogue": "D07",
+      "turn": 2,
+      "reply": "That adds some detail. How did that turn out?",
+      "same": true
+    },
+    {
+      "dialogue": "D07",
+      "turn": 3,
+      "reply": "That changes things. How do you feel about that now?",
+      "same": true
+    },
+    {
+      "dialogue": "D07",
+      "turn": 4,
+      "reply": "What about a single clear sound? It might be worth trying to map the sounds around you using dots and lines.",
+      "same": true
+    },
+    {
+      "dialogue": "D08",
+      "turn": 1,
+      "reply": "Go on. How did that come up?",
+      "same": true
+    },
+    {
+      "dialogue": "D08",
+      "turn": 2,
+      "reply": "How did that go with your aunt?",
+      "same": true
+    },
+    {
+      "dialogue": "D08",
+      "turn": 3,
+      "reply": "That adds some detail. What stood out about his nose?",
+      "same": true
+    },
+    {
+      "dialogue": "D08",
+      "turn": 4,
+      "reply": "Go on. How did it go from there?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 1,
+      "reply": "I can picture the long way home. What stood out about the long way home?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 2,
+      "reply": "That adds some detail. How did that turn out?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 3,
+      "reply": "That adds some detail. What stood out about the pieces ready?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 4,
+      "reply": "What about setting up a long plan? It might be worth trying to play a position from the other side of the board.",
+      "same": true
+    },
+    {
+      "dialogue": "D10",
+      "turn": 1,
+      "reply": "What did you think of your grandma?",
+      "same": true
+    },
+    {
+      "dialogue": "D10",
+      "turn": 2,
+      "reply": "Oh no. Did you find a way around it?",
+      "same": true
+    },
+    {
+      "dialogue": "D10",
+      "turn": 3,
+      "reply": "That adds some detail. What stood out about the break?",
+      "same": true
+    },
+    {
+      "dialogue": "D10",
+      "turn": 4,
+      "reply": "That could be worth trying. What part appeals to you most?",
+      "same": true
+    },
+    {
+      "dialogue": "D11",
+      "turn": 1,
+      "reply": "I'm not sure about people inside mint tins yet. What would you like me to know about it?",
+      "same": true
+    },
+    {
+      "dialogue": "D11",
+      "turn": 2,
+      "reply": "Tell me more about the laundromat.",
+      "same": true
+    },
+    {
+      "dialogue": "D11",
+      "turn": 3,
+      "reply": "I see. How did that feel?",
+      "same": true
+    },
+    {
+      "dialogue": "D11",
+      "turn": 4,
+      "reply": "What about the sheer distances? It might be worth trying to invent a constellation and give it a story.",
+      "same": true
+    },
+    {
+      "dialogue": "D12",
+      "turn": 1,
+      "reply": "Tell me more about the fair.",
+      "same": true
+    },
+    {
+      "dialogue": "D12",
+      "turn": 2,
+      "reply": "I wasn't expecting the part about the day looking. How do you feel about that now?",
+      "same": true
+    },
+    {
+      "dialogue": "D12",
+      "turn": 3,
+      "reply": "Backpack",
+      "same": true
+    },
+    {
+      "dialogue": "D12",
+      "turn": 4,
+      "reply": "What about the color? It might be worth trying to plan a salad with three kinds of crunch.",
+      "same": true
+    },
+    {
+      "dialogue": "D13",
+      "turn": 1,
+      "reply": "Tell me more about the piano.",
+      "same": true
+    },
+    {
+      "dialogue": "D13",
+      "turn": 2,
+      "reply": "Go on. How did that turn out?",
+      "same": true
+    },
+    {
+      "dialogue": "D13",
+      "turn": 3,
+      "reply": "I wasn't expecting the part about your doubts. How do you feel about that now?",
+      "same": true
+    },
+    {
+      "dialogue": "D13",
+      "turn": 4,
+      "reply": "That sounds like quite a scene. Was that the funniest part?",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 1,
+      "reply": "Go on. What happened next?",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 2,
+      "reply": "I wasn't expecting the part about the narrator. Did it turn out better than you expected?",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 3,
+      "reply": "Where does congrats come in with part?",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 4,
+      "reply": "For bummed though advice, I'd start with a version you could test in a day. What would it need to do first?",
+      "same": true
+    },
+    {
+      "dialogue": "D15",
+      "turn": 1,
+      "reply": "How did you get started with your desk?",
+      "same": true
+    },
+    {
+      "dialogue": "D15",
+      "turn": 2,
+      "reply": "Your uncle! Was that what you expected to find?",
+      "same": true
+    },
+    {
+      "dialogue": "D15",
+      "turn": 3,
+      "reply": "What did your roommate think?",
+      "same": true
+    },
+    {
+      "dialogue": "D15",
+      "turn": 4,
+      "reply": "There's a memory tied to the desk. What do you miss most about it?",
+      "same": true
+    },
+    {
+      "dialogue": "D16",
+      "turn": 1,
+      "reply": "Tell me more about the foggy morning.",
+      "same": true
+    },
+    {
+      "dialogue": "D16",
+      "turn": 2,
+      "reply": "That adds some detail. How did that turn out?",
+      "same": true
+    },
+    {
+      "dialogue": "D16",
+      "turn": 3,
+      "reply": "I don't have something you like yet. What should I remember about weather?",
+      "same": true
+    },
+    {
+      "dialogue": "D16",
+      "turn": 4,
+      "reply": "Tell me more about the appeal.",
+      "same": true
+    },
+    {
+      "dialogue": "D17",
+      "turn": 1,
+      "reply": "What did your friends think about your houseplants job titles?",
+      "same": true
+    },
+    {
+      "dialogue": "D17",
+      "turn": 2,
+      "reply": "That adds some detail. How did that turn out?",
+      "same": true
+    },
+    {
+      "dialogue": "D17",
+      "turn": 3,
+      "reply": "I can picture the cactus. How did that feel?",
+      "same": true
+    },
+    {
+      "dialogue": "D17",
+      "turn": 4,
+      "reply": "What about the stories behind them? It might be worth trying to design a festival around a favorite local season.",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 1,
+      "reply": "Go on. How did that come up?",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 2,
+      "reply": "I can picture the present. How close is it to what you first pictured?",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 3,
+      "reply": "How does the older ones fit into the bigger picture?",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 4,
+      "reply": "Between loose and box, which fits your priorities better, the characters or the world they live in?",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 1,
+      "reply": "Let's try something different. Here's a challenge for history: describe today for someone living centuries from now.",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 2,
+      "reply": "You want to see your friend s band tonight. One way to explore it is to compare a live performance with its studio version. Would that fit your idea?",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 3,
+      "reply": "What got you interested? You have already taken the first step.",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 4,
+      "reply": "That sounds stressful. What was the hardest part?",
+      "same": true
+    },
+    {
+      "dialogue": "D20",
+      "turn": 1,
+      "reply": "So you call it Our. What do you want people to notice first about Our?",
+      "same": true
+    },
+    {
+      "dialogue": "D20",
+      "turn": 2,
+      "reply": "I wasn't expecting the part about the kitchen. Did it turn out better than you expected?",
+      "same": true
+    },
+    {
+      "dialogue": "D20",
+      "turn": 3,
+      "reply": "I can picture the single point. How did that feel?",
+      "same": true
+    },
+    {
+      "dialogue": "D20",
+      "turn": 4,
+      "reply": "What about following a recipe? It might be worth trying to plan a meal with something creamy and something crunchy.",
+      "same": true
+    }
+  ]
+}

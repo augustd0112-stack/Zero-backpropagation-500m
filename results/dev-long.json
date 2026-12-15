@@ -1,0 +1,130 @@
+{
+  "counts": {
+    "seed": 35,
+    "math": 6,
+    "induction": 2,
+    "ledger": 1,
+    "syntax": 164,
+    "order": 3,
+    "logic": 16,
+    "proof": 1,
+    "comparison": 14,
+    "route": 14,
+    "location": 14,
+    "memory": 3,
+    "composition": 4,
+    "knowledge": 5,
+    "fallback": 1
+  },
+  "errors": [],
+  "capacity": [
+    {
+      "kind": "chain",
+      "depth": 40,
+      "tokens": 204,
+      "expected": "nodebo",
+      "actual": "nodebo",
+      "ok": true,
+      "ms": 152.598
+    },
+    {
+      "kind": "chain",
+      "depth": 48,
+      "tokens": 244,
+      "expected": "nodebw",
+      "actual": "nodebw",
+      "ok": true,
+      "ms": 219.397
+    },
+    {
+      "kind": "chain",
+      "depth": 49,
+      "tokens": 249,
+      "expected": "nodebx",
+      "actual": "nodebx",
+      "ok": true,
+      "ms": 263.097
+    },
+    {
+      "kind": "chain",
+      "depth": 160,
+      "tokens": 804,
+      "expected": "nodege",
+      "actual": "nodege",
+      "ok": true,
+      "ms": 855.493
+    },
+    {
+      "kind": "chain",
+      "depth": 161,
+      "tokens": 809,
+      "expected": "nodegf",
+      "actual": "nodegf",
+      "ok": true,
+      "ms": 847.611
+    },
+    {
+      "kind": "chain",
+      "depth": 384,
+      "tokens": 1924,
+      "expected": "nodeou",
+      "actual": "nodeou",
+      "ok": true,
+      "ms": 1929.64
+    },
+    {
+      "kind": "chain",
+      "depth": 385,
+      "tokens": 1929,
+      "expected": "nodeov",
+      "actual": "unknown",
+      "ok": false,
+      "ms": 946.535
+    },
+    {
+      "kind": "plan",
+      "depth": 48,
+      "tokens": 246,
+      "expected": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw",
+      "actual": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw",
+      "ok": true,
+      "ms": 398.891
+    },
+    {
+      "kind": "plan",
+      "depth": 64,
+      "tokens": 326,
+      "expected": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw nodebx nodeby nodebz nodeca nodecb nodecc nodecd nodece nodecf nodecg nodech nodeci nodecj nodeck nodecl nodecm",
+      "actual": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw nodebx nodeby nodebz nodeca nodecb nodecc nodecd nodece nodecf nodecg nodech nodeci nodecj nodeck nodecl nodecm",
+      "ok": true,
+      "ms": 514.776
+    },
+    {
+      "kind": "distractors",
+      "depth": 384,
+      "tokens": 1541,
+      "expected": "green",
+      "actual": "green",
+      "ok": true,
+      "ms": 853.379
+    },
+    {
+      "kind": "distractors",
+      "depth": 385,
+      "tokens": 1545,
+      "expected": "green",
+      "actual": "unknown",
+      "ok": false,
+      "ms": 815.539
+    },
+    {
+      "kind": "token limit with empty clauses",
+      "depth": 1,
+      "tokens": 3072,
+      "expected": "vault",
+      "actual": "vault",
+      "ok": true,
+      "ms": 1191.635
+    }
+  ]
+}

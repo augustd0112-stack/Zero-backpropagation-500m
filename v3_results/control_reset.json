@@ -1,0 +1,592 @@
+{
+  "summary": {
+    "model": "reset",
+    "parameters": 500000000,
+    "load_seconds": 1.7224161999999978,
+    "median_ms": 69.48545000000195,
+    "p95_ms": 74.93999999996959,
+    "throughput": 14.293649600975156,
+    "peak_wset": 1473560576,
+    "rss": 1444536320,
+    "turns": 96,
+    "equal_to_full": 50
+  },
+  "output": [
+    {
+      "dialogue": "D01",
+      "turn": 1,
+      "reply": "What has been hardest to get the hang of?",
+      "same": true
+    },
+    {
+      "dialogue": "D01",
+      "turn": 2,
+      "reply": "Tell me a little more about the heater smelled.",
+      "same": false
+    },
+    {
+      "dialogue": "D01",
+      "turn": 3,
+      "reply": "To text him something about it without sounding, I would start by working out which part actually needs the missing piece. What is the smallest version you could try?",
+      "same": true
+    },
+    {
+      "dialogue": "D01",
+      "turn": 4,
+      "reply": "One thing about breakfast is that a food served at breakfast in one home might be supper in another. Which interests you more, a familiar routine or a chance to try a new flavor?",
+      "same": false
+    },
+    {
+      "dialogue": "D02",
+      "turn": 1,
+      "reply": "That was a twist. What was their reaction?",
+      "same": true
+    },
+    {
+      "dialogue": "D02",
+      "turn": 2,
+      "reply": "What made you pick the train home?",
+      "same": true
+    },
+    {
+      "dialogue": "D02",
+      "turn": 3,
+      "reply": "One thing about restaurants is that the layout of the tables can change how a conversation feels. Which interests you more, the food or the atmosphere?",
+      "same": false
+    },
+    {
+      "dialogue": "D02",
+      "turn": 4,
+      "reply": "Tell me a little more about the trial run.",
+      "same": false
+    },
+    {
+      "dialogue": "D03",
+      "turn": 1,
+      "reply": "Tell me a little more about your windowsill.",
+      "same": true
+    },
+    {
+      "dialogue": "D03",
+      "turn": 2,
+      "reply": "One thing about forests is that a fallen branch can become a small garden of moss and ferns. Which interests you more, the canopy overhead or the life on the forest floor?",
+      "same": false
+    },
+    {
+      "dialogue": "D03",
+      "turn": 3,
+      "reply": "What is the story about?",
+      "same": false
+    },
+    {
+      "dialogue": "D03",
+      "turn": 4,
+      "reply": "What was it doing?",
+      "same": true
+    },
+    {
+      "dialogue": "D04",
+      "turn": 1,
+      "reply": "What part do you usually play?",
+      "same": true
+    },
+    {
+      "dialogue": "D04",
+      "turn": 2,
+      "reply": "That sounds like a really good moment. What was their reaction?",
+      "same": false
+    },
+    {
+      "dialogue": "D04",
+      "turn": 3,
+      "reply": "Tell me more about the lack.",
+      "same": false
+    },
+    {
+      "dialogue": "D04",
+      "turn": 4,
+      "reply": "I don't have something you like yet. What should I remember about friend?",
+      "same": true
+    },
+    {
+      "dialogue": "D05",
+      "turn": 1,
+      "reply": "A first attempt can tell you what you want to try differently next time. Would you do it again?",
+      "same": true
+    },
+    {
+      "dialogue": "D05",
+      "turn": 2,
+      "reply": "That sounds frustrating. What was happening just before it went wrong?",
+      "same": true
+    },
+    {
+      "dialogue": "D05",
+      "turn": 3,
+      "reply": "Tell me a little more about the lime.",
+      "same": false
+    },
+    {
+      "dialogue": "D05",
+      "turn": 4,
+      "reply": "Unknown",
+      "same": true
+    },
+    {
+      "dialogue": "D06",
+      "turn": 1,
+      "reply": "Does your cat do that often?",
+      "same": true
+    },
+    {
+      "dialogue": "D06",
+      "turn": 2,
+      "reply": "One thing about cats is that a windowsill can double as a warm resting place and a lookout. Which interests you more, the quiet companionship or the sudden bursts of play?",
+      "same": false
+    },
+    {
+      "dialogue": "D06",
+      "turn": 3,
+      "reply": "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?",
+      "same": false
+    },
+    {
+      "dialogue": "D06",
+      "turn": 4,
+      "reply": "I don't have your cat yet. What should I remember about full?",
+      "same": true
+    },
+    {
+      "dialogue": "D07",
+      "turn": 1,
+      "reply": "Tell me a little more about the hour.",
+      "same": true
+    },
+    {
+      "dialogue": "D07",
+      "turn": 2,
+      "reply": "How did everyone react?",
+      "same": true
+    },
+    {
+      "dialogue": "D07",
+      "turn": 3,
+      "reply": "Go on. How did that come up?",
+      "same": false
+    },
+    {
+      "dialogue": "D07",
+      "turn": 4,
+      "reply": "For drawing, you could draw a shoe without lifting your pencil. What would you change first?",
+      "same": false
+    },
+    {
+      "dialogue": "D08",
+      "turn": 1,
+      "reply": "Were you indoors when it started?",
+      "same": true
+    },
+    {
+      "dialogue": "D08",
+      "turn": 2,
+      "reply": "That sounds like quite a scene. What happened?",
+      "same": false
+    },
+    {
+      "dialogue": "D08",
+      "turn": 3,
+      "reply": "If you re stuck inside the rental for a whole afternoon, I would start with the everyday consequences. One thing that could change is a peaceful start.",
+      "same": true
+    },
+    {
+      "dialogue": "D08",
+      "turn": 4,
+      "reply": "Where did you find it?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 1,
+      "reply": "What was class like today?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 2,
+      "reply": "Was there a scene that stayed with you?",
+      "same": true
+    },
+    {
+      "dialogue": "D09",
+      "turn": 3,
+      "reply": "I'm not sure about speed yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D09",
+      "turn": 4,
+      "reply": "I see. What is on your mind?",
+      "same": false
+    },
+    {
+      "dialogue": "D10",
+      "turn": 1,
+      "reply": "I see. What is on your mind?",
+      "same": true
+    },
+    {
+      "dialogue": "D10",
+      "turn": 2,
+      "reply": "What draws you to daily routines, a peaceful start or a satisfying end to the day?",
+      "same": true
+    },
+    {
+      "dialogue": "D10",
+      "turn": 3,
+      "reply": "Which moment stands out?",
+      "same": false
+    },
+    {
+      "dialogue": "D10",
+      "turn": 4,
+      "reply": "One thing about perception is that the same outline can look like a vase or two faces in profile. Which interests you more, the information your senses provide or the meaning you give it?",
+      "same": false
+    },
+    {
+      "dialogue": "D11",
+      "turn": 1,
+      "reply": "Tell me a little more about the town.",
+      "same": true
+    },
+    {
+      "dialogue": "D11",
+      "turn": 2,
+      "reply": "One thing about astronomy is that looking farther into space also means seeing light from farther back in time. Which interests you more, the sheer distances or the things you can see from home?",
+      "same": false
+    },
+    {
+      "dialogue": "D11",
+      "turn": 3,
+      "reply": "What do you like most about the idea that they get blue?",
+      "same": false
+    },
+    {
+      "dialogue": "D11",
+      "turn": 4,
+      "reply": "Tell me a little more about the grown.",
+      "same": false
+    },
+    {
+      "dialogue": "D12",
+      "turn": 1,
+      "reply": "What made you pick the shoebox labeled?",
+      "same": true
+    },
+    {
+      "dialogue": "D12",
+      "turn": 2,
+      "reply": "I can imagine your own handwriting. What do you picture when it is finished?",
+      "same": false
+    },
+    {
+      "dialogue": "D12",
+      "turn": 3,
+      "reply": "I use handwritten circuits to follow words, remember details and combine facts. I can miss things when the wording changes.",
+      "same": true
+    },
+    {
+      "dialogue": "D12",
+      "turn": 4,
+      "reply": "I'm not sure about year supposed open box yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D13",
+      "turn": 1,
+      "reply": "Was it close?",
+      "same": true
+    },
+    {
+      "dialogue": "D13",
+      "turn": 2,
+      "reply": "One thing about school is that a classroom window can supply questions for both a science lesson and an art lesson. Which interests you more, the subjects you enjoy or the people you learn with?",
+      "same": false
+    },
+    {
+      "dialogue": "D13",
+      "turn": 3,
+      "reply": "Go on. How did that come up?",
+      "same": false
+    },
+    {
+      "dialogue": "D13",
+      "turn": 4,
+      "reply": "I'm not sure about lesson yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D14",
+      "turn": 1,
+      "reply": "I would go with the atmosphere. The direction a chair faces can change which part of a room feels central.",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 2,
+      "reply": "Nice work! What was the hardest part of getting the town right?",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 3,
+      "reply": "What is the part that keeps you coming back?",
+      "same": true
+    },
+    {
+      "dialogue": "D14",
+      "turn": 4,
+      "reply": "One thing about a room of your own is that the direction a chair faces can change which part of a room feels central. Which interests you more, the atmosphere or the way the space works?",
+      "same": false
+    },
+    {
+      "dialogue": "D15",
+      "turn": 1,
+      "reply": "How did the audience react?",
+      "same": true
+    },
+    {
+      "dialogue": "D15",
+      "turn": 2,
+      "reply": "I am sorry it has been so rough. Was there a moment when it shifted?",
+      "same": true
+    },
+    {
+      "dialogue": "D15",
+      "turn": 3,
+      "reply": "How do you feel about the result?",
+      "same": false
+    },
+    {
+      "dialogue": "D15",
+      "turn": 4,
+      "reply": "Tell me a little more about your names.",
+      "same": false
+    },
+    {
+      "dialogue": "D16",
+      "turn": 1,
+      "reply": "Between now and saving, what would make one a better fit for you?",
+      "same": true
+    },
+    {
+      "dialogue": "D16",
+      "turn": 2,
+      "reply": "What has kept you reading?",
+      "same": true
+    },
+    {
+      "dialogue": "D16",
+      "turn": 3,
+      "reply": "Go on. How did that come up?",
+      "same": false
+    },
+    {
+      "dialogue": "D16",
+      "turn": 4,
+      "reply": "One thing about attention in neural networks is that one word can draw information from several distant places in a passage. Which interests you more, nearby details or connections across a long passage?",
+      "same": false
+    },
+    {
+      "dialogue": "D17",
+      "turn": 1,
+      "reply": "I would make the prize exhibit important to the plot. Who would be the first to notice if it disappeared?",
+      "same": true
+    },
+    {
+      "dialogue": "D17",
+      "turn": 2,
+      "reply": "Was there a scene that stayed with you?",
+      "same": true
+    },
+    {
+      "dialogue": "D17",
+      "turn": 3,
+      "reply": "One thing about museums is that a worn handle can tell you where thousands of hands once rested. Which interests you more, the objects on display or the stories of the people behind them?",
+      "same": false
+    },
+    {
+      "dialogue": "D17",
+      "turn": 4,
+      "reply": "How did that go with the thousand years?",
+      "same": false
+    },
+    {
+      "dialogue": "D18",
+      "turn": 1,
+      "reply": "I am sorry it has been so rough. Was there a moment when it shifted?",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 2,
+      "reply": "How did that go with the pass?",
+      "same": false
+    },
+    {
+      "dialogue": "D18",
+      "turn": 3,
+      "reply": "You sound worn out. What took the most out of you?",
+      "same": true
+    },
+    {
+      "dialogue": "D18",
+      "turn": 4,
+      "reply": "Do you usually play on your own or with friends?",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 1,
+      "reply": "Tell me a little more about the entire harvest.",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 2,
+      "reply": "Tell me a little more about the mint.",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 3,
+      "reply": "Between pun and metaphor, which fits your priorities better, the speed of movement or the way parts fit together?",
+      "same": true
+    },
+    {
+      "dialogue": "D19",
+      "turn": 4,
+      "reply": "One thing about the countryside is that a line of trees can mark an old boundary between fields. Which interests you more, the open landscape or the rhythm of daily work?",
+      "same": false
+    },
+    {
+      "dialogue": "D20",
+      "turn": 1,
+      "reply": "I can imagine her bread recipe. What do you picture when it is finished?",
+      "same": true
+    },
+    {
+      "dialogue": "D20",
+      "turn": 2,
+      "reply": "How did you settle on that plan?",
+      "same": false
+    },
+    {
+      "dialogue": "D20",
+      "turn": 3,
+      "reply": "For attention in neural networks, you could connect each pronoun in a paragraph to its likely subject. What would you change first?",
+      "same": false
+    },
+    {
+      "dialogue": "D20",
+      "turn": 4,
+      "reply": "I don't have your goal yet. What should I remember about card?",
+      "same": false
+    },
+    {
+      "dialogue": "D21",
+      "turn": 1,
+      "reply": "One thing about celebrations is that a tiny ritual can become the part everyone looks forward to next year. Which interests you more, the surprise or the memories you share afterwards?",
+      "same": true
+    },
+    {
+      "dialogue": "D21",
+      "turn": 2,
+      "reply": "What was their reaction?",
+      "same": true
+    },
+    {
+      "dialogue": "D21",
+      "turn": 3,
+      "reply": "How did you approach it?",
+      "same": false
+    },
+    {
+      "dialogue": "D21",
+      "turn": 4,
+      "reply": "I can't place party yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D22",
+      "turn": 1,
+      "reply": "One thing about astronomy is that looking farther into space also means seeing light from farther back in time. Which interests you more, the sheer distances or the things you can see from home?",
+      "same": true
+    },
+    {
+      "dialogue": "D22",
+      "turn": 2,
+      "reply": "One thing about photography is that a puddle can put the whole skyline at your feet. Which interests you more, the light or the moment you capture?",
+      "same": false
+    },
+    {
+      "dialogue": "D22",
+      "turn": 3,
+      "reply": "What was their reaction?",
+      "same": true
+    },
+    {
+      "dialogue": "D22",
+      "turn": 4,
+      "reply": "I'm not sure about simple check together yet. What would you like me to know about it?",
+      "same": false
+    },
+    {
+      "dialogue": "D23",
+      "turn": 1,
+      "reply": "Where did you find it?",
+      "same": true
+    },
+    {
+      "dialogue": "D23",
+      "turn": 2,
+      "reply": "What made you pick the little red scarf?",
+      "same": true
+    },
+    {
+      "dialogue": "D23",
+      "turn": 3,
+      "reply": "For changing leaves, you could trace the path from a leaf stem to its edge. What would you change first?",
+      "same": false
+    },
+    {
+      "dialogue": "D23",
+      "turn": 4,
+      "reply": "For detail describe, I'd start with a version you could test in a day. What would it need to do first?",
+      "same": false
+    },
+    {
+      "dialogue": "D24",
+      "turn": 1,
+      "reply": "It is an interesting possibility. What would happen to the hundred years first?",
+      "same": true
+    },
+    {
+      "dialogue": "D24",
+      "turn": 2,
+      "reply": "Go on. How did that come up?",
+      "same": false
+    },
+    {
+      "dialogue": "D24",
+      "turn": 3,
+      "reply": "What turned out to be wrong?",
+      "same": true
+    },
+    {
+      "dialogue": "D24",
+      "turn": 4,
+      "reply": "Tell me a little more about the capsule.",
+      "same": false
+    }
+  ]
+}

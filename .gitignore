@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.pack/
+.gpu/
+models/
+dist/
+build/
+*.dll
+*.obj
+*.exp
+*.lib
+*.npz
+*.exe
+*.zip
+*.log
+.env*

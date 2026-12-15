@@ -1,0 +1,160 @@
+{
+  "models": {
+    "seed": {
+      "version": 1,
+      "size": 4676,
+      "ticks": 2,
+      "sections": {
+        "arithmetic": 1510,
+        "decoder": 25775
+      },
+      "parameters": 27285,
+      "neurons": 4584,
+      "synapses": 22664,
+      "registers": 37,
+      "profile": "seed",
+      "edges": 0,
+      "vocab_size": 34,
+      "output_slots": 11,
+      "archive_bytes": 238743,
+      "sha256": "eb871c9e19826114700f0473482bbbcfa69e4295839a0cebfd3f512771c8aca0"
+    },
+    "syntax": {
+      "version": 1,
+      "size": 15449,
+      "ticks": 2,
+      "sections": {
+        "arithmetic": 1510,
+        "language": 116846,
+        "decoder": 27896
+      },
+      "parameters": 146252,
+      "neurons": 15062,
+      "synapses": 130858,
+      "registers": 332,
+      "profile": "syntax",
+      "edges": 0,
+      "vocab_size": 3484,
+      "output_slots": 18,
+      "archive_bytes": 1267751,
+      "sha256": "96d2667d9202d3b5c260b292ffc72dfece7a18fb4239aa144e69120ca928ef14"
+    },
+    "core": {
+      "version": 1,
+      "size": 400792,
+      "ticks": 101,
+      "sections": {
+        "arithmetic": 200225,
+        "language": 115027,
+        "list_processing": 180565,
+        "clause_encoder": 67775,
+        "edge_memory": 47259,
+        "associative_attention": 650515,
+        "reachability_and_proof": 67262,
+        "relational_readout": 241959,
+        "decoder": 42287
+      },
+      "parameters": 1612874,
+      "neurons": 388960,
+      "synapses": 1212137,
+      "registers": 11777,
+      "profile": "core",
+      "edges": 48,
+      "vocab_size": 4246,
+      "output_slots": 64,
+      "archive_bytes": 14554072,
+      "sha256": "57ad76254211162c8de5b6f87f0320fa8037406697ef950586927ff0bb271730"
+    },
+    "wide": {
+      "version": 1,
+      "size": 2388174,
+      "ticks": 325,
+      "sections": {
+        "arithmetic": 200225,
+        "language": 115027,
+        "list_processing": 180565,
+        "clause_encoder": 67775,
+        "edge_memory": 158027,
+        "associative_attention": 6988371,
+        "reachability_and_proof": 624058,
+        "relational_readout": 829693,
+        "decoder": 58039
+      },
+      "parameters": 9221780,
+      "neurons": 2344054,
+      "synapses": 6833661,
+      "registers": 44065,
+      "profile": "wide",
+      "edges": 160,
+      "vocab_size": 4246,
+      "output_slots": 65,
+      "archive_bytes": 83376468,
+      "sha256": "3ad7df365e1d97a3a8d207830e929ff18e074ff218de1d07c1765e1d889ba477"
+    },
+    "long": {
+      "version": 1,
+      "size": 11957230,
+      "ticks": 773,
+      "sections": {
+        "arithmetic": 200225,
+        "language": 115027,
+        "list_processing": 180565,
+        "clause_encoder": 67775,
+        "edge_memory": 379563,
+        "associative_attention": 39910099,
+        "reachability_and_proof": 3460282,
+        "relational_readout": 1928701,
+        "decoder": 58039
+      },
+      "parameters": 46300276,
+      "neurons": 11773782,
+      "synapses": 34343101,
+      "registers": 183393,
+      "profile": "long",
+      "edges": 384,
+      "vocab_size": 4246,
+      "output_slots": 65,
+      "archive_bytes": 418281708,
+      "sha256": "a4a24ecd061e98ec87e9ab57079b150397f2ed76a60534c975207472e33cf497"
+    },
+    "atlas": {
+      "version": 1,
+      "size": 26154798,
+      "ticks": 1157,
+      "sections": {
+        "arithmetic": 200225,
+        "language": 115027,
+        "list_processing": 180565,
+        "clause_encoder": 67775,
+        "edge_memory": 569451,
+        "associative_attention": 89614291,
+        "reachability_and_proof": 7728826,
+        "relational_readout": 2885629,
+        "decoder": 58039
+      },
+      "parameters": 101419828,
+      "neurons": 25772054,
+      "synapses": 75265085,
+      "registers": 382689,
+      "profile": "atlas",
+      "edges": 576,
+      "vocab_size": 4246,
+      "output_slots": 65,
+      "archive_bytes": 916028399,
+      "sha256": "63aeac2391817e3246c0dd47226361ede1c10e25036822162d54e4361d95aaba"
+    }
+  },
+  "sha256": {
+    "arithmetic.py": "ec6d4d60fcd6da37b329d1461680878bf9838777c053a03f0ac1b8235985c364",
+    "order.py": "38e4a7877cedaa4fed62f9bd8a48c47f9563ad5b880fdb1886b3dc2fdb66566a",
+    "language.py": "3ec7cb57e5170a46df1bc5278d8b7145105bb4fcaef8cb7dce07d2da45a60de0",
+    "knowledge.py": "ad36ba19df888b8178a7983af361ddf474c3fc51f8d1a1fdc3cc7521d4c493c5",
+    "graph.py": "6164b6309c8339a73af933efe6884898baf09e70112d1e074a875804669678a1",
+    "circuits.py": "66e6951bb206a68ea425ed8a8b15be7f0a9d996ac4cdca6f1e1c4dcf975e94e2",
+    "build.py": "8c07f7c3bf02676387802b85049d3efa8560096fcb0c94b94d65d337cb0fe008",
+    "engine.py": "4c043e32c155bf6709fea9651604ac18bec1fad81a2e9f745eb4c4feac81d574",
+    "kernel.c": "6cb4e54a36b39ca5ba3dfc0bc44e47affffbaf2163810a372330a352a5fdfd71",
+    "baselines.py": "c0bae6a7fd07ab0c76fbf43f8136cf60dd887653318a276cf20cc7079f5e59da",
+    "holdout.py": "a2cf7efe6aec2cf5cdb36aa7ef61dbea01b0d1a5cd2e781a920303d309661961"
+  }
+}

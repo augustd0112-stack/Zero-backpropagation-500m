@@ -1,0 +1,112 @@
+{
+  "counts": {
+    "seed": 35,
+    "math": 6,
+    "induction": 2,
+    "ledger": 1,
+    "syntax": 164,
+    "order": 3,
+    "logic": 16,
+    "proof": 1,
+    "comparison": 14,
+    "route": 14,
+    "location": 14,
+    "memory": 3,
+    "composition": 4,
+    "knowledge": 5,
+    "fallback": 1
+  },
+  "errors": [],
+  "capacity": [
+    {
+      "kind": "chain",
+      "depth": 40,
+      "tokens": 204,
+      "expected": "nodebo",
+      "actual": "nodebo",
+      "ok": true,
+      "ms": 87.694
+    },
+    {
+      "kind": "chain",
+      "depth": 48,
+      "tokens": 244,
+      "expected": "nodebw",
+      "actual": "nodebw",
+      "ok": true,
+      "ms": 103.387
+    },
+    {
+      "kind": "chain",
+      "depth": 49,
+      "tokens": 249,
+      "expected": "nodebx",
+      "actual": "nodebx",
+      "ok": true,
+      "ms": 103.148
+    },
+    {
+      "kind": "chain",
+      "depth": 160,
+      "tokens": 804,
+      "expected": "nodege",
+      "actual": "nodege",
+      "ok": true,
+      "ms": 313.471
+    },
+    {
+      "kind": "chain",
+      "depth": 161,
+      "tokens": 809,
+      "expected": "nodegf",
+      "actual": "unknown",
+      "ok": false,
+      "ms": 263.39
+    },
+    {
+      "kind": "plan",
+      "depth": 48,
+      "tokens": 246,
+      "expected": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw",
+      "actual": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw",
+      "ok": true,
+      "ms": 121.264
+    },
+    {
+      "kind": "plan",
+      "depth": 64,
+      "tokens": 326,
+      "expected": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw nodebx nodeby nodebz nodeca nodecb nodecc nodecd nodece nodecf nodecg nodech nodeci nodecj nodeck nodecl nodecm",
+      "actual": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw nodebx nodeby nodebz nodeca nodecb nodecc nodecd nodece nodecf nodecg nodech nodeci nodecj nodeck nodecl nodecm",
+      "ok": true,
+      "ms": 161.247
+    },
+    {
+      "kind": "distractors",
+      "depth": 160,
+      "tokens": 645,
+      "expected": "green",
+      "actual": "green",
+      "ok": true,
+      "ms": 201.346
+    },
+    {
+      "kind": "distractors",
+      "depth": 161,
+      "tokens": 649,
+      "expected": "green",
+      "actual": "unknown",
+      "ok": false,
+      "ms": 203.876
+    },
+    {
+      "kind": "token limit with empty clauses",
+      "depth": 1,
+      "tokens": 3072,
+      "expected": "vault",
+      "actual": "vault",
+      "ok": true,
+      "ms": 800.708
+    }
+  ]
+}

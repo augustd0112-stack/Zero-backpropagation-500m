@@ -1,0 +1,148 @@
+{
+  "counts": {
+    "seed": 35,
+    "math": 6,
+    "induction": 2,
+    "ledger": 1,
+    "syntax": 164,
+    "order": 3,
+    "logic": 16,
+    "proof": 1,
+    "comparison": 14,
+    "route": 14,
+    "location": 14,
+    "memory": 3,
+    "composition": 4,
+    "knowledge": 5,
+    "fallback": 1
+  },
+  "errors": [],
+  "capacity": [
+    {
+      "kind": "chain",
+      "depth": 40,
+      "tokens": 204,
+      "expected": "nodebo",
+      "actual": "nodebo",
+      "ok": true,
+      "ms": 291.74
+    },
+    {
+      "kind": "chain",
+      "depth": 48,
+      "tokens": 244,
+      "expected": "nodebw",
+      "actual": "nodebw",
+      "ok": true,
+      "ms": 342.267
+    },
+    {
+      "kind": "chain",
+      "depth": 49,
+      "tokens": 249,
+      "expected": "nodebx",
+      "actual": "nodebx",
+      "ok": true,
+      "ms": 363.937
+    },
+    {
+      "kind": "chain",
+      "depth": 160,
+      "tokens": 804,
+      "expected": "nodege",
+      "actual": "nodege",
+      "ok": true,
+      "ms": 1226.679
+    },
+    {
+      "kind": "chain",
+      "depth": 161,
+      "tokens": 809,
+      "expected": "nodegf",
+      "actual": "nodegf",
+      "ok": true,
+      "ms": 1258.49
+    },
+    {
+      "kind": "chain",
+      "depth": 384,
+      "tokens": 1924,
+      "expected": "nodeou",
+      "actual": "nodeou",
+      "ok": true,
+      "ms": 3239.785
+    },
+    {
+      "kind": "chain",
+      "depth": 385,
+      "tokens": 1929,
+      "expected": "nodeov",
+      "actual": "nodeov",
+      "ok": true,
+      "ms": 3366.968
+    },
+    {
+      "kind": "chain",
+      "depth": 576,
+      "tokens": 2884,
+      "expected": "nodewe",
+      "actual": "nodewe",
+      "ok": true,
+      "ms": 5224.467
+    },
+    {
+      "kind": "chain",
+      "depth": 577,
+      "tokens": 2889,
+      "expected": "nodewf",
+      "actual": "unknown",
+      "ok": false,
+      "ms": 2386.184
+    },
+    {
+      "kind": "plan",
+      "depth": 48,
+      "tokens": 246,
+      "expected": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw",
+      "actual": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw",
+      "ok": true,
+      "ms": 797.706
+    },
+    {
+      "kind": "plan",
+      "depth": 64,
+      "tokens": 326,
+      "expected": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw nodebx nodeby nodebz nodeca nodecb nodecc nodecd nodece nodecf nodecg nodech nodeci nodecj nodeck nodecl nodecm",
+      "actual": "nodeaa nodeab nodeac nodead nodeae nodeaf nodeag nodeah nodeai nodeaj nodeak nodeal nodeam nodean nodeao nodeap nodeaq nodear nodeas nodeat nodeau nodeav nodeaw nodeax nodeay nodeaz nodeba nodebb nodebc nodebd nodebe nodebf nodebg nodebh nodebi nodebj nodebk nodebl nodebm nodebn nodebo nodebp nodebq nodebr nodebs nodebt nodebu nodebv nodebw nodebx nodeby nodebz nodeca nodecb nodecc nodecd nodece nodecf nodecg nodech nodeci nodecj nodeck nodecl nodecm",
+      "ok": true,
+      "ms": 1058.74
+    },
+    {
+      "kind": "distractors",
+      "depth": 576,
+      "tokens": 2309,
+      "expected": "green",
+      "actual": "green",
+      "ok": true,
+      "ms": 2049.754
+    },
+    {
+      "kind": "distractors",
+      "depth": 577,
+      "tokens": 2313,
+      "expected": "green",
+      "actual": "unknown",
+      "ok": false,
+      "ms": 1989.053
+    },
+    {
+      "kind": "token limit with empty clauses",
+      "depth": 1,
+      "tokens": 3072,
+      "expected": "vault",
+      "actual": "vault",
+      "ok": true,
+      "ms": 2783.549
+    }
+  ]
+}
