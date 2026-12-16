@@ -1,0 +1,2424 @@
+{
+  "v7-500m": {
+    "summary": {
+      "n": 200,
+      "correct": 32,
+      "perfect_templates": 8,
+      "any_templates": 8,
+      "model_sha256": "b4a609edad2e767fb47e64663ba33837a0638c6c8b8aad1f49b3ac586832a8af"
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "seed_drawer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 1,
+        "category": "stage_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "trim_cord",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "transfer_wait",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "tile_mix",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "oat_scoops",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "bike_rebate",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "category": "saving_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "missing_roster",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "plot_perimeter",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "april_span",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "weekly_practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "fruit_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 13,
+        "category": "banner_cost",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "last_score",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "bottle_trays",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "library_return",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "relay_laps",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "photo_pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "cooking_scale",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "category": "train_cars",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 21,
+        "category": "coin_jar",
+        "depth": 6,
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "gear_rate",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "age_split",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "category": "reservoir",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "kit_shortfall",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "category": "lemonade_dilution",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "category": "vendor_change",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "orchard_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "string_quarters",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "clock_repair",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "pair_count",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "milk_cartons",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "sticker_trade",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "sandwich_cut",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "data_allowance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "rigid_frame",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "packed_lunch",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "rental_duration",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "festival_share",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 40,
+        "category": "book_progress",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "walking_route",
+        "depth": 5,
+        "ok": true
+      },
+      {
+        "index": 42,
+        "category": "delivery_week",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "odd_share",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "elevator_levels",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "paving_strip",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "concert_profit",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "remaining_fraction",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 48,
+        "category": "stack_height",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 49,
+        "category": "postage_batches",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "seed_drawer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "stage_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "trim_cord",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "transfer_wait",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "tile_mix",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "oat_scoops",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "bike_rebate",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 57,
+        "category": "saving_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "missing_roster",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "plot_perimeter",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "april_span",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "weekly_practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "fruit_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "banner_cost",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "last_score",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "bottle_trays",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "library_return",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "relay_laps",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "photo_pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "cooking_scale",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 70,
+        "category": "train_cars",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "coin_jar",
+        "depth": 6,
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "gear_rate",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 73,
+        "category": "age_split",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 74,
+        "category": "reservoir",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "kit_shortfall",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 76,
+        "category": "lemonade_dilution",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 77,
+        "category": "vendor_change",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "orchard_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "string_quarters",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "clock_repair",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "pair_count",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "milk_cartons",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "sticker_trade",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "sandwich_cut",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "data_allowance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "rigid_frame",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "packed_lunch",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "rental_duration",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "festival_share",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 90,
+        "category": "book_progress",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "walking_route",
+        "depth": 5,
+        "ok": true
+      },
+      {
+        "index": 92,
+        "category": "delivery_week",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "odd_share",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "elevator_levels",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "paving_strip",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "concert_profit",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "remaining_fraction",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 98,
+        "category": "stack_height",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "postage_batches",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "seed_drawer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "stage_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "trim_cord",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "transfer_wait",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "tile_mix",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "oat_scoops",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "bike_rebate",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 107,
+        "category": "saving_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "missing_roster",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "plot_perimeter",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "april_span",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "weekly_practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "fruit_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "banner_cost",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "last_score",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "bottle_trays",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "library_return",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "relay_laps",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "photo_pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "cooking_scale",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 120,
+        "category": "train_cars",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "coin_jar",
+        "depth": 6,
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "gear_rate",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "age_split",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 124,
+        "category": "reservoir",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 125,
+        "category": "kit_shortfall",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 126,
+        "category": "lemonade_dilution",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 127,
+        "category": "vendor_change",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 128,
+        "category": "orchard_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "string_quarters",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "clock_repair",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "pair_count",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "milk_cartons",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "sticker_trade",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "sandwich_cut",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "data_allowance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "rigid_frame",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 137,
+        "category": "packed_lunch",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 138,
+        "category": "rental_duration",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "festival_share",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 140,
+        "category": "book_progress",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "walking_route",
+        "depth": 5,
+        "ok": true
+      },
+      {
+        "index": 142,
+        "category": "delivery_week",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "odd_share",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "elevator_levels",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "paving_strip",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "concert_profit",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "remaining_fraction",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 148,
+        "category": "stack_height",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "postage_batches",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "seed_drawer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "stage_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "trim_cord",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "transfer_wait",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "tile_mix",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "oat_scoops",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "bike_rebate",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 157,
+        "category": "saving_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "missing_roster",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "plot_perimeter",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "april_span",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "weekly_practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "fruit_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "banner_cost",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "last_score",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 165,
+        "category": "bottle_trays",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "library_return",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "relay_laps",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "photo_pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "cooking_scale",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 170,
+        "category": "train_cars",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "coin_jar",
+        "depth": 6,
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "gear_rate",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "age_split",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 174,
+        "category": "reservoir",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "kit_shortfall",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 176,
+        "category": "lemonade_dilution",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 177,
+        "category": "vendor_change",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "orchard_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "string_quarters",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 180,
+        "category": "clock_repair",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 181,
+        "category": "pair_count",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 182,
+        "category": "milk_cartons",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 183,
+        "category": "sticker_trade",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 184,
+        "category": "sandwich_cut",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 185,
+        "category": "data_allowance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 186,
+        "category": "rigid_frame",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 187,
+        "category": "packed_lunch",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 188,
+        "category": "rental_duration",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 189,
+        "category": "festival_share",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 190,
+        "category": "book_progress",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 191,
+        "category": "walking_route",
+        "depth": 5,
+        "ok": true
+      },
+      {
+        "index": 192,
+        "category": "delivery_week",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 193,
+        "category": "odd_share",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 194,
+        "category": "elevator_levels",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 195,
+        "category": "paving_strip",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 196,
+        "category": "concert_profit",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 197,
+        "category": "remaining_fraction",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 198,
+        "category": "stack_height",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 199,
+        "category": "postage_batches",
+        "depth": 5,
+        "ok": false
+      }
+    ]
+  },
+  "v8-500m": {
+    "summary": {
+      "n": 200,
+      "correct": 32,
+      "perfect_templates": 8,
+      "any_templates": 8,
+      "model_sha256": "f3481c345368b1ba70f478ab11e995cc5216b34e3ebff97c121c9e3bae9cedf9"
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "seed_drawer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 1,
+        "category": "stage_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "trim_cord",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "transfer_wait",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "tile_mix",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "oat_scoops",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "bike_rebate",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "category": "saving_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "missing_roster",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "plot_perimeter",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "april_span",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "weekly_practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "fruit_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 13,
+        "category": "banner_cost",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "last_score",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "bottle_trays",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "library_return",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "relay_laps",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "photo_pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "cooking_scale",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "category": "train_cars",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 21,
+        "category": "coin_jar",
+        "depth": 6,
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "gear_rate",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "age_split",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "category": "reservoir",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "kit_shortfall",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "category": "lemonade_dilution",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "category": "vendor_change",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "orchard_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "string_quarters",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "clock_repair",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "pair_count",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "milk_cartons",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "sticker_trade",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "sandwich_cut",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "data_allowance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "rigid_frame",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "packed_lunch",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "rental_duration",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "festival_share",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 40,
+        "category": "book_progress",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "walking_route",
+        "depth": 5,
+        "ok": true
+      },
+      {
+        "index": 42,
+        "category": "delivery_week",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "odd_share",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "elevator_levels",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "paving_strip",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "concert_profit",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "remaining_fraction",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 48,
+        "category": "stack_height",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 49,
+        "category": "postage_batches",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "seed_drawer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "stage_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "trim_cord",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "transfer_wait",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "tile_mix",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "oat_scoops",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "bike_rebate",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 57,
+        "category": "saving_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "missing_roster",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "plot_perimeter",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "april_span",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "weekly_practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "fruit_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "banner_cost",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "last_score",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "bottle_trays",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "library_return",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "relay_laps",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "photo_pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "cooking_scale",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 70,
+        "category": "train_cars",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "coin_jar",
+        "depth": 6,
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "gear_rate",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 73,
+        "category": "age_split",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 74,
+        "category": "reservoir",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "kit_shortfall",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 76,
+        "category": "lemonade_dilution",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 77,
+        "category": "vendor_change",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "orchard_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "string_quarters",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "clock_repair",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "pair_count",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "milk_cartons",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "sticker_trade",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "sandwich_cut",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "data_allowance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "rigid_frame",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "packed_lunch",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "rental_duration",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "festival_share",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 90,
+        "category": "book_progress",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "walking_route",
+        "depth": 5,
+        "ok": true
+      },
+      {
+        "index": 92,
+        "category": "delivery_week",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "odd_share",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "elevator_levels",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "paving_strip",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "concert_profit",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "remaining_fraction",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 98,
+        "category": "stack_height",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "postage_batches",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "seed_drawer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "stage_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "trim_cord",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "transfer_wait",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "tile_mix",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "oat_scoops",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "bike_rebate",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 107,
+        "category": "saving_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "missing_roster",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "plot_perimeter",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "april_span",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "weekly_practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "fruit_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "banner_cost",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "last_score",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "bottle_trays",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "library_return",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "relay_laps",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "photo_pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "cooking_scale",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 120,
+        "category": "train_cars",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "coin_jar",
+        "depth": 6,
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "gear_rate",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "age_split",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 124,
+        "category": "reservoir",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 125,
+        "category": "kit_shortfall",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 126,
+        "category": "lemonade_dilution",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 127,
+        "category": "vendor_change",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 128,
+        "category": "orchard_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "string_quarters",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "clock_repair",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "pair_count",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "milk_cartons",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "sticker_trade",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "sandwich_cut",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "data_allowance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "rigid_frame",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 137,
+        "category": "packed_lunch",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 138,
+        "category": "rental_duration",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "festival_share",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 140,
+        "category": "book_progress",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "walking_route",
+        "depth": 5,
+        "ok": true
+      },
+      {
+        "index": 142,
+        "category": "delivery_week",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "odd_share",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "elevator_levels",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "paving_strip",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "concert_profit",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "remaining_fraction",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 148,
+        "category": "stack_height",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "postage_batches",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "seed_drawer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "stage_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "trim_cord",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "transfer_wait",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "tile_mix",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "oat_scoops",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "bike_rebate",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 157,
+        "category": "saving_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "missing_roster",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "plot_perimeter",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "april_span",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "weekly_practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "fruit_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "banner_cost",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "last_score",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 165,
+        "category": "bottle_trays",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "library_return",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "relay_laps",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "photo_pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "cooking_scale",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 170,
+        "category": "train_cars",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "coin_jar",
+        "depth": 6,
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "gear_rate",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "age_split",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 174,
+        "category": "reservoir",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "kit_shortfall",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 176,
+        "category": "lemonade_dilution",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 177,
+        "category": "vendor_change",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "orchard_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "string_quarters",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 180,
+        "category": "clock_repair",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 181,
+        "category": "pair_count",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 182,
+        "category": "milk_cartons",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 183,
+        "category": "sticker_trade",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 184,
+        "category": "sandwich_cut",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 185,
+        "category": "data_allowance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 186,
+        "category": "rigid_frame",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 187,
+        "category": "packed_lunch",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 188,
+        "category": "rental_duration",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 189,
+        "category": "festival_share",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 190,
+        "category": "book_progress",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 191,
+        "category": "walking_route",
+        "depth": 5,
+        "ok": true
+      },
+      {
+        "index": 192,
+        "category": "delivery_week",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 193,
+        "category": "odd_share",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 194,
+        "category": "elevator_levels",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 195,
+        "category": "paving_strip",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 196,
+        "category": "concert_profit",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 197,
+        "category": "remaining_fraction",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 198,
+        "category": "stack_height",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 199,
+        "category": "postage_batches",
+        "depth": 5,
+        "ok": false
+      }
+    ]
+  }
+}

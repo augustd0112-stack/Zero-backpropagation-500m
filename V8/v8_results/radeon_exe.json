@@ -1,0 +1,7 @@
+{
+  "sha256": "6f8c81921cac15e44dd73c6ec4280c06fff786d33bc9e756d09c9a91d9b303a4",
+  "backend": "V8 hybrid | AMD Radeon AI PRO R9700 | graph and long memory",
+  "transcript_turns_matched": 38,
+  "sessions": 8,
+  "window_matched": true
+}

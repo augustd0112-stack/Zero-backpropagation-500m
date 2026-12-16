@@ -1,0 +1,124 @@
+{
+  "prefix": "Nara is taller than Fred. Fred is taller than Zeln.",
+  "filler": "rain",
+  "query": "Is Nara taller than Zeln?",
+  "rows": [
+    {
+      "tokens": 64,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 1.8823993999994855
+    },
+    {
+      "tokens": 64,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 1.6241800999996485
+    },
+    {
+      "tokens": 512,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 7.082119700000476
+    },
+    {
+      "tokens": 512,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 13.13526660000025
+    },
+    {
+      "tokens": 1536,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 31.6594812000003
+    },
+    {
+      "tokens": 1536,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 19.704852299999402
+    },
+    {
+      "tokens": 3072,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 39.72222510000029
+    },
+    {
+      "tokens": 3072,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 44.32495940000081
+    },
+    {
+      "tokens": 4096,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 85.00633259999995
+    },
+    {
+      "tokens": 4096,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 53.80785930000093
+    },
+    {
+      "tokens": 8192,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": true,
+      "output": "Yes",
+      "expected": "yes",
+      "exact": true,
+      "seconds": 112.90871419999894
+    },
+    {
+      "tokens": 8192,
+      "query": "Is Zeln taller than Nara?",
+      "accepted": true,
+      "output": "No",
+      "expected": "no",
+      "exact": true,
+      "seconds": 121.1016299999992
+    },
+    {
+      "tokens": 8193,
+      "query": "Is Nara taller than Zeln?",
+      "accepted": false,
+      "output": "Turn exceeds 8192 tokens",
+      "expected": null,
+      "exact": null,
+      "seconds": 0.00090970000019297
+    }
+  ]
+}

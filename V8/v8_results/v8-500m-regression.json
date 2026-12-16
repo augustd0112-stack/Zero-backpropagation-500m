@@ -1,0 +1,1740 @@
+{
+  "summary": {
+    "correct": 39,
+    "n": 120,
+    "seconds": 11.77155219999986,
+    "workers": 10,
+    "load_seconds": 8.207919599999514,
+    "model_sha256": "f3481c345368b1ba70f478ab11e995cc5216b34e3ebff97c121c9e3bae9cedf9",
+    "parameters": 500000000,
+    "peak_bytes": 2150846464
+  },
+  "categories": {
+    "deduction": {
+      "correct": 3,
+      "n": 20
+    },
+    "location": {
+      "correct": 7,
+      "n": 20
+    },
+    "money_and_percentages": {
+      "correct": 11,
+      "n": 20
+    },
+    "ordering": {
+      "correct": 6,
+      "n": 20
+    },
+    "quantities": {
+      "correct": 8,
+      "n": 20
+    },
+    "references": {
+      "correct": 4,
+      "n": 20
+    }
+  },
+  "depths": {
+    "1": {
+      "correct": 2,
+      "n": 3
+    },
+    "2": {
+      "correct": 22,
+      "n": 63
+    },
+    "3": {
+      "correct": 13,
+      "n": 50
+    },
+    "4": {
+      "correct": 2,
+      "n": 4
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "quantities",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Four trays hold seven rolls each. We sell nine rolls. How many are left?"
+      ],
+      "replies": [
+        "19"
+      ],
+      "key": "19"
+    },
+    {
+      "index": 1,
+      "category": "quantities",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Davi keeps six of his 36 stickers and divides the rest equally among five friends. How many does each friend get?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 2,
+      "category": "quantities",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "We packed three large boxes and two small ones.",
+        "A large box fits eight mugs and a small one fits five. If all the boxes are full, how many mugs did we pack?"
+      ],
+      "replies": [
+        "Go on. How did that come up?",
+        "14"
+      ],
+      "key": "34"
+    },
+    {
+      "index": 3,
+      "category": "quantities",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Nell has 17 shells and I have 13. We pool them and make three equal piles. How many shells per pile?"
+      ],
+      "replies": [
+        "10"
+      ],
+      "key": "10"
+    },
+    {
+      "index": 4,
+      "category": "quantities",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Tavi picked 11 plums. Rin picked twice as many.",
+        "We ate four of the plums. How many are left altogether?"
+      ],
+      "replies": [
+        "You mentioned Rin picked twice many. What would you like me to know about it?",
+        "-4"
+      ],
+      "key": "29"
+    },
+    {
+      "index": 5,
+      "category": "quantities",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "A van seats six passengers. What's the fewest vans needed to move 47 passengers in one trip?"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 6,
+      "category": "quantities",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "With 53 beads I make as many complete bracelets of eight beads as I can. How many loose beads remain?"
+      ],
+      "replies": [
+        "45"
+      ],
+      "key": "5"
+    },
+    {
+      "index": 7,
+      "category": "quantities",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I bought five dozen eggs.",
+        "Three batches of dough used four eggs each. How many eggs are left?"
+      ],
+      "replies": [
+        "So you bought five dozen eggs. What happened next?",
+        "1"
+      ],
+      "key": "48"
+    },
+    {
+      "index": 8,
+      "category": "quantities",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "A printer prints 84 pages in seven minutes at a steady rate. How many pages does it print in three minutes?"
+      ],
+      "replies": [
+        "36"
+      ],
+      "key": "36"
+    },
+    {
+      "index": 9,
+      "category": "quantities",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "There are six rows of nine chairs. Two chairs in every row are broken. How many chairs work?"
+      ],
+      "replies": [
+        "42"
+      ],
+      "key": "42"
+    },
+    {
+      "index": 10,
+      "category": "quantities",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Each of four cabinets has three shelves, each with five jars. How many jars in all?"
+      ],
+      "replies": [
+        "60"
+      ],
+      "key": "60"
+    },
+    {
+      "index": 11,
+      "category": "quantities",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I've got 70 tiles.",
+        "I use nine for each of two borders.",
+        "The rest go into four equal panels. How many tiles per panel?"
+      ],
+      "replies": [
+        "Go on. What happened next?",
+        "Go on. How did that turn out?",
+        "What about the shape of the land? One possibility is that a reliable river crossing can lead to a natural meeting place for travelers."
+      ],
+      "key": "13"
+    },
+    {
+      "index": 12,
+      "category": "quantities",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A tank held 90 liters. We drained 25 liters in the morning and 18 at night. How many liters remain?"
+      ],
+      "replies": [
+        "115"
+      ],
+      "key": "47"
+    },
+    {
+      "index": 13,
+      "category": "quantities",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Half of 48 pears were ripe. We ate six ripe pears and split the other ripe ones equally between three bowls. How many ripe pears in each bowl?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 14,
+      "category": "quantities",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "I read 12 pages on Monday and five more than that on Tuesday.",
+        "On Wednesday I read three fewer than on Tuesday. How many pages over the three days?"
+      ],
+      "replies": [
+        "What has kept you reading?",
+        "0"
+      ],
+      "key": "43"
+    },
+    {
+      "index": 15,
+      "category": "quantities",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A bus starts with 19 people. Eight get on, then 12 get off. The bus has 45 seats. How many seats are empty if everyone sits?"
+      ],
+      "replies": [
+        "84"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 16,
+      "category": "quantities",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A rectangular garden is nine meters long and six meters wide. How many meters of fence go all the way around it?"
+      ],
+      "replies": [
+        "15"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 17,
+      "category": "quantities",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I need 20 paper birds. I've made eight.",
+        "Each remaining bird takes two minutes. How many minutes of work are left?"
+      ],
+      "replies": [
+        "How did you settle on that plan?",
+        "2"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 18,
+      "category": "quantities",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Seven teams have four players each. Three more players join, then five go home. How many players are still there?"
+      ],
+      "replies": [
+        "420"
+      ],
+      "key": "26"
+    },
+    {
+      "index": 19,
+      "category": "quantities",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Four kids each feed six fish. Each fish gets the same number of pellets. If they use 96 pellets altogether, how many pellets per fish?"
+      ],
+      "replies": [
+        "120"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 20,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "I pay with $50 for three tickets at $12 each. How many dollars in change do I get?"
+      ],
+      "replies": [
+        "14"
+      ],
+      "key": "14"
+    },
+    {
+      "index": 21,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "A jacket costs $80 before a 25 percent discount. What's the sale price in dollars?"
+      ],
+      "replies": [
+        "60"
+      ],
+      "key": "60"
+    },
+    {
+      "index": 22,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A $60 order has a 10% delivery fee added. How many dollars is the total?"
+      ],
+      "replies": [
+        "600"
+      ],
+      "key": "66"
+    },
+    {
+      "index": 23,
+      "category": "money_and_percentages",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "There are 120 trees in our park. Twenty percent are oaks. How many oaks is that?"
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 24,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The bill came to $48 including an $8 service fee.",
+        "The rest was for five identical lunches. How many dollars did each lunch cost?"
+      ],
+      "replies": [
+        "How did that go with the bill?",
+        "Unknown"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 25,
+      "category": "money_and_percentages",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Four adults pay $9 each and two children pay $7 each.",
+        "If I pay the whole bill with $100, how many dollars do I get back?"
+      ],
+      "replies": [
+        "You mentioned children pay 7 each. What would you like me to know about it?",
+        "So there's a connection between children pay 7 each and dollars. How does that work?"
+      ],
+      "key": "50"
+    },
+    {
+      "index": 26,
+      "category": "money_and_percentages",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A $200 desk gets a 10% discount, then 20% off the reduced price. How many dollars does it cost now?"
+      ],
+      "replies": [
+        "144"
+      ],
+      "key": "144"
+    },
+    {
+      "index": 27,
+      "category": "money_and_percentages",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "I finished 15 of the 60 puzzles. What percentage did I finish? Give just the number."
+      ],
+      "replies": [
+        "25"
+      ],
+      "key": "25"
+    },
+    {
+      "index": 28,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "A backpack costs $90 after 25% off. What was its original price in dollars?"
+      ],
+      "replies": [
+        "120"
+      ],
+      "key": "120"
+    },
+    {
+      "index": 29,
+      "category": "money_and_percentages",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "We ordered six sandwiches at $5 each and a $12 fruit platter. Three of us split the bill equally. How many dollars did each pay?"
+      ],
+      "replies": [
+        "14"
+      ],
+      "key": "14"
+    },
+    {
+      "index": 30,
+      "category": "money_and_percentages",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "There were 150 cupcakes. We sold 40% of them.",
+        "Then we gave away 16 of the unsold ones. How many remain?"
+      ],
+      "replies": [
+        "60",
+        "44"
+      ],
+      "key": "74"
+    },
+    {
+      "index": 31,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I saved $25 a week for four weeks.",
+        "Then I spent $72 on shoes. How many dollars of those savings are left?"
+      ],
+      "replies": [
+        "Tell me a little more about the week.",
+        "-72"
+      ],
+      "key": "28"
+    },
+    {
+      "index": 32,
+      "category": "money_and_percentages",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I have five coins worth 250 cents each. I buy three items at 125 cents each. How many cents do I have left?"
+      ],
+      "replies": [
+        "1625"
+      ],
+      "key": "875"
+    },
+    {
+      "index": 33,
+      "category": "money_and_percentages",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Club membership grew by 25% from 40 people. Eight members then left. How many members are there now?"
+      ],
+      "replies": [
+        "42"
+      ],
+      "key": "42"
+    },
+    {
+      "index": 34,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A book normally costs $14. Today every copy is $2 cheaper. How many dollars for three copies?"
+      ],
+      "replies": [
+        "44"
+      ],
+      "key": "36"
+    },
+    {
+      "index": 35,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Half of our 64 tickets went to students. Half of those student tickets were free. How many free student tickets were there?"
+      ],
+      "replies": [
+        "16"
+      ],
+      "key": "16"
+    },
+    {
+      "index": 36,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "My goal is $75 and I already have $45. If I save $6 every week, how many more weeks do I need?"
+      ],
+      "replies": [
+        "5"
+      ],
+      "key": "5"
+    },
+    {
+      "index": 37,
+      "category": "money_and_percentages",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Eight friends buy a shared gift. Each puts in $6.",
+        "The gift costs $8 less than they collected. Two siblings split the cost of an identical gift equally. How many dollars does each sibling pay?"
+      ],
+      "replies": [
+        "What was their reaction?",
+        "4"
+      ],
+      "key": "20"
+    },
+    {
+      "index": 38,
+      "category": "money_and_percentages",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A museum has 120 paintings. A quarter are portraits.",
+        "Four more portraits arrive. How many portraits are there now?"
+      ],
+      "replies": [
+        "Tell me a little more about the quarter.",
+        "What about the colors? One way to explore it is to paint one scene with only three colors."
+      ],
+      "key": "34"
+    },
+    {
+      "index": 39,
+      "category": "money_and_percentages",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "I have $90 for supplies. I buy six pads at $10 each and three pens at $5 each. How many dollars remain?"
+      ],
+      "replies": [
+        "15"
+      ],
+      "key": "15"
+    },
+    {
+      "index": 40,
+      "category": "deduction",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Every fep is a lom. All loms glow. If Nemi is a fep, does Nemi glow?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 41,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "No wooden toy floats in this game. The boat is a wooden toy. Does the boat float in this game?"
+      ],
+      "replies": [
+        "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 42,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The marble is red, blue or green. It isn't blue.",
+        "It isn't red either. What color is the marble?"
+      ],
+      "replies": [
+        "Tell me a little more about the marble.",
+        "Red"
+      ],
+      "key": "green"
+    },
+    {
+      "index": 43,
+      "category": "deduction",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "All poets in the room wear hats. Nilo wears a hat. Does that prove Nilo is a poet?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 44,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "If the bell rings, the dog always wakes up. If the dog wakes up, it barks.",
+        "The bell rang. Did the dog bark?"
+      ],
+      "replies": [
+        "Is that typical for your dog?",
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 45,
+      "category": "deduction",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Every member has a badge. Jora has no badge. Is Jora a member?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 46,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Exactly one of Daro, Leni and Ovi has the key. Leni doesn't have it and Ovi doesn't either. Who has it?"
+      ],
+      "replies": [
+        "Okay. What is on your mind?"
+      ],
+      "key": "Daro"
+    },
+    {
+      "index": 47,
+      "category": "deduction",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Every wug is a dax. No dax can swim.",
+        "Kavi is a wug. Can Kavi swim?"
+      ],
+      "replies": [
+        "I will keep that rule in mind.",
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 48,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "If the gate opens, a light flashes. The gate opened. Did a light flash?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 49,
+      "category": "deduction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Vera and Miko each have a different pen, one red and one blue. Miko's pen isn't blue. What color is Vera's pen?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 50,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Every red box contains a coin. This box is empty. Can it be a red box?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 51,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "You need both a pass and a stamp to enter, and that's all you need.",
+        "Oren has a stamp and a pass. Can Oren enter?"
+      ],
+      "replies": [
+        "Tell me a little more about the stamp.",
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 52,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "One exit is open. The only exits are east and west.",
+        "The west exit is closed. Which exit is open?"
+      ],
+      "replies": [
+        "Tell me a little more about the only exits.",
+        "So there's a connection between exit and open. How does that work?"
+      ],
+      "key": "east"
+    },
+    {
+      "index": 53,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Some musicians are painters. Ruli is a musician. Must Ruli be a painter?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 54,
+      "category": "deduction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Every glim is a plin. Every plin is a zed. Every zed can sing. Is a glim able to sing?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 55,
+      "category": "deduction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I packed exactly two different fruits from apple, pear and plum. One was an apple.",
+        "I didn't pack a plum. What was the other fruit?"
+      ],
+      "replies": [
+        "How did that go with the apple?",
+        "What about the sweetness? One way to explore it is to arrange an imaginary fruit bowl from tart to sweet."
+      ],
+      "key": "pear"
+    },
+    {
+      "index": 56,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "If the alarm sounds, the screen always turns orange. The screen never turned orange. Did the alarm sound?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 57,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "At least one of the two lamps is on. The left lamp is off. Is the right lamp on?"
+      ],
+      "replies": [
+        "I can see why you feel that way. Sometimes a small detail is what stays with you."
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 58,
+      "category": "deduction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Toma, Zeri and Fenn each play one different instrument from flute, harp and drum. Fenn plays harp.",
+        "Zeri plays flute. Who plays drum?"
+      ],
+      "replies": [
+        "Playing a difficult passage slowly can make it easier to hear where the rhythm slips. What are you playing at the moment?",
+        "What about the performance? One way to explore it is to read one line as a secret and then a surprise."
+      ],
+      "key": "Toma"
+    },
+    {
+      "index": 59,
+      "category": "deduction",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "In this puzzle a door opens if either button is pressed.",
+        "I press only the second button. Does the door open?"
+      ],
+      "replies": [
+        "I will keep that rule in mind.",
+        "What about the first clue? One way to explore it is to draw a map of what each clue rules out."
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 60,
+      "category": "ordering",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Eli is taller than Nara. Nara is taller than Vito. Who is tallest?"
+      ],
+      "replies": [
+        "Eli"
+      ],
+      "key": "Eli"
+    },
+    {
+      "index": 61,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Mira arrived before Juno but after Pax. Who arrived second?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "Mira"
+    },
+    {
+      "index": 62,
+      "category": "ordering",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "A cedar is shorter than an oak. A birch is taller than the oak. Is the cedar taller than the birch?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 63,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The silver box weighs less than the gold one.",
+        "The gold box is lighter than the copper box. Which box is lightest?"
+      ],
+      "replies": [
+        "You mentioned box weighs less gold. What would you like me to know about it?",
+        "Gold"
+      ],
+      "key": "silver"
+    },
+    {
+      "index": 64,
+      "category": "ordering",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Suli is older than Buna. Buna is older than Ivo. Ivo is older than Tev. Is Tev younger than Suli?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 65,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Rae finished behind Mo and ahead of Kim. Who finished between Mo and Kim?"
+      ],
+      "replies": [
+        "Between mo and Kim, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "Rae"
+    },
+    {
+      "index": 66,
+      "category": "ordering",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "The coffee costs more than the tea but less than the juice. Which drink is cheapest?"
+      ],
+      "replies": [
+        "Tea"
+      ],
+      "key": "tea"
+    },
+    {
+      "index": 67,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Ola stands ahead of Nox in line. Piri stands ahead of Ola.",
+        "Zim stands behind Nox. Who is first among the four?"
+      ],
+      "replies": [
+        "You mentioned line Piri stands Ola. What would you like me to know about it?",
+        "Nox"
+      ],
+      "key": "Piri"
+    },
+    {
+      "index": 68,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The green car is faster than the black car. The white car is slower than the black one. Is white faster than green?"
+      ],
+      "replies": [
+        "One thing about cars is that the shape of a window changes how much of the surroundings passengers can see. Which interests you more, the shape of the design or how the interior feels?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 69,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Lio scored 20 points. Joss scored four more than Lio. Anu scored two fewer than Joss. Who scored the most?"
+      ],
+      "replies": [
+        "Lio"
+      ],
+      "key": "Joss"
+    },
+    {
+      "index": 70,
+      "category": "ordering",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Reading from left to right, the pear is before the plum, and the peach comes after the plum. Which fruit is in the middle?"
+      ],
+      "replies": [
+        "Plum"
+      ],
+      "key": "plum"
+    },
+    {
+      "index": 71,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The four runners finished in this order, first to last. Ava, Neri, Pavo, Ilan.",
+        "Ava was disqualified and removed from the results. Who is now first?"
+      ],
+      "replies": [
+        "Congratulations! Who did you tell first?",
+        "What about finding a steady rhythm? One way to explore it is to design an imaginary route through your favorite scenery."
+      ],
+      "key": "Neri"
+    },
+    {
+      "index": 72,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The library opens earlier than the bakery.",
+        "The bakery opens before the cafe. Does the cafe open later than the library?"
+      ],
+      "replies": [
+        "What has kept you reading?",
+        "A detail about reading is that a letter inside a novel can give a different account of the same scene. What matters more to you, the characters or the world they live in?"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 73,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The gray book is on top of the pink book. The pink book is on top of the tan one. The tan book is on top of the blue one. Which book is highest?"
+      ],
+      "replies": [
+        "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+      ],
+      "key": "gray"
+    },
+    {
+      "index": 74,
+      "category": "ordering",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Yara is younger than Kiro but older than Luma. Who is oldest?"
+      ],
+      "replies": [
+        "Kiro"
+      ],
+      "key": "Kiro"
+    },
+    {
+      "index": 75,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The train leaves after the bus. The ferry leaves before the bus. Does the train leave before the ferry?"
+      ],
+      "replies": [
+        "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 76,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Dena got 16 votes. Pella got three fewer votes than Dena.",
+        "Rafi got two more than Pella. Who won the most votes?"
+      ],
+      "replies": [
+        "Go on. What happened next?",
+        "So there's a connection between three fewer votes Dena and votes. How does that work?"
+      ],
+      "key": "Dena"
+    },
+    {
+      "index": 77,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Art is right after math. Music is right before math. Which class is between the other two?"
+      ],
+      "replies": [
+        "Between between and two, which fits your priorities better, the subjects you enjoy or the people you learn with?"
+      ],
+      "key": "math"
+    },
+    {
+      "index": 78,
+      "category": "ordering",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Zuri is slower than Pio. Kemi is faster than Pio.",
+        "Nash is faster than Kemi. Who is slowest?"
+      ],
+      "replies": [
+        "Got it. I'll keep that relationship in mind.",
+        "Kemi"
+      ],
+      "key": "Zuri"
+    },
+    {
+      "index": 79,
+      "category": "ordering",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The east trail is longer than the north trail. The west trail is longer than the east trail. Which trail is longest?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "west"
+    },
+    {
+      "index": 80,
+      "category": "location",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I put my keys in a bag. I carried the bag to the kitchen. In which room are the keys?"
+      ],
+      "replies": [
+        "One thing about playing piano is that a note can keep ringing under a new melody when the pedal is held. Which interests you more, the melody or the harmony underneath it?"
+      ],
+      "key": "kitchen"
+    },
+    {
+      "index": 81,
+      "category": "location",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Lari is in the office with a kite.",
+        "Lari takes the kite to the garden and leaves it there.",
+        "Lari goes back to the office. Where is the kite?"
+      ],
+      "replies": [
+        "Got it. I'll remember that location.",
+        "What are you growing?",
+        "Garden"
+      ],
+      "key": "garden"
+    },
+    {
+      "index": 82,
+      "category": "location",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "I face north and make two right turns of 90 degrees each. Which way am I facing?"
+      ],
+      "replies": [
+        "I'm not sure about 90 degrees each facing yet. What would you like me to know about it?"
+      ],
+      "key": "south"
+    },
+    {
+      "index": 83,
+      "category": "location",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Pia walks three blocks west and one block east. In which direction is she from her start?"
+      ],
+      "replies": [
+        "West"
+      ],
+      "key": "west"
+    },
+    {
+      "index": 84,
+      "category": "location",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The coin is in a cup on the desk. I take the coin out and set it on the desk.",
+        "I move the empty cup to the shelf. What is the coin resting on?"
+      ],
+      "replies": [
+        "Tell me a little more about the desk.",
+        "So there's a connection between take coin set desk and resting. How does that work?"
+      ],
+      "key": "desk"
+    },
+    {
+      "index": 85,
+      "category": "location",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "There is a note in a tin. The tin is in a trunk.",
+        "I move the trunk to the attic. In which room is the note?"
+      ],
+      "replies": [
+        "Got it. I'll remember that location.",
+        "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?"
+      ],
+      "key": "attic"
+    },
+    {
+      "index": 86,
+      "category": "location",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "The cafe is east of the bank. The school is east of the cafe. Which direction is the school from the bank?"
+      ],
+      "replies": [
+        "East"
+      ],
+      "key": "east"
+    },
+    {
+      "index": 87,
+      "category": "location",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Vana leaves a scarf in the hall and goes to the garden.",
+        "Beri joins Vana there. Where is the scarf?"
+      ],
+      "replies": [
+        "What are you growing?",
+        "What about the colors? One way to explore it is to design a tiny garden around two contrasting colors."
+      ],
+      "key": "hall"
+    },
+    {
+      "index": 88,
+      "category": "location",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I start facing west.",
+        "I turn left, then turn around. Which compass direction am I facing?"
+      ],
+      "replies": [
+        "So you start facing west. How did that come up?",
+        "East"
+      ],
+      "key": "north"
+    },
+    {
+      "index": 89,
+      "category": "location",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Neko puts a ball in a basket in the yard. Pavi carries the basket into the kitchen.",
+        "Then Pavi moves it to the garage. Where is the ball now?"
+      ],
+      "replies": [
+        "Tell me a little more about the kitchen.",
+        "What about following a recipe? One way to explore it is to plan a meal with something creamy and something crunchy."
+      ],
+      "key": "garage"
+    },
+    {
+      "index": 90,
+      "category": "location",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I walk seven steps north, five south and two more north. How many steps north of my starting point am I?"
+      ],
+      "replies": [
+        "3"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 91,
+      "category": "location",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The dog follows Remi everywhere. Remi goes from the yard to the shed.",
+        "Remi returns to the yard. Where is the dog now?"
+      ],
+      "replies": [
+        "Is that typical for your dog?",
+        "What about the way they play? One way to explore it is to imagine a map of your street made entirely of smells."
+      ],
+      "key": "yard"
+    },
+    {
+      "index": 92,
+      "category": "location",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The notebook was on the couch. I took it into the bedroom.",
+        "I took my phone to the kitchen and left the notebook where it was. Which room has the notebook?"
+      ],
+      "replies": [
+        "How did that go with the bedroom?",
+        "A detail about taking notes is that a question in the margin can give you a place to restart later. What matters more to you, capturing details or seeing how the ideas connect?"
+      ],
+      "key": "bedroom"
+    },
+    {
+      "index": 93,
+      "category": "location",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "The pond is north of the cabin. The barn is south of the cabin. Which direction is the barn from the pond?"
+      ],
+      "replies": [
+        "South"
+      ],
+      "key": "south"
+    },
+    {
+      "index": 94,
+      "category": "location",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I move a ring from a drawer into a box.",
+        "Then I put the ring back where I found it. Where is the ring?"
+      ],
+      "replies": [
+        "Tell me a little more about the box.",
+        "So there's a connection between move ring drawer box and ring. How does that work?"
+      ],
+      "key": "drawer"
+    },
+    {
+      "index": 95,
+      "category": "location",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "I face east, turn right, then turn right again. Which way do I face?"
+      ],
+      "replies": [
+        "West"
+      ],
+      "key": "west"
+    },
+    {
+      "index": 96,
+      "category": "location",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "I hide a bead under a red cup. A blue cup is next to it.",
+        "I slide both cups so they swap positions, keeping the bead under its cup. What color cup covers the bead now?"
+      ],
+      "replies": [
+        "Tell me a little more about the blue cup.",
+        "Red"
+      ],
+      "key": "red"
+    },
+    {
+      "index": 97,
+      "category": "location",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Fira gives her backpack to Hugo at school.",
+        "Hugo walks with it to the park while Fira goes home. Where is the backpack?"
+      ],
+      "replies": [
+        "What was class like today?",
+        "A detail about a room of your own is that the direction a chair faces can change which part of a room feels central. What matters more to you, the atmosphere or the way the space works?"
+      ],
+      "key": "park"
+    },
+    {
+      "index": 98,
+      "category": "location",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The train travels from the station to the harbor.",
+        "It goes back to its starting point. Where is it now?"
+      ],
+      "replies": [
+        "Tell me a little more about the harbor.",
+        "Harbor"
+      ],
+      "key": "station"
+    },
+    {
+      "index": 99,
+      "category": "location",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "I go five blocks east, two north and two south. What direction am I from where I began?"
+      ],
+      "replies": [
+        "East"
+      ],
+      "key": "east"
+    },
+    {
+      "index": 100,
+      "category": "references",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Mavi has a rabbit named Tobo. Tobo likes lime best of all colors.",
+        "What's the favorite color of Mavi's rabbit?"
+      ],
+      "replies": [
+        "Tobo likes lime best of all colors. What do they enjoy about it?",
+        "Tobo"
+      ],
+      "key": "lime"
+    },
+    {
+      "index": 101,
+      "category": "references",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The editor is Ceri. The editor picked the cover.",
+        "Who picked the cover?"
+      ],
+      "replies": [
+        "Tell me a little more about the cover.",
+        "What about keyboard shortcuts? One way to explore it is to design an editor with only three visible controls."
+      ],
+      "key": "Ceri"
+    },
+    {
+      "index": 102,
+      "category": "references",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Halu owns a bike called Arrow. Arrow has a violet frame.",
+        "Halu lends the bike to Bex. What color is the frame of the bike Bex borrowed?"
+      ],
+      "replies": [
+        "Halu owns a bike called arrow.",
+        "Violet"
+      ],
+      "key": "violet"
+    },
+    {
+      "index": 103,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "My sister's name is Rika. Her coach is Mora.",
+        "Rika practices on Fridays. Who coaches my sister?"
+      ],
+      "replies": [
+        "Sister's name is Rika.",
+        "Sister's name is Rika."
+      ],
+      "key": "Mora"
+    },
+    {
+      "index": 104,
+      "category": "references",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Ena plays piano. Voll plays cello.",
+        "My neighbor is Ena. What instrument does my neighbor play?"
+      ],
+      "replies": [
+        "Ena plays piano. What got them started?",
+        "Ena plays piano."
+      ],
+      "key": "piano"
+    },
+    {
+      "index": 105,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Rovo's dog is called Wren. Nessa's dog is called Puck.",
+        "The first dog I mentioned won a ribbon. What's the winning dog's name?"
+      ],
+      "replies": [
+        "Rovo's dog is called Wren.",
+        "Your dog is called Puck."
+      ],
+      "key": "Wren"
+    },
+    {
+      "index": 106,
+      "category": "references",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "My old tent was orange. I replaced it with a blue tent.",
+        "I lent the new one to Kela. What color tent did Kela borrow?"
+      ],
+      "replies": [
+        "How did that go with the blue tent?",
+        "Blue"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 107,
+      "category": "references",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Ami gave a map to Theo.",
+        "Theo handed it to Lumi. Who has the map now?"
+      ],
+      "replies": [
+        "How did that go with the map?",
+        "Lumi"
+      ],
+      "key": "Lumi"
+    },
+    {
+      "index": 108,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "At lunch, Sora ordered rice and Meli ordered soup.",
+        "They swapped meals before eating. What did Meli eat?"
+      ],
+      "replies": [
+        "Texture can matter just as much as flavor. What did it taste like?",
+        "What about the texture of the rice? One way to explore it is to invent a rice bowl using three different colors."
+      ],
+      "key": "rice"
+    },
+    {
+      "index": 109,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The little cabin is made of pine. The big cabin is made of maple.",
+        "Gavi stayed in the larger one. What wood was Gavi's cabin made of?"
+      ],
+      "replies": [
+        "You made the little cabin yourself? What was the trickiest part to get right?",
+        "So there's a connection between pine big cabin maple and cabin. How does that work?"
+      ],
+      "key": "maple"
+    },
+    {
+      "index": 110,
+      "category": "references",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Taro's mother is Naya. Taro has a daughter named Omi.",
+        "Who is Omi's paternal grandmother if Taro is her father?"
+      ],
+      "replies": [
+        "Taro's mother is Naya.",
+        "What about the everyday routines? One way to explore it is to ask a relative about a favorite childhood game."
+      ],
+      "key": "Naya"
+    },
+    {
+      "index": 111,
+      "category": "references",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "My lesson was set for Monday.",
+        "We moved it one day later. What day is it now?"
+      ],
+      "replies": [
+        "What has been hardest to get the hang of?",
+        "So there's a connection between lesson set monday and later. How does that work?"
+      ],
+      "key": "Tuesday"
+    },
+    {
+      "index": 112,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Sela paints. Zeno sings. Kori dances.",
+        "The singer is also our driver. Who drives us?"
+      ],
+      "replies": [
+        "One thing about painting is that a patch of bare canvas can stand in for the brightest light. Which interests you more, the colors or the texture of the brushstrokes?",
+        "A detail about singing is that several voices on one note can still sound like distinct people. What matters more to you, the sound of the voice or the feeling behind the words?"
+      ],
+      "key": "Zeno"
+    },
+    {
+      "index": 113,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Our two cats are Pepper and Mint. Mint is the younger cat.",
+        "The older cat sleeps on my bed. Which cat sleeps there?"
+      ],
+      "replies": [
+        "Does your cat do that often?",
+        "You mentioned a cat."
+      ],
+      "key": "Pepper"
+    },
+    {
+      "index": 114,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I wanted to learn violin, but I signed up for drums instead.",
+        "My friend joined the same class as me. What instrument is my friend learning?"
+      ],
+      "replies": [
+        "What has been hardest to get the hang of?",
+        "I don't have your friend yet. What should I remember about learning?"
+      ],
+      "key": "drums"
+    },
+    {
+      "index": 115,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "The jars marked A and B hold peach jam and fig jam respectively.",
+        "Zala opened the first jar. What fruit was in the jam she opened?"
+      ],
+      "replies": [
+        "Tell me a little more about the jars marked.",
+        "A detail about fruit is that the outside of a fruit gives only a hint of the pattern inside. What matters more to you, the sweetness or the fresh sharp flavors?"
+      ],
+      "key": "peach"
+    },
+    {
+      "index": 116,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Ado and Runi are twins. Runi wears glasses and Ado doesn't.",
+        "I lent a pencil to the twin with glasses. Who borrowed my pencil?"
+      ],
+      "replies": [
+        "You mentioned wears glasses Ado doesn. What would you like me to know about it?",
+        "A detail about drawing is that the gap between two fingers is a shape you can draw too. What matters more to you, the shapes or the character of the lines?"
+      ],
+      "key": "Runi"
+    },
+    {
+      "index": 117,
+      "category": "references",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "My dog has a green leash and my cat has a yellow collar.",
+        "My dog is named Zib. What color is Zib's leash?"
+      ],
+      "replies": [
+        "Does your cat do that often?",
+        "Green"
+      ],
+      "key": "green"
+    },
+    {
+      "index": 118,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "I thought our guide was Bina.",
+        "Correction, our guide is Mako. Bina is our cook.",
+        "Who's showing us around?"
+      ],
+      "replies": [
+        "How did that go with your guide?",
+        "Updated. Your guide is Mako.",
+        "What about following a recipe? One possibility is that a single change in texture can lead to a very different feel for a familiar dish."
+      ],
+      "key": "Mako"
+    },
+    {
+      "index": 119,
+      "category": "references",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Jani likes tea with honey. Peli drinks it with lemon.",
+        "I made the same tea as Jani. What did I add to it?"
+      ],
+      "replies": [
+        "Jani likes tea with honey. What do they enjoy about it?",
+        "Jani likes tea with honey."
+      ],
+      "key": "honey"
+    }
+  ]
+}

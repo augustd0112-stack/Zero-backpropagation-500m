@@ -1,0 +1,3578 @@
+{
+  "rules": {
+    "summary": {
+      "math": {
+        "n": 176,
+        "correct": 0,
+        "invalid": 28
+      },
+      "other": {
+        "n": 20,
+        "correct": 0,
+        "invalid": 0
+      }
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "math-stock",
+        "actual": "64",
+        "ok": false
+      },
+      {
+        "index": 1,
+        "category": "math-stock",
+        "actual": "216",
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "math-stock",
+        "actual": "25",
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "math-stock",
+        "actual": "47",
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "math-cash",
+        "actual": "10800",
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "math-cash",
+        "actual": "21",
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "math-cash",
+        "actual": "18468",
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "math-cash",
+        "actual": "-8",
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "math-time",
+        "actual": "63",
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "math-time",
+        "actual": "-24",
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "math-time",
+        "actual": "456",
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "math-time",
+        "actual": "40",
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "math-length",
+        "actual": "36",
+        "ok": false
+      },
+      {
+        "index": 13,
+        "category": "math-length",
+        "actual": "270000000",
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "math-length",
+        "actual": "7200",
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "math-length",
+        "actual": "10800",
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "math-fraction",
+        "actual": "65",
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "math-fraction",
+        "actual": "65",
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "math-percent",
+        "actual": "12",
+        "ok": false
+      },
+      {
+        "index": 21,
+        "category": "math-percent",
+        "actual": "18",
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "math-percent",
+        "actual": "9.6",
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "math-percent",
+        "actual": "8.1",
+        "ok": false
+      },
+      {
+        "index": 24,
+        "category": "math-comparison",
+        "actual": "12",
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "math-comparison",
+        "actual": "20",
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "math-comparison",
+        "actual": "24",
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "math-comparison",
+        "actual": "27",
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "math-ratio",
+        "actual": "25",
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "math-ratio",
+        "actual": "38",
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "math-ratio",
+        "actual": "39",
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "math-relevance",
+        "actual": "97",
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "math-relevance",
+        "actual": "224640",
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "math-relevance",
+        "actual": "1892",
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "math-relevance",
+        "actual": "32400",
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "math-geometry",
+        "actual": "21",
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "math-geometry",
+        "actual": "304",
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "math-geometry",
+        "actual": "18",
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "math-geometry",
+        "actual": "50",
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "math-stock",
+        "actual": "72",
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "math-stock",
+        "actual": "840",
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "math-stock",
+        "actual": "24",
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "math-stock",
+        "actual": "57",
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "math-cash",
+        "actual": "21000",
+        "ok": false
+      },
+      {
+        "index": 49,
+        "category": "math-cash",
+        "actual": "29",
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "math-cash",
+        "actual": "40320",
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "math-cash",
+        "actual": "-4",
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "math-time",
+        "actual": "65",
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "math-time",
+        "actual": "-24",
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "math-time",
+        "actual": "2240",
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "math-time",
+        "actual": "40",
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "math-length",
+        "actual": "42",
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "math-length",
+        "actual": "525000000",
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "math-length",
+        "actual": "16800",
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "math-length",
+        "actual": "21000",
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "math-fraction",
+        "actual": "36",
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "math-fraction",
+        "actual": "47",
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "math-percent",
+        "actual": "21",
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "math-percent",
+        "actual": "12",
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "math-percent",
+        "actual": "49",
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "math-percent",
+        "actual": "5.4",
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "math-comparison",
+        "actual": "11",
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "math-comparison",
+        "actual": "45",
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "math-comparison",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "math-comparison",
+        "actual": "30",
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "math-ratio",
+        "actual": "40",
+        "ok": false
+      },
+      {
+        "index": 73,
+        "category": "math-ratio",
+        "actual": "40",
+        "ok": false
+      },
+      {
+        "index": 74,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "math-ratio",
+        "actual": "59",
+        "ok": false
+      },
+      {
+        "index": 76,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "math-relevance",
+        "actual": "87",
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "math-relevance",
+        "actual": "513600",
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "math-relevance",
+        "actual": "1833",
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "math-relevance",
+        "actual": "45000",
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "math-geometry",
+        "actual": "23",
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "math-geometry",
+        "actual": "784",
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "math-geometry",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "math-geometry",
+        "actual": "53",
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "math-stock",
+        "actual": "69",
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "math-stock",
+        "actual": "480",
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "math-stock",
+        "actual": "25",
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "math-stock",
+        "actual": "53",
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "math-cash",
+        "actual": "16000",
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "math-cash",
+        "actual": "25",
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "math-cash",
+        "actual": "28800",
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "math-cash",
+        "actual": "-7",
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "math-time",
+        "actual": "64",
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "math-time",
+        "actual": "-24",
+        "ok": false
+      },
+      {
+        "index": 98,
+        "category": "math-time",
+        "actual": "1080",
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "math-time",
+        "actual": "40",
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "math-length",
+        "actual": "40",
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "math-length",
+        "actual": "400000000",
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "math-length",
+        "actual": "12000",
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "math-length",
+        "actual": "16000",
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "math-fraction",
+        "actual": "55",
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "math-fraction",
+        "actual": "59",
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "math-percent",
+        "actual": "15",
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "math-percent",
+        "actual": "16",
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "math-percent",
+        "actual": "20",
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "math-percent",
+        "actual": "7.2",
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "math-comparison",
+        "actual": "12",
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "math-comparison",
+        "actual": "28",
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "math-comparison",
+        "actual": "24",
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "math-comparison",
+        "actual": "32",
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "math-ratio",
+        "actual": "30",
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "math-ratio",
+        "actual": "43",
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "math-ratio",
+        "actual": "46",
+        "ok": false
+      },
+      {
+        "index": 120,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 124,
+        "category": "math-relevance",
+        "actual": "94",
+        "ok": false
+      },
+      {
+        "index": 125,
+        "category": "math-relevance",
+        "actual": "403200",
+        "ok": false
+      },
+      {
+        "index": 126,
+        "category": "math-relevance",
+        "actual": "1872",
+        "ok": false
+      },
+      {
+        "index": 127,
+        "category": "math-relevance",
+        "actual": "41600",
+        "ok": false
+      },
+      {
+        "index": 128,
+        "category": "math-geometry",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "math-geometry",
+        "actual": "450",
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "math-geometry",
+        "actual": "20",
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "math-geometry",
+        "actual": "51",
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "math-stock",
+        "actual": "125",
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "math-stock",
+        "actual": "2640",
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "math-stock",
+        "actual": "36",
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "math-stock",
+        "actual": "105",
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "math-cash",
+        "actual": "52800",
+        "ok": false
+      },
+      {
+        "index": 137,
+        "category": "math-cash",
+        "actual": "39",
+        "ok": false
+      },
+      {
+        "index": 138,
+        "category": "math-cash",
+        "actual": "144144",
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "math-cash",
+        "actual": "-9",
+        "ok": false
+      },
+      {
+        "index": 140,
+        "category": "math-time",
+        "actual": "72",
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "math-time",
+        "actual": "-30",
+        "ok": false
+      },
+      {
+        "index": 142,
+        "category": "math-time",
+        "actual": "5040",
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "math-time",
+        "actual": "46",
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "math-length",
+        "actual": "88",
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "math-length",
+        "actual": "1320000000",
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "math-length",
+        "actual": "44000",
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "math-length",
+        "actual": "52800",
+        "ok": false
+      },
+      {
+        "index": 148,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "math-fraction",
+        "actual": "74",
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "math-fraction",
+        "actual": "77",
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "math-percent",
+        "actual": "24",
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "math-percent",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "math-percent",
+        "actual": "76.8",
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "math-percent",
+        "actual": "9.9",
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "math-comparison",
+        "actual": "17",
+        "ok": false
+      },
+      {
+        "index": 157,
+        "category": "math-comparison",
+        "actual": "47",
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "math-comparison",
+        "actual": "34",
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "math-comparison",
+        "actual": "66",
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "math-ratio",
+        "actual": "45",
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "math-ratio",
+        "actual": "82",
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "math-ratio",
+        "actual": "72",
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 165,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "math-relevance",
+        "actual": "120",
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "math-relevance",
+        "actual": "1425600",
+        "ok": false
+      },
+      {
+        "index": 170,
+        "category": "math-relevance",
+        "actual": "1807",
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "math-relevance",
+        "actual": "105600",
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "math-geometry",
+        "actual": "30",
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "math-geometry",
+        "actual": "1344",
+        "ok": false
+      },
+      {
+        "index": 174,
+        "category": "math-geometry",
+        "actual": "30",
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "math-geometry",
+        "actual": "66",
+        "ok": false
+      },
+      {
+        "index": 176,
+        "category": "vocabulary",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 177,
+        "category": "vocabulary",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "vocabulary",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "vocabulary",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 180,
+        "category": "vocabulary",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 181,
+        "category": "knowledge",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 182,
+        "category": "knowledge",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 183,
+        "category": "knowledge",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 184,
+        "category": "knowledge",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 185,
+        "category": "knowledge",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 186,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 187,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 188,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 189,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 190,
+        "category": "logic",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 191,
+        "category": "memory",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 192,
+        "category": "memory",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 193,
+        "category": "memory",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 194,
+        "category": "memory",
+        "actual": "unknown",
+        "ok": false
+      },
+      {
+        "index": 195,
+        "category": "memory",
+        "actual": "unknown",
+        "ok": false
+      }
+    ]
+  },
+  "compact": {
+    "summary": {
+      "math": {
+        "n": 176,
+        "correct": 24,
+        "invalid": 0
+      },
+      "other": {
+        "n": 20,
+        "correct": 3,
+        "invalid": 0
+      }
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "math-stock",
+        "actual": "36",
+        "ok": false
+      },
+      {
+        "index": 1,
+        "category": "math-stock",
+        "actual": "37",
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "math-stock",
+        "actual": "50",
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "math-stock",
+        "actual": "47",
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "math-cash",
+        "actual": "406",
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "math-cash",
+        "actual": "68",
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "math-cash",
+        "actual": "112",
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "math-cash",
+        "actual": "9",
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "math-time",
+        "actual": "57",
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "math-time",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "math-time",
+        "actual": "4",
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "math-time",
+        "actual": "144",
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "math-length",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 13,
+        "category": "math-length",
+        "actual": "6770",
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "math-length",
+        "actual": "452",
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "math-length",
+        "actual": "7287",
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "math-fraction",
+        "actual": "16",
+        "ok": true
+      },
+      {
+        "index": 17,
+        "category": "math-fraction",
+        "actual": "55",
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "math-fraction",
+        "actual": "38",
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "math-fraction",
+        "actual": "27",
+        "ok": true
+      },
+      {
+        "index": 20,
+        "category": "math-percent",
+        "actual": "38",
+        "ok": true
+      },
+      {
+        "index": 21,
+        "category": "math-percent",
+        "actual": "105",
+        "ok": true
+      },
+      {
+        "index": 22,
+        "category": "math-percent",
+        "actual": "2300",
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "math-percent",
+        "actual": "145.8",
+        "ok": false
+      },
+      {
+        "index": 24,
+        "category": "math-comparison",
+        "actual": "48",
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "math-comparison",
+        "actual": "23",
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "math-comparison",
+        "actual": "58",
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "math-comparison",
+        "actual": "24",
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "math-ratio",
+        "actual": "12",
+        "ok": true
+      },
+      {
+        "index": 29,
+        "category": "math-ratio",
+        "actual": "38",
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "math-ratio",
+        "actual": "84",
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "math-ratio",
+        "actual": "39",
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "math-words",
+        "actual": "33",
+        "ok": true
+      },
+      {
+        "index": 33,
+        "category": "math-words",
+        "actual": "42",
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "math-words",
+        "actual": "39",
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "math-words",
+        "actual": "6",
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "math-relevance",
+        "actual": "43",
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "math-relevance",
+        "actual": "15",
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "math-relevance",
+        "actual": "2076",
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "math-relevance",
+        "actual": "2130",
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "math-geometry",
+        "actual": "9",
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "math-geometry",
+        "actual": "19",
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "math-geometry",
+        "actual": "18",
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "math-geometry",
+        "actual": "100",
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "math-stock",
+        "actual": "47",
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "math-stock",
+        "actual": "43",
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "math-stock",
+        "actual": "23",
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "math-stock",
+        "actual": "57",
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "math-cash",
+        "actual": "701",
+        "ok": false
+      },
+      {
+        "index": 49,
+        "category": "math-cash",
+        "actual": "106",
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "math-cash",
+        "actual": "123",
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "math-cash",
+        "actual": "12",
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "math-time",
+        "actual": "55",
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "math-time",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "math-time",
+        "actual": "7",
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "math-time",
+        "actual": "144",
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "math-length",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "math-length",
+        "actual": "7050",
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "math-length",
+        "actual": "603",
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "math-length",
+        "actual": "8455",
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "math-fraction",
+        "actual": "28",
+        "ok": true
+      },
+      {
+        "index": 61,
+        "category": "math-fraction",
+        "actual": "38",
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "math-fraction",
+        "actual": "65",
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "math-fraction",
+        "actual": "18",
+        "ok": true
+      },
+      {
+        "index": 64,
+        "category": "math-percent",
+        "actual": "67",
+        "ok": true
+      },
+      {
+        "index": 65,
+        "category": "math-percent",
+        "actual": "67",
+        "ok": true
+      },
+      {
+        "index": 66,
+        "category": "math-percent",
+        "actual": "2500",
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "math-percent",
+        "actual": "97.2",
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "math-comparison",
+        "actual": "42",
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "math-comparison",
+        "actual": "50",
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "math-comparison",
+        "actual": "42",
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "math-comparison",
+        "actual": "13",
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "math-ratio",
+        "actual": "21",
+        "ok": true
+      },
+      {
+        "index": 73,
+        "category": "math-ratio",
+        "actual": "40",
+        "ok": false
+      },
+      {
+        "index": 74,
+        "category": "math-ratio",
+        "actual": "66",
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "math-ratio",
+        "actual": "59",
+        "ok": false
+      },
+      {
+        "index": 76,
+        "category": "math-words",
+        "actual": "37",
+        "ok": true
+      },
+      {
+        "index": 77,
+        "category": "math-words",
+        "actual": "83",
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "math-words",
+        "actual": "47",
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "math-words",
+        "actual": "11",
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "math-relevance",
+        "actual": "26",
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "math-relevance",
+        "actual": "14",
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "math-relevance",
+        "actual": "2135",
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "math-relevance",
+        "actual": "1750",
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "math-geometry",
+        "actual": "1",
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "math-geometry",
+        "actual": "16",
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "math-geometry",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "math-geometry",
+        "actual": "106",
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "math-stock",
+        "actual": "84",
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "math-stock",
+        "actual": "41",
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "math-stock",
+        "actual": "4",
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "math-stock",
+        "actual": "53",
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "math-cash",
+        "actual": "504",
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "math-cash",
+        "actual": "88",
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "math-cash",
+        "actual": "118",
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "math-cash",
+        "actual": "8",
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "math-time",
+        "actual": "56",
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "math-time",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 98,
+        "category": "math-time",
+        "actual": "5",
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "math-time",
+        "actual": "144",
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "math-length",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "math-length",
+        "actual": "6960",
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "math-length",
+        "actual": "802",
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "math-length",
+        "actual": "8076",
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "math-fraction",
+        "actual": "20",
+        "ok": true
+      },
+      {
+        "index": 105,
+        "category": "math-fraction",
+        "actual": "49",
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "math-fraction",
+        "actual": "2",
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "math-fraction",
+        "actual": "24",
+        "ok": true
+      },
+      {
+        "index": 108,
+        "category": "math-percent",
+        "actual": "48",
+        "ok": true
+      },
+      {
+        "index": 109,
+        "category": "math-percent",
+        "actual": "92",
+        "ok": true
+      },
+      {
+        "index": 110,
+        "category": "math-percent",
+        "actual": "2400",
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "math-percent",
+        "actual": "129.6",
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "math-comparison",
+        "actual": "47",
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "math-comparison",
+        "actual": "32",
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "math-comparison",
+        "actual": "53",
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "math-comparison",
+        "actual": "20",
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "math-ratio",
+        "actual": "15",
+        "ok": true
+      },
+      {
+        "index": 117,
+        "category": "math-ratio",
+        "actual": "43",
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "math-ratio",
+        "actual": "78",
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "math-ratio",
+        "actual": "46",
+        "ok": false
+      },
+      {
+        "index": 120,
+        "category": "math-words",
+        "actual": "36",
+        "ok": true
+      },
+      {
+        "index": 121,
+        "category": "math-words",
+        "actual": "56",
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "math-words",
+        "actual": "44",
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "math-words",
+        "actual": "8",
+        "ok": false
+      },
+      {
+        "index": 124,
+        "category": "math-relevance",
+        "actual": "37",
+        "ok": false
+      },
+      {
+        "index": 125,
+        "category": "math-relevance",
+        "actual": "11",
+        "ok": false
+      },
+      {
+        "index": 126,
+        "category": "math-relevance",
+        "actual": "2096",
+        "ok": false
+      },
+      {
+        "index": 127,
+        "category": "math-relevance",
+        "actual": "2040",
+        "ok": false
+      },
+      {
+        "index": 128,
+        "category": "math-geometry",
+        "actual": "6",
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "math-geometry",
+        "actual": "18",
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "math-geometry",
+        "actual": "20",
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "math-geometry",
+        "actual": "102",
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "math-stock",
+        "actual": "1148",
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "math-stock",
+        "actual": "89",
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "math-stock",
+        "actual": "26",
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "math-stock",
+        "actual": "105",
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "math-cash",
+        "actual": "805",
+        "ok": false
+      },
+      {
+        "index": 137,
+        "category": "math-cash",
+        "actual": "168",
+        "ok": false
+      },
+      {
+        "index": 138,
+        "category": "math-cash",
+        "actual": "212",
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "math-cash",
+        "actual": "22",
+        "ok": false
+      },
+      {
+        "index": 140,
+        "category": "math-time",
+        "actual": "60",
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "math-time",
+        "actual": "28",
+        "ok": false
+      },
+      {
+        "index": 142,
+        "category": "math-time",
+        "actual": "8",
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "math-time",
+        "actual": "168",
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "math-length",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "math-length",
+        "actual": "9340",
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "math-length",
+        "actual": "1103",
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "math-length",
+        "actual": "17704",
+        "ok": false
+      },
+      {
+        "index": 148,
+        "category": "math-fraction",
+        "actual": "32",
+        "ok": true
+      },
+      {
+        "index": 149,
+        "category": "math-fraction",
+        "actual": "68",
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "math-fraction",
+        "actual": "74",
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "math-fraction",
+        "actual": "33",
+        "ok": true
+      },
+      {
+        "index": 152,
+        "category": "math-percent",
+        "actual": "77",
+        "ok": true
+      },
+      {
+        "index": 153,
+        "category": "math-percent",
+        "actual": "126",
+        "ok": true
+      },
+      {
+        "index": 154,
+        "category": "math-percent",
+        "actual": "2600",
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "math-percent",
+        "actual": "178.2",
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "math-comparison",
+        "actual": "65",
+        "ok": false
+      },
+      {
+        "index": 157,
+        "category": "math-comparison",
+        "actual": "53",
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "math-comparison",
+        "actual": "73",
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "math-comparison",
+        "actual": "27",
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "math-ratio",
+        "actual": "24",
+        "ok": true
+      },
+      {
+        "index": 161,
+        "category": "math-ratio",
+        "actual": "82",
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "math-ratio",
+        "actual": "96",
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "math-ratio",
+        "actual": "72",
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "math-words",
+        "actual": "82",
+        "ok": true
+      },
+      {
+        "index": 165,
+        "category": "math-words",
+        "actual": "91",
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "math-words",
+        "actual": "94",
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "math-words",
+        "actual": "13",
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "math-relevance",
+        "actual": "56",
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "math-relevance",
+        "actual": "21",
+        "ok": false
+      },
+      {
+        "index": 170,
+        "category": "math-relevance",
+        "actual": "2161",
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "math-relevance",
+        "actual": "3460",
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "math-geometry",
+        "actual": "4",
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "math-geometry",
+        "actual": "21",
+        "ok": false
+      },
+      {
+        "index": 174,
+        "category": "math-geometry",
+        "actual": "30",
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "math-geometry",
+        "actual": "132",
+        "ok": false
+      },
+      {
+        "index": 176,
+        "category": "vocabulary",
+        "actual": "Noisy",
+        "ok": false
+      },
+      {
+        "index": 177,
+        "category": "vocabulary",
+        "actual": "Tell me a little more about the opposite.",
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "vocabulary",
+        "actual": "Between wet and dusty, I'd compare what you gain and what you give up. What matters most to you?",
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "vocabulary",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 180,
+        "category": "vocabulary",
+        "actual": "Between whisper and velvet, what would make one a better fit for you?",
+        "ok": false
+      },
+      {
+        "index": 181,
+        "category": "knowledge",
+        "actual": "One thing about the planets is that a year on each planet depends on how long its orbit takes. Which interests you more, the landscapes or the different lengths of their days?",
+        "ok": false
+      },
+      {
+        "index": 182,
+        "category": "knowledge",
+        "actual": "I'm not sure about frozen water yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 183,
+        "category": "knowledge",
+        "actual": "I'm not sure about shape three straight sides yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 184,
+        "category": "knowledge",
+        "actual": "I'm not sure about month year yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 185,
+        "category": "knowledge",
+        "actual": "I'm not sure about blood around human body yet. What would you like me to know about it?",
+        "ok": false
+      },
+      {
+        "index": 186,
+        "category": "logic",
+        "actual": "Al",
+        "ok": true
+      },
+      {
+        "index": 187,
+        "category": "logic",
+        "actual": "Monday",
+        "ok": true
+      },
+      {
+        "index": 188,
+        "category": "logic",
+        "actual": "Cup",
+        "ok": false
+      },
+      {
+        "index": 189,
+        "category": "logic",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 190,
+        "category": "logic",
+        "actual": "Unknown",
+        "ok": false
+      },
+      {
+        "index": 191,
+        "category": "memory",
+        "actual": "Dog's name is bean.",
+        "ok": false
+      },
+      {
+        "index": 192,
+        "category": "memory",
+        "actual": "What about the melody? One possibility is that a change in the bass note can lead to a new color in the melody.",
+        "ok": false
+      },
+      {
+        "index": 193,
+        "category": "memory",
+        "actual": "Nell.",
+        "ok": true
+      },
+      {
+        "index": 194,
+        "category": "memory",
+        "actual": "You said: “remember the word coral”.",
+        "ok": false
+      },
+      {
+        "index": 195,
+        "category": "memory",
+        "actual": "You told me about living in Lima.",
+        "ok": false
+      }
+    ]
+  },
+  "random_compact": {
+    "summary": {
+      "math": {
+        "n": 176,
+        "correct": 0,
+        "invalid": 176
+      },
+      "other": {
+        "n": 20,
+        "correct": 0,
+        "invalid": 20
+      }
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 1,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 13,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 21,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 24,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 49,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 73,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 74,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 76,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 98,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 120,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 124,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 125,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 126,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 127,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 128,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "math-stock",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 137,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 138,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "math-cash",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 140,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 142,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "math-time",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "math-length",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 148,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "math-fraction",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "math-percent",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 157,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "math-comparison",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "math-ratio",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 165,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "math-words",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 170,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "math-relevance",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 174,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "math-geometry",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 176,
+        "category": "vocabulary",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 177,
+        "category": "vocabulary",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "vocabulary",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "vocabulary",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 180,
+        "category": "vocabulary",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 181,
+        "category": "knowledge",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 182,
+        "category": "knowledge",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 183,
+        "category": "knowledge",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 184,
+        "category": "knowledge",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 185,
+        "category": "knowledge",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 186,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 187,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 188,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 189,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 190,
+        "category": "logic",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 191,
+        "category": "memory",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 192,
+        "category": "memory",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 193,
+        "category": "memory",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 194,
+        "category": "memory",
+        "actual": null,
+        "ok": false
+      },
+      {
+        "index": 195,
+        "category": "memory",
+        "actual": null,
+        "ok": false
+      }
+    ]
+  }
+}

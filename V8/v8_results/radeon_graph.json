@@ -1,0 +1,30 @@
+[
+  {
+    "prompt": "Amy is in Paris. Where is Amy?",
+    "cpu_ms": 58.036,
+    "gpu_ms": 90.315,
+    "bits": 41256835,
+    "mismatches": 0
+  },
+  {
+    "prompt": "What is a dog?",
+    "cpu_ms": 46.703,
+    "gpu_ms": 25.76,
+    "bits": 41256835,
+    "mismatches": 0
+  },
+  {
+    "prompt": "A connects to B. B connects to C. Path from A to C?",
+    "cpu_ms": 71.982,
+    "gpu_ms": 36.399,
+    "bits": 41256835,
+    "mismatches": 0
+  },
+  {
+    "prompt": "What is the capital of Japan?",
+    "cpu_ms": 54.701,
+    "gpu_ms": 24.708,
+    "bits": 41256835,
+    "mismatches": 0
+  }
+]

@@ -1,0 +1,3508 @@
+{
+  "v7-500m": {
+    "model_sha256": "b4a609edad2e767fb47e64663ba33837a0638c6c8b8aad1f49b3ac586832a8af",
+    "summary": {
+      "logic": {
+        "correct": 3,
+        "exact": 3,
+        "n": 40
+      },
+      "language": {
+        "correct": 5,
+        "exact": 5,
+        "n": 40
+      },
+      "memory": {
+        "correct": 15,
+        "exact": 4,
+        "n": 40
+      },
+      "math": {
+        "correct": 14,
+        "exact": 14,
+        "n": 40
+      },
+      "all": {
+        "correct": 37,
+        "exact": 26,
+        "n": 160
+      }
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 1,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 2,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 3,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about Lio glinter Lio wings yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 4,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 5,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about badge possible fern mavin yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 6,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "One thing about fish is that a turn by a group of fish can make their sides flash together. Which interests you more, the patterns on their bodies or the way they move together?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 7,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about Mina nask Mina fepper yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 8,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 9,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "One thing about terminal interfaces is that the text produced by one tool can become the input to another. Which interests you more, short commands or clear feedback?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 10,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 11,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 12,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 13,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 14,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 15,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 16,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "No"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 17,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about hop least jorp hop yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 18,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 19,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 20,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 21,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Between nadder and pelwin, which fits your priorities better, the songs or the different ways they fly?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 22,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 23,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "One thing about geography is that a mountain range can guide the paths of rivers on both sides. Which interests you more, the shape of the land or where people choose to live?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 24,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 25,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 26,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 27,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Between lusk and box, I'd compare what you gain and what you give up. What matters most to you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 28,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 29,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Between Ora and gold, I'd compare what you gain and what you give up. What matters most to you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 30,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 31,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 32,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 33,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about tups blims tups crasks yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 34,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 35,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 36,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 37,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 38,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 39,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 40,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Lisbon"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 41,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Japan"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 42,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Africa"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 43,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "The city below the city"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 44,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Italy"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 45,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about geology is that a rounded river pebble can be a clue to a long history of wear. Which interests you more, the shapes of landscapes or the history inside the rocks?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 46,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about athens capital European country yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 47,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I don't have your home yet. What should I remember about capital?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 48,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about continent contains china India yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 49,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about cities is that a single street can feel like several different places over the course of a day. Which interests you more, the busy streets or the quiet corners?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 50,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Empty"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 51,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 52,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about horses is that the pattern of hoofbeats changes between a walk and a trot. Which interests you more, the rhythm of their movement or the ways they signal attention?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 53,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about small clock worn wrist yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 54,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about compass direction opposite east yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 55,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about dogs is that a short walk can include dozens of stops of great interest to a dog. Which interests you more, the way they play or the way they notice their surroundings?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 56,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 57,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about polygon three sides yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 58,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about word means group twelve yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 59,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about small creatures is that a blade of grass can be a bridge for an ant. Which interests you more, the details of their bodies or the way they move through the world?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 60,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the plural form."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 61,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about storytelling is that a missed appointment can start two completely different adventures. Which interests you more, the people in the story or the choices they have to make?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 62,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about singular form geese yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 63,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "That sounds like a really good moment. What made it stand out for you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 64,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "How did that go with the mile?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 65,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about use plural same noun yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 66,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Sounds like the sequence made an impression. How do you feel about the result?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 67,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Was there a scene that stayed with you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 68,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "K n I f e"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 69,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the simple past tense."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 70,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the letters."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 71,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about gardening is that a garden can change color through the year without anything new being planted. Which interests you more, the colors or the way things change over time?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 72,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about hope is that a small sign of change can give a distant possibility a concrete shape. Which interests you more, imagining a better possibility or seeing a small sign of progress?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 73,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Were you indoors when it started?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 74,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the new word."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 75,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the rock."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 76,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Does your cat do that often?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 77,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "What was the water like?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 78,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Hey, can we talk? Let me know when you have a minute."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 79,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about three letters remain order yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 80,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "When did you first notice that?",
+          "I don't have your rabbit yet. What should I remember about rabbit?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 81,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Tell me a little more about the fence.",
+          "Could you walk me through one example of scarf bench gloves fence?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 82,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "What do you like most about best is plum?",
+          "You like best is plum."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 83,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "You made the map yourself? What was the trickiest part to get right?",
+          "What about the shape of the land? One way to explore it is to draw an imaginary island and choose a site for a town."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 84,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "You made the lucky coin yourself? What was the trickiest part to get right?",
+          "What do you like most about live music?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 85,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Go on. How did that come up?",
+          "What about the sound of the voice? One way to explore it is to sing a short phrase as a question and an answer."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 86,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "What was their reaction?",
+          "What about a single instrument standing out? One way to explore it is to follow one instrument through a piece of music."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 87,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "How long is your team staying?",
+          "The bears"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 88,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Tell me a little more about the blue notebook belongs.",
+          "I don't have your favorite color yet. What should I remember about notebook?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 89,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Basil is a fun name for a cat. What is Basil like?",
+          "Your cat is called Basil."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 90,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Got it. I'll remember that location.",
+          "Okay. I'll remember that location.",
+          "Where does suitcase come in with red suitcase attic?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 91,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Tell me a little more about the brass key.",
+          "Go on. How did that turn out?",
+          "Tell me a little more about your key.",
+          "So there's a connection between Nora brass key and key. How does that work?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 92,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "What draws you to chess more than tennis, the pace of a rally or the placement of each shot?",
+          "What is the part that keeps you coming back?",
+          "You like chess more than tennis."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 93,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "What are you growing?",
+          "What stood out about the oak?",
+          "What stood out about the gate?",
+          "Plant"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 94,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "How did that go with the compass?",
+          "How did that go with the lantern?",
+          "How did that go with the rope?",
+          "Ravi"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 95,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "What was their reaction?",
+          "What do you like most about mint tea?",
+          "Knowing someone well can make even an ordinary story funny.",
+          "You like mint tea."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 96,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Tell me a little more about the ladder.",
+          "Tell me a little more about the closet.",
+          "Tell me a little more about the garage.",
+          "You told me: “the shed holds a ladder”."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 97,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Tell me a little more about your bicycle ruby.",
+          "Tell me a little more about the frame.",
+          "What was class like today?",
+          "So you call it Flash. What do you want people to notice first about Flash?",
+          "What about the style of a trick? In some cases, a different line through a park can lead to a new way to connect familiar movements."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 98,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Tell me a little more about the cotton shirt.",
+          "You made the scarf yourself? What was the trickiest part to get right?",
+          "Tell me a little more about the socks.",
+          "Tell me a little more about the hat.",
+          "Where does scarf come in with picked cotton shirt?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 99,
+        "category": "memory",
+        "depth": 6,
+        "replies": [
+          "What was class like today?",
+          "Is that typical for your school?",
+          "What stood out about the weeds?",
+          "What are you growing?",
+          "What stood out about the tomatoes?",
+          "What about unexpected variety? One way to explore it is to draw three islands that all follow one terrain rule."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 100,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "What are you most looking forward to?",
+          "Tell me a little more about the picnic.",
+          "One way to explore snacks: plan a picnic with a different texture in every dish. Would you try that?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 101,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Scout is a fun name for a puppy. What is Scout like?",
+          "What usually gets that reaction?",
+          "Got it. Your parrot is called kiwi.",
+          "Scout"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 102,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "How did that go with the desk?",
+          "Tell me a little more about the drawer.",
+          "Tell me a little more about the desk.",
+          "Drawer"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 103,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Tell me a little more about the green backpack.",
+          "Tell me a little more about the purple backpack.",
+          "Purple"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 104,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "You made the plates yourself? What was the trickiest part to get right?",
+          "Go on. How did that turn out?",
+          "Tell me a little more about their jobs.",
+          "What about the problems you would solve? It might be worth trying to invent a job that combines two of your interests."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 105,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Tell me a little more about your train.",
+          "How did the conversation go?",
+          "What are you most looking forward to?",
+          "I don't have your home yet. What should I remember about traveling?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 106,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "What has been hardest to get the hang of?",
+          "What are you playing at the moment?",
+          "That changes the picture. What are you leaning toward now?",
+          "I would pick one thing that went wrong, try it again without help, then compare the two attempts. What clicked first?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 107,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Tell me a little more about the blue pen.",
+          "Tell me a little more about the red pen.",
+          "I see. How did that feel?",
+          "Tell me a little more about the black pen.",
+          "Milo"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 108,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Got it. I'll remember that location.",
+          "Tell me a little more about the basket.",
+          "Tell me a little more about the apple.",
+          "Tell me a little more about the bag.",
+          "What about the sweetness? In some cases, a mix of sweet and tart fruit can lead to a more varied flavor in each bite."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 109,
+        "category": "memory",
+        "depth": 6,
+        "replies": [
+          "That sounds like a really good moment. What do you remember most clearly?",
+          "It sounds like the new favorite juice flavor holds a lot of memories. What do you picture first?",
+          "That sounds like a memory worth hanging onto.",
+          "Do you two do that often?",
+          "What stood out about the picnic?",
+          "You like mango."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 110,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "What are you trying to capture?",
+          "I can see why you feel that way. Changing the light source can give the whole image a different mood."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 111,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Go on. How did that come up?",
+          "All that work paid off! Who did you tell first?",
+          "What about the smell from the oven? One possibility is that a different shape for a loaf can lead to a different balance of crust and soft center."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 112,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Tell me a little more about the first speaker.",
+          "Go on. How did that turn out?",
+          "Where does Owen come in with speaker Bea?",
+          "So there's a connection between speaker Bea and middle. How does that work?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 113,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "How did it turn out?",
+          "Would you change anything next time?",
+          "Changing just one ingredient can make a familiar recipe feel new.",
+          "What about the smell from the oven? It might be worth trying to design three different shapes for a loaf of bread."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 114,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "One way to get started is to pick one task that actually needs to happen today. What has to be finished first?",
+          "Congratulations! Who did you tell first?",
+          "To wash"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 115,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Tell me a little more about the cards.",
+          "Tell me a little more about the blue card.",
+          "One thing about color is that two different shades of blue can suggest two different times of day. Which would you pick, bold contrasts or subtle changes in shade?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 116,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "I",
+          "What would be the next step for the form?",
+          "I see. How did that feel?",
+          "Congratulations! Who did you tell first?",
+          "Where does step come in with sign?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 117,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Which moment stands out?",
+          "What are you playing at the moment?",
+          "Which part feels natural to play?",
+          "Which part feels natural to play?",
+          "What about the chord changes? In some cases, a different strumming pattern can lead to a new mood for familiar chords."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 118,
+        "category": "memory",
+        "depth": 6,
+        "replies": [
+          "You mentioned june line. What would you like me to know about it?",
+          "If I understand you, Sam is next. What does that change for Sam?",
+          "So Ash is behind Sam. How does that work?",
+          "So there's a connection between june line and front. How does that work?",
+          "Where does anyone come in with june line?",
+          "So there's a connection between june line and line. How does that work?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 119,
+        "category": "memory",
+        "depth": 6,
+        "replies": [
+          "You made the parcel yourself? What was the trickiest part to get right?",
+          "Wrap",
+          "Where does seal come in with wrote four steps parcel?",
+          "So there's a connection between wrote four steps parcel and weigh. How does that work?",
+          "All that work paid off! Who did you tell first?",
+          "A detail about storytelling is that a missed appointment can start two completely different adventures. What matters more to you, the people in the story or the choices they have to make?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 120,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "17"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 121,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "72"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 122,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "16",
+          "23"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 123,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "6"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 124,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "9"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 125,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "35",
+          "So there's a connection between 5 times 7 and number. How does that work?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 126,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "41"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 127,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "31"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 128,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "Unknown",
+          "So there's a connection between if add 17 9 and number. How does that work?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 129,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "29"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 130,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "54"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 131,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "31",
+          "23"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 132,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "65"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 133,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "189"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 134,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "22",
+          "What about the changing view? One way to explore it is to invent three station names for a scenic train line."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 135,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "38"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 136,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "99"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 137,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "45",
+          "51"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 138,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "28"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 139,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "77"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 140,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "48",
+          "I'm not sure about half give only number yet. What makes it interesting to you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 141,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "10"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 142,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "21"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 143,
+        "category": "math",
+        "depth": 3,
+        "replies": [
+          "15",
+          "So there's a connection between add 7 8 sum and 4. How does that work?",
+          "Where does number come in with add 7 8 sum?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 144,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "47"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 145,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "34"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 146,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "12",
+          "So there's a connection between 72 divided 6 and number. How does that work?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 147,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "28"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 148,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "64"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 149,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "37"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 150,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "56",
+          "41"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 151,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "15"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 152,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "39"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 153,
+        "category": "math",
+        "depth": 3,
+        "replies": [
+          "36",
+          "12",
+          "Where does number come in with sum 15 21?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 154,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "29"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 155,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "27"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 156,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "13",
+          "5"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 157,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "682"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 158,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "37"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 159,
+        "category": "math",
+        "depth": 3,
+        "replies": [
+          "25",
+          "6",
+          "Where does number come in with remove 8 many remain?"
+        ],
+        "ok": false,
+        "exact": false
+      }
+    ]
+  },
+  "v8-500m": {
+    "model_sha256": "f3481c345368b1ba70f478ab11e995cc5216b34e3ebff97c121c9e3bae9cedf9",
+    "summary": {
+      "logic": {
+        "correct": 13,
+        "exact": 13,
+        "n": 40
+      },
+      "language": {
+        "correct": 12,
+        "exact": 12,
+        "n": 40
+      },
+      "memory": {
+        "correct": 16,
+        "exact": 4,
+        "n": 40
+      },
+      "math": {
+        "correct": 14,
+        "exact": 14,
+        "n": 40
+      },
+      "all": {
+        "correct": 55,
+        "exact": 43,
+        "n": 160
+      }
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 1,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 2,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 3,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about Lio glinter Lio wings yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 4,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 5,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about badge possible fern mavin yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 6,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "One thing about fish is that a turn by a group of fish can make their sides flash together. Which interests you more, the patterns on their bodies or the way they move together?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 7,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about Mina nask Mina fepper yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 8,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 9,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "One thing about terminal interfaces is that the text produced by one tool can become the input to another. Which interests you more, short commands or clear feedback?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 10,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 11,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 12,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 13,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 14,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 15,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 16,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "No"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 17,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 18,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "No"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 19,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 20,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 21,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Between nadder and pelwin, which fits your priorities better, the songs or the different ways they fly?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 22,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 23,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "One thing about geography is that a mountain range can guide the paths of rivers on both sides. Which interests you more, the shape of the land or where people choose to live?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 24,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 25,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 26,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 27,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Between lusk and box, I'd compare what you gain and what you give up. What matters most to you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 28,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 29,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 30,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 31,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "No"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 32,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "No"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 33,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Yes"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 34,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 35,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 36,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 37,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "No"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 38,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "Unknown"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 39,
+        "category": "logic",
+        "depth": 1,
+        "replies": [
+          "No"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 40,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Lisbon"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 41,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Japan"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 42,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Africa"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 43,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Ottawa"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 44,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Italy"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 45,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about geology is that a rounded river pebble can be a clue to a long history of wear. Which interests you more, the shapes of landscapes or the history inside the rocks?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 46,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Greece"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 47,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Cairo"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 48,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about continent contains china india yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 49,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Peru"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 50,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Empty"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 51,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 52,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about horses is that the pattern of hoofbeats changes between a walk and a trot. Which interests you more, the rhythm of their movement or the ways they signal attention?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 53,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about small clock worn wrist yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 54,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about compass direction opposite east yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 55,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about dogs is that a short walk can include dozens of stops of great interest to a dog. Which interests you more, the way they play or the way they notice their surroundings?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 56,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 57,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about polygon three sides yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 58,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about word means group twelve yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 59,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about small creatures is that a blade of grass can be a bridge for an ant. Which interests you more, the details of their bodies or the way they move through the world?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 60,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Teeth"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 61,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Wrote"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 62,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Goose"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 63,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "That sounds like a really good moment. What made it stand out for you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 64,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "How did that go with the mile?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 65,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about use plural same noun yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 66,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Sounds like the sequence made an impression. How do you feel about the result?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 67,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Was there a scene that stayed with you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 68,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "K n I f e"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 69,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the simple past tense."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 70,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the letters."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 71,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Z"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 72,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "One thing about hope is that a small sign of change can give a distant possibility a concrete shape. Which interests you more, imagining a better possibility or seeing a small sign of progress?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 73,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Were you indoors when it started?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 74,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the new word."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 75,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Tell me a little more about the rock."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 76,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Does your cat do that often?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 77,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "What was the water like?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 78,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "Hey, can we talk? Let me know when you have a minute."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 79,
+        "category": "language",
+        "depth": 1,
+        "replies": [
+          "I'm not sure about three letters remain order yet. What would you like me to know about it?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 80,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "When did you first notice that?",
+          "I don't have your rabbit yet. What should I remember about rabbit?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 81,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Tell me a little more about the fence.",
+          "Could you walk me through one example of scarf bench gloves fence?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 82,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "What do you like most about best is plum?",
+          "You like best is plum."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 83,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "You made the map yourself? What was the trickiest part to get right?",
+          "What about the shape of the land? One way to explore it is to draw an imaginary island and choose a site for a town."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 84,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "You made the lucky coin yourself? What was the trickiest part to get right?",
+          "What do you like most about live music?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 85,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Go on. How did that come up?",
+          "What about the sound of the voice? One way to explore it is to sing a short phrase as a question and an answer."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 86,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Brother plays the flute. What got them started?",
+          "What about a single instrument standing out? One way to explore it is to follow one instrument through a piece of music."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 87,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "How long is your team staying?",
+          "The bears"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 88,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Tell me a little more about the blue notebook belongs.",
+          "I don't have your favorite color yet. What should I remember about notebook?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 89,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Dog's name is pepper.",
+          "Your cat is called Basil."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 90,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Got it. I'll remember that location.",
+          "Okay. I'll remember that location.",
+          "Where does suitcase come in with red suitcase attic?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 91,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Tell me a little more about the brass key.",
+          "Go on. How did that turn out?",
+          "Tell me a little more about your key.",
+          "So there's a connection between Nora brass key and key. How does that work?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 92,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "What draws you to chess more than tennis, the pace of a rally or the placement of each shot?",
+          "What is the part that keeps you coming back?",
+          "You like chess more than tennis."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 93,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "What are you growing?",
+          "What stood out about the oak?",
+          "What stood out about the gate?",
+          "Plant"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 94,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "How did that go with the compass?",
+          "How did that go with the lantern?",
+          "How did that go with the rope?",
+          "Ravi"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 95,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Sister likes lemon tea. What do they enjoy about it?",
+          "What do you like most about mint tea?",
+          "Knowing someone well can make even an ordinary story funny.",
+          "You like mint tea."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 96,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Tell me a little more about the ladder.",
+          "Tell me a little more about the closet.",
+          "Tell me a little more about the garage.",
+          "You told me: “the shed holds a ladder”."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 97,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Tell me a little more about your bicycle ruby.",
+          "Tell me a little more about the frame.",
+          "What was class like today?",
+          "So you call it Flash. What do you want people to notice first about Flash?",
+          "What about the style of a trick? In some cases, a different line through a park can lead to a new way to connect familiar movements."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 98,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Tell me a little more about the cotton shirt.",
+          "You made the scarf yourself? What was the trickiest part to get right?",
+          "Tell me a little more about the socks.",
+          "Tell me a little more about the hat.",
+          "Where does scarf come in with picked cotton shirt?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 99,
+        "category": "memory",
+        "depth": 6,
+        "replies": [
+          "What was class like today?",
+          "Is that typical for your school?",
+          "What stood out about the weeds?",
+          "What are you growing?",
+          "What stood out about the tomatoes?",
+          "What about unexpected variety? One way to explore it is to draw three islands that all follow one terrain rule."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 100,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "What are you most looking forward to?",
+          "Tell me a little more about the picnic.",
+          "One way to explore snacks: plan a picnic with a different texture in every dish. Would you try that?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 101,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Scout is a fun name for a puppy. What is Scout like?",
+          "What usually gets that reaction?",
+          "Got it. Your parrot is called kiwi.",
+          "Scout"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 102,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "How did that go with the desk?",
+          "Tell me a little more about the drawer.",
+          "Tell me a little more about the desk.",
+          "Drawer"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 103,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Tell me a little more about the green backpack.",
+          "Tell me a little more about the purple backpack.",
+          "Purple"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 104,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "You made the plates yourself? What was the trickiest part to get right?",
+          "Go on. How did that turn out?",
+          "Tell me a little more about their jobs.",
+          "What about the problems you would solve? It might be worth trying to invent a job that combines two of your interests."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 105,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Tell me a little more about your train.",
+          "How did the conversation go?",
+          "What are you most looking forward to?",
+          "I don't have your home yet. What should I remember about traveling?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 106,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "What has been hardest to get the hang of?",
+          "What are you playing at the moment?",
+          "That changes the picture. What are you leaning toward now?",
+          "I would pick one thing that went wrong, try it again without help, then compare the two attempts. What clicked first?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 107,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Tell me a little more about the blue pen.",
+          "Tell me a little more about the red pen.",
+          "I see. How did that feel?",
+          "Tell me a little more about the black pen.",
+          "Milo"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 108,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Got it. I'll remember that location.",
+          "Tell me a little more about the basket.",
+          "Tell me a little more about the apple.",
+          "Tell me a little more about the bag.",
+          "What about the sweetness? In some cases, a mix of sweet and tart fruit can lead to a more varied flavor in each bite."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 109,
+        "category": "memory",
+        "depth": 6,
+        "replies": [
+          "That sounds like a really good moment. What do you remember most clearly?",
+          "It sounds like the new favorite juice flavor holds a lot of memories. What do you picture first?",
+          "Brother likes peach best. What do they enjoy about it?",
+          "Cousin likes apple. What do they enjoy about it?",
+          "Tell me a little more about the picnic.",
+          "You like mango."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 110,
+        "category": "memory",
+        "depth": 2,
+        "replies": [
+          "Here is the order. In order sweep. Then paint. Then mop.",
+          "3 left. In order sweep. Then paint. Then mop."
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 111,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Go on. How did that come up?",
+          "All that work paid off! Who did you tell first?",
+          "What about the smell from the oven? One possibility is that a different shape for a loaf can lead to a different balance of crust and soft center."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 112,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "Tell me a little more about the first speaker.",
+          "Go on. How did that turn out?",
+          "Where does Owen come in with speaker Bea?",
+          "So there's a connection between speaker Bea and middle. How does that work?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 113,
+        "category": "memory",
+        "depth": 4,
+        "replies": [
+          "How did it turn out?",
+          "Would you change anything next time?",
+          "Changing just one ingredient can make a familiar recipe feel new.",
+          "What about the smell from the oven? It might be worth trying to design three different shapes for a loaf of bread."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 114,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Here is the order. Wash. Then fold. Then pack.",
+          "Congratulations! Who did you tell first?",
+          "To wash"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 115,
+        "category": "memory",
+        "depth": 3,
+        "replies": [
+          "Tell me a little more about the cards.",
+          "Tell me a little more about the blue card.",
+          "One thing about color is that two different shades of blue can suggest two different times of day. Which would you pick, bold contrasts or subtle changes in shade?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 116,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "I",
+          "What would be the next step for the form?",
+          "I see. How did that feel?",
+          "Congratulations! Who did you tell first?",
+          "Where does step come in with sign?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 117,
+        "category": "memory",
+        "depth": 5,
+        "replies": [
+          "Which moment stands out?",
+          "What are you playing at the moment?",
+          "Which part feels natural to play?",
+          "Which part feels natural to play?",
+          "What about the chord changes? In some cases, a different strumming pattern can lead to a new mood for familiar chords."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 118,
+        "category": "memory",
+        "depth": 6,
+        "replies": [
+          "You mentioned june line. What would you like me to know about it?",
+          "If I understand you, Sam is next. What does that change for Sam?",
+          "So Ash is behind Sam. How does that work?",
+          "So there's a connection between june line and front. How does that work?",
+          "Where does anyone come in with june line?",
+          "So there's a connection between june line and line. How does that work?"
+        ],
+        "ok": true,
+        "exact": false
+      },
+      {
+        "index": 119,
+        "category": "memory",
+        "depth": 6,
+        "replies": [
+          "You made the parcel yourself? What was the trickiest part to get right?",
+          "Wrap",
+          "Where does seal come in with wrote four steps parcel?",
+          "So there's a connection between wrote four steps parcel and weigh. How does that work?",
+          "All that work paid off! Who did you tell first?",
+          "A detail about storytelling is that a missed appointment can start two completely different adventures. What matters more to you, the people in the story or the choices they have to make?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 120,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "17"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 121,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "72"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 122,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "16",
+          "23"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 123,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "6"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 124,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "9"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 125,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "35",
+          "27"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 126,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "41"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 127,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "31"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 128,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "Unknown",
+          "So there's a connection between if add 17 9 and number. How does that work?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 129,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "29"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 130,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "54"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 131,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "31",
+          "23"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 132,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "65"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 133,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "189"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 134,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "22",
+          "What about the changing view? One way to explore it is to invent three station names for a scenic train line."
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 135,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "38"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 136,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "99"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 137,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "45",
+          "51"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 138,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "28"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 139,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "77"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 140,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "48",
+          "I'm not sure about half give only number yet. What makes it interesting to you?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 141,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "10"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 142,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "21"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 143,
+        "category": "math",
+        "depth": 3,
+        "replies": [
+          "15",
+          "So there's a connection between add 7 8 sum and 4. How does that work?",
+          "Where does number come in with add 7 8 sum?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 144,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "47"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 145,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "25"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 146,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "12",
+          "So there's a connection between 72 divided 6 and number. How does that work?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 147,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "28"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 148,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "64"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 149,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "37"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 150,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "56",
+          "41"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 151,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "15"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 152,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "39"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 153,
+        "category": "math",
+        "depth": 3,
+        "replies": [
+          "36",
+          "12",
+          "Where does number come in with sum 15 21?"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 154,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "29"
+        ],
+        "ok": true,
+        "exact": true
+      },
+      {
+        "index": 155,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "27"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 156,
+        "category": "math",
+        "depth": 2,
+        "replies": [
+          "13",
+          "5"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 157,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "682"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 158,
+        "category": "math",
+        "depth": 1,
+        "replies": [
+          "37"
+        ],
+        "ok": false,
+        "exact": false
+      },
+      {
+        "index": 159,
+        "category": "math",
+        "depth": 3,
+        "replies": [
+          "25",
+          "6",
+          "Where does number come in with remove 8 many remain?"
+        ],
+        "ok": false,
+        "exact": false
+      }
+    ]
+  }
+}

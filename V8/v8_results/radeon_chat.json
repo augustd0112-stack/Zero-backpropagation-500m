@@ -1,0 +1,455 @@
+{
+  "board": "AMD Radeon AI PRO R9700",
+  "driver": "3686.0 (PAL,LC)",
+  "setup_with_model_s": 3.605,
+  "matched": 44,
+  "graph_calls": 15,
+  "attention_calls": 2,
+  "warm_graph_turns": 13,
+  "warm_graph_turn_median_ms": {
+    "cpu": 113.08,
+    "hybrid": 77.832
+  },
+  "turns": [
+    {
+      "test": "Corrections across topics",
+      "turn": 1,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 41.519,
+        "cpu": 33.887
+      }
+    },
+    {
+      "test": "Corrections across topics",
+      "turn": 2,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 42.811,
+        "hybrid": 48.56
+      }
+    },
+    {
+      "test": "Corrections across topics",
+      "turn": 3,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "hybrid": 162.005,
+        "cpu": 114.569
+      }
+    },
+    {
+      "test": "Corrections across topics",
+      "turn": 4,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 29.329,
+        "hybrid": 30.556
+      }
+    },
+    {
+      "test": "Corrections across topics",
+      "turn": 5,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 34.302,
+        "cpu": 35.911
+      }
+    },
+    {
+      "test": "Corrections across topics",
+      "turn": 6,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "cpu": 100.753,
+        "hybrid": 77.719
+      }
+    },
+    {
+      "test": "Corrections across topics",
+      "turn": 7,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "hybrid": 70.686,
+        "cpu": 105.981
+      }
+    },
+    {
+      "test": "Corrections across topics",
+      "turn": 8,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "cpu": 111.429,
+        "hybrid": 85.402
+      }
+    },
+    {
+      "test": "Project steps",
+      "turn": 1,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 51.043,
+        "cpu": 39.46
+      }
+    },
+    {
+      "test": "Project steps",
+      "turn": 2,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 28.944,
+        "hybrid": 31.698
+      }
+    },
+    {
+      "test": "Project steps",
+      "turn": 3,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 29.092,
+        "cpu": 29.041
+      }
+    },
+    {
+      "test": "Project steps",
+      "turn": 4,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "cpu": 135.181,
+        "hybrid": 70.452
+      }
+    },
+    {
+      "test": "Project steps",
+      "turn": 5,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 25.783,
+        "cpu": 27.984
+      }
+    },
+    {
+      "test": "Project steps",
+      "turn": 6,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 32.638,
+        "hybrid": 33.923
+      }
+    },
+    {
+      "test": "Project steps",
+      "turn": 7,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 28.457,
+        "cpu": 28.795
+      }
+    },
+    {
+      "test": "Project steps",
+      "turn": 8,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "cpu": 94.081,
+        "hybrid": 69.451
+      }
+    },
+    {
+      "test": "Reasoning with new predicates",
+      "turn": 1,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 65.159,
+        "cpu": 48.74
+      }
+    },
+    {
+      "test": "Reasoning with new predicates",
+      "turn": 2,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "cpu": 154.519,
+        "hybrid": 88.708
+      }
+    },
+    {
+      "test": "Reasoning with new predicates",
+      "turn": 3,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "hybrid": 90.53,
+        "cpu": 113.08
+      }
+    },
+    {
+      "test": "Reasoning with new predicates",
+      "turn": 4,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 32.132,
+        "hybrid": 36.148
+      }
+    },
+    {
+      "test": "Reasoning with new predicates",
+      "turn": 5,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "hybrid": 76.879,
+        "cpu": 115.337
+      }
+    },
+    {
+      "test": "Revising a calculation",
+      "turn": 1,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 31.671,
+        "hybrid": 31.335
+      }
+    },
+    {
+      "test": "Revising a calculation",
+      "turn": 2,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 31.788,
+        "cpu": 35.348
+      }
+    },
+    {
+      "test": "Revising a calculation",
+      "turn": 3,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 35.569,
+        "hybrid": 44.352
+      }
+    },
+    {
+      "test": "Revising a calculation",
+      "turn": 4,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 27.337,
+        "cpu": 29.87
+      }
+    },
+    {
+      "test": "Word forms",
+      "turn": 1,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 40.099,
+        "hybrid": 37.544
+      }
+    },
+    {
+      "test": "Word forms",
+      "turn": 2,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 32.265,
+        "cpu": 31.966
+      }
+    },
+    {
+      "test": "Word forms",
+      "turn": 3,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 34.697,
+        "hybrid": 35.333
+      }
+    },
+    {
+      "test": "Connecting facts",
+      "turn": 1,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "hybrid": 87.24,
+        "cpu": 105.4
+      }
+    },
+    {
+      "test": "Connecting facts",
+      "turn": 2,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 39.215,
+        "hybrid": 37.925
+      }
+    },
+    {
+      "test": "Connecting facts",
+      "turn": 3,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 30.012,
+        "cpu": 29.203
+      }
+    },
+    {
+      "test": "Working on a goal",
+      "turn": 1,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 42.641,
+        "hybrid": 39.091
+      }
+    },
+    {
+      "test": "Working on a goal",
+      "turn": 2,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 34.896,
+        "cpu": 37.342
+      }
+    },
+    {
+      "test": "Working on a goal",
+      "turn": 3,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 30.602,
+        "hybrid": 31.976
+      }
+    },
+    {
+      "test": "Working on a goal",
+      "turn": 4,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 33.1,
+        "cpu": 33.425
+      }
+    },
+    {
+      "test": "Casual conversation",
+      "turn": 1,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 38.821,
+        "hybrid": 55.98
+      }
+    },
+    {
+      "test": "Casual conversation",
+      "turn": 2,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "hybrid": 36.005,
+        "cpu": 33.401
+      }
+    },
+    {
+      "test": "Casual conversation",
+      "turn": 3,
+      "graph": 0,
+      "memory": 0,
+      "ms": {
+        "cpu": 39.495,
+        "hybrid": 33.968
+      }
+    },
+    {
+      "test": "graph",
+      "turn": 1,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "hybrid": 100.382,
+        "cpu": 166.185
+      }
+    },
+    {
+      "test": "graph",
+      "turn": 2,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "cpu": 140.044,
+        "hybrid": 77.832
+      }
+    },
+    {
+      "test": "graph",
+      "turn": 3,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "hybrid": 106.386,
+        "cpu": 128.962
+      }
+    },
+    {
+      "test": "graph",
+      "turn": 4,
+      "graph": 1,
+      "memory": 0,
+      "ms": {
+        "cpu": 104.095,
+        "hybrid": 72.202
+      }
+    },
+    {
+      "test": "synthetic long history",
+      "turn": 1,
+      "graph": 1,
+      "memory": 1,
+      "ms": {
+        "hybrid": 84.808,
+        "cpu": 155.97
+      }
+    },
+    {
+      "test": "synthetic long history",
+      "turn": 2,
+      "graph": 0,
+      "memory": 1,
+      "ms": {
+        "cpu": 98.2,
+        "hybrid": 47.151
+      }
+    }
+  ]
+}

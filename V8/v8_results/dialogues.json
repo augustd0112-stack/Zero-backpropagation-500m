@@ -1,0 +1,418 @@
+{
+  "v7-500m": {
+    "Corrections across topics": [
+      {
+        "message": "Dana lives in Oslo.",
+        "reply": "You mentioned Dana lives oslo. What would you like me to know about it?",
+        "readout": ""
+      },
+      {
+        "message": "Milo lives in Lisbon.",
+        "reply": "So there's a connection between Dana lives oslo and lisbon. How does that work?",
+        "readout": ""
+      },
+      {
+        "message": "Where does Dana live?",
+        "reply": "Oslo",
+        "readout": "Dana is in oslo."
+      },
+      {
+        "message": "What about Milo?",
+        "reply": "I'm not sure about Milo yet. How did that come up?",
+        "readout": ""
+      },
+      {
+        "message": "Actually he lives in Vienna now.",
+        "reply": "Go on. How did that come up?",
+        "readout": ""
+      },
+      {
+        "message": "Where does Milo live?",
+        "reply": "Lisbon",
+        "readout": "Milo is in lisbon."
+      },
+      {
+        "message": "Where did Milo live before?",
+        "reply": "What would change if Milo worked differently?",
+        "readout": ""
+      },
+      {
+        "message": "Where does Dana live?",
+        "reply": "Oslo",
+        "readout": "Dana is in oslo."
+      }
+    ],
+    "Project steps": [
+      {
+        "message": "My tasks are edit, record and publish.",
+        "reply": "Tell me a little more about your tasks.",
+        "readout": ""
+      },
+      {
+        "message": "Record before edit.",
+        "reply": "So there's a connection between tasks edit record publish and edit. How does that work?",
+        "readout": ""
+      },
+      {
+        "message": "Publish after edit.",
+        "reply": "I see. What happened next with tasks edit record publish?",
+        "readout": ""
+      },
+      {
+        "message": "What is next?",
+        "reply": "Go on. What is the part of tasks edit record publish you find most interesting?",
+        "readout": ""
+      },
+      {
+        "message": "Done.",
+        "reply": "Finishing something you spent time on can feel a little strange after the initial relief. How do you feel about the result?",
+        "readout": ""
+      },
+      {
+        "message": "What should I do next?",
+        "reply": "For tasks edit record publish, I'd start with a version you could test in a day. What would it need to do first?",
+        "readout": ""
+      },
+      {
+        "message": "Undo that.",
+        "reply": "So undo matters for your plan. How would you know if the first version worked?",
+        "readout": ""
+      },
+      {
+        "message": "What is next?",
+        "reply": "Go on. What is the part of tasks edit record publish you find most interesting?",
+        "readout": ""
+      }
+    ],
+    "Reasoning with new predicates": [
+      {
+        "message": "All glens are dorps. All dorps are pells. Mina is a glen.",
+        "reply": "I will keep that rule in mind.",
+        "readout": ""
+      },
+      {
+        "message": "Is Mina a pell?",
+        "reply": "Yes",
+        "readout": "Mina is glen. Glen implies dorp. Dorp implies pell."
+      },
+      {
+        "message": "Is Mina a lurp?",
+        "reply": "Where does lurp come in with dorps pells Mina glen?",
+        "readout": ""
+      },
+      {
+        "message": "Mina is not a pell.",
+        "reply": "Tell me a little more about the pell.",
+        "readout": ""
+      },
+      {
+        "message": "Is there a contradiction?",
+        "reply": "Where does contradiction come in with dorps pells Mina glen?",
+        "readout": ""
+      }
+    ],
+    "Revising a calculation": [
+      {
+        "message": "23 * 8",
+        "reply": "184",
+        "readout": "23 * 8 = 184\nInverse arithmetic check passed."
+      },
+      {
+        "message": "Use 10 instead of 8.",
+        "reply": "Go on. What got you thinking about that?",
+        "readout": ""
+      },
+      {
+        "message": "Divide that by 5 then add 12.",
+        "reply": "I see. How did that feel?",
+        "readout": ""
+      },
+      {
+        "message": "Undo that.",
+        "reply": "Go on. What is the part of 23 8 you find most interesting?",
+        "readout": ""
+      }
+    ],
+    "Word forms": [
+      {
+        "message": "What is the past tense of fly?",
+        "reply": "One thing about history is that a receipt can tell a future reader what an ordinary family bought. Which interests you more, the turning points or ordinary life between them?",
+        "readout": ""
+      },
+      {
+        "message": "And its past participle?",
+        "reply": "What about the turning points? One way to explore it is to describe today for someone living centuries from now.",
+        "readout": ""
+      },
+      {
+        "message": "What is the opposite of narrow?",
+        "reply": "Wide",
+        "readout": ""
+      }
+    ],
+    "Connecting facts": [
+      {
+        "message": "What is the capital of Norway?",
+        "reply": "Oslo",
+        "readout": ""
+      },
+      {
+        "message": "Which continent is it on?",
+        "reply": "So there's a connection between capital norway and continent. How does that work?",
+        "readout": ""
+      },
+      {
+        "message": "What about Peru?",
+        "reply": "I'm not sure about peru yet. What is it like?",
+        "readout": ""
+      }
+    ],
+    "Working on a goal": [
+      {
+        "message": "I want to learn drawing because I like comics.",
+        "reply": "That makes sense. What has been hardest to get the hang of?",
+        "readout": ""
+      },
+      {
+        "message": "I only have 20 minutes.",
+        "reply": "5 minutes to start. Choose one object and block in its shape. Then take 10 minutes to add just the largest areas of light and shadow. Use the last 5 minutes to step back to check the balance.",
+        "readout": "Time available in minutes 20\nStart, focus, review in minutes 5 + 10 + 5 = 20"
+      },
+      {
+        "message": "Where should I start?",
+        "reply": "5 minutes to start. Choose one object and block in its shape. Then take 10 minutes to add just the largest areas of light and shadow. Use the last 5 minutes to step back to check the balance.",
+        "readout": "Time available in minutes 20\nStart, focus, review in minutes 5 + 10 + 5 = 20"
+      },
+      {
+        "message": "What should I do next?",
+        "reply": "5 minutes to start. Choose one object and block in its shape. Then take 10 minutes to add just the largest areas of light and shadow. Use the last 5 minutes to step back to check the balance.",
+        "readout": "Time available in minutes 20\nStart, focus, review in minutes 5 + 10 + 5 = 20"
+      }
+    ],
+    "Casual conversation": [
+      {
+        "message": "I tried recording thunder last night.",
+        "reply": "What surprised you about it?",
+        "readout": ""
+      },
+      {
+        "message": "The recording mostly caught wind.",
+        "reply": "Would you do it again?",
+        "readout": ""
+      },
+      {
+        "message": "How could I make it clearer?",
+        "reply": "One thing about weather is that one side of a hill can be rainy while the other stays dry.",
+        "readout": ""
+      }
+    ]
+  },
+  "v8-500m": {
+    "Corrections across topics": [
+      {
+        "message": "Dana lives in Oslo.",
+        "reply": "Dana lives in oslo.",
+        "readout": ""
+      },
+      {
+        "message": "Milo lives in Lisbon.",
+        "reply": "Milo lives in lisbon.",
+        "readout": ""
+      },
+      {
+        "message": "Where does Dana live?",
+        "reply": "Dana lives in oslo.",
+        "readout": ""
+      },
+      {
+        "message": "What about Milo?",
+        "reply": "Milo lives in lisbon.",
+        "readout": ""
+      },
+      {
+        "message": "Actually he lives in Vienna now.",
+        "reply": "Updated. Milo lives in vienna.",
+        "readout": ""
+      },
+      {
+        "message": "Where does Milo live?",
+        "reply": "Milo lives in vienna.",
+        "readout": ""
+      },
+      {
+        "message": "Where did Milo live before?",
+        "reply": "Before the change, lisbon.",
+        "readout": "Earlier value for Milo Lives Lisbon"
+      },
+      {
+        "message": "Where does Dana live?",
+        "reply": "Dana lives in oslo.",
+        "readout": ""
+      }
+    ],
+    "Project steps": [
+      {
+        "message": "My tasks are edit, record and publish.",
+        "reply": "Here is the order. Edit. Then record. Then publish.",
+        "readout": ""
+      },
+      {
+        "message": "Record before edit.",
+        "reply": "Record comes before edit. Up next, record.",
+        "readout": ""
+      },
+      {
+        "message": "Publish after edit.",
+        "reply": "Edit comes before publish. Up next, record.",
+        "readout": ""
+      },
+      {
+        "message": "What is next?",
+        "reply": "Next, record.",
+        "readout": ""
+      },
+      {
+        "message": "Done.",
+        "reply": "Checked off record. Next, edit.",
+        "readout": "Remaining tasks 2"
+      },
+      {
+        "message": "What should I do next?",
+        "reply": "Next, edit.",
+        "readout": ""
+      },
+      {
+        "message": "Undo that.",
+        "reply": "Reopened record. Next, record.",
+        "readout": "Remaining tasks 3"
+      },
+      {
+        "message": "What is next?",
+        "reply": "Next, record.",
+        "readout": ""
+      }
+    ],
+    "Reasoning with new predicates": [
+      {
+        "message": "All glens are dorps. All dorps are pells. Mina is a glen.",
+        "reply": "I will keep that rule in mind.",
+        "readout": ""
+      },
+      {
+        "message": "Is Mina a pell?",
+        "reply": "Yes",
+        "readout": "Given Mina  Glen\nRound 1  Dorp\nRound 2  Pell"
+      },
+      {
+        "message": "Is Mina a lurp?",
+        "reply": "Unknown",
+        "readout": ""
+      },
+      {
+        "message": "Mina is not a pell.",
+        "reply": "Tell me a little more about the pell.",
+        "readout": ""
+      },
+      {
+        "message": "Is there a contradiction?",
+        "reply": "Yes",
+        "readout": "Opposite signs reached the same property for one witness."
+      }
+    ],
+    "Revising a calculation": [
+      {
+        "message": "23 * 8",
+        "reply": "184",
+        "readout": "23 * 8 = 184\nInverse arithmetic check passed."
+      },
+      {
+        "message": "Use 10 instead of 8.",
+        "reply": "230",
+        "readout": "23 * 10 = 230"
+      },
+      {
+        "message": "Divide that by 5 then add 12.",
+        "reply": "58",
+        "readout": "230 div 5 = 46\n46 + 12 = 58"
+      },
+      {
+        "message": "Undo that.",
+        "reply": "230",
+        "readout": "Restored value 230"
+      }
+    ],
+    "Word forms": [
+      {
+        "message": "What is the past tense of fly?",
+        "reply": "Flew",
+        "readout": ""
+      },
+      {
+        "message": "And its past participle?",
+        "reply": "Flown",
+        "readout": ""
+      },
+      {
+        "message": "What is the opposite of narrow?",
+        "reply": "Wide",
+        "readout": ""
+      }
+    ],
+    "Connecting facts": [
+      {
+        "message": "What is the capital of Norway?",
+        "reply": "Oslo",
+        "readout": ""
+      },
+      {
+        "message": "Which continent is it on?",
+        "reply": "Europe",
+        "readout": ""
+      },
+      {
+        "message": "What about Peru?",
+        "reply": "South America",
+        "readout": ""
+      }
+    ],
+    "Working on a goal": [
+      {
+        "message": "I want to learn drawing because I like comics.",
+        "reply": "You want to learn drawing. You said you like comics.",
+        "readout": ""
+      },
+      {
+        "message": "I only have 20 minutes.",
+        "reply": "You have 20 minutes for this. Start here. Pick one subject and block in its largest shapes.",
+        "readout": ""
+      },
+      {
+        "message": "Where should I start?",
+        "reply": "Pick one subject and block in its largest shapes. Keep the session within 20 minutes.",
+        "readout": "Project goal Learn drawing\nTime available 20 minutes"
+      },
+      {
+        "message": "What should I do next?",
+        "reply": "Pick one subject and block in its largest shapes.",
+        "readout": "Project goal Learn drawing\nTime available 20 minutes"
+      }
+    ],
+    "Casual conversation": [
+      {
+        "message": "I tried recording thunder last night.",
+        "reply": "What surprised you about it?",
+        "readout": ""
+      },
+      {
+        "message": "The recording mostly caught wind.",
+        "reply": "Would you do it again?",
+        "readout": ""
+      },
+      {
+        "message": "How could I make it clearer?",
+        "reply": "One thing about weather is that one side of a hill can be rainy while the other stays dry.",
+        "readout": ""
+      }
+    ]
+  }
+}

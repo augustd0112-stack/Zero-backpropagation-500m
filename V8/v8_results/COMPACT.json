@@ -1,0 +1,74 @@
+{
+  "continuation": {
+    "correct": 60,
+    "n": 60
+  },
+  "companion": {
+    "correct": 108,
+    "n": 111
+  },
+  "words": {
+    "correct": 262,
+    "n": 262
+  },
+  "logic": {
+    "correct": 533,
+    "n": 533
+  },
+  "focus8": {
+    "correct": 24,
+    "n": 24
+  },
+  "scope7": {
+    "correct": 12,
+    "n": 12
+  },
+  "affine7": {
+    "correct": 11,
+    "n": 11
+  },
+  "chart7": {
+    "correct": 23,
+    "n": 23
+  },
+  "math": {
+    "correct": 62,
+    "n": 62
+  },
+  "conservation": {
+    "correct": 21,
+    "n": 21
+  },
+  "story6": {
+    "correct": 30,
+    "n": 30
+  },
+  "rates6": {
+    "correct": 66,
+    "n": 66
+  },
+  "shares6": {
+    "correct": 88,
+    "n": 88
+  },
+  "accounts": {
+    "correct": 52,
+    "n": 52
+  },
+  "partitions": {
+    "correct": 59,
+    "n": 59
+  },
+  "timeline7": {
+    "correct": 71,
+    "n": 71
+  },
+  "finance7": {
+    "correct": 44,
+    "n": 44
+  },
+  "rational7": {
+    "correct": 33,
+    "n": 33
+  }
+}

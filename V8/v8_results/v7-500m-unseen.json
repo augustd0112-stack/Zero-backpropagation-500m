@@ -1,0 +1,3054 @@
+{
+  "summary": {
+    "correct": 27,
+    "n": 196,
+    "seconds": 19.70896559999983,
+    "workers": 10,
+    "load_seconds": 5.006189900000209,
+    "model_sha256": "b4a609edad2e767fb47e64663ba33837a0638c6c8b8aad1f49b3ac586832a8af",
+    "parameters": 500000000,
+    "peak_bytes": 1992687616
+  },
+  "categories": {
+    "knowledge": {
+      "correct": 0,
+      "n": 5
+    },
+    "logic": {
+      "correct": 2,
+      "n": 5
+    },
+    "math-cash": {
+      "correct": 0,
+      "n": 16
+    },
+    "math-comparison": {
+      "correct": 0,
+      "n": 16
+    },
+    "math-fraction": {
+      "correct": 8,
+      "n": 16
+    },
+    "math-geometry": {
+      "correct": 0,
+      "n": 16
+    },
+    "math-length": {
+      "correct": 0,
+      "n": 16
+    },
+    "math-percent": {
+      "correct": 8,
+      "n": 16
+    },
+    "math-ratio": {
+      "correct": 4,
+      "n": 16
+    },
+    "math-relevance": {
+      "correct": 0,
+      "n": 16
+    },
+    "math-stock": {
+      "correct": 0,
+      "n": 16
+    },
+    "math-time": {
+      "correct": 0,
+      "n": 16
+    },
+    "math-words": {
+      "correct": 4,
+      "n": 16
+    },
+    "memory": {
+      "correct": 1,
+      "n": 5
+    },
+    "vocabulary": {
+      "correct": 0,
+      "n": 5
+    }
+  },
+  "depths": {
+    "0": {
+      "correct": 3,
+      "n": 20
+    },
+    "2": {
+      "correct": 4,
+      "n": 52
+    },
+    "3": {
+      "correct": 12,
+      "n": 88
+    },
+    "4": {
+      "correct": 8,
+      "n": 32
+    },
+    "5": {
+      "correct": 0,
+      "n": 4
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "math-stock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Of the 48 books on a cart, 9 went to the library. A teacher then added 3 stacks of 4 books apiece. How many are on the cart now?"
+      ],
+      "replies": [
+        "36"
+      ],
+      "key": "51",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 1,
+      "category": "math-stock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A baker filled 9 trays with 4 rolls each. After setting 3 rolls aside for lunch, the baker sold all but 2 of the rest. How many rolls did customers buy?"
+      ],
+      "replies": [
+        "37"
+      ],
+      "key": "31",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 2,
+      "category": "math-stock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Yesterday a shelter used 4 cans of food in the morning and 3 that evening. It has used that same amount every day for 9 days, including yesterday. How many cans has it used in those 9 days?"
+      ],
+      "replies": [
+        "50"
+      ],
+      "key": "63",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 3,
+      "category": "math-stock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "After Rina donated 3 puzzles and received 8 new ones, the collection stood at 36. How many puzzles did Rina start with?"
+      ],
+      "replies": [
+        "47"
+      ],
+      "key": "31",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 4,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Rina pays with a $100 bill for 4 notebooks at $9 each and one pen for $3. With no tax, how many dollars in change should come back?"
+      ],
+      "replies": [
+        "406"
+      ],
+      "key": "61",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 5,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "At a produce stand, four pears cost $8. Rina buys 9 pears at that rate and a melon for $4. How many dollars is the bill?"
+      ],
+      "replies": [
+        "68"
+      ],
+      "key": "22",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 6,
+      "category": "math-cash",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "A school play sold 9 adult seats for $9 each and 4 child seats for $3 each. After paying $19 to rent the room, how many dollars remained?"
+      ],
+      "replies": [
+        "112"
+      ],
+      "key": "74",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 7,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Rina saved $4 a week for 9 weeks, then spent $3 on a snack. A cousin matched every dollar left in the savings jar. How many dollars are in the jar after the match? It started empty."
+      ],
+      "replies": [
+        "9"
+      ],
+      "key": "66",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 8,
+      "category": "math-time",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A ferry pulls out at 8:14 a.m. and docks at 9:29 a.m. It spends 3 minutes of the trip stopped at a second pier. For how many minutes is it moving?"
+      ],
+      "replies": [
+        "57"
+      ],
+      "key": "72",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 9,
+      "category": "math-time",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Practice lasts 2 hours and 14 minutes. Warmups take 9 minutes, and the team spends another 3 minutes cooling down. How many minutes are left for drills?"
+      ],
+      "replies": [
+        "22"
+      ],
+      "key": "122",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 10,
+      "category": "math-time",
+      "depth": 5,
+      "ok": false,
+      "input": [
+        "A podcast has 4 episodes lasting 19 minutes each. Rina listens to all of them in order, pausing for 2 minutes between consecutive episodes, then plays a 3-minute bonus clip immediately after the last episode. How many minutes pass from start to finish, including the bonus clip?"
+      ],
+      "replies": [
+        "4"
+      ],
+      "key": "85",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 11,
+      "category": "math-time",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A clock is 4 minutes fast. It shows 3:29 p.m. The bus is due at 4:00 p.m. sharp, by the correct time. How many more minutes until the bus is due?"
+      ],
+      "replies": [
+        "144"
+      ],
+      "key": "35",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 12,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A 4-meter ribbon is trimmed by 9 centimeters at each end. What length in centimeters remains?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "382",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 13,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Rina walks 4 full laps of a track that measures 450 meters per lap, then walks 30 meters farther. How many meters short of 5000 meters is that?"
+      ],
+      "replies": [
+        "6770"
+      ],
+      "key": "3170",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 14,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A trail is 4 kilometers long. The first 900 meters are paved. The rest is divided into 2 equal dirt sections. How many meters long is each dirt section?"
+      ],
+      "replies": [
+        "452"
+      ],
+      "key": "1550",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 15,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Each shelf needs two side strips 40 cm long and one back strip 90 cm long. How many centimeters of strip material are needed to build 3 shelves, with no waste?"
+      ],
+      "replies": [
+        "7287"
+      ],
+      "key": "510",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 16,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A class picked 48 plums. They gave one third of the plums to the cafeteria and ate half of what was left. How many plums did they have after that?"
+      ],
+      "replies": [
+        "16"
+      ],
+      "key": "16",
+      "numeric": true,
+      "equations": 7
+    },
+    {
+      "index": 17,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Three quarters of the 72 seats in a hall were occupied. Then 4 people left and 3 others took seats. How many seats were occupied at the end?"
+      ],
+      "replies": [
+        "55"
+      ],
+      "key": "53",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 18,
+      "category": "math-fraction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Rina has finished two fifths of a book. The 12 pages still unread will be split evenly over three nights. How many pages are in the whole book?"
+      ],
+      "replies": [
+        "38"
+      ],
+      "key": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 19,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A jug held 54 cups of water. Rina poured out 1/3 of the original amount for herbs and 1/6 of the original amount for flowers. How many cups remain?"
+      ],
+      "replies": [
+        "27"
+      ],
+      "key": "27",
+      "numeric": true,
+      "equations": 8
+    },
+    {
+      "index": 20,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "A $48 backpack is marked down 25%. Shipping adds a flat $2. What is the final cost in dollars?"
+      ],
+      "replies": [
+        "38"
+      ],
+      "key": "38",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 21,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "A choir had 90 members in March. Membership grew by 20% in April. In May, 3 singers left and nobody joined. How many members did the choir have at the end of May?"
+      ],
+      "replies": [
+        "105"
+      ],
+      "key": "105",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 22,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "In a batch of 80 tiles, 12 were chipped and another 4 were cracked. No tile had both defects. What percentage had either defect? Give just the number."
+      ],
+      "replies": [
+        "2300"
+      ],
+      "key": "20",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 23,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "After a 10% discount, a jacket costs $81. How many dollars would two jackets have cost at the original price?"
+      ],
+      "replies": [
+        "145.8"
+      ],
+      "key": "180",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 24,
+      "category": "math-comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Lane collected 9 shells. Rina collected 3 more than Lane, and Jay collected twice as many as Rina. How many shells did the three collect altogether?"
+      ],
+      "replies": [
+        "48"
+      ],
+      "key": "45",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 25,
+      "category": "math-comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The red team scored 32 points. That was 9 fewer than the blue team scored. The green team scored 3 fewer than blue. How many points did green score?"
+      ],
+      "replies": [
+        "23"
+      ],
+      "key": "38",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 26,
+      "category": "math-comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Two boxes hold 21 markers altogether. The larger box has 3 more markers than the smaller one. How many markers are in the smaller box?"
+      ],
+      "replies": [
+        "58"
+      ],
+      "key": "9",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 27,
+      "category": "math-comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Rina has three times as many beads as Pat. If Pat has 9 beads and Rina passes 3 beads to Pat, how many more beads does Rina have than Pat now?"
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 28,
+      "category": "math-ratio",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "The ratio of red marbles to white marbles in a bag is 2 to 3. There are 20 marbles in all. How many white ones are there?"
+      ],
+      "replies": [
+        "12"
+      ],
+      "key": "12",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 29,
+      "category": "math-ratio",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A recipe calls for 2 cups of rice for every 9 cups of broth. With 27 cups of broth, how many cups of rice will keep the same proportions?"
+      ],
+      "replies": [
+        "38"
+      ],
+      "key": "6",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 30,
+      "category": "math-ratio",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "For every three oak trees, a park has five maples. There are 18 more maples than oaks. How many of these trees are there in total?"
+      ],
+      "replies": [
+        "84"
+      ],
+      "key": "72",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 31,
+      "category": "math-ratio",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A printer makes 24 labels in 4 minutes at a steady pace. If it runs for 9 minutes and 2 labels come out smudged, how many clean labels does it print?"
+      ],
+      "replies": [
+        "39"
+      ],
+      "key": "52",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 32,
+      "category": "math-words",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Rina opened four packets of nine stickers apiece and gave three stickers to a friend. How many of the new stickers did Rina keep?"
+      ],
+      "replies": [
+        "33"
+      ],
+      "key": "33",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 33,
+      "category": "math-words",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A farmer packed four dozen eggs. After three eggs broke, the farmer added nine more eggs. How many intact eggs were there then?"
+      ],
+      "replies": [
+        "42"
+      ],
+      "key": "54",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 34,
+      "category": "math-words",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Each of nine tables seats four guests. If three tables are completely empty and the others are full, how many guests are seated?"
+      ],
+      "replies": [
+        "39"
+      ],
+      "key": "24",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 35,
+      "category": "math-words",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A yard has four bicycles and two tricycles. Each has its usual number of wheels. How many wheels are there in all?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "14",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 36,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Bus 24 has 54 passengers as it reaches 12th Street. At that stop 3 get off and 4 board. How many passengers leave the stop on the bus?"
+      ],
+      "replies": [
+        "97"
+      ],
+      "key": "55",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 37,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "In room 104, each of 9 students needs 3 sheets of blue paper. The teacher has 2 blue sheets and 40 yellow sheets. How many additional blue sheets are needed?"
+      ],
+      "replies": [
+        "2766"
+      ],
+      "key": "25",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 38,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A museum opened in 1984. On Monday it welcomed 80 visitors, including 9 teachers. Tuesday brought 3 fewer visitors than Monday. How many visits were recorded over both days?"
+      ],
+      "replies": [
+        "2076"
+      ],
+      "key": "157",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 39,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Rina, age 12, has a goal of reading 180 pages this week. After reading 15 pages on each of the first two days, how many more pages are needed?"
+      ],
+      "replies": [
+        "2130"
+      ],
+      "key": "150",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 40,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A rectangular garden measures 15 meters by 4 meters. A gate fills 2 meters of its boundary. How many meters of fencing would cover the rest of the boundary?"
+      ],
+      "replies": [
+        "9"
+      ],
+      "key": "36",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 41,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A square mat is 4 feet on each side. A rectangular rug is 19 feet long and 4 feet wide. By how many square feet does the rug exceed the mat in area?"
+      ],
+      "replies": [
+        "19"
+      ],
+      "key": "60",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 42,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A rectangular box is 9 cm long, 4 cm wide and 3 cm tall inside. If 2 cubic centimeters of its interior are occupied, how many cubic centimeters are empty?"
+      ],
+      "replies": [
+        "18"
+      ],
+      "key": "106",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 43,
+      "category": "math-geometry",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A rectangular playground has a perimeter of 46 meters. Its width is 4 meters. How many meters long is it?"
+      ],
+      "replies": [
+        "100"
+      ],
+      "key": "19",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 44,
+      "category": "math-stock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Of the 54 books on a cart, 6 went to the library. A teacher then added 5 stacks of 7 books apiece. How many are on the cart now?"
+      ],
+      "replies": [
+        "47"
+      ],
+      "key": "83",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 45,
+      "category": "math-stock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A baker filled 6 trays with 7 rolls each. After setting 5 rolls aside for lunch, the baker sold all but 4 of the rest. How many rolls did customers buy?"
+      ],
+      "replies": [
+        "43"
+      ],
+      "key": "33",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 46,
+      "category": "math-stock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Yesterday a shelter used 7 cans of food in the morning and 5 that evening. It has used that same amount every day for 6 days, including yesterday. How many cans has it used in those 6 days?"
+      ],
+      "replies": [
+        "23"
+      ],
+      "key": "72",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 47,
+      "category": "math-stock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "After Mateo donated 5 puzzles and received 10 new ones, the collection stood at 42. How many puzzles did Mateo start with?"
+      ],
+      "replies": [
+        "57"
+      ],
+      "key": "37",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 48,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Mateo pays with a $100 bill for 7 notebooks at $6 each and one pen for $5. With no tax, how many dollars in change should come back?"
+      ],
+      "replies": [
+        "701"
+      ],
+      "key": "53",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 49,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "At a produce stand, four pears cost $16. Mateo buys 6 pears at that rate and a melon for $7. How many dollars is the bill?"
+      ],
+      "replies": [
+        "106"
+      ],
+      "key": "31",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 50,
+      "category": "math-cash",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "A school play sold 6 adult seats for $12 each and 7 child seats for $5 each. After paying $16 to rent the room, how many dollars remained?"
+      ],
+      "replies": [
+        "123"
+      ],
+      "key": "91",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 51,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Mateo saved $7 a week for 6 weeks, then spent $5 on a snack. A cousin matched every dollar left in the savings jar. How many dollars are in the jar after the match? It started empty."
+      ],
+      "replies": [
+        "12"
+      ],
+      "key": "74",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 52,
+      "category": "math-time",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A ferry pulls out at 8:17 a.m. and docks at 9:26 a.m. It spends 5 minutes of the trip stopped at a second pier. For how many minutes is it moving?"
+      ],
+      "replies": [
+        "55"
+      ],
+      "key": "64",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 53,
+      "category": "math-time",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Practice lasts 4 hours and 17 minutes. Warmups take 6 minutes, and the team spends another 5 minutes cooling down. How many minutes are left for drills?"
+      ],
+      "replies": [
+        "22"
+      ],
+      "key": "246",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 54,
+      "category": "math-time",
+      "depth": 5,
+      "ok": false,
+      "input": [
+        "A podcast has 7 episodes lasting 16 minutes each. Mateo listens to all of them in order, pausing for 4 minutes between consecutive episodes, then plays a 5-minute bonus clip immediately after the last episode. How many minutes pass from start to finish, including the bonus clip?"
+      ],
+      "replies": [
+        "7"
+      ],
+      "key": "141",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 55,
+      "category": "math-time",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A clock is 7 minutes fast. It shows 3:26 p.m. The bus is due at 4:00 p.m. sharp, by the correct time. How many more minutes until the bus is due?"
+      ],
+      "replies": [
+        "144"
+      ],
+      "key": "41",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 56,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A 7-meter ribbon is trimmed by 6 centimeters at each end. What length in centimeters remains?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "688",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 57,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Mateo walks 7 full laps of a track that measures 300 meters per lap, then walks 50 meters farther. How many meters short of 5000 meters is that?"
+      ],
+      "replies": [
+        "7050"
+      ],
+      "key": "2850",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 58,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A trail is 7 kilometers long. The first 600 meters are paved. The rest is divided into 4 equal dirt sections. How many meters long is each dirt section?"
+      ],
+      "replies": [
+        "603"
+      ],
+      "key": "1600",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 59,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Each shelf needs two side strips 70 cm long and one back strip 60 cm long. How many centimeters of strip material are needed to build 5 shelves, with no waste?"
+      ],
+      "replies": [
+        "8455"
+      ],
+      "key": "1000",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 60,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A class picked 84 plums. They gave one third of the plums to the cafeteria and ate half of what was left. How many plums did they have after that?"
+      ],
+      "replies": [
+        "28"
+      ],
+      "key": "28",
+      "numeric": true,
+      "equations": 7
+    },
+    {
+      "index": 61,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Three quarters of the 48 seats in a hall were occupied. Then 7 people left and 5 others took seats. How many seats were occupied at the end?"
+      ],
+      "replies": [
+        "38"
+      ],
+      "key": "34",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 62,
+      "category": "math-fraction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Mateo has finished two fifths of a book. The 21 pages still unread will be split evenly over three nights. How many pages are in the whole book?"
+      ],
+      "replies": [
+        "65"
+      ],
+      "key": "35",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 63,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A jug held 36 cups of water. Mateo poured out 1/3 of the original amount for herbs and 1/6 of the original amount for flowers. How many cups remain?"
+      ],
+      "replies": [
+        "18"
+      ],
+      "key": "18",
+      "numeric": true,
+      "equations": 8
+    },
+    {
+      "index": 64,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "A $84 backpack is marked down 25%. Shipping adds a flat $4. What is the final cost in dollars?"
+      ],
+      "replies": [
+        "67"
+      ],
+      "key": "67",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 65,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "A choir had 60 members in March. Membership grew by 20% in April. In May, 5 singers left and nobody joined. How many members did the choir have at the end of May?"
+      ],
+      "replies": [
+        "67"
+      ],
+      "key": "67",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 66,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "In a batch of 140 tiles, 35 were chipped and another 7 were cracked. No tile had both defects. What percentage had either defect? Give just the number."
+      ],
+      "replies": [
+        "2500"
+      ],
+      "key": "30",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 67,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "After a 10% discount, a jacket costs $54. How many dollars would two jackets have cost at the original price?"
+      ],
+      "replies": [
+        "97.2"
+      ],
+      "key": "120",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 68,
+      "category": "math-comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Lane collected 6 shells. Mateo collected 5 more than Lane, and Jay collected twice as many as Mateo. How many shells did the three collect altogether?"
+      ],
+      "replies": [
+        "42"
+      ],
+      "key": "39",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 69,
+      "category": "math-comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The red team scored 56 points. That was 6 fewer than the blue team scored. The green team scored 5 fewer than blue. How many points did green score?"
+      ],
+      "replies": [
+        "50"
+      ],
+      "key": "57",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 70,
+      "category": "math-comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Two boxes hold 17 markers altogether. The larger box has 5 more markers than the smaller one. How many markers are in the smaller box?"
+      ],
+      "replies": [
+        "42"
+      ],
+      "key": "6",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 71,
+      "category": "math-comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Mateo has three times as many beads as Pat. If Pat has 6 beads and Mateo passes 5 beads to Pat, how many more beads does Mateo have than Pat now?"
+      ],
+      "replies": [
+        "13"
+      ],
+      "key": "2",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 72,
+      "category": "math-ratio",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "The ratio of red marbles to white marbles in a bag is 2 to 3. There are 35 marbles in all. How many white ones are there?"
+      ],
+      "replies": [
+        "21"
+      ],
+      "key": "21",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 73,
+      "category": "math-ratio",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A recipe calls for 4 cups of rice for every 6 cups of broth. With 30 cups of broth, how many cups of rice will keep the same proportions?"
+      ],
+      "replies": [
+        "40"
+      ],
+      "key": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 74,
+      "category": "math-ratio",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "For every three oak trees, a park has five maples. There are 12 more maples than oaks. How many of these trees are there in total?"
+      ],
+      "replies": [
+        "66"
+      ],
+      "key": "48",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 75,
+      "category": "math-ratio",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A printer makes 42 labels in 7 minutes at a steady pace. If it runs for 6 minutes and 4 labels come out smudged, how many clean labels does it print?"
+      ],
+      "replies": [
+        "59"
+      ],
+      "key": "32",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 76,
+      "category": "math-words",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Mateo opened seven packets of six stickers apiece and gave five stickers to a friend. How many of the new stickers did Mateo keep?"
+      ],
+      "replies": [
+        "37"
+      ],
+      "key": "37",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 77,
+      "category": "math-words",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A farmer packed seven dozen eggs. After five eggs broke, the farmer added six more eggs. How many intact eggs were there then?"
+      ],
+      "replies": [
+        "83"
+      ],
+      "key": "85",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 78,
+      "category": "math-words",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Each of six tables seats seven guests. If five tables are completely empty and the others are full, how many guests are seated?"
+      ],
+      "replies": [
+        "47"
+      ],
+      "key": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 79,
+      "category": "math-words",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A yard has seven bicycles and four tricycles. Each has its usual number of wheels. How many wheels are there in all?"
+      ],
+      "replies": [
+        "11"
+      ],
+      "key": "26",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 80,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Bus 27 has 36 passengers as it reaches 12th Street. At that stop 5 get off and 7 board. How many passengers leave the stop on the bus?"
+      ],
+      "replies": [
+        "87"
+      ],
+      "key": "38",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 81,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "In room 107, each of 6 students needs 5 sheets of blue paper. The teacher has 4 blue sheets and 40 yellow sheets. How many additional blue sheets are needed?"
+      ],
+      "replies": [
+        "3166"
+      ],
+      "key": "26",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 82,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A museum opened in 1984. On Monday it welcomed 140 visitors, including 6 teachers. Tuesday brought 5 fewer visitors than Monday. How many visits were recorded over both days?"
+      ],
+      "replies": [
+        "2135"
+      ],
+      "key": "275",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 83,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Mateo, age 15, has a goal of reading 120 pages this week. After reading 25 pages on each of the first two days, how many more pages are needed?"
+      ],
+      "replies": [
+        "1750"
+      ],
+      "key": "70",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 84,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A rectangular garden measures 12 meters by 7 meters. A gate fills 4 meters of its boundary. How many meters of fencing would cover the rest of the boundary?"
+      ],
+      "replies": [
+        "1"
+      ],
+      "key": "34",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 85,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A square mat is 7 feet on each side. A rectangular rug is 16 feet long and 7 feet wide. By how many square feet does the rug exceed the mat in area?"
+      ],
+      "replies": [
+        "16"
+      ],
+      "key": "63",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 86,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A rectangular box is 6 cm long, 7 cm wide and 5 cm tall inside. If 4 cubic centimeters of its interior are occupied, how many cubic centimeters are empty?"
+      ],
+      "replies": [
+        "22"
+      ],
+      "key": "206",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 87,
+      "category": "math-geometry",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A rectangular playground has a perimeter of 46 meters. Its width is 7 meters. How many meters long is it?"
+      ],
+      "replies": [
+        "106"
+      ],
+      "key": "16",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 88,
+      "category": "math-stock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Of the 52 books on a cart, 8 went to the library. A teacher then added 4 stacks of 5 books apiece. How many are on the cart now?"
+      ],
+      "replies": [
+        "84"
+      ],
+      "key": "64",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 89,
+      "category": "math-stock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A baker filled 8 trays with 5 rolls each. After setting 4 rolls aside for lunch, the baker sold all but 3 of the rest. How many rolls did customers buy?"
+      ],
+      "replies": [
+        "41"
+      ],
+      "key": "33",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 90,
+      "category": "math-stock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Yesterday a shelter used 5 cans of food in the morning and 4 that evening. It has used that same amount every day for 8 days, including yesterday. How many cans has it used in those 8 days?"
+      ],
+      "replies": [
+        "4"
+      ],
+      "key": "72",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 91,
+      "category": "math-stock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "After Kim donated 4 puzzles and received 9 new ones, the collection stood at 40. How many puzzles did Kim start with?"
+      ],
+      "replies": [
+        "53"
+      ],
+      "key": "35",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 92,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Kim pays with a $100 bill for 5 notebooks at $8 each and one pen for $4. With no tax, how many dollars in change should come back?"
+      ],
+      "replies": [
+        "504"
+      ],
+      "key": "56",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 93,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "At a produce stand, four pears cost $12. Kim buys 8 pears at that rate and a melon for $5. How many dollars is the bill?"
+      ],
+      "replies": [
+        "88"
+      ],
+      "key": "29",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 94,
+      "category": "math-cash",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "A school play sold 8 adult seats for $10 each and 5 child seats for $4 each. After paying $18 to rent the room, how many dollars remained?"
+      ],
+      "replies": [
+        "118"
+      ],
+      "key": "82",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 95,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Kim saved $5 a week for 8 weeks, then spent $4 on a snack. A cousin matched every dollar left in the savings jar. How many dollars are in the jar after the match? It started empty."
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "72",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 96,
+      "category": "math-time",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A ferry pulls out at 8:15 a.m. and docks at 9:28 a.m. It spends 4 minutes of the trip stopped at a second pier. For how many minutes is it moving?"
+      ],
+      "replies": [
+        "56"
+      ],
+      "key": "69",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 97,
+      "category": "math-time",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Practice lasts 3 hours and 15 minutes. Warmups take 8 minutes, and the team spends another 4 minutes cooling down. How many minutes are left for drills?"
+      ],
+      "replies": [
+        "22"
+      ],
+      "key": "183",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 98,
+      "category": "math-time",
+      "depth": 5,
+      "ok": false,
+      "input": [
+        "A podcast has 5 episodes lasting 18 minutes each. Kim listens to all of them in order, pausing for 3 minutes between consecutive episodes, then plays a 4-minute bonus clip immediately after the last episode. How many minutes pass from start to finish, including the bonus clip?"
+      ],
+      "replies": [
+        "5"
+      ],
+      "key": "106",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 99,
+      "category": "math-time",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A clock is 5 minutes fast. It shows 3:28 p.m. The bus is due at 4:00 p.m. sharp, by the correct time. How many more minutes until the bus is due?"
+      ],
+      "replies": [
+        "144"
+      ],
+      "key": "37",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 100,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A 5-meter ribbon is trimmed by 8 centimeters at each end. What length in centimeters remains?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "484",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 101,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Kim walks 5 full laps of a track that measures 400 meters per lap, then walks 40 meters farther. How many meters short of 5000 meters is that?"
+      ],
+      "replies": [
+        "6960"
+      ],
+      "key": "2960",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 102,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A trail is 5 kilometers long. The first 800 meters are paved. The rest is divided into 3 equal dirt sections. How many meters long is each dirt section?"
+      ],
+      "replies": [
+        "802"
+      ],
+      "key": "1400",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 103,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Each shelf needs two side strips 50 cm long and one back strip 80 cm long. How many centimeters of strip material are needed to build 4 shelves, with no waste?"
+      ],
+      "replies": [
+        "8076"
+      ],
+      "key": "720",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 104,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A class picked 60 plums. They gave one third of the plums to the cafeteria and ate half of what was left. How many plums did they have after that?"
+      ],
+      "replies": [
+        "20"
+      ],
+      "key": "20",
+      "numeric": true,
+      "equations": 7
+    },
+    {
+      "index": 105,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Three quarters of the 64 seats in a hall were occupied. Then 5 people left and 4 others took seats. How many seats were occupied at the end?"
+      ],
+      "replies": [
+        "49"
+      ],
+      "key": "47",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 106,
+      "category": "math-fraction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Kim has finished two fifths of a book. The 15 pages still unread will be split evenly over three nights. How many pages are in the whole book?"
+      ],
+      "replies": [
+        "2"
+      ],
+      "key": "25",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 107,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A jug held 48 cups of water. Kim poured out 1/3 of the original amount for herbs and 1/6 of the original amount for flowers. How many cups remain?"
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "24",
+      "numeric": true,
+      "equations": 8
+    },
+    {
+      "index": 108,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "A $60 backpack is marked down 25%. Shipping adds a flat $3. What is the final cost in dollars?"
+      ],
+      "replies": [
+        "48"
+      ],
+      "key": "48",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 109,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "A choir had 80 members in March. Membership grew by 20% in April. In May, 4 singers left and nobody joined. How many members did the choir have at the end of May?"
+      ],
+      "replies": [
+        "92"
+      ],
+      "key": "92",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 110,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "In a batch of 100 tiles, 20 were chipped and another 5 were cracked. No tile had both defects. What percentage had either defect? Give just the number."
+      ],
+      "replies": [
+        "2400"
+      ],
+      "key": "25",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 111,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "After a 10% discount, a jacket costs $72. How many dollars would two jackets have cost at the original price?"
+      ],
+      "replies": [
+        "129.6"
+      ],
+      "key": "160",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 112,
+      "category": "math-comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Lane collected 8 shells. Kim collected 4 more than Lane, and Jay collected twice as many as Kim. How many shells did the three collect altogether?"
+      ],
+      "replies": [
+        "47"
+      ],
+      "key": "44",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 113,
+      "category": "math-comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The red team scored 40 points. That was 8 fewer than the blue team scored. The green team scored 4 fewer than blue. How many points did green score?"
+      ],
+      "replies": [
+        "32"
+      ],
+      "key": "44",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 114,
+      "category": "math-comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Two boxes hold 20 markers altogether. The larger box has 4 more markers than the smaller one. How many markers are in the smaller box?"
+      ],
+      "replies": [
+        "53"
+      ],
+      "key": "8",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 115,
+      "category": "math-comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Kim has three times as many beads as Pat. If Pat has 8 beads and Kim passes 4 beads to Pat, how many more beads does Kim have than Pat now?"
+      ],
+      "replies": [
+        "20"
+      ],
+      "key": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 116,
+      "category": "math-ratio",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "The ratio of red marbles to white marbles in a bag is 2 to 3. There are 25 marbles in all. How many white ones are there?"
+      ],
+      "replies": [
+        "15"
+      ],
+      "key": "15",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 117,
+      "category": "math-ratio",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A recipe calls for 3 cups of rice for every 8 cups of broth. With 32 cups of broth, how many cups of rice will keep the same proportions?"
+      ],
+      "replies": [
+        "43"
+      ],
+      "key": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 118,
+      "category": "math-ratio",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "For every three oak trees, a park has five maples. There are 16 more maples than oaks. How many of these trees are there in total?"
+      ],
+      "replies": [
+        "78"
+      ],
+      "key": "64",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 119,
+      "category": "math-ratio",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A printer makes 30 labels in 5 minutes at a steady pace. If it runs for 8 minutes and 3 labels come out smudged, how many clean labels does it print?"
+      ],
+      "replies": [
+        "46"
+      ],
+      "key": "45",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 120,
+      "category": "math-words",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Kim opened five packets of eight stickers apiece and gave four stickers to a friend. How many of the new stickers did Kim keep?"
+      ],
+      "replies": [
+        "36"
+      ],
+      "key": "36",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 121,
+      "category": "math-words",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A farmer packed five dozen eggs. After four eggs broke, the farmer added eight more eggs. How many intact eggs were there then?"
+      ],
+      "replies": [
+        "56"
+      ],
+      "key": "64",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 122,
+      "category": "math-words",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Each of eight tables seats five guests. If four tables are completely empty and the others are full, how many guests are seated?"
+      ],
+      "replies": [
+        "44"
+      ],
+      "key": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 123,
+      "category": "math-words",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A yard has five bicycles and three tricycles. Each has its usual number of wheels. How many wheels are there in all?"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "19",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 124,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Bus 25 has 48 passengers as it reaches 12th Street. At that stop 4 get off and 5 board. How many passengers leave the stop on the bus?"
+      ],
+      "replies": [
+        "94"
+      ],
+      "key": "49",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 125,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "In room 105, each of 8 students needs 4 sheets of blue paper. The teacher has 3 blue sheets and 40 yellow sheets. How many additional blue sheets are needed?"
+      ],
+      "replies": [
+        "3317"
+      ],
+      "key": "29",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 126,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A museum opened in 1984. On Monday it welcomed 100 visitors, including 8 teachers. Tuesday brought 4 fewer visitors than Monday. How many visits were recorded over both days?"
+      ],
+      "replies": [
+        "2096"
+      ],
+      "key": "196",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 127,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Kim, age 13, has a goal of reading 160 pages this week. After reading 20 pages on each of the first two days, how many more pages are needed?"
+      ],
+      "replies": [
+        "2040"
+      ],
+      "key": "120",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 128,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A rectangular garden measures 14 meters by 5 meters. A gate fills 3 meters of its boundary. How many meters of fencing would cover the rest of the boundary?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "35",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 129,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A square mat is 5 feet on each side. A rectangular rug is 18 feet long and 5 feet wide. By how many square feet does the rug exceed the mat in area?"
+      ],
+      "replies": [
+        "18"
+      ],
+      "key": "65",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 130,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A rectangular box is 8 cm long, 5 cm wide and 4 cm tall inside. If 3 cubic centimeters of its interior are occupied, how many cubic centimeters are empty?"
+      ],
+      "replies": [
+        "20"
+      ],
+      "key": "157",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 131,
+      "category": "math-geometry",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A rectangular playground has a perimeter of 46 meters. Its width is 5 meters. How many meters long is it?"
+      ],
+      "replies": [
+        "102"
+      ],
+      "key": "18",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 132,
+      "category": "math-stock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Of the 100 books on a cart, 11 went to the library. A teacher then added 6 stacks of 8 books apiece. How many are on the cart now?"
+      ],
+      "replies": [
+        "1148"
+      ],
+      "key": "137",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 133,
+      "category": "math-stock",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A baker filled 11 trays with 8 rolls each. After setting 6 rolls aside for lunch, the baker sold all but 5 of the rest. How many rolls did customers buy?"
+      ],
+      "replies": [
+        "89"
+      ],
+      "key": "77",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 134,
+      "category": "math-stock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Yesterday a shelter used 8 cans of food in the morning and 6 that evening. It has used that same amount every day for 11 days, including yesterday. How many cans has it used in those 11 days?"
+      ],
+      "replies": [
+        "26"
+      ],
+      "key": "154",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 135,
+      "category": "math-stock",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "After Owen donated 6 puzzles and received 11 new ones, the collection stood at 88. How many puzzles did Owen start with?"
+      ],
+      "replies": [
+        "105"
+      ],
+      "key": "83",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 136,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Owen pays with a $100 bill for 8 notebooks at $11 each and one pen for $6. With no tax, how many dollars in change should come back?"
+      ],
+      "replies": [
+        "805"
+      ],
+      "key": "6",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 137,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "At a produce stand, four pears cost $20. Owen buys 11 pears at that rate and a melon for $8. How many dollars is the bill?"
+      ],
+      "replies": [
+        "168"
+      ],
+      "key": "63",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 138,
+      "category": "math-cash",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "A school play sold 11 adult seats for $13 each and 8 child seats for $6 each. After paying $21 to rent the room, how many dollars remained?"
+      ],
+      "replies": [
+        "212"
+      ],
+      "key": "170",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 139,
+      "category": "math-cash",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Owen saved $8 a week for 11 weeks, then spent $6 on a snack. A cousin matched every dollar left in the savings jar. How many dollars are in the jar after the match? It started empty."
+      ],
+      "replies": [
+        "22"
+      ],
+      "key": "164",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 140,
+      "category": "math-time",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A ferry pulls out at 8:18 a.m. and docks at 9:31 a.m. It spends 6 minutes of the trip stopped at a second pier. For how many minutes is it moving?"
+      ],
+      "replies": [
+        "60"
+      ],
+      "key": "67",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 141,
+      "category": "math-time",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Practice lasts 5 hours and 18 minutes. Warmups take 11 minutes, and the team spends another 6 minutes cooling down. How many minutes are left for drills?"
+      ],
+      "replies": [
+        "28"
+      ],
+      "key": "301",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 142,
+      "category": "math-time",
+      "depth": 5,
+      "ok": false,
+      "input": [
+        "A podcast has 8 episodes lasting 21 minutes each. Owen listens to all of them in order, pausing for 5 minutes between consecutive episodes, then plays a 6-minute bonus clip immediately after the last episode. How many minutes pass from start to finish, including the bonus clip?"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "209",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 143,
+      "category": "math-time",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A clock is 8 minutes fast. It shows 3:31 p.m. The bus is due at 4:00 p.m. sharp, by the correct time. How many more minutes until the bus is due?"
+      ],
+      "replies": [
+        "168"
+      ],
+      "key": "37",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 144,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A 8-meter ribbon is trimmed by 11 centimeters at each end. What length in centimeters remains?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "778",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 145,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Owen walks 8 full laps of a track that measures 550 meters per lap, then walks 60 meters farther. How many meters short of 5000 meters is that?"
+      ],
+      "replies": [
+        "9340"
+      ],
+      "key": "540",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 146,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A trail is 8 kilometers long. The first 1100 meters are paved. The rest is divided into 5 equal dirt sections. How many meters long is each dirt section?"
+      ],
+      "replies": [
+        "1103"
+      ],
+      "key": "1380",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 147,
+      "category": "math-length",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Each shelf needs two side strips 80 cm long and one back strip 110 cm long. How many centimeters of strip material are needed to build 6 shelves, with no waste?"
+      ],
+      "replies": [
+        "17704"
+      ],
+      "key": "1620",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 148,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A class picked 96 plums. They gave one third of the plums to the cafeteria and ate half of what was left. How many plums did they have after that?"
+      ],
+      "replies": [
+        "32"
+      ],
+      "key": "32",
+      "numeric": true,
+      "equations": 7
+    },
+    {
+      "index": 149,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Three quarters of the 88 seats in a hall were occupied. Then 8 people left and 6 others took seats. How many seats were occupied at the end?"
+      ],
+      "replies": [
+        "68"
+      ],
+      "key": "64",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 150,
+      "category": "math-fraction",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Owen has finished two fifths of a book. The 24 pages still unread will be split evenly over three nights. How many pages are in the whole book?"
+      ],
+      "replies": [
+        "74"
+      ],
+      "key": "40",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 151,
+      "category": "math-fraction",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "A jug held 66 cups of water. Owen poured out 1/3 of the original amount for herbs and 1/6 of the original amount for flowers. How many cups remain?"
+      ],
+      "replies": [
+        "33"
+      ],
+      "key": "33",
+      "numeric": true,
+      "equations": 8
+    },
+    {
+      "index": 152,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "A $96 backpack is marked down 25%. Shipping adds a flat $5. What is the final cost in dollars?"
+      ],
+      "replies": [
+        "77"
+      ],
+      "key": "77",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 153,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "A choir had 110 members in March. Membership grew by 20% in April. In May, 6 singers left and nobody joined. How many members did the choir have at the end of May?"
+      ],
+      "replies": [
+        "126"
+      ],
+      "key": "126",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 154,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "In a batch of 160 tiles, 48 were chipped and another 8 were cracked. No tile had both defects. What percentage had either defect? Give just the number."
+      ],
+      "replies": [
+        "2600"
+      ],
+      "key": "35",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 155,
+      "category": "math-percent",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "After a 10% discount, a jacket costs $99. How many dollars would two jackets have cost at the original price?"
+      ],
+      "replies": [
+        "178.2"
+      ],
+      "key": "220",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 156,
+      "category": "math-comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Lane collected 11 shells. Owen collected 6 more than Lane, and Jay collected twice as many as Owen. How many shells did the three collect altogether?"
+      ],
+      "replies": [
+        "65"
+      ],
+      "key": "62",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 157,
+      "category": "math-comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The red team scored 64 points. That was 11 fewer than the blue team scored. The green team scored 6 fewer than blue. How many points did green score?"
+      ],
+      "replies": [
+        "53"
+      ],
+      "key": "69",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 158,
+      "category": "math-comparison",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Two boxes hold 28 markers altogether. The larger box has 6 more markers than the smaller one. How many markers are in the smaller box?"
+      ],
+      "replies": [
+        "73"
+      ],
+      "key": "11",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 159,
+      "category": "math-comparison",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Owen has three times as many beads as Pat. If Pat has 11 beads and Owen passes 6 beads to Pat, how many more beads does Owen have than Pat now?"
+      ],
+      "replies": [
+        "27"
+      ],
+      "key": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 160,
+      "category": "math-ratio",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "The ratio of red marbles to white marbles in a bag is 2 to 3. There are 40 marbles in all. How many white ones are there?"
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "24",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 161,
+      "category": "math-ratio",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A recipe calls for 5 cups of rice for every 11 cups of broth. With 66 cups of broth, how many cups of rice will keep the same proportions?"
+      ],
+      "replies": [
+        "82"
+      ],
+      "key": "30",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 162,
+      "category": "math-ratio",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "For every three oak trees, a park has five maples. There are 22 more maples than oaks. How many of these trees are there in total?"
+      ],
+      "replies": [
+        "96"
+      ],
+      "key": "88",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 163,
+      "category": "math-ratio",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A printer makes 48 labels in 8 minutes at a steady pace. If it runs for 11 minutes and 5 labels come out smudged, how many clean labels does it print?"
+      ],
+      "replies": [
+        "72"
+      ],
+      "key": "61",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 164,
+      "category": "math-words",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Owen opened eight packets of eleven stickers apiece and gave six stickers to a friend. How many of the new stickers did Owen keep?"
+      ],
+      "replies": [
+        "82"
+      ],
+      "key": "82",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 165,
+      "category": "math-words",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A farmer packed eight dozen eggs. After six eggs broke, the farmer added eleven more eggs. How many intact eggs were there then?"
+      ],
+      "replies": [
+        "91"
+      ],
+      "key": "101",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 166,
+      "category": "math-words",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Each of eleven tables seats eight guests. If six tables are completely empty and the others are full, how many guests are seated?"
+      ],
+      "replies": [
+        "94"
+      ],
+      "key": "40",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 167,
+      "category": "math-words",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A yard has eight bicycles and five tricycles. Each has its usual number of wheels. How many wheels are there in all?"
+      ],
+      "replies": [
+        "13"
+      ],
+      "key": "31",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 168,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Bus 28 has 66 passengers as it reaches 12th Street. At that stop 6 get off and 8 board. How many passengers leave the stop on the bus?"
+      ],
+      "replies": [
+        "120"
+      ],
+      "key": "68",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 169,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "In room 108, each of 11 students needs 6 sheets of blue paper. The teacher has 5 blue sheets and 40 yellow sheets. How many additional blue sheets are needed?"
+      ],
+      "replies": [
+        "7083"
+      ],
+      "key": "61",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 170,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A museum opened in 1984. On Monday it welcomed 160 visitors, including 11 teachers. Tuesday brought 6 fewer visitors than Monday. How many visits were recorded over both days?"
+      ],
+      "replies": [
+        "2161"
+      ],
+      "key": "314",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 171,
+      "category": "math-relevance",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Owen, age 16, has a goal of reading 220 pages this week. After reading 30 pages on each of the first two days, how many more pages are needed?"
+      ],
+      "replies": [
+        "3460"
+      ],
+      "key": "160",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 172,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A rectangular garden measures 17 meters by 8 meters. A gate fills 5 meters of its boundary. How many meters of fencing would cover the rest of the boundary?"
+      ],
+      "replies": [
+        "4"
+      ],
+      "key": "45",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 173,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A square mat is 8 feet on each side. A rectangular rug is 21 feet long and 8 feet wide. By how many square feet does the rug exceed the mat in area?"
+      ],
+      "replies": [
+        "21"
+      ],
+      "key": "104",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 174,
+      "category": "math-geometry",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "A rectangular box is 11 cm long, 8 cm wide and 6 cm tall inside. If 5 cubic centimeters of its interior are occupied, how many cubic centimeters are empty?"
+      ],
+      "replies": [
+        "30"
+      ],
+      "key": "523",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 175,
+      "category": "math-geometry",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "A rectangular playground has a perimeter of 58 meters. Its width is 8 meters. How many meters long is it?"
+      ],
+      "replies": [
+        "132"
+      ],
+      "key": "21",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 176,
+      "category": "vocabulary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "Which means the same as tiny, small or loud?"
+      ],
+      "replies": [
+        "Noisy"
+      ],
+      "key": "small",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 177,
+      "category": "vocabulary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "Choose the opposite of narrow from wide and short."
+      ],
+      "replies": [
+        "Tell me a little more about the opposite."
+      ],
+      "key": "wide",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 178,
+      "category": "vocabulary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "A path was damp after a shower. Was it wet or dusty?"
+      ],
+      "replies": [
+        "Between wet and dusty, I'd compare what you gain and what you give up. What matters most to you?"
+      ],
+      "key": "wet",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 179,
+      "category": "vocabulary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "If Amy borrows Ben's pencil from Ben, who lends the pencil?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "Ben",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 180,
+      "category": "vocabulary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "Which word names a sound, whisper or velvet?"
+      ],
+      "replies": [
+        "Between whisper and velvet, what would make one a better fit for you?"
+      ],
+      "key": "whisper",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 181,
+      "category": "knowledge",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "What planet do humans live on?"
+      ],
+      "replies": [
+        "One thing about the planets is that a year on each planet depends on how long its orbit takes. Which interests you more, the landscapes or the different lengths of their days?"
+      ],
+      "key": "Earth",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 182,
+      "category": "knowledge",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "What is frozen water called?"
+      ],
+      "replies": [
+        "I'm not sure about frozen water yet. What would you like me to know about it?"
+      ],
+      "key": "ice",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 183,
+      "category": "knowledge",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "What shape has exactly three straight sides?"
+      ],
+      "replies": [
+        "I'm not sure about shape three straight sides yet. What would you like me to know about it?"
+      ],
+      "key": "triangle",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 184,
+      "category": "knowledge",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "What is the first month of the year?"
+      ],
+      "replies": [
+        "I'm not sure about month year yet. What would you like me to know about it?"
+      ],
+      "key": "January",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 185,
+      "category": "knowledge",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "Which organ pumps blood around the human body?"
+      ],
+      "replies": [
+        "I'm not sure about blood around human body yet. What would you like me to know about it?"
+      ],
+      "key": "heart",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 186,
+      "category": "logic",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "Nia is older than Lee. Lee is older than Al. Who is youngest?"
+      ],
+      "replies": [
+        "Al"
+      ],
+      "key": "Al",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 187,
+      "category": "logic",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "If today is Wednesday, what day was the day before yesterday?"
+      ],
+      "replies": [
+        "Monday"
+      ],
+      "key": "Monday",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 188,
+      "category": "logic",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "A spoon is in a cup. I carry the cup with the spoon inside to the kitchen. Which room is the spoon in?"
+      ],
+      "replies": [
+        "Cup"
+      ],
+      "key": "kitchen",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 189,
+      "category": "logic",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "All the badges in this box are round. Can a square badge be in this box? Answer yes or no."
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 190,
+      "category": "logic",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "The blue car finished ahead of the red car but behind the gold car. Which color car finished second among these three?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "blue",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 191,
+      "category": "memory",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "My dog's name is Bean.",
+        "What is my dog's name?"
+      ],
+      "replies": [
+        "Bean is a fun name for a dog. What is Bean like?",
+        "Your dog is called Bean."
+      ],
+      "key": "Bean",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 192,
+      "category": "memory",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "I put my keys in the drawer.",
+        "I moved them to my bag.",
+        "Where are my keys now? Answer with one noun."
+      ],
+      "replies": [
+        "Tell me a little more about the drawer.",
+        "Tell me a little more about your bag.",
+        "What about the melody? One possibility is that a change in the bass note can lead to a new color in the melody."
+      ],
+      "key": "bag",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 193,
+      "category": "memory",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "Nell likes pears. Bo likes apples.",
+        "Who likes pears?"
+      ],
+      "replies": [
+        "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which interests you more, the sweetness or the fresh sharp flavors?",
+        "Nell"
+      ],
+      "key": "Nell",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 194,
+      "category": "memory",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "Remember the word coral.",
+        "My jacket is gray.",
+        "Which word did I ask you to remember?"
+      ],
+      "replies": [
+        "I see. What is on your mind?",
+        "Tell me a little more about your jacket.",
+        "You said: “remember the word coral”."
+      ],
+      "key": "coral",
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 195,
+      "category": "memory",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "I live in Lima.",
+        "My cousin lives in Quito.",
+        "Which city do I live in?"
+      ],
+      "replies": [
+        "Lima, got it. What do you like most about living there?",
+        "What was their reaction?",
+        "You told me about living in Lima."
+      ],
+      "key": "Lima",
+      "numeric": false,
+      "equations": 0
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "sha256": "f3481c345368b1ba70f478ab11e995cc5216b34e3ebff97c121c9e3bae9cedf9",
+  "integer_wires": 1260,
+  "hundredth_wires": 360,
+  "gsm": {
+    "n": 1319,
+    "correct": 184,
+    "miss_with_matching_candidate": 56,
+    "miss_without_candidate": 505,
+    "miss_with_only_wrong_candidates": 574,
+    "distinct_counts": {
+      "0": 509,
+      "1": 273,
+      "2": 242,
+      "3": 145,
+      "4": 85,
+      "5": 37,
+      "6": 16,
+      "7": 4,
+      "8": 7,
+      "9": 1
+    },
+    "chosen": {
+      "affine7": {
+        "n": 3,
+        "correct": 3
+      },
+      "chart7": {
+        "n": 156,
+        "correct": 18
+      },
+      "finance7": {
+        "n": 18,
+        "correct": 7
+      },
+      "focus8": {
+        "n": 2,
+        "correct": 0
+      },
+      "legacy": {
+        "n": 551,
+        "correct": 134
+      },
+      "other": {
+        "n": 528,
+        "correct": 5
+      },
+      "rational7": {
+        "n": 40,
+        "correct": 7
+      },
+      "scope7": {
+        "n": 2,
+        "correct": 1
+      },
+      "timeline7": {
+        "n": 19,
+        "correct": 9
+      }
+    }
+  },
+  "svamp": {
+    "n": 1000,
+    "correct": 316,
+    "miss_with_matching_candidate": 129,
+    "miss_without_candidate": 23,
+    "miss_with_only_wrong_candidates": 532,
+    "distinct_counts": {
+      "0": 23,
+      "1": 134,
+      "2": 369,
+      "3": 280,
+      "4": 112,
+      "5": 53,
+      "6": 15,
+      "7": 5,
+      "8": 3,
+      "9": 5,
+      "10": 1
+    },
+    "chosen": {
+      "affine7": {
+        "n": 1,
+        "correct": 0
+      },
+      "chart7": {
+        "n": 413,
+        "correct": 90
+      },
+      "finance7": {
+        "n": 5,
+        "correct": 0
+      },
+      "focus8": {
+        "n": 63,
+        "correct": 43
+      },
+      "legacy": {
+        "n": 449,
+        "correct": 166
+      },
+      "other": {
+        "n": 43,
+        "correct": 0
+      },
+      "scope7": {
+        "n": 12,
+        "correct": 10
+      },
+      "timeline7": {
+        "n": 14,
+        "correct": 7
+      }
+    }
+  }
+}

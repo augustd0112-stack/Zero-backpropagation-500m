@@ -1,0 +1,9021 @@
+{
+  "summary": {
+    "correct": 316,
+    "n": 1000,
+    "seconds": 68.20845350000036,
+    "workers": 10,
+    "load_seconds": 8.94629630000054,
+    "model_sha256": "f3481c345368b1ba70f478ab11e995cc5216b34e3ebff97c121c9e3bae9cedf9",
+    "parameters": 500000000,
+    "peak_bytes": 2021908480
+  },
+  "categories": {
+    "Addition": {
+      "correct": 67,
+      "n": 195
+    },
+    "Common-Division": {
+      "correct": 65,
+      "n": 165
+    },
+    "Common-Divison": {
+      "correct": 0,
+      "n": 1
+    },
+    "Multiplication": {
+      "correct": 31,
+      "n": 108
+    },
+    "Subtraction": {
+      "correct": 153,
+      "n": 531
+    }
+  },
+  "depths": {
+    "0": {
+      "correct": 316,
+      "n": 1000
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1900",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 1,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 2,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "35",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 3,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 4,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "84",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 5,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2398",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 6,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 7,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 8,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "28",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 9,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 10,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 11,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "143",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 12,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1150",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 13,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 14,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 15,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 16,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "469",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 17,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "803",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 18,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "126",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 19,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "683",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 20,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "186",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 21,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 22,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "0",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 23,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 24,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 25,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "110",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 26,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "422",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 27,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 28,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "95",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 29,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 30,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 31,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 32,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 33,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "63",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 34,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "19",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 35,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 36,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "432",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 37,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 38,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "80242",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 39,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 40,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 41,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "169",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 42,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8142",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 43,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 44,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "45",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 45,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "183",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 46,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 47,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 48,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 49,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "462",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 50,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "230",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 51,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 52,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 53,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 54,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 55,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "244",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 56,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 57,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "29",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 58,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 59,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1222",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 60,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 61,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "429",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 62,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1352",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 63,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 64,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "139",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 65,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "45",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 66,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "19",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 67,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 68,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 69,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "111",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 70,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22090603",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 71,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "125",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 72,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 73,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "75",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 74,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "218",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 75,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2173",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 76,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 77,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 78,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 79,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "13860",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 80,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "44",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 81,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "28",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 82,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 83,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "577",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 84,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 85,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 86,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 87,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 88,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 89,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 90,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 91,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "366",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 92,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 93,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 94,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 95,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 96,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 97,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 98,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 99,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 100,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 101,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 102,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 103,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "154",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 104,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "39",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 105,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "114",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 106,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "28462",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 107,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "22842",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 108,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 109,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 110,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 111,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "78204",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 112,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 113,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 114,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "106",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 115,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "63",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 116,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "440",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 117,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "47",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 118,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 119,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "-3",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 120,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 121,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "487",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 122,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 123,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "75",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 124,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 125,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "118",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 126,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 127,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 128,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "291",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 129,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "47",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 130,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "136",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 131,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 132,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "64",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 133,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 134,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "308",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 135,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "424",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 136,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "310",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 137,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "180",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 138,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 139,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 140,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 141,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 142,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 143,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "600",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 144,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "40",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 145,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1124",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 146,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "90",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 147,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "787",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 148,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "72",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 149,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "29",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 150,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 151,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "22848",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 152,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "450",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 153,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "19",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 154,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "19",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 155,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 156,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "98",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 157,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "67",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 158,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "368",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 159,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "73",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 160,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 161,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 162,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 163,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 164,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "37",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 165,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "24",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 166,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "150",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 167,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 168,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 169,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "58",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 170,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1538910",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 171,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 172,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "858",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 173,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4437",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 174,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "0",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 175,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 176,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 177,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "24696",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 178,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 179,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 180,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "123",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 181,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "41",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 182,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "137",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 183,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "420",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 184,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "72",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 185,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "42",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 186,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 187,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "235",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 188,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 189,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 190,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "75",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 191,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 192,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 193,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "144",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 194,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 195,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "40",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 196,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 197,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 198,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1700",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 199,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "653",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 200,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "83",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 201,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "600",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 202,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "12518",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 203,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "41",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 204,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 205,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "424",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 206,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 207,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 208,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 209,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "47",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 210,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "61",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 211,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 212,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "46",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 213,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 214,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "63",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 215,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 216,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "54",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 217,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "48",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 218,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "98",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 219,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "38",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 220,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "53",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 221,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "27924",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 222,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "43",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 223,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "56",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 224,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "138",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 225,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 226,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 227,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 228,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "720",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 229,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 230,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "182",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 231,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "280",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 232,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 233,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "128",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 234,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 235,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "183",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 236,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "482",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 237,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 238,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "56",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 239,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "69",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 240,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1458",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 241,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "39",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 242,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "90",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 243,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 244,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "27",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 245,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "174",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 246,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "280",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 247,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "640",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 248,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "38",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 249,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "72",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 250,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "27",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 251,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "402",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 252,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "57",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 253,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 254,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "700",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 255,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 256,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "784",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 257,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 258,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 259,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "183",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 260,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25537",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 261,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5290",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 262,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "62",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 263,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 264,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 265,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "997",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 266,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "205",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 267,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "554",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 268,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "27",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 269,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "147336",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 270,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 271,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 272,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "27",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 273,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "420436",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 274,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1620",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 275,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 276,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "73",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 277,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 278,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "26180",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 279,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "162",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 280,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 281,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 282,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "93",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 283,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 284,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 285,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "42",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 286,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "143",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 287,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 288,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 289,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "873",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 290,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "384",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 291,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 292,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "50",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 293,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "55",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 294,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 295,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "56",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 296,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 297,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "698",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 298,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "34",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 299,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 300,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "597",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 301,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 302,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "50",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 303,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "19",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 304,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "100",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 305,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "98",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 306,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 307,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 308,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2574",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 309,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 310,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "66",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 311,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "407",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 312,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 313,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 314,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 315,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "716",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 316,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 317,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 318,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 319,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 320,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "252",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 321,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "177",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 322,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 323,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "35",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 324,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "41",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 325,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "76",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 326,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "86",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 327,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "234",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 328,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "232",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 329,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "131",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 330,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 331,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 332,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "146",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 333,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "29",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 334,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 335,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 336,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "807",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 337,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "68",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 338,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 339,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "44",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 340,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 341,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 342,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 343,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 344,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 345,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 346,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "29498",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 347,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1081",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 348,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "36",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 349,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 350,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 351,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 352,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 353,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1848",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 354,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 355,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 356,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 357,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 358,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "103",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 359,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 360,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "95",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 361,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 362,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 363,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "85",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 364,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 365,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "146",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 366,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "92",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 367,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "132",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 368,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "19",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 369,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "34",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 370,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "94",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 371,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1141",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 372,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 373,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 374,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 375,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12416",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 376,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 377,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 378,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 379,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 380,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18420",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 381,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 382,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "83",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 383,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "671",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 384,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 385,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 386,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1142",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 387,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 388,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 389,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "772",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 390,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 391,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "37",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 392,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "214",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 393,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 394,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "26",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 395,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "510",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 396,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 397,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 398,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 399,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 400,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 401,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 402,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12622",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 403,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 404,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 405,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 406,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 407,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "147",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 408,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 409,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "455",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 410,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "130",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 411,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "85",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 412,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "98",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 413,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 414,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3160",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 415,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 416,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 417,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 418,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 419,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "42",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 420,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 421,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 422,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2454191",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 423,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "394",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 424,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "989",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 425,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 426,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "435",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 427,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 428,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "331",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 429,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 430,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "51",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 431,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "0",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 432,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "62",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 433,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "43",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 434,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "196",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 435,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "432",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 436,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 437,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 438,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 439,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 440,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "232",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 441,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "975",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 442,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "78598",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 443,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 444,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 445,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1891",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 446,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 447,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 448,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "40517",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 449,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 450,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 451,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "125",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 452,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "102",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 453,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 454,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 455,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 456,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 457,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 458,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "71",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 459,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 460,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "58",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 461,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 462,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "35",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 463,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "227",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 464,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 465,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1978",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 466,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "810",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 467,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2414",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 468,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 469,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 470,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 471,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2133",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 472,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 473,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "140",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 474,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2448",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 475,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 476,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "89",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 477,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "46",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 478,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "33480",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 479,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "66",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 480,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "30698",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 481,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 482,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "109044",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 483,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "392",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 484,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "333",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 485,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17940",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 486,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 487,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 488,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "594",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 489,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "83",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 490,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 491,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 492,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "324775",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 493,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "92",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 494,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "33",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 495,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 496,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1256",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 497,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "393",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 498,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "72",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 499,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "344",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 500,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 501,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "70",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 502,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5700",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 503,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 504,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "52",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 505,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1108",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 506,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "170",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 507,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 508,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "29",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 509,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "37",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 510,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 511,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "433",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 512,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "132",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 513,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "541",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 514,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "320",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 515,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "688",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 516,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 517,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 518,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 519,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 520,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1541",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 521,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 522,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 523,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 524,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 525,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 526,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 527,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 528,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "19",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 529,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "24",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 530,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1199",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 531,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 532,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 533,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "69",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 534,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "168",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 535,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "481",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 536,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "132",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 537,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 538,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 539,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1463",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 540,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 541,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 542,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 543,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 544,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 545,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "34",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 546,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 547,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "220",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 548,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 549,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "47",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 550,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "83",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 551,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 552,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 553,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "121",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 554,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 555,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "73",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 556,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 557,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "41",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 558,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "150780",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 559,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "54",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 560,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 561,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 562,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1145",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 563,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 564,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 565,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "128",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 566,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 567,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 568,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 569,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "40",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 570,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9125",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 571,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "27",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 572,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "19",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 573,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11294",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 574,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2154",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 575,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 576,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 577,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "82",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 578,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 579,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "90",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 580,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "92",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 581,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 582,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 583,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 584,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 585,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 586,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "47",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 587,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "67",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 588,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "24",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 589,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 590,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "82482",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 591,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 592,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "126",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 593,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "43",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 594,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "83",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 595,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "243200",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 596,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 597,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 598,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "66",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 599,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "68",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 600,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 601,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "133",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 602,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11045",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 603,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 604,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2673",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 605,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "282",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 606,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "520",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 607,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3267",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 608,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "0",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 609,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "38",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 610,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "128",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 611,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "223",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 612,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "67",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 613,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "267954",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 614,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "574",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 615,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 616,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 617,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "62",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 618,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "26",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 619,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "28",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 620,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 621,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 622,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "19951",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 623,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 624,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 625,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 626,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "-16",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 627,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "593855",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 628,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "62",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 629,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 630,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "632",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 631,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 632,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "36",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 633,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "33",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 634,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 635,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "205",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 636,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "159",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 637,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 638,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "0",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 639,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 640,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 641,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "42",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 642,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22800",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 643,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2050",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 644,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 645,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 646,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 647,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "566",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 648,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "345",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 649,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "68",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 650,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 651,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 652,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4249",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 653,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 654,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "91",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 655,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 656,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "451929",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 657,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "27",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 658,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 659,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 660,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "103",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 661,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3239",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 662,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 663,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "38608",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 664,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "31650",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 665,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 666,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 667,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 668,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1466",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 669,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 670,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "40",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 671,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "26",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 672,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "53",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 673,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "420",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 674,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 675,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3555",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 676,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 677,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "136",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 678,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 679,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 680,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "105",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 681,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "135",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 682,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 683,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 684,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "85",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 685,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 686,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12354",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 687,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 688,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 689,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "80",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 690,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "29",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 691,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11868",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 692,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "189",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 693,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 694,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 695,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "36",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 696,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 697,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 698,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "171",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 699,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 700,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 701,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "153",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 702,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 703,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "101",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 704,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "103",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 705,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "212",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 706,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 707,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 708,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "62",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 709,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 710,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 711,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "41",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 712,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 713,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 714,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 715,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "0",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 716,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 717,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "149",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 718,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 719,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "60",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 720,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 721,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "268627",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 722,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "28",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 723,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 724,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "143550",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 725,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "106",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 726,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "574",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 727,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "46",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 728,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 729,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "33",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 730,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "48",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 731,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 732,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "275",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 733,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 734,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1752",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 735,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "56",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 736,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "229",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 737,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 738,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "93",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 739,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 740,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "80",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 741,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "41",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 742,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 743,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 744,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "276",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 745,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "190",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 746,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "16",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 747,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "140",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 748,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 749,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "30057",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 750,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 751,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 752,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "286",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 753,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "216",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 754,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "374",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 755,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "84",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 756,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 757,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "127",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 758,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 759,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3168",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 760,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "38",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 761,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "397",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 762,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "28",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 763,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "272",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 764,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "388",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 765,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "6629",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 766,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 767,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 768,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "36",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 769,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 770,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "49",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 771,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "125050",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 772,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 773,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "256",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 774,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "62",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 775,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "839",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 776,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "27637",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 777,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4164",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 778,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "56",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 779,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "4416",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 780,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "181",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 781,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "62",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 782,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 783,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "28",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 784,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "60",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 785,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "280",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 786,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "39",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 787,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "65",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 788,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 789,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "65",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 790,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "204",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 791,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 792,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 793,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 794,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "111",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 795,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "59",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 796,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "0",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 797,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "28",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 798,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "35",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 799,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 800,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 801,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 802,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 803,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 804,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3671",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 805,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 806,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 807,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "784",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 808,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "4",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 809,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 810,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 811,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "68",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 812,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 813,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "31",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 814,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "327",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 815,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 816,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 817,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 818,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 819,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 820,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "242",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 821,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "218",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 822,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 823,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 824,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "43",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 825,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 826,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "79",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 827,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1027404",
+      "numeric": true,
+      "equations": 14
+    },
+    {
+      "index": 828,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 829,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 830,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "826",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 831,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "574664",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 832,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 833,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "36",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 834,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "84",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 835,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "110",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 836,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "24",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 837,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "18",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 838,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 839,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1669",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 840,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 841,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "24",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 842,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "241920",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 843,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 844,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "28",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 845,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 846,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "37856",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 847,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 848,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 849,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 850,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8277",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 851,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 852,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "47",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 853,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "117",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 854,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "15",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 855,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "7",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 856,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "99",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 857,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 858,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1792",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 859,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "282",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 860,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "251",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 861,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 862,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 863,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "192",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 864,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "112",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 865,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "163",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 866,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "146",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 867,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 868,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 869,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "100",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 870,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 871,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "-9",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 872,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "100",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 873,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "313",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 874,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3834",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 875,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "234",
+      "numeric": true,
+      "equations": 7
+    },
+    {
+      "index": 876,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "34",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 877,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "49",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 878,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 879,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "26",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 880,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 881,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "41",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 882,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 883,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1221",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 884,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 885,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 886,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "104",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 887,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "12",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 888,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 889,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 890,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "112",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 891,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "72",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 892,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 893,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "27",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 894,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "8066",
+      "numeric": true,
+      "equations": 4
+    },
+    {
+      "index": 895,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "24",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 896,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "252",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 897,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "48",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 898,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "85",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 899,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 900,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 901,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 5
+    },
+    {
+      "index": 902,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 903,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "106",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 904,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 905,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 906,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 907,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 908,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "30",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 909,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "34",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 910,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "164",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 911,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3307",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 912,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "868",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 913,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "53",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 914,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "80",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 915,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "253",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 916,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "87",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 917,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "791",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 918,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "66",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 919,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 920,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "26",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 921,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "26",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 922,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1175",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 923,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 924,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "21",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 925,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "187",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 926,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "41",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 927,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "62",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 928,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "49",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 929,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1880",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 930,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "69",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 931,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "76",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 932,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "60",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 933,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 934,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2183",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 935,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "178",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 936,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "76",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 937,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "17",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 938,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "33",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 939,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 940,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "162",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 941,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 942,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "22",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 943,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "75",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 944,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "14",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 945,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "256",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 946,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 947,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "9",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 948,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "22922",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 949,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "39",
+      "numeric": true,
+      "equations": 6
+    },
+    {
+      "index": 950,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "152",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 951,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "94",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 952,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "175926",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 953,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "63",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 954,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 955,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "347",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 956,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "54",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 957,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "24",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 958,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "20",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 959,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "634",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 960,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "2148",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 961,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "6573",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 962,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "74290",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 963,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 964,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 965,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "79",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 966,
+      "category": "Common-Divison",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "156",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 967,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "79",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 968,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "38",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 969,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "5",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 970,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "57",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 971,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "81",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 972,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 973,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "86",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 974,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "53",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 975,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "34",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 976,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "300",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 977,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "160",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 978,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "3",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 979,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "127",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 980,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "25",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 981,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "23",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 982,
+      "category": "Addition",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "1396",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 983,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "2",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 984,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "28684572",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 985,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "10",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 986,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 987,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "32",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 988,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "0",
+      "numeric": true,
+      "equations": 0
+    },
+    {
+      "index": 989,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "8",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 990,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric": false,
+      "equations": 0
+    },
+    {
+      "index": 991,
+      "category": "Addition",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "662",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 992,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "6",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 993,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "42",
+      "numeric": true,
+      "equations": 1
+    },
+    {
+      "index": 994,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "432",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 995,
+      "category": "Common-Division",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "106",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 996,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "179",
+      "numeric": true,
+      "equations": 3
+    },
+    {
+      "index": 997,
+      "category": "Multiplication",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "130",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 998,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": false,
+      "numeric_reply": "13",
+      "numeric": true,
+      "equations": 2
+    },
+    {
+      "index": 999,
+      "category": "Subtraction",
+      "depth": 0,
+      "ok": true,
+      "numeric_reply": "11",
+      "numeric": true,
+      "equations": 1
+    }
+  ]
+}
