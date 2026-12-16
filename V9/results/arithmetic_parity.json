@@ -1,0 +1,48 @@
+{
+  "sha256": {
+    "arithmetic.py": "bdd900ae3577a1e990a117d92dc41a6fb8ac6b485b16baf84f8d62bb4d8f3de9",
+    "circuits.py": "81430644206146a0b7d48129f5d6ba19d9b2a2797ba5bcac56843c6141e7e270",
+    "x_arith_test.py": "3c25830d0317e0bf18e492f64c83cad6f91fe1db6490f29ca8ae7ba112987ab1",
+    "kernel.c": "3eafe51f1be41f85b17fbe90430b2490bdb29aa77d53b54a5012f34a419cab58",
+    "neural.dll": "260153fa651f57032afc92541465f8f4810867a75012b87bcc79e9aac09cd037"
+  },
+  "seed": 170211,
+  "checks": [
+    {
+      "packed": false,
+      "pairs": 11792,
+      "zero_divisors": 72,
+      "product_overflow": 5988,
+      "division_overflow": 73,
+      "equality_tests": 23584,
+      "equal": 2978,
+      "serialized": true,
+      "native": true,
+      "mismatches": 0,
+      "coefficients": {
+        "product": 13224,
+        "divide": 19940,
+        "same16": 129,
+        "both": 32349
+      }
+    },
+    {
+      "packed": true,
+      "pairs": 11792,
+      "zero_divisors": 72,
+      "product_overflow": 5988,
+      "division_overflow": 73,
+      "equality_tests": 23584,
+      "equal": 2978,
+      "serialized": true,
+      "native": true,
+      "mismatches": 0,
+      "coefficients": {
+        "product": 2574,
+        "divide": 2930,
+        "same16": 43,
+        "both": 4689
+      }
+    }
+  ]
+}

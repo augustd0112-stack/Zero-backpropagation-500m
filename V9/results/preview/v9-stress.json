@@ -1,0 +1,1652 @@
+{
+  "summary": {
+    "n": 160,
+    "correct": 160,
+    "exact": 160,
+    "model_sha256": "af710d453a51b2eb8eedb6634c12003f7f76ec05ed0613c79ae6a39313f120a2",
+    "parameters": 499954727,
+    "activation_bytes": 196338590,
+    "seconds": 28.81067780000012,
+    "load_seconds": 23.302685499999825,
+    "turns": 160,
+    "median_ms": 168.1545499995991,
+    "p95_ms": 318.42374999919224,
+    "board": "AMD Radeon AI PRO R9700",
+    "graph_calls": 96,
+    "peak_bytes": 5123706880,
+    "errors": 0,
+    "affinity": [
+      0,
+      2
+    ]
+  },
+  "categories": {
+    "age": {
+      "n": 32,
+      "correct": 32,
+      "exact": 32
+    },
+    "age_reworded": {
+      "n": 32,
+      "correct": 32,
+      "exact": 32
+    },
+    "boolean": {
+      "n": 32,
+      "correct": 32,
+      "exact": 32
+    },
+    "deduction": {
+      "n": 32,
+      "correct": 32,
+      "exact": 32
+    },
+    "integer": {
+      "n": 32,
+      "correct": 32,
+      "exact": 32
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "-21"
+    },
+    {
+      "index": 1,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "False"
+    },
+    {
+      "index": 2,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zutnerckq"
+    },
+    {
+      "index": 3,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zutnerckq"
+    },
+    {
+      "index": 4,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Yes"
+    },
+    {
+      "index": 5,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "-9"
+    },
+    {
+      "index": 6,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "True"
+    },
+    {
+      "index": 7,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zlrnxifbq"
+    },
+    {
+      "index": 8,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zlrnxifbq"
+    },
+    {
+      "index": 9,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "No"
+    },
+    {
+      "index": 10,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "102"
+    },
+    {
+      "index": 11,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "False"
+    },
+    {
+      "index": 12,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zjrvyntaq"
+    },
+    {
+      "index": 13,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zjrvyntaq"
+    },
+    {
+      "index": 14,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Yes"
+    },
+    {
+      "index": 15,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "0"
+    },
+    {
+      "index": 16,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "True"
+    },
+    {
+      "index": 17,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zzgpjivyq"
+    },
+    {
+      "index": 18,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zzgpjivyq"
+    },
+    {
+      "index": 19,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "No"
+    },
+    {
+      "index": 20,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "21"
+    },
+    {
+      "index": 21,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "False"
+    },
+    {
+      "index": 22,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zwtkmqetq"
+    },
+    {
+      "index": 23,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zwtkmqetq"
+    },
+    {
+      "index": 24,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Yes"
+    },
+    {
+      "index": 25,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "27"
+    },
+    {
+      "index": 26,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "True"
+    },
+    {
+      "index": 27,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zfzndtbfq"
+    },
+    {
+      "index": 28,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zfzndtbfq"
+    },
+    {
+      "index": 29,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "No"
+    },
+    {
+      "index": 30,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "30"
+    },
+    {
+      "index": 31,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "False"
+    },
+    {
+      "index": 32,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zgyegszlq"
+    },
+    {
+      "index": 33,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zgyegszlq"
+    },
+    {
+      "index": 34,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Yes"
+    },
+    {
+      "index": 35,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "-6"
+    },
+    {
+      "index": 36,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "True"
+    },
+    {
+      "index": 37,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zvfznxthq"
+    },
+    {
+      "index": 38,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Zvfznxthq"
+    },
+    {
+      "index": 39,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "No"
+    },
+    {
+      "index": 40,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 9,
+      "reply": "36"
+    },
+    {
+      "index": 41,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "False"
+    },
+    {
+      "index": 42,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zjpwodafq"
+    },
+    {
+      "index": 43,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zjpwodafq"
+    },
+    {
+      "index": 44,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "Yes"
+    },
+    {
+      "index": 45,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "7"
+    },
+    {
+      "index": 46,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "True"
+    },
+    {
+      "index": 47,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zqhcifjjq"
+    },
+    {
+      "index": 48,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zqhcifjjq"
+    },
+    {
+      "index": 49,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "No"
+    },
+    {
+      "index": 50,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 9,
+      "reply": "1035"
+    },
+    {
+      "index": 51,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "False"
+    },
+    {
+      "index": 52,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zzrlbrfyq"
+    },
+    {
+      "index": 53,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zzrlbrfyq"
+    },
+    {
+      "index": 54,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "Yes"
+    },
+    {
+      "index": 55,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "39"
+    },
+    {
+      "index": 56,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "True"
+    },
+    {
+      "index": 57,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Znfriuieq"
+    },
+    {
+      "index": 58,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Znfriuieq"
+    },
+    {
+      "index": 59,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "No"
+    },
+    {
+      "index": 60,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "22"
+    },
+    {
+      "index": 61,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "False"
+    },
+    {
+      "index": 62,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zdddzmflq"
+    },
+    {
+      "index": 63,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zdddzmflq"
+    },
+    {
+      "index": 64,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "Yes"
+    },
+    {
+      "index": 65,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "49"
+    },
+    {
+      "index": 66,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "True"
+    },
+    {
+      "index": 67,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zydgvunsq"
+    },
+    {
+      "index": 68,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zydgvunsq"
+    },
+    {
+      "index": 69,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "No"
+    },
+    {
+      "index": 70,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "-12830400"
+    },
+    {
+      "index": 71,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "False"
+    },
+    {
+      "index": 72,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zreaoweoq"
+    },
+    {
+      "index": 73,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zreaoweoq"
+    },
+    {
+      "index": 74,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "Yes"
+    },
+    {
+      "index": 75,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "-9"
+    },
+    {
+      "index": 76,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "True"
+    },
+    {
+      "index": 77,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zixjvxsyq"
+    },
+    {
+      "index": 78,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "Zixjvxsyq"
+    },
+    {
+      "index": 79,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "No"
+    },
+    {
+      "index": 80,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "-54931276"
+    },
+    {
+      "index": 81,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "False"
+    },
+    {
+      "index": 82,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zgkqfvopq"
+    },
+    {
+      "index": 83,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zgkqfvopq"
+    },
+    {
+      "index": 84,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "Yes"
+    },
+    {
+      "index": 85,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "-682010"
+    },
+    {
+      "index": 86,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "True"
+    },
+    {
+      "index": 87,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zlzsomejq"
+    },
+    {
+      "index": 88,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zlzsomejq"
+    },
+    {
+      "index": 89,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "No"
+    },
+    {
+      "index": 90,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "4905"
+    },
+    {
+      "index": 91,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "False"
+    },
+    {
+      "index": 92,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zmyickkyq"
+    },
+    {
+      "index": 93,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zmyickkyq"
+    },
+    {
+      "index": 94,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "Yes"
+    },
+    {
+      "index": 95,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "19483939"
+    },
+    {
+      "index": 96,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "True"
+    },
+    {
+      "index": 97,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zpwxivikq"
+    },
+    {
+      "index": 98,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zpwxivikq"
+    },
+    {
+      "index": 99,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "No"
+    },
+    {
+      "index": 100,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "-3236699"
+    },
+    {
+      "index": 101,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "False"
+    },
+    {
+      "index": 102,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zlsjzbexq"
+    },
+    {
+      "index": 103,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zlsjzbexq"
+    },
+    {
+      "index": 104,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "Yes"
+    },
+    {
+      "index": 105,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 12,
+      "reply": "-2131211"
+    },
+    {
+      "index": 106,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "True"
+    },
+    {
+      "index": 107,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zdhjxvjiq"
+    },
+    {
+      "index": 108,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zdhjxvjiq"
+    },
+    {
+      "index": 109,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "No"
+    },
+    {
+      "index": 110,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "-10304"
+    },
+    {
+      "index": 111,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "False"
+    },
+    {
+      "index": 112,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Ztbcdrmnq"
+    },
+    {
+      "index": 113,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Ztbcdrmnq"
+    },
+    {
+      "index": 114,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "Yes"
+    },
+    {
+      "index": 115,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "22"
+    },
+    {
+      "index": 116,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "True"
+    },
+    {
+      "index": 117,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zqxljwweq"
+    },
+    {
+      "index": 118,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "Zqxljwweq"
+    },
+    {
+      "index": 119,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 8,
+      "errors": 0,
+      "readout_lines": 10,
+      "reply": "No"
+    },
+    {
+      "index": 120,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "-102671"
+    },
+    {
+      "index": 121,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "False"
+    },
+    {
+      "index": 122,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zvzlhpfoq"
+    },
+    {
+      "index": 123,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zvzlhpfoq"
+    },
+    {
+      "index": 124,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 18,
+      "reply": "Yes"
+    },
+    {
+      "index": 125,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "713840"
+    },
+    {
+      "index": 126,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "True"
+    },
+    {
+      "index": 127,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Znqrphldq"
+    },
+    {
+      "index": 128,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Znqrphldq"
+    },
+    {
+      "index": 129,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 18,
+      "reply": "No"
+    },
+    {
+      "index": 130,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "112059605"
+    },
+    {
+      "index": 131,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "False"
+    },
+    {
+      "index": 132,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Ziaerrqgq"
+    },
+    {
+      "index": 133,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Ziaerrqgq"
+    },
+    {
+      "index": 134,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 18,
+      "reply": "Yes"
+    },
+    {
+      "index": 135,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "593744495"
+    },
+    {
+      "index": 136,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "True"
+    },
+    {
+      "index": 137,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zaqksulbq"
+    },
+    {
+      "index": 138,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zaqksulbq"
+    },
+    {
+      "index": 139,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 18,
+      "reply": "No"
+    },
+    {
+      "index": 140,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "6638"
+    },
+    {
+      "index": 141,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "False"
+    },
+    {
+      "index": 142,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Znfnefbtq"
+    },
+    {
+      "index": 143,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Znfnefbtq"
+    },
+    {
+      "index": 144,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 18,
+      "reply": "Yes"
+    },
+    {
+      "index": 145,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "-1757"
+    },
+    {
+      "index": 146,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "True"
+    },
+    {
+      "index": 147,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zwvdsnopq"
+    },
+    {
+      "index": 148,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zwvdsnopq"
+    },
+    {
+      "index": 149,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 18,
+      "reply": "No"
+    },
+    {
+      "index": 150,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "8996"
+    },
+    {
+      "index": 151,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "False"
+    },
+    {
+      "index": 152,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zrhhbwkwq"
+    },
+    {
+      "index": 153,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zrhhbwkwq"
+    },
+    {
+      "index": 154,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 18,
+      "reply": "Yes"
+    },
+    {
+      "index": 155,
+      "category": "integer",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 14,
+      "reply": "-6681"
+    },
+    {
+      "index": 156,
+      "category": "boolean",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "True"
+    },
+    {
+      "index": 157,
+      "category": "age",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zlckanqwq"
+    },
+    {
+      "index": 158,
+      "category": "age_reworded",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 16,
+      "reply": "Zlckanqwq"
+    },
+    {
+      "index": 159,
+      "category": "deduction",
+      "ok": true,
+      "exact": true,
+      "depth": 16,
+      "errors": 0,
+      "readout_lines": 18,
+      "reply": "No"
+    }
+  ]
+}

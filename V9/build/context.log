@@ -1,0 +1,13 @@
+{'tokens': 64, 'query': 'Is Nara taller than Zeln?', 'accepted': True, 'output': 'Yes', 'expected': 'yes', 'exact': True, 'seconds': 0.19196389999979147}
+{'tokens': 64, 'query': 'Is Zeln taller than Nara?', 'accepted': True, 'output': 'No', 'expected': 'no', 'exact': True, 'seconds': 0.17541529999925842}
+{'tokens': 512, 'query': 'Is Nara taller than Zeln?', 'accepted': True, 'output': 'Yes', 'expected': 'yes', 'exact': True, 'seconds': 0.8723730000001524}
+{'tokens': 512, 'query': 'Is Zeln taller than Nara?', 'accepted': True, 'output': 'No', 'expected': 'no', 'exact': True, 'seconds': 1.019203199999538}
+{'tokens': 1536, 'query': 'Is Nara taller than Zeln?', 'accepted': True, 'output': 'Yes', 'expected': 'yes', 'exact': True, 'seconds': 2.4720197999995435}
+{'tokens': 1536, 'query': 'Is Zeln taller than Nara?', 'accepted': True, 'output': 'No', 'expected': 'no', 'exact': True, 'seconds': 2.4115077999995265}
+{'tokens': 3072, 'query': 'Is Nara taller than Zeln?', 'accepted': True, 'output': 'Yes', 'expected': 'yes', 'exact': True, 'seconds': 5.619613800000479}
+{'tokens': 3072, 'query': 'Is Zeln taller than Nara?', 'accepted': True, 'output': 'No', 'expected': 'no', 'exact': True, 'seconds': 4.882476699999643}
+{'tokens': 4096, 'query': 'Is Nara taller than Zeln?', 'accepted': True, 'output': 'Yes', 'expected': 'yes', 'exact': True, 'seconds': 6.5592044000004535}
+{'tokens': 4096, 'query': 'Is Zeln taller than Nara?', 'accepted': True, 'output': 'No', 'expected': 'no', 'exact': True, 'seconds': 7.621373099999801}
+{'tokens': 8192, 'query': 'Is Nara taller than Zeln?', 'accepted': True, 'output': 'Yes', 'expected': 'yes', 'exact': True, 'seconds': 15.064463699999578}
+{'tokens': 8192, 'query': 'Is Zeln taller than Nara?', 'accepted': True, 'output': 'No', 'expected': 'no', 'exact': True, 'seconds': 14.319992699999602}
+{'tokens': 8193, 'query': 'Is Nara taller than Zeln?', 'accepted': False, 'output': 'Turn exceeds 8192 tokens', 'expected': None, 'exact': None, 'seconds': 0.0008533999998689978}

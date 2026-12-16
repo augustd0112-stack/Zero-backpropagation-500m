@@ -1,0 +1,10 @@
+Original lengths parity 54
+{'n': 1, 'trials': 9, 'cpu_ms': 0.0055, 'gpu_ms': 0.1618, 'shift_cpu_ms': 0.0031, 'shift_gpu_ms': 0.0595}
+{'n': 128, 'trials': 9, 'cpu_ms': 0.0443, 'gpu_ms': 0.1638, 'shift_cpu_ms': 0.0068, 'shift_gpu_ms': 0.1161}
+{'n': 512, 'trials': 9, 'cpu_ms': 0.1623, 'gpu_ms': 0.2255, 'shift_cpu_ms': 0.0172, 'shift_gpu_ms': 0.1128}
+{'n': 1024, 'trials': 9, 'cpu_ms': 0.325, 'gpu_ms': 0.2574, 'shift_cpu_ms': 0.0321, 'shift_gpu_ms': 0.1291}
+{'n': 1536, 'trials': 9, 'cpu_ms': 0.5213, 'gpu_ms': 0.2994, 'shift_cpu_ms': 0.0464, 'shift_gpu_ms': 0.1481}
+{'n': 2048, 'trials': 9, 'cpu_ms': 0.6813, 'gpu_ms': 0.3085, 'shift_cpu_ms': 0.0621, 'shift_gpu_ms': 0.1558}
+{'n': 4096, 'trials': 9, 'cpu_ms': 2.8736, 'gpu_ms': 0.4496, 'shift_cpu_ms': 0.1997, 'shift_gpu_ms': 0.2919}
+{'n': 8192, 'trials': 9, 'cpu_ms': 4.5772, 'gpu_ms': 0.6713, 'shift_cpu_ms': 0.4562, 'shift_gpu_ms': 0.3423}
+{'n': 11752, 'trials': 9, 'cpu_ms': 5.4289, 'gpu_ms': 0.7777, 'shift_cpu_ms': 0.7526, 'shift_gpu_ms': 0.4342}

@@ -1,0 +1,2 @@
+{'packed': False, 'pairs': 11792, 'zero_divisors': 72, 'product_overflow': 5988, 'division_overflow': 73, 'equality_tests': 23584, 'equal': 2978, 'serialized': True, 'native': True, 'mismatches': 0, 'coefficients': {'product': 13224, 'divide': 19940, 'same16': 129, 'both': 32349}}
+{'packed': True, 'pairs': 11792, 'zero_divisors': 72, 'product_overflow': 5988, 'division_overflow': 73, 'equality_tests': 23584, 'equal': 2978, 'serialized': True, 'native': True, 'mismatches': 0, 'coefficients': {'product': 2574, 'divide': 2930, 'same16': 43, 'both': 4689}}

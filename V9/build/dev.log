@@ -1,0 +1,40 @@
+events pass 13 7
+events actor 13 14
+events inverse 23 19
+events inverse 22 20
+events inverse 32 10
+events transactions 17 25
+events counterparty 19 2
+events counterparty 2 16
+events counterparty 3 16
+events cash recipient 11 16
+events combined owners 22 30
+events repeated purchase 20 28
+events debit sums 5 20
+events breakage 18 24
+events crossed owners 16 12
+events action ask 6 18
+events pass 13 7
+events actor 28 26
+events inverse 38 28
+events inverse 31 35
+events inverse 41 25
+events transactions 23 43
+events counterparty 28 5
+events counterparty 5 25
+events counterparty 3 25
+events cash recipient 8 31
+events combined owners 39 43
+events repeated purchase 26 46
+events debit sums 8 35
+events breakage 30 36
+events crossed owners 31 30
+events action ask 7 29
+events 100 68
+composition packs 39 12
+composition packs 105 20
+composition packs 203 28
+composition 36 33
+relations 42 42
+conditions 43 43
+sequences 41 41

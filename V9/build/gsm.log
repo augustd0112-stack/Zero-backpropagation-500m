@@ -1,0 +1,18 @@
+v9 AMD Radeon AI PRO R9700 499960863 196340717 activation bytes 15.38 load seconds
+v9 gsm 100 / 1319 15.5
+v9 gsm 200 / 1319 36.7
+v9 gsm 300 / 1319 49.7
+v9 gsm 400 / 1319 61.9
+v9 gsm 500 / 1319 73.4
+v9 gsm 600 / 1319 86.0
+v9 gsm 700 / 1319 97.1
+v9 gsm 800 / 1319 113.0
+v9 gsm 900 / 1319 125.2
+v9 gsm 1000 / 1319 136.5
+v9 gsm 1100 / 1319 147.8
+v9 gsm 1200 / 1319 159.2
+v9 gsm 1300 / 1319 175.4
+v9 gsm {'n': 1319, 'correct': 185, 'exact': 185, 'model_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'parameters': 499960863, 'activation_bytes': 196340717, 'seconds': 179.69495209999968, 'load_seconds': 15.379334700000072, 'turns': 1319, 'median_ms': 116.29699999957666, 'p95_ms': 276.9314199998007, 'board': 'AMD Radeon AI PRO R9700', 'graph_calls': 0, 'peak_bytes': 5128667136, 'errors': 0, 'affinity': [0, 2]}
+v9 easy 100 / 200 13.1
+v9 easy 200 / 200 23.1
+v9 easy {'n': 200, 'correct': 58, 'exact': 58, 'model_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'parameters': 499960863, 'activation_bytes': 196340717, 'seconds': 23.13865309999983, 'load_seconds': 15.379334700000072, 'turns': 223, 'median_ms': 99.56070000043837, 'p95_ms': 184.31692999974982, 'board': 'AMD Radeon AI PRO R9700', 'graph_calls': 9, 'peak_bytes': 5128667136, 'errors': 0, 'affinity': [0, 2]}

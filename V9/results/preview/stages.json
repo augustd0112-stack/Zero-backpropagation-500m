@@ -1,0 +1,24 @@
+{
+  "board": "AMD Radeon AI PRO R9700",
+  "gpu_resident": true,
+  "stages": [
+    {
+      "stage": "read",
+      "depth": 448,
+      "arena_bytes": 196338590,
+      "trials": 3,
+      "mismatches": 0,
+      "gpu_ms": 5.528,
+      "cpu_ms": 1.615
+    },
+    {
+      "stage": "final_bypass",
+      "depth": 11595,
+      "arena_bytes": 196338590,
+      "trials": 3,
+      "mismatches": 0,
+      "gpu_ms": 149.783,
+      "cpu_ms": 17.631
+    }
+  ]
+}

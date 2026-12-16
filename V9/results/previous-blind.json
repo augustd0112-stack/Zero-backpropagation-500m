@@ -1,0 +1,1447 @@
+{
+  "summary": {
+    "n": 140,
+    "correct": 30,
+    "exact": 22,
+    "model_sha256": "43a92535a56c8c32b5418291d2c7a3f6b193de498b7136467c04210fa2791ab8",
+    "parameters": 499960172,
+    "activation_bytes": 222926320,
+    "seconds": 11.054751000000124,
+    "load_seconds": 8.9371514999998,
+    "turns": 182,
+    "median_ms": 58.111049999979514,
+    "p95_ms": 112.9205199998523,
+    "board": "AMD Radeon AI PRO R9700",
+    "graph_calls": 12,
+    "peak_bytes": 5124763648,
+    "errors": 0,
+    "affinity": [
+      0,
+      2
+    ]
+  },
+  "categories": {
+    "language": {
+      "n": 24,
+      "correct": 5,
+      "exact": 2
+    },
+    "logic": {
+      "n": 24,
+      "correct": 8,
+      "exact": 8
+    },
+    "math": {
+      "n": 68,
+      "correct": 8,
+      "exact": 8
+    },
+    "memory": {
+      "n": 24,
+      "correct": 9,
+      "exact": 4
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "57"
+    },
+    {
+      "index": 1,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "2"
+    },
+    {
+      "index": 2,
+      "category": "math",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "8"
+    },
+    {
+      "index": 3,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "51"
+    },
+    {
+      "index": 4,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "6"
+    },
+    {
+      "index": 5,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "17"
+    },
+    {
+      "index": 6,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about 53 many pages chapter yet. What would you like me to know about it?"
+    },
+    {
+      "index": 7,
+      "category": "math",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "70"
+    },
+    {
+      "index": 8,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "450"
+    },
+    {
+      "index": 9,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "20"
+    },
+    {
+      "index": 10,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "436"
+    },
+    {
+      "index": 11,
+      "category": "math",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "17"
+    },
+    {
+      "index": 12,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "5965"
+    },
+    {
+      "index": 13,
+      "category": "math",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "105"
+    },
+    {
+      "index": 14,
+      "category": "math",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "5"
+    },
+    {
+      "index": 15,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "49"
+    },
+    {
+      "index": 16,
+      "category": "math",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "18"
+    },
+    {
+      "index": 17,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "250"
+    },
+    {
+      "index": 18,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "0"
+    },
+    {
+      "index": 19,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "93"
+    },
+    {
+      "index": 20,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "144"
+    },
+    {
+      "index": 21,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "159"
+    },
+    {
+      "index": 22,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "70"
+    },
+    {
+      "index": 23,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "110"
+    },
+    {
+      "index": 24,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "24"
+    },
+    {
+      "index": 25,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "659"
+    },
+    {
+      "index": 26,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "84"
+    },
+    {
+      "index": 27,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "3570"
+    },
+    {
+      "index": 28,
+      "category": "math",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "54"
+    },
+    {
+      "index": 29,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "4"
+    },
+    {
+      "index": 30,
+      "category": "math",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "156"
+    },
+    {
+      "index": 31,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "13"
+    },
+    {
+      "index": 32,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "209"
+    },
+    {
+      "index": 33,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 6,
+      "reply": "1.5"
+    },
+    {
+      "index": 34,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What do you like most about baking?"
+    },
+    {
+      "index": 35,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "18"
+    },
+    {
+      "index": 36,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "169"
+    },
+    {
+      "index": 37,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "384"
+    },
+    {
+      "index": 38,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "650"
+    },
+    {
+      "index": 39,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about sports is that the player who creates space can be far from the one who scores. Which interests you more, the individual skills or the teamwork?"
+    },
+    {
+      "index": 40,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 41,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "57"
+    },
+    {
+      "index": 42,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "93"
+    },
+    {
+      "index": 43,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "24"
+    },
+    {
+      "index": 44,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "48"
+    },
+    {
+      "index": 45,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 46,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Coat"
+    },
+    {
+      "index": 47,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about speed kilometers per hour yet. What would you like me to know about it?"
+    },
+    {
+      "index": 48,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "199"
+    },
+    {
+      "index": 49,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "598"
+    },
+    {
+      "index": 50,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "107"
+    },
+    {
+      "index": 51,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about studying is that recognizing an answer on a page can feel different from recalling it without help. Which interests you more, understanding the idea or remembering it later?"
+    },
+    {
+      "index": 52,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "10"
+    },
+    {
+      "index": 53,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "37"
+    },
+    {
+      "index": 54,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "142"
+    },
+    {
+      "index": 55,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 56,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "9"
+    },
+    {
+      "index": 57,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "11"
+    },
+    {
+      "index": 58,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "4"
+    },
+    {
+      "index": 59,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "5972"
+    },
+    {
+      "index": 60,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 61,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "126"
+    },
+    {
+      "index": 62,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 63,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "6"
+    },
+    {
+      "index": 64,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 19,
+      "reply": "100663296"
+    },
+    {
+      "index": 65,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "5060"
+    },
+    {
+      "index": 66,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "117"
+    },
+    {
+      "index": 67,
+      "category": "math",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "57"
+    },
+    {
+      "index": 68,
+      "category": "logic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Yes"
+    },
+    {
+      "index": 69,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 70,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 71,
+      "category": "logic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 72,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 73,
+      "category": "logic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 74,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 75,
+      "category": "logic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 76,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 77,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 78,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between own and map, which fits your priorities better, the shape of the land or where people choose to live?"
+    },
+    {
+      "index": 79,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I can see why you feel that way. The part about the sign stands out."
+    },
+    {
+      "index": 80,
+      "category": "logic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Yes"
+    },
+    {
+      "index": 81,
+      "category": "logic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "No"
+    },
+    {
+      "index": 82,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "No"
+    },
+    {
+      "index": 83,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 84,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 85,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about curiosity is that a familiar object can become a puzzle when you ask why it has that shape. Which interests you more, finding an answer or seeing what the answer makes you wonder next?"
+    },
+    {
+      "index": 86,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 87,
+      "category": "logic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 88,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 89,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 90,
+      "category": "logic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 91,
+      "category": "logic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 92,
+      "category": "language",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tooth"
+    },
+    {
+      "index": 93,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about form gentle ending er yet. What would you like me to know about it?"
+    },
+    {
+      "index": 94,
+      "category": "language",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Broken"
+    },
+    {
+      "index": 95,
+      "category": "language",
+      "ok": true,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between abundant and rare, what would make one a better fit for you?"
+    },
+    {
+      "index": 96,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "How do you feel about the result?"
+    },
+    {
+      "index": 97,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the contraction."
+    },
+    {
+      "index": 98,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about hope is that a small sign of change can give a distant possibility a concrete shape. Which interests you more, imagining a better possibility or seeing a small sign of progress?"
+    },
+    {
+      "index": 99,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "The object and the noun"
+    },
+    {
+      "index": 100,
+      "category": "language",
+      "ok": true,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between was and were, what would make one a better fit for you?"
+    },
+    {
+      "index": 101,
+      "category": "language",
+      "ok": true,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about frog jumped across path yet. What would you like me to know about it?"
+    },
+    {
+      "index": 102,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Hey, can we talk about the dictionary among tract? Let me know when you have a minute."
+    },
+    {
+      "index": 103,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about orchestral music is that a single triangle can stand out above a whole group of strings. Which interests you more, a single instrument standing out or the sound of the whole group?"
+    },
+    {
+      "index": 104,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about the ocean is that a wave can travel a long distance while a floating object mostly bobs in place. Which interests you more, the creatures near the surface or the mysteries of the depths?"
+    },
+    {
+      "index": 105,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about remove suffix ness remains yet. What would you like me to know about it?"
+    },
+    {
+      "index": 106,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the words."
+    },
+    {
+      "index": 107,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about letter end string results yet. What would you like me to know about it?"
+    },
+    {
+      "index": 108,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the remaining letters."
+    },
+    {
+      "index": 109,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "4"
+    },
+    {
+      "index": 110,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Error"
+    },
+    {
+      "index": 111,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Hey, can we talk about the final two letters? Let me know when you have a minute."
+    },
+    {
+      "index": 112,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What was the water like?"
+    },
+    {
+      "index": 113,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What are you growing?"
+    },
+    {
+      "index": 114,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Hey, can we talk about the past tense? Let me know when you have a minute."
+    },
+    {
+      "index": 115,
+      "category": "language",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the new verb."
+    },
+    {
+      "index": 116,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about a shared goal? One way to explore it is to design a team of three for a creative project."
+    },
+    {
+      "index": 117,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about the sheer distances? One way to explore it is to invent a constellation and give it a story."
+    },
+    {
+      "index": 118,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about the speed? One way to explore it is to draw a skating routine as one continuous line."
+    },
+    {
+      "index": 119,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the color."
+    },
+    {
+      "index": 120,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "A detail about sculpture is that a hole in a sculpture can frame a moving piece of the landscape. What matters more to you, the silhouette or the feel of the surface?"
+    },
+    {
+      "index": 121,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One way to explore orchestral music: follow one instrument through a piece of music. Would you try that?"
+    },
+    {
+      "index": 122,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about the chord changes? One possibility is that a different strumming pattern can lead to a new mood for familiar chords."
+    },
+    {
+      "index": 123,
+      "category": "memory",
+      "ok": true,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Where does booked come in with workshop booked april?"
+    },
+    {
+      "index": 124,
+      "category": "memory",
+      "ok": true,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I see. What happened next with lime third holds kiwi?"
+    },
+    {
+      "index": 125,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about travel is that a local bakery can reveal what a neighborhood is like early in the morning. Which would you pick, the places you visit or the people you meet?"
+    },
+    {
+      "index": 126,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm still getting a sense of points Rico scored 21. Could you give me an example?"
+    },
+    {
+      "index": 127,
+      "category": "memory",
+      "ok": true,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "You said: \u201cthe extendable ladder is in the basement\u201d."
+    },
+    {
+      "index": 128,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "A detail about drawing is that the gap between two fingers is a shape you can draw too. What matters more to you, the shapes or the character of the lines?"
+    },
+    {
+      "index": 129,
+      "category": "memory",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Feet"
+    },
+    {
+      "index": 130,
+      "category": "memory",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tokyo"
+    },
+    {
+      "index": 131,
+      "category": "memory",
+      "ok": true,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Where does only come in with gate east fountain?"
+    },
+    {
+      "index": 132,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "4"
+    },
+    {
+      "index": 133,
+      "category": "memory",
+      "ok": true,
+      "exact": true,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Silver"
+    },
+    {
+      "index": 134,
+      "category": "memory",
+      "ok": true,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I see. What happened next with fern tulip cedar moss?"
+    },
+    {
+      "index": 135,
+      "category": "memory",
+      "ok": true,
+      "exact": true,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Winter"
+    },
+    {
+      "index": 136,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Where does Bea come in with compass Bea passed Sol?"
+    },
+    {
+      "index": 137,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 3,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "1"
+    },
+    {
+      "index": 138,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about the way something looks? It might be worth trying to redesign a poster around its most important word."
+    },
+    {
+      "index": 139,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 4,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about the information your senses provide? It might be worth trying to describe a familiar object without saying what it does."
+    }
+  ]
+}

@@ -1,0 +1,2077 @@
+{
+  "summary": {
+    "n": 200,
+    "correct": 58,
+    "exact": 58,
+    "model_sha256": "9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7",
+    "parameters": 499960863,
+    "activation_bytes": 196340717,
+    "seconds": 23.13865309999983,
+    "load_seconds": 15.379334700000072,
+    "turns": 223,
+    "median_ms": 99.56070000043837,
+    "p95_ms": 184.31692999974982,
+    "board": "AMD Radeon AI PRO R9700",
+    "graph_calls": 9,
+    "peak_bytes": 5128667136,
+    "errors": 0,
+    "affinity": [
+      0,
+      2
+    ]
+  },
+  "categories": {
+    "arithmetic": {
+      "n": 20,
+      "correct": 9,
+      "exact": 9
+    },
+    "calendar and time": {
+      "n": 20,
+      "correct": 13,
+      "exact": 13
+    },
+    "comparisons": {
+      "n": 20,
+      "correct": 7,
+      "exact": 7
+    },
+    "family": {
+      "n": 20,
+      "correct": 0,
+      "exact": 0
+    },
+    "memory": {
+      "n": 20,
+      "correct": 2,
+      "exact": 2
+    },
+    "ordered collections": {
+      "n": 20,
+      "correct": 2,
+      "exact": 2
+    },
+    "spatial": {
+      "n": 20,
+      "correct": 5,
+      "exact": 5
+    },
+    "syllogism": {
+      "n": 20,
+      "correct": 1,
+      "exact": 1
+    },
+    "vocabulary and grammar": {
+      "n": 20,
+      "correct": 3,
+      "exact": 3
+    },
+    "word problems": {
+      "n": 20,
+      "correct": 16,
+      "exact": 16
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "23"
+    },
+    {
+      "index": 1,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "37"
+    },
+    {
+      "index": 2,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "13"
+    },
+    {
+      "index": 3,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "8"
+    },
+    {
+      "index": 4,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "23"
+    },
+    {
+      "index": 5,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "49"
+    },
+    {
+      "index": 6,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "56"
+    },
+    {
+      "index": 7,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "45"
+    },
+    {
+      "index": 8,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 9,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about whole number after 99 yet. What would you like me to know about it?"
+    },
+    {
+      "index": 10,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about sum 6 4 3 yet. What would you like me to know about it?"
+    },
+    {
+      "index": 11,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "27"
+    },
+    {
+      "index": 12,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "16"
+    },
+    {
+      "index": 13,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the answer."
+    },
+    {
+      "index": 14,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "17"
+    },
+    {
+      "index": 15,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "You mentioned 6 take away 2. What would you like me to know about it?"
+    },
+    {
+      "index": 16,
+      "category": "arithmetic",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "33"
+    },
+    {
+      "index": 17,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "0"
+    },
+    {
+      "index": 18,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "57"
+    },
+    {
+      "index": 19,
+      "category": "arithmetic",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about 9 squared yet. What would you like me to know about it?"
+    },
+    {
+      "index": 20,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "13"
+    },
+    {
+      "index": 21,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "21"
+    },
+    {
+      "index": 22,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "25"
+    },
+    {
+      "index": 23,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "4"
+    },
+    {
+      "index": 24,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "11"
+    },
+    {
+      "index": 25,
+      "category": "word problems",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "29"
+    },
+    {
+      "index": 26,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "27"
+    },
+    {
+      "index": 27,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "8"
+    },
+    {
+      "index": 28,
+      "category": "word problems",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "56"
+    },
+    {
+      "index": 29,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "30"
+    },
+    {
+      "index": 30,
+      "category": "word problems",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "5"
+    },
+    {
+      "index": 31,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "19"
+    },
+    {
+      "index": 32,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "30"
+    },
+    {
+      "index": 33,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "13"
+    },
+    {
+      "index": 34,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "6"
+    },
+    {
+      "index": 35,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 4,
+      "reply": "26"
+    },
+    {
+      "index": 36,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "18"
+    },
+    {
+      "index": 37,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "26"
+    },
+    {
+      "index": 38,
+      "category": "word problems",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "24"
+    },
+    {
+      "index": 39,
+      "category": "word problems",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "2"
+    },
+    {
+      "index": 40,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tuesday"
+    },
+    {
+      "index": 41,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Friday"
+    },
+    {
+      "index": 42,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tuesday"
+    },
+    {
+      "index": 43,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Wednesday"
+    },
+    {
+      "index": 44,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "August"
+    },
+    {
+      "index": 45,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "November"
+    },
+    {
+      "index": 46,
+      "category": "calendar and time",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the year."
+    },
+    {
+      "index": 47,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "June"
+    },
+    {
+      "index": 48,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "21"
+    },
+    {
+      "index": 49,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "24"
+    },
+    {
+      "index": 50,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 5,
+      "reply": "30"
+    },
+    {
+      "index": 51,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "180"
+    },
+    {
+      "index": 52,
+      "category": "calendar and time",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "35 minutes"
+    },
+    {
+      "index": 53,
+      "category": "calendar and time",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "15 minutes"
+    },
+    {
+      "index": 54,
+      "category": "calendar and time",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "5 hours"
+    },
+    {
+      "index": 55,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "11:25"
+    },
+    {
+      "index": 56,
+      "category": "calendar and time",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the afternoon."
+    },
+    {
+      "index": 57,
+      "category": "calendar and time",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "10:45 am"
+    },
+    {
+      "index": 58,
+      "category": "calendar and time",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about 7 number week later yet. What would you like me to know about it?"
+    },
+    {
+      "index": 59,
+      "category": "calendar and time",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Thursday"
+    },
+    {
+      "index": 60,
+      "category": "spatial",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "South"
+    },
+    {
+      "index": 61,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about quarter turn direction face yet. What would you like me to know about it?"
+    },
+    {
+      "index": 62,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about face east direction left yet. What would you like me to know about it?"
+    },
+    {
+      "index": 63,
+      "category": "spatial",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "West"
+    },
+    {
+      "index": 64,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "10"
+    },
+    {
+      "index": 65,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between below and cloud, which fits your priorities better, the changing sky or the patterns across a whole week?"
+    },
+    {
+      "index": 66,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Yes"
+    },
+    {
+      "index": 67,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between outside and backpack, I'd compare what you gain and what you give up. What matters most to you?"
+    },
+    {
+      "index": 68,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "3"
+    },
+    {
+      "index": 69,
+      "category": "spatial",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "South"
+    },
+    {
+      "index": 70,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I can see why you feel that way. The part about the dot stands out."
+    },
+    {
+      "index": 71,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about 5 floor number reach yet. What would you like me to know about it?"
+    },
+    {
+      "index": 72,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "No"
+    },
+    {
+      "index": 73,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between front and behind, I'd compare what you gain and what you give up. What matters most to you?"
+    },
+    {
+      "index": 74,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about compass direction left north yet. What would you like me to know about it?"
+    },
+    {
+      "index": 75,
+      "category": "spatial",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "East"
+    },
+    {
+      "index": 76,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "No"
+    },
+    {
+      "index": 77,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between outside and house, which fits your priorities better, the way they play or the way they notice their surroundings?"
+    },
+    {
+      "index": 78,
+      "category": "spatial",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about turns left direction face yet. What would you like me to know about it?"
+    },
+    {
+      "index": 79,
+      "category": "spatial",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "8"
+    },
+    {
+      "index": 80,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 81,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 82,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 83,
+      "category": "syllogism",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "Yes"
+    },
+    {
+      "index": 84,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between garden and reply, which fits your priorities better, the colors or the way things change over time?"
+    },
+    {
+      "index": 85,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 86,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 87,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 88,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between box and polished, I'd compare what you gain and what you give up. What matters most to you?"
+    },
+    {
+      "index": 89,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between member and absent, which fits your priorities better, the sound of the voice or the feeling behind the words?"
+    },
+    {
+      "index": 90,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 91,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 92,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 93,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 94,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 95,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between van and enter, which fits your priorities better, the shape of the design or how the interior feels?"
+    },
+    {
+      "index": 96,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between Kim and perform, I'd compare what you gain and what you give up. What matters most to you?"
+    },
+    {
+      "index": 97,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between ray and museum, which fits your priorities better, the objects on display or the stories of the people behind them?"
+    },
+    {
+      "index": 98,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 99,
+      "category": "syllogism",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 100,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between son and brother, which fits your priorities better, shared memories or the ways people become different?"
+    },
+    {
+      "index": 101,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between father and uncle, which fits your priorities better, the everyday routines or the stories people pass down?"
+    },
+    {
+      "index": 102,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between mother and grandmother, which fits your priorities better, the everyday routines or the stories people pass down?"
+    },
+    {
+      "index": 103,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between son and daughter, which fits your priorities better, the everyday routines or the stories people pass down?"
+    },
+    {
+      "index": 104,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+    },
+    {
+      "index": 105,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between cousin and nephew, which fits your priorities better, shared memories or the ways people become different?"
+    },
+    {
+      "index": 106,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between mother and sister, which fits your priorities better, shared memories or the ways people become different?"
+    },
+    {
+      "index": 107,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between aunt and grandma, which fits your priorities better, the everyday routines or the stories people pass down?"
+    },
+    {
+      "index": 108,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+    },
+    {
+      "index": 109,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between father and grandfather, which fits your priorities better, the everyday routines or the stories people pass down?"
+    },
+    {
+      "index": 110,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I don't have your friend yet. What should I remember about cousin?"
+    },
+    {
+      "index": 111,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+    },
+    {
+      "index": 112,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between daughter and granddaughter, I'd compare what you gain and what you give up. What matters most to you?"
+    },
+    {
+      "index": 113,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between nephew and uncle, which fits your priorities better, shared memories or the ways people become different?"
+    },
+    {
+      "index": 114,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about relationships is that remembering a small preference can show someone that you were listening. Which interests you more, the little signs of care or the things people can talk about openly?"
+    },
+    {
+      "index": 115,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about growing up together is that one person can remember the journey while another remembers the destination. Which interests you more, shared memories or the ways people become different?"
+    },
+    {
+      "index": 116,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between grandson and son, I'd compare what you gain and what you give up. What matters most to you?"
+    },
+    {
+      "index": 117,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about Tim husband Lila Tim yet. What would you like me to know about it?"
+    },
+    {
+      "index": 118,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about relationships is that remembering a small preference can show someone that you were listening. Which interests you more, the little signs of care or the things people can talk about openly?"
+    },
+    {
+      "index": 119,
+      "category": "family",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between parents and siblings, what would make one a better fit for you?"
+    },
+    {
+      "index": 120,
+      "category": "comparisons",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Dale"
+    },
+    {
+      "index": 121,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about stickers Colin 9 fewer yet. What would you like me to know about it?"
+    },
+    {
+      "index": 122,
+      "category": "comparisons",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Bus"
+    },
+    {
+      "index": 123,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "19"
+    },
+    {
+      "index": 124,
+      "category": "comparisons",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Red"
+    },
+    {
+      "index": 125,
+      "category": "comparisons",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Iris"
+    },
+    {
+      "index": 126,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 127,
+      "category": "comparisons",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "17"
+    },
+    {
+      "index": 128,
+      "category": "comparisons",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Pear"
+    },
+    {
+      "index": 129,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about Ben came Sid arrived yet. What would you like me to know about it?"
+    },
+    {
+      "index": 130,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 3,
+      "reply": "16"
+    },
+    {
+      "index": 131,
+      "category": "comparisons",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Cat"
+    },
+    {
+      "index": 132,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "No"
+    },
+    {
+      "index": 133,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between 18 and 81, I'd compare what you gain and what you give up. What matters most to you?"
+    },
+    {
+      "index": 134,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about 4 miles ran farthest yet. What would you like me to know about it?"
+    },
+    {
+      "index": 135,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about the changing seasons is that two trees beside each other can open their leaves on different days. Which interests you more, the shifts in daylight or the changes in plants and animals?"
+    },
+    {
+      "index": 136,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Path"
+    },
+    {
+      "index": 137,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 8,
+      "reply": "11"
+    },
+    {
+      "index": 138,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+    },
+    {
+      "index": 139,
+      "category": "comparisons",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Unknown"
+    },
+    {
+      "index": 140,
+      "category": "ordered collections",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Green"
+    },
+    {
+      "index": 141,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about birds is that a bird can repeat a recognizable phrase with tiny variations each time. Which interests you more, the songs or the different ways they fly?"
+    },
+    {
+      "index": 142,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Comes"
+    },
+    {
+      "index": 143,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about data structures is that the last item added to a stack is the first one available. Which interests you more, fast lookup or easy changes?"
+    },
+    {
+      "index": 144,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about geography is that a mountain range can guide the paths of rivers on both sides. Which interests you more, the shape of the land or where people choose to live?"
+    },
+    {
+      "index": 145,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Blue"
+    },
+    {
+      "index": 146,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about order front leads line yet. What would you like me to know about it?"
+    },
+    {
+      "index": 147,
+      "category": "ordered collections",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Apple"
+    },
+    {
+      "index": 148,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I can see why you feel that way. Hearing a crowd react can change how a performance feels."
+    },
+    {
+      "index": 149,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about cotton scarf order scarf yet. What would you like me to know about it?"
+    },
+    {
+      "index": 150,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about winter is that a low winter sun can stretch short objects into long shadows. Which interests you more, the quiet mornings or the patterns in snow and ice?"
+    },
+    {
+      "index": 151,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I can see why you feel that way. Sometimes a small detail is what stays with you."
+    },
+    {
+      "index": 152,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about earned gold earned silver yet. What would you like me to know about it?"
+    },
+    {
+      "index": 153,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about give number starting 1 yet. What would you like me to know about it?"
+    },
+    {
+      "index": 154,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about color is that two different shades of blue can suggest two different times of day. Which interests you more, bold contrasts or subtle changes in shade?"
+    },
+    {
+      "index": 155,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "Red"
+    },
+    {
+      "index": 156,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about july order month list yet. What would you like me to know about it?"
+    },
+    {
+      "index": 157,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 2,
+      "reply": "48"
+    },
+    {
+      "index": 158,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about bell instrument hear bell yet. What would you like me to know about it?"
+    },
+    {
+      "index": 159,
+      "category": "ordered collections",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "White"
+    },
+    {
+      "index": 160,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Named Toby"
+    },
+    {
+      "index": 161,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "A detail about color is that two different shades of blue can suggest two different times of day. What matters more to you, bold contrasts or subtle changes in shade?"
+    },
+    {
+      "index": 162,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "A detail about chess is that two moves can reach the same position in a different order. What matters more to you, setting up a long plan or spotting a tactical chance?"
+    },
+    {
+      "index": 163,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "A detail about school is that a classroom window can supply questions for both a science lesson and an art lesson."
+    },
+    {
+      "index": 164,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Eva lives in rome."
+    },
+    {
+      "index": 165,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "A detail about food is that two people at the same table can remember entirely different parts of a meal. What matters more to you, the taste or the memories that come with it?"
+    },
+    {
+      "index": 166,
+      "category": "memory",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "10"
+    },
+    {
+      "index": 167,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "You told me: \u201cI'm going camping in june\u201d."
+    },
+    {
+      "index": 168,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about the chord changes? One way to explore it is to play the same two chords at two different speeds."
+    },
+    {
+      "index": 169,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about word yet. What makes it interesting to you?"
+    },
+    {
+      "index": 170,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about a room of your own is that the direction a chair faces can change which part of a room feels central. Which would you pick, the atmosphere or the way the space works?"
+    },
+    {
+      "index": 171,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "Named robin"
+    },
+    {
+      "index": 172,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Your goal was to a white bike."
+    },
+    {
+      "index": 173,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "So there's a connection between seat number 27 and number. How does that work?"
+    },
+    {
+      "index": 174,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about a familiar routine? One way to explore it is to design a breakfast menu for a rainy morning."
+    },
+    {
+      "index": 175,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "You like mars."
+    },
+    {
+      "index": 176,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "What about the canopy overhead? One way to explore it is to sketch the different layers of a forest."
+    },
+    {
+      "index": 177,
+      "category": "memory",
+      "ok": true,
+      "exact": true,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 1,
+      "reply": "10"
+    },
+    {
+      "index": 178,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I can't place sport yet. What would you like me to know about it?"
+    },
+    {
+      "index": 179,
+      "category": "memory",
+      "ok": false,
+      "exact": false,
+      "depth": 2,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about fruit is that the outside of a fruit gives only a hint of the pattern inside. Which would you pick, the sweetness or the fresh sharp flavors?"
+    },
+    {
+      "index": 180,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between cold and warm, what would make one a better fit for you?"
+    },
+    {
+      "index": 181,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about dogs is that a short walk can include dozens of stops of great interest to a dog. Which interests you more, the way they play or the way they notice their surroundings?"
+    },
+    {
+      "index": 182,
+      "category": "vocabulary and grammar",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Ran"
+    },
+    {
+      "index": 183,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "One thing about boats is that a floating dock can rise with the water while staying beside the same shore. Which interests you more, the shape of the hull or how the deck is arranged?"
+    },
+    {
+      "index": 184,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the blank."
+    },
+    {
+      "index": 185,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between slow and fast, what would make one a better fit for you?"
+    },
+    {
+      "index": 186,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "How do you feel about the result?"
+    },
+    {
+      "index": 187,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Tell me a little more about the plural noun."
+    },
+    {
+      "index": 188,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between loud and quiet, what would make one a better fit for you?"
+    },
+    {
+      "index": 189,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Go on. How did that come up?"
+    },
+    {
+      "index": 190,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "How do you feel about the result?"
+    },
+    {
+      "index": 191,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I'm not sure about verb frogs jump yet. What would you like me to know about it?"
+    },
+    {
+      "index": 192,
+      "category": "vocabulary and grammar",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Smaller"
+    },
+    {
+      "index": 193,
+      "category": "vocabulary and grammar",
+      "ok": true,
+      "exact": true,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Child"
+    },
+    {
+      "index": 194,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Between right and write, what would make one a better fit for you?"
+    },
+    {
+      "index": 195,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I am sorry it has been so rough. Do you want to tell me what happened?"
+    },
+    {
+      "index": 196,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "B o x"
+    },
+    {
+      "index": 197,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I don't have your friend yet. What should I remember about coat?"
+    },
+    {
+      "index": 198,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "Hey, can we talk about the turtle walks slowly? Let me know when you have a minute."
+    },
+    {
+      "index": 199,
+      "category": "vocabulary and grammar",
+      "ok": false,
+      "exact": false,
+      "depth": 1,
+      "errors": 0,
+      "readout_lines": 0,
+      "reply": "I don't have your kitten yet. What should I remember about kitten?"
+    }
+  ]
+}

@@ -1,0 +1,770 @@
+{
+  "gsm": {
+    "n": 1319,
+    "prior": 188,
+    "now": 185,
+    "gains": 6,
+    "losses": 9,
+    "change": -0.22744503411675512,
+    "strict_prior": 188,
+    "strict_now": 185,
+    "categories": {
+      "GSM8K": {
+        "n": 1319,
+        "prior": 188,
+        "now": 185,
+        "gains": 6,
+        "losses": 9,
+        "change": -0.22744503411675512,
+        "strict_prior": 188,
+        "strict_now": 185
+      }
+    },
+    "coverage": {
+      "keys_found": 273,
+      "correct_outside": 5,
+      "missed_with_candidate": 93,
+      "missed_without_candidate": 1041,
+      "outputs_numeric": 1051,
+      "families": {
+        "affine7": {
+          "eligible": 3,
+          "included_reference": 3,
+          "selected": 1,
+          "correct_on_selected": 1
+        },
+        "batches9": {
+          "eligible": 25,
+          "included_reference": 3,
+          "selected": 12,
+          "correct_on_selected": 1
+        },
+        "chart7": {
+          "eligible": 327,
+          "included_reference": 53,
+          "selected": 43,
+          "correct_on_selected": 4
+        },
+        "finance7": {
+          "eligible": 27,
+          "included_reference": 12,
+          "selected": 9,
+          "correct_on_selected": 4
+        },
+        "focus8": {
+          "eligible": 9,
+          "included_reference": 2,
+          "selected": 1,
+          "correct_on_selected": 0
+        },
+        "legacy": {
+          "eligible": 754,
+          "included_reference": 213,
+          "selected": 388,
+          "correct_on_selected": 83
+        },
+        "proportion9": {
+          "eligible": 10,
+          "included_reference": 7,
+          "selected": 8,
+          "correct_on_selected": 6
+        },
+        "rational7": {
+          "eligible": 82,
+          "included_reference": 26,
+          "selected": 36,
+          "correct_on_selected": 5
+        },
+        "scope7": {
+          "eligible": 5,
+          "included_reference": 4,
+          "selected": 2,
+          "correct_on_selected": 1
+        },
+        "story9": {
+          "eligible": 49,
+          "included_reference": 14,
+          "selected": 39,
+          "correct_on_selected": 10
+        },
+        "timeline7": {
+          "eligible": 26,
+          "included_reference": 12,
+          "selected": 10,
+          "correct_on_selected": 4
+        },
+        "xcomparative": {
+          "eligible": 21,
+          "included_reference": 16,
+          "selected": 21,
+          "correct_on_selected": 16
+        },
+        "xevents": {
+          "eligible": 165,
+          "included_reference": 26,
+          "selected": 106,
+          "correct_on_selected": 12
+        },
+        "xratio": {
+          "eligible": 56,
+          "included_reference": 24,
+          "selected": 36,
+          "correct_on_selected": 14
+        },
+        "xsearch": {
+          "eligible": 291,
+          "included_reference": 40,
+          "selected": 104,
+          "correct_on_selected": 8
+        },
+        "xunits": {
+          "eligible": 41,
+          "included_reference": 12,
+          "selected": 40,
+          "correct_on_selected": 12
+        }
+      }
+    }
+  },
+  "svamp": {
+    "n": 1000,
+    "prior": 332,
+    "now": 352,
+    "gains": 31,
+    "losses": 11,
+    "change": 2.0,
+    "strict_prior": 332,
+    "strict_now": 352,
+    "categories": {
+      "Addition": {
+        "n": 195,
+        "prior": 66,
+        "now": 72,
+        "gains": 9,
+        "losses": 3,
+        "change": 3.076923076923077,
+        "strict_prior": 66,
+        "strict_now": 72
+      },
+      "Common-Division": {
+        "n": 165,
+        "prior": 77,
+        "now": 74,
+        "gains": 0,
+        "losses": 3,
+        "change": -1.8181818181818181,
+        "strict_prior": 77,
+        "strict_now": 74
+      },
+      "Common-Divison": {
+        "n": 1,
+        "prior": 0,
+        "now": 0,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 0,
+        "strict_now": 0
+      },
+      "Multiplication": {
+        "n": 108,
+        "prior": 30,
+        "now": 29,
+        "gains": 1,
+        "losses": 2,
+        "change": -0.9259259259259259,
+        "strict_prior": 30,
+        "strict_now": 29
+      },
+      "Subtraction": {
+        "n": 531,
+        "prior": 159,
+        "now": 177,
+        "gains": 21,
+        "losses": 3,
+        "change": 3.389830508474576,
+        "strict_prior": 159,
+        "strict_now": 177
+      }
+    },
+    "coverage": {
+      "keys_found": 495,
+      "correct_outside": 0,
+      "missed_with_candidate": 143,
+      "missed_without_candidate": 505,
+      "outputs_numeric": 983,
+      "families": {
+        "affine7": {
+          "eligible": 1,
+          "included_reference": 0,
+          "selected": 0,
+          "correct_on_selected": 0
+        },
+        "batches9": {
+          "eligible": 28,
+          "included_reference": 6,
+          "selected": 21,
+          "correct_on_selected": 6
+        },
+        "chart7": {
+          "eligible": 869,
+          "included_reference": 203,
+          "selected": 131,
+          "correct_on_selected": 38
+        },
+        "finance7": {
+          "eligible": 11,
+          "included_reference": 1,
+          "selected": 4,
+          "correct_on_selected": 0
+        },
+        "focus8": {
+          "eligible": 73,
+          "included_reference": 51,
+          "selected": 18,
+          "correct_on_selected": 16
+        },
+        "legacy": {
+          "eligible": 965,
+          "included_reference": 431,
+          "selected": 243,
+          "correct_on_selected": 92
+        },
+        "scope7": {
+          "eligible": 13,
+          "included_reference": 11,
+          "selected": 2,
+          "correct_on_selected": 1
+        },
+        "story9": {
+          "eligible": 152,
+          "included_reference": 100,
+          "selected": 110,
+          "correct_on_selected": 70
+        },
+        "timeline7": {
+          "eligible": 21,
+          "included_reference": 12,
+          "selected": 4,
+          "correct_on_selected": 3
+        },
+        "xcomparative": {
+          "eligible": 14,
+          "included_reference": 13,
+          "selected": 14,
+          "correct_on_selected": 13
+        },
+        "xevents": {
+          "eligible": 91,
+          "included_reference": 6,
+          "selected": 55,
+          "correct_on_selected": 1
+        },
+        "xsearch": {
+          "eligible": 471,
+          "included_reference": 50,
+          "selected": 212,
+          "correct_on_selected": 19
+        },
+        "xunits": {
+          "eligible": 177,
+          "included_reference": 98,
+          "selected": 172,
+          "correct_on_selected": 93
+        }
+      }
+    }
+  },
+  "easy": {
+    "n": 200,
+    "prior": 57,
+    "now": 58,
+    "gains": 1,
+    "losses": 0,
+    "change": 0.5,
+    "strict_prior": 57,
+    "strict_now": 58,
+    "categories": {
+      "arithmetic": {
+        "n": 20,
+        "prior": 9,
+        "now": 9,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 9,
+        "strict_now": 9
+      },
+      "calendar and time": {
+        "n": 20,
+        "prior": 13,
+        "now": 13,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 13,
+        "strict_now": 13
+      },
+      "comparisons": {
+        "n": 20,
+        "prior": 7,
+        "now": 7,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 7,
+        "strict_now": 7
+      },
+      "family": {
+        "n": 20,
+        "prior": 0,
+        "now": 0,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 0,
+        "strict_now": 0
+      },
+      "memory": {
+        "n": 20,
+        "prior": 2,
+        "now": 2,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 2,
+        "strict_now": 2
+      },
+      "ordered collections": {
+        "n": 20,
+        "prior": 2,
+        "now": 2,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 2,
+        "strict_now": 2
+      },
+      "spatial": {
+        "n": 20,
+        "prior": 5,
+        "now": 5,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 5,
+        "strict_now": 5
+      },
+      "syllogism": {
+        "n": 20,
+        "prior": 1,
+        "now": 1,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 1,
+        "strict_now": 1
+      },
+      "vocabulary and grammar": {
+        "n": 20,
+        "prior": 3,
+        "now": 3,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 3,
+        "strict_now": 3
+      },
+      "word problems": {
+        "n": 20,
+        "prior": 15,
+        "now": 16,
+        "gains": 1,
+        "losses": 0,
+        "change": 5.0,
+        "strict_prior": 15,
+        "strict_now": 16
+      }
+    }
+  },
+  "stress": {
+    "n": 160,
+    "prior": 160,
+    "now": 160,
+    "gains": 0,
+    "losses": 0,
+    "change": 0.0,
+    "strict_prior": 160,
+    "strict_now": 160,
+    "categories": {
+      "age": {
+        "n": 32,
+        "prior": 32,
+        "now": 32,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 32,
+        "strict_now": 32
+      },
+      "age_reworded": {
+        "n": 32,
+        "prior": 32,
+        "now": 32,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 32,
+        "strict_now": 32
+      },
+      "boolean": {
+        "n": 32,
+        "prior": 32,
+        "now": 32,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 32,
+        "strict_now": 32
+      },
+      "deduction": {
+        "n": 32,
+        "prior": 32,
+        "now": 32,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 32,
+        "strict_now": 32
+      },
+      "integer": {
+        "n": 32,
+        "prior": 32,
+        "now": 32,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 32,
+        "strict_now": 32
+      }
+    }
+  },
+  "reasoning": {
+    "n": 180,
+    "prior": 20,
+    "now": 18,
+    "gains": 0,
+    "losses": 2,
+    "change": -1.1111111111111112,
+    "strict_prior": 20,
+    "strict_now": 18,
+    "categories": {
+      "calendar": {
+        "n": 12,
+        "prior": 1,
+        "now": 1,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 1,
+        "strict_now": 1
+      },
+      "clock": {
+        "n": 12,
+        "prior": 1,
+        "now": 1,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 1,
+        "strict_now": 1
+      },
+      "comparison": {
+        "n": 12,
+        "prior": 1,
+        "now": 1,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 1,
+        "strict_now": 1
+      },
+      "conditions": {
+        "n": 12,
+        "prior": 0,
+        "now": 0,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 0,
+        "strict_now": 0
+      },
+      "correction": {
+        "n": 12,
+        "prior": 1,
+        "now": 1,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 1,
+        "strict_now": 1
+      },
+      "family": {
+        "n": 12,
+        "prior": 0,
+        "now": 0,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 0,
+        "strict_now": 0
+      },
+      "household": {
+        "n": 12,
+        "prior": 5,
+        "now": 4,
+        "gains": 0,
+        "losses": 1,
+        "change": -8.333333333333334,
+        "strict_prior": 5,
+        "strict_now": 4
+      },
+      "logic": {
+        "n": 12,
+        "prior": 0,
+        "now": 0,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 0,
+        "strict_now": 0
+      },
+      "money": {
+        "n": 12,
+        "prior": 2,
+        "now": 1,
+        "gains": 0,
+        "losses": 1,
+        "change": -8.333333333333334,
+        "strict_prior": 2,
+        "strict_now": 1
+      },
+      "ordering": {
+        "n": 12,
+        "prior": 1,
+        "now": 1,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 1,
+        "strict_now": 1
+      },
+      "practical": {
+        "n": 12,
+        "prior": 2,
+        "now": 2,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 2,
+        "strict_now": 2
+      },
+      "rates": {
+        "n": 12,
+        "prior": 4,
+        "now": 4,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 4,
+        "strict_now": 4
+      },
+      "reference": {
+        "n": 12,
+        "prior": 0,
+        "now": 0,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 0,
+        "strict_now": 0
+      },
+      "spatial": {
+        "n": 12,
+        "prior": 0,
+        "now": 0,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 0,
+        "strict_now": 0
+      },
+      "tracking": {
+        "n": 12,
+        "prior": 2,
+        "now": 2,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 2,
+        "strict_now": 2
+      }
+    }
+  },
+  "external": {
+    "n": 160,
+    "prior": 53,
+    "now": 53,
+    "gains": 3,
+    "losses": 3,
+    "change": 0.0,
+    "strict_prior": 41,
+    "strict_now": 41,
+    "categories": {
+      "language": {
+        "n": 40,
+        "prior": 12,
+        "now": 12,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 12,
+        "strict_now": 12
+      },
+      "logic": {
+        "n": 40,
+        "prior": 13,
+        "now": 13,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 13,
+        "strict_now": 13
+      },
+      "math": {
+        "n": 40,
+        "prior": 12,
+        "now": 12,
+        "gains": 3,
+        "losses": 3,
+        "change": 0.0,
+        "strict_prior": 12,
+        "strict_now": 12
+      },
+      "memory": {
+        "n": 40,
+        "prior": 16,
+        "now": 16,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 4,
+        "strict_now": 4
+      }
+    }
+  },
+  "fresh": {
+    "n": 120,
+    "prior": 49,
+    "now": 50,
+    "gains": 2,
+    "losses": 1,
+    "change": 0.8333333333333334,
+    "strict_prior": 40,
+    "strict_now": 41,
+    "categories": {
+      "language": {
+        "n": 20,
+        "prior": 7,
+        "now": 7,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 4,
+        "strict_now": 4
+      },
+      "logic": {
+        "n": 20,
+        "prior": 12,
+        "now": 12,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 12,
+        "strict_now": 12
+      },
+      "math": {
+        "n": 60,
+        "prior": 20,
+        "now": 21,
+        "gains": 2,
+        "losses": 1,
+        "change": 1.6666666666666667,
+        "strict_prior": 20,
+        "strict_now": 21
+      },
+      "memory": {
+        "n": 20,
+        "prior": 10,
+        "now": 10,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 4,
+        "strict_now": 4
+      }
+    }
+  },
+  "blind": {
+    "n": 140,
+    "prior": 30,
+    "now": 30,
+    "gains": 2,
+    "losses": 2,
+    "change": 0.0,
+    "strict_prior": 22,
+    "strict_now": 22,
+    "categories": {
+      "language": {
+        "n": 24,
+        "prior": 5,
+        "now": 5,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 2,
+        "strict_now": 2
+      },
+      "logic": {
+        "n": 24,
+        "prior": 8,
+        "now": 8,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 8,
+        "strict_now": 8
+      },
+      "math": {
+        "n": 68,
+        "prior": 8,
+        "now": 8,
+        "gains": 2,
+        "losses": 2,
+        "change": 0.0,
+        "strict_prior": 8,
+        "strict_now": 8
+      },
+      "memory": {
+        "n": 24,
+        "prior": 9,
+        "now": 9,
+        "gains": 0,
+        "losses": 0,
+        "change": 0.0,
+        "strict_prior": 4,
+        "strict_now": 4
+      }
+    }
+  }
+}

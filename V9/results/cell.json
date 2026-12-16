@@ -1,0 +1,22 @@
+{
+  "seed": 91717,
+  "frames": 8192,
+  "outputs_compared": 1622016,
+  "mismatches": 0,
+  "invalid_per_op": [
+    4410,
+    4201,
+    4175
+  ],
+  "separate": {
+    "coefficients": 34104,
+    "bytes": 20358,
+    "median_ms": 196.3991000002352
+  },
+  "shared": {
+    "coefficients": 10557,
+    "bytes": 6581,
+    "median_ms": 82.83879999999044
+  },
+  "gross_savings": 111612780
+}

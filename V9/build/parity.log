@@ -1,0 +1,27 @@
+dev-7 4 turns matched
+dev-12 11 turns matched
+dev-17 16 turns matched
+dev-progression 17 turns matched
+dev-long price list 18 turns matched
+dev-basket 19 turns matched
+dev-aggregate inverse 20 turns matched
+dev-deferred fraction 21 turns matched
+dev-inverse 22 turns matched
+dev-chained 23 turns matched
+dev-comparison 24 turns matched
+injected-511 26 turns matched
+injected-512 28 turns matched
+injected-1023 30 turns matched
+injected-1024 32 turns matched
+injected-4096 34 turns matched
+injected-8191 36 turns matched
+injected-8192 38 turns matched
+injected-11752 40 turns matched
+conservation 41 turns matched
+pricing 42 turns matched
+capacity 43 turns matched
+condition 44 turns matched
+reference 46 turns matched
+sequence 48 turns matched
+production 49 turns matched
+{'mode': 'v9', 'model': 'v9.npz', 'sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'reference': 'same archive with all guard addresses cleared', 'reference_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'board': 'AMD Radeon AI PRO R9700', 'driver': '3686.0 (PAL,LC)', 'guards': 800, 'active_counts': [0, 1, 2, 4, 6, 7, 9, 12, 17, 24, 27, 29, 30, 35, 89], 'matched': 49, 'common_slots': 11752, 'graph_calls': 6, 'attention_calls': 5, 'checks': ['reply', 'readout', 'output wires', 'recall bits', 'query IDs and mask', 'episode bits', 'guard activity', 'winning index', 'turn', 'word ID cursor', 'prior', 'context', 'all live scores', 'all shared history words', 'full packed CPU/GPU history and scores']}

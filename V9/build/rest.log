@@ -1,0 +1,22 @@
+v9 AMD Radeon AI PRO R9700 499960863 196340717 activation bytes 17.77 load seconds
+v9 blind 100 / 140 19.1
+v9 blind {'n': 140, 'correct': 30, 'exact': 22, 'model_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'parameters': 499960863, 'activation_bytes': 196340717, 'seconds': 25.346869799999695, 'load_seconds': 17.76524750000044, 'turns': 182, 'median_ms': 109.50704999959271, 'p95_ms': 305.57073000013577, 'board': 'AMD Radeon AI PRO R9700', 'graph_calls': 12, 'peak_bytes': 5123919872, 'errors': 0, 'affinity': [0, 2]}
+v9 fresh 100 / 120 22.4
+v9 fresh {'n': 120, 'correct': 50, 'exact': 41, 'model_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'parameters': 499960863, 'activation_bytes': 196340717, 'seconds': 24.714446699999826, 'load_seconds': 17.76524750000044, 'turns': 154, 'median_ms': 129.12555000002612, 'p95_ms': 317.54383499937825, 'board': 'AMD Radeon AI PRO R9700', 'graph_calls': 11, 'peak_bytes': 5123919872, 'errors': 0, 'affinity': [0, 2]}
+v9 external 100 / 160 21.0
+v9 external {'n': 160, 'correct': 53, 'exact': 41, 'model_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'parameters': 499960863, 'activation_bytes': 196340717, 'seconds': 39.599243300000126, 'load_seconds': 17.76524750000044, 'turns': 281, 'median_ms': 116.63589999989199, 'p95_ms': 271.9805999995515, 'board': 'AMD Radeon AI PRO R9700', 'graph_calls': 31, 'peak_bytes': 5123919872, 'errors': 0, 'affinity': [0, 2]}
+v9 reasoning 100 / 180 17.0
+v9 reasoning {'n': 180, 'correct': 18, 'exact': 18, 'model_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'parameters': 499960863, 'activation_bytes': 196340717, 'seconds': 35.2959265999998, 'load_seconds': 17.76524750000044, 'turns': 225, 'median_ms': 138.83899999927962, 'p95_ms': 296.72155999978713, 'board': 'AMD Radeon AI PRO R9700', 'graph_calls': 7, 'peak_bytes': 5123919872, 'errors': 0, 'affinity': [0, 2]}
+v9 svamp 100 / 1000 26.7
+v9 svamp 200 / 1000 52.9
+v9 svamp 300 / 1000 66.8
+v9 svamp 400 / 1000 75.7
+v9 svamp 500 / 1000 84.8
+v9 svamp 600 / 1000 97.1
+v9 svamp 700 / 1000 109.2
+v9 svamp 800 / 1000 117.3
+v9 svamp 900 / 1000 125.4
+v9 svamp 1000 / 1000 134.0
+v9 svamp {'n': 1000, 'correct': 352, 'exact': 352, 'model_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'parameters': 499960863, 'activation_bytes': 196340717, 'seconds': 134.01201089999995, 'load_seconds': 17.76524750000044, 'turns': 1000, 'median_ms': 93.47894999973505, 'p95_ms': 319.64034000011446, 'board': 'AMD Radeon AI PRO R9700', 'graph_calls': 0, 'peak_bytes': 5123919872, 'errors': 0, 'affinity': [0, 2]}
+v9 stress 100 / 160 11.5
+v9 stress {'n': 160, 'correct': 160, 'exact': 160, 'model_sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'parameters': 499960863, 'activation_bytes': 196340717, 'seconds': 28.05524879999939, 'load_seconds': 17.76524750000044, 'turns': 160, 'median_ms': 153.35400000003574, 'p95_ms': 348.3543549999011, 'board': 'AMD Radeon AI PRO R9700', 'graph_calls': 96, 'peak_bytes': 5123919872, 'errors': 0, 'affinity': [0, 2]}

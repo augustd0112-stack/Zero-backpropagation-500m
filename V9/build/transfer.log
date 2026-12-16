@@ -1,0 +1,20 @@
+previous {'board': 'AMD Radeon AI PRO R9700', 'sha256': '43a92535a56c8c32b5418291d2c7a3f6b193de498b7136467c04210fa2791ab8', 'n': 100, 'correct': 34, 'exact': 31, 'seconds': 15.998129499999777}
+v9 {'board': 'AMD Radeon AI PRO R9700', 'sha256': '9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7', 'n': 100, 'correct': 41, 'exact': 38, 'seconds': 21.45057470000029}
+| bool_chain | 1/7 | 4/7 | 1/7 | 4/7 | 3 | 0 |
+| bool_direct | 1/6 | 2/6 | 1/6 | 2/6 | 1 | 0 |
+| bool_undetermined | 6/7 | 6/7 | 6/7 | 6/7 | 0 | 0 |
+| math_difference | 4/5 | 4/5 | 4/5 | 4/5 | 0 | 0 |
+| math_distractor | 3/6 | 4/6 | 3/6 | 4/6 | 1 | 0 |
+| math_price | 2/5 | 2/5 | 2/5 | 2/5 | 0 | 0 |
+| math_prior | 2/7 | 1/7 | 2/7 | 1/7 | 0 | 1 |
+| math_rate | 4/5 | 4/5 | 4/5 | 4/5 | 0 | 0 |
+| math_ratio | 2/5 | 2/5 | 2/5 | 2/5 | 0 | 0 |
+| math_transfer | 1/7 | 2/7 | 1/7 | 2/7 | 1 | 0 |
+| seq_edit | 0/5 | 0/5 | 0/5 | 0/5 | 0 | 0 |
+| seq_reverse | 0/5 | 1/5 | 0/5 | 1/5 | 1 | 0 |
+| seq_select | 0/5 | 0/5 | 0/5 | 0/5 | 0 | 0 |
+| seq_sort | 2/5 | 2/5 | 2/5 | 2/5 | 0 | 0 |
+| word_correction | 4/7 | 4/7 | 2/7 | 2/7 | 0 | 0 |
+| word_kinship | 0/7 | 1/7 | 0/7 | 1/7 | 1 | 0 |
+| word_reference | 2/6 | 2/6 | 1/6 | 1/6 | 0 | 0 |
+| All | 34/100 | 41/100 | 31/100 | 38/100 | 8 | 1 |

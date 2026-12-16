@@ -1,0 +1,4 @@
+AMD Radeon AI PRO R9700 read 448 levels
+{'stage': 'read', 'depth': 448, 'arena_bytes': 196340717, 'trials': 3, 'mismatches': 0, 'gpu_ms': 5.586, 'cpu_ms': 1.626}
+AMD Radeon AI PRO R9700 final_bypass 11596 levels
+{'stage': 'final_bypass', 'depth': 11596, 'arena_bytes': 196340717, 'trials': 3, 'mismatches': 0, 'gpu_ms': 157.735, 'cpu_ms': 17.838}

@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "cases": 299,
+    "replies": 519,
+    "reply_differences": 0,
+    "trace_differences": 0
+  },
+  "groups": {
+    "search": {
+      "cases": 18,
+      "replies": 18,
+      "reply_differences": 0,
+      "trace_differences": 0
+    },
+    "events": {
+      "cases": 42,
+      "replies": 42,
+      "reply_differences": 0,
+      "trace_differences": 0
+    },
+    "fraction": {
+      "cases": 44,
+      "replies": 44,
+      "reply_differences": 0,
+      "trace_differences": 0
+    },
+    "other": {
+      "cases": 96,
+      "replies": 312,
+      "reply_differences": 0,
+      "trace_differences": 0
+    },
+    "units": {
+      "cases": 35,
+      "replies": 35,
+      "reply_differences": 0,
+      "trace_differences": 0
+    },
+    "comparison": {
+      "cases": 38,
+      "replies": 38,
+      "reply_differences": 0,
+      "trace_differences": 0
+    },
+    "order": {
+      "cases": 26,
+      "replies": 30,
+      "reply_differences": 0,
+      "trace_differences": 0
+    }
+  }
+}

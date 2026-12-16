@@ -1,0 +1,31 @@
+Built V8 core 30253276
+strings9 6981403
+discourse9 17953118
+deduce9 8613563
+xlogic 14263551
+logic 72586975
+continuation8 52276 running: 158165802
+scope7 108649 running: 158274451
+story9 46780991 running: 205055442
+proportion9 75291 running: 205130733
+batches9 30971568 running: 236102301
+xcomparative 1356004 running: 237458305
+xratio 29893629 running: 267351934
+xunits 43865205 running: 311217139
+xevents 9373332 running: 320590471
+Search reader and inverses 321266884
+Three-state chart 14220 66849408 at 388159023
+Interval chart 34 6377 11368 470204864
+xsearch 149614393 running: 470204864
+focus8 114909 running: 470319773
+rational7 783389 running: 471103162
+finance7 315158 running: 471418320
+affine7 155788 running: 471574108
+timeline7 683848 running: 472257956
+chart7 632355 running: 472890311
+verify9 368075
+people 949285
+companion 219636
+Total 499960863 additions {'strings9': 6981403, 'discourse9': 17953118, 'deduce9': 8613563, 'xlogic': 14263551, 'logic': 72586975, 'story9': 46780991, 'proportion9': 75291, 'batches9': 30971568, 'xcomparative': 1356004, 'xratio': 29893629, 'xunits': 43865205, 'xevents': 9373332, 'xsearch': 149614393, 'verify9': 368075, 'people': 949285, 'companion': 219636}
+compiled 499960863 {'arithmetic': 81007, 'language': 115027, 'list_processing': 177286, 'clause_encoder': 906017, 'edge_memory': 737083, 'associative_attention': 11187323, 'reachability_and_proof': 10786630, 'relational_readout': 6164859, 'decoder': 45417, 'dialogue_encoder': 52491, 'retrieval_keys': 136, 'dialogue_generator': 447541423, 'turn_attention_and_registers': 22166164} 10742 in 171.01390360000005
+models\v9.npz 9e5a8d656ef5d92511423ae026c13c5da288870ef3a5dfbeb557e59e2da19bf7 194.21483650000027
