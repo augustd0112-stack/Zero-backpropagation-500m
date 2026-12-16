@@ -1,0 +1,48 @@
+{
+  "model": "Zero-backpropagation-500m V6",
+  "archive": "Zero-backpropagation-500m-V6.zip",
+  "bytes": 526729522,
+  "files_verified": 218,
+  "sha256": "a47ab878baba9645391450b1cf90ef3786c00827f94fbd8fb8edf5163b6f66c2",
+  "app_sha256": "c1cda0406ea275aa88a8ed1a27915ea0590b67a8755e3d8bc35c403fbdbb34a2",
+  "weights_sha256": "f8b395b3924a4fb93022f1b05b272abb8cad84bfab00c1838117150829479e61",
+  "small_sha256": "a17d01cbf815a7f65f301472be11a4a2283c457975a609dd00400fc096970b82",
+  "baseline_sha256": "d8493af2d257fa4b17dbada3986d44cf1b4d8b4cc3573bd715fd3f5310af1b38",
+  "freeze_verified": true,
+  "report_reproduced": true,
+  "python_and_exe_matched": true,
+  "smoke": [
+    {
+      "content": "Hi, Wrenley! How is your day going?",
+      "reasoning_content": ""
+    },
+    {
+      "content": "You asked me to call you Wrenley.",
+      "reasoning_content": ""
+    },
+    {
+      "content": "70",
+      "reasoning_content": "8 + 2 = 10\n10 * 7 = 70\nInverse arithmetic check passed."
+    },
+    {
+      "content": "",
+      "reasoning_content": "8 + 2 = 10\n10 * 7 = 70\nInverse arithmetic check passed."
+    },
+    {
+      "content": "140",
+      "reasoning_content": "70 * 2 = 140"
+    },
+    {
+      "content": "",
+      "reasoning_content": ""
+    },
+    {
+      "content": "I don't know your name yet. What should I call you?",
+      "reasoning_content": ""
+    },
+    {
+      "content": "I am Zero-backpropagation-500m V6. I can follow a topic, remember details and work through ideas. What is on your mind?",
+      "reasoning_content": ""
+    }
+  ]
+}

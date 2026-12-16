@@ -1,0 +1,66 @@
+{
+  "model": "f8b395b3924a4fb93022f1b05b272abb8cad84bfab00c1838117150829479e61",
+  "manual_examples": [
+    [
+      {
+        "prompt": "A farmer gets 3 eggs every morning from each of his 8 hens. He sells the eggs for $2 each. How much does he earn in a week?",
+        "key": "336",
+        "reply": "336",
+        "ok": true,
+        "arithmetic": "3 * 8 = 24\n24 * 2 = 48\n48 * 7 = 336"
+      },
+      {
+        "prompt": "double that",
+        "key": "672",
+        "reply": "672",
+        "ok": true,
+        "arithmetic": "336 * 2 = 672"
+      }
+    ],
+    [
+      {
+        "prompt": "What is 12.5% of 64?",
+        "key": "8",
+        "reply": "8",
+        "ok": true,
+        "arithmetic": "12 * 100 = 1200\n5 * 10 = 50\n1200 + 50 = 1250\n64 * 1250 = 80000\n80000 div 100 = 800\nFixed-point amount in hundredths 800"
+      }
+    ],
+    [
+      {
+        "prompt": "I have 97 silver washers. I gave 6 to each of 7 neighbors. How many washers do I have left?",
+        "key": "55",
+        "reply": "55",
+        "ok": true,
+        "arithmetic": "6 * 7 = 42\n97 - 42 = 55"
+      }
+    ],
+    [
+      {
+        "prompt": "Pens cost $9 each while markers cost $4 each. I bought 12 markers and 5 pens. What is the total cost?",
+        "key": "93",
+        "reply": "93",
+        "ok": true,
+        "arithmetic": "9 * 5 = 45\n4 * 12 = 48\n45 + 48 = 93\n93 * 100 = 9300\nFixed-point amount in hundredths 9300"
+      }
+    ],
+    [
+      {
+        "prompt": "I have 260 lanterns. I donate 20% and then 25% of what remains. How many lanterns are left?",
+        "key": "156",
+        "reply": "156",
+        "ok": true,
+        "arithmetic": "100 - 20 = 80\n100 - 25 = 75\n80 * 75 = 6000\n260 * 6000 = 1560000\n1560000 div 100 = 15600\nFixed-point amount in hundredths 15600"
+      }
+    ],
+    [
+      {
+        "prompt": "How much is 13 times 19?",
+        "key": "247",
+        "reply": "247",
+        "ok": true,
+        "arithmetic": "13 * 19 = 247\nInverse arithmetic check passed."
+      }
+    ]
+  ]
+}

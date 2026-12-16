@@ -1,0 +1,712 @@
+{
+  "summary": {
+    "correct": null,
+    "n": 30,
+    "seconds": 3.1387314999997216,
+    "workers": 10,
+    "load_seconds": 3.801220100000137,
+    "model_sha256": "f8b395b3924a4fb93022f1b05b272abb8cad84bfab00c1838117150829479e61",
+    "parameters": 500000000,
+    "peak_bytes": 2059460608
+  },
+  "categories": {
+    "art swap": {
+      "correct": null,
+      "n": 1
+    },
+    "bad day on the court": {
+      "correct": null,
+      "n": 1
+    },
+    "credit where due": {
+      "correct": null,
+      "n": 1
+    },
+    "deciding what to keep": {
+      "correct": null,
+      "n": 1
+    },
+    "different takes": {
+      "correct": null,
+      "n": 1
+    },
+    "drum practice": {
+      "correct": null,
+      "n": 1
+    },
+    "field notes": {
+      "correct": null,
+      "n": 1
+    },
+    "first broadcast": {
+      "correct": null,
+      "n": 1
+    },
+    "happy news": {
+      "correct": null,
+      "n": 1
+    },
+    "late start": {
+      "correct": null,
+      "n": 1
+    },
+    "logo sketch": {
+      "correct": null,
+      "n": 1
+    },
+    "misread text": {
+      "correct": null,
+      "n": 1
+    },
+    "mystery box": {
+      "correct": null,
+      "n": 1
+    },
+    "new address": {
+      "correct": null,
+      "n": 1
+    },
+    "pocket dictionary": {
+      "correct": null,
+      "n": 1
+    },
+    "puzzle clue": {
+      "correct": null,
+      "n": 1
+    },
+    "quiet invitation": {
+      "correct": null,
+      "n": 1
+    },
+    "radio drama": {
+      "correct": null,
+      "n": 1
+    },
+    "recipe notes": {
+      "correct": null,
+      "n": 1
+    },
+    "rooftop tale": {
+      "correct": null,
+      "n": 1
+    },
+    "shoe mixup": {
+      "correct": null,
+      "n": 1
+    },
+    "snack table": {
+      "correct": null,
+      "n": 1
+    },
+    "sound poem": {
+      "correct": null,
+      "n": 1
+    },
+    "tiny review": {
+      "correct": null,
+      "n": 1
+    },
+    "trail choice": {
+      "correct": null,
+      "n": 1
+    },
+    "two favors": {
+      "correct": null,
+      "n": 1
+    },
+    "unlikely headline": {
+      "correct": null,
+      "n": 1
+    },
+    "weather mixup": {
+      "correct": null,
+      "n": 1
+    },
+    "window seat": {
+      "correct": null,
+      "n": 1
+    },
+    "word lengths": {
+      "correct": null,
+      "n": 1
+    }
+  },
+  "depths": {
+    "4": {
+      "correct": null,
+      "n": 30
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "first broadcast",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "i somehow volunteered to read the school announcements tomorrow",
+        "I'm fine with the microphone. It's the long names I'm worried about.",
+        "I can talk to the people on the list at lunch today. What do I ask them?",
+        "Give me one casual sentence I could use with someone I've never met."
+      ],
+      "replies": [
+        "What made you pick the school announcements?",
+        "What part about the school announcements is worrying you most?",
+        "Hey, I'm thinking of you. No need to reply, but I'm here if you want to talk.",
+        "Hey, could I ask for some help about the school announcements? I would really appreciate it."
+      ],
+      "key": null
+    },
+    {
+      "index": 1,
+      "category": "rooftop tale",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I want to write about a rooftop garden that only appears in the fog.",
+        "A kid finds it while looking for a kite. What might they hear first?",
+        "Let's have the sound come from under a flowerpot.",
+        "Write the first three sentences and stop just before the kid lifts it."
+      ],
+      "replies": [
+        "One way to get started is to try one herb in a pot with drainage. How many hours of sun does the spot get?",
+        "What about the colors? One way to explore it is to design a tiny garden around two contrasting colors.",
+        "Tell me a little more about the flowerpot.",
+        "What stood out about the kid lifts?"
+      ],
+      "key": null
+    },
+    {
+      "index": 2,
+      "category": "snack table",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "Help me plan snacks for the last day of book club.",
+        "Eight of us are coming. I'd like two small things per person.",
+        "I've got ten little rolls and a bag of apples. Each apple makes two snack portions.",
+        "How many apples should I cut if all the rolls go out too? Show me how you got it."
+      ],
+      "replies": [
+        "A chickpea wrap. Mash canned chickpeas with lemon juice and a pinch of salt. Spread them on a tortilla and add sliced cucumber.",
+        "A fruit cup. Cut up two fruits you like. Mix them with a squeeze of lime and a little cinnamon.",
+        "What did it taste like?",
+        "For snacks, it might be worth trying to plan a picnic with a different texture in every dish. Would that fit your idea?"
+      ],
+      "key": null
+    },
+    {
+      "index": 3,
+      "category": "different takes",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "My friend and I saw the same movie and she loved the ending.",
+        "I thought it was rushed. I don't want to ruin the fun for her though.",
+        "She just texted asking what I thought. I did love the chase on the roof.",
+        "Help me answer honestly in two short sentences, ending with a question."
+      ],
+      "replies": [
+        "What caught your eye about the ending?",
+        "Saying no can feel awkward when you care about the person. Are you worried about disappointing your friend?",
+        "That is closer than I would expect to get to the same movie.",
+        "I would tell your friend as soon as you can. Keep the reason simple and offer another way to spend time together."
+      ],
+      "key": null
+    },
+    {
+      "index": 4,
+      "category": "logo sketch",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "We're drawing a logo for a club called Night Readers.",
+        "I like the idea of an open book that looks a little like an owl.",
+        "It has to work as a tiny black stamp. What details would you leave out?",
+        "Talk me through sketching a simpler version in three steps."
+      ],
+      "replies": [
+        "So you call it Night. What do you want people to notice first about Night?",
+        "Let the logo discover a silver feather inside a dream. The catch is that taking it home changes one memory.",
+        "You could read the first page of three books and keep the one that pulls you in. Do you want something light or something absorbing?",
+        "Choose one object and block in its shape. Then add just the largest areas of light and shadow. Finally, step back to check the balance."
+      ],
+      "key": null
+    },
+    {
+      "index": 5,
+      "category": "weather mixup",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "How can it be winter here and summer somewhere else?",
+        "I used to think Earth just got closer to the sun in summer.",
+        "Can I use a ball and a lamp to picture what's really going on?",
+        "As I move the ball around the lamp, which way should its axis point?"
+      ],
+      "replies": [
+        "One thing about summer is that a shady spot under a tree moves as the afternoon passes. Which interests you more, the long evenings or the change of pace?",
+        "What do you remember most clearly?",
+        "What about the long evenings? One possibility is that an extra hour of daylight can lead to time for a new evening ritual.",
+        "What about the long evenings? It might be worth trying to plan an afternoon around a favorite summer sound."
+      ],
+      "key": null
+    },
+    {
+      "index": 6,
+      "category": "two favors",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I promised to water Nina's plants and feed Jay's rabbit on Saturday.",
+        "The plants are in the morning and the rabbit gets fed at dusk.",
+        "Jay will be back early so he's handling the rabbit. Nina also needs her mail brought in.",
+        "Can you make me a checklist of just the things I still have to do?"
+      ],
+      "replies": [
+        "When did you first notice that?",
+        "A pet with strong opinions can change the routine of a whole household.",
+        "What happened after that with her mail?",
+        "You might mock up one small section before committing to the whole thing. What would a successful first attempt look like?"
+      ],
+      "key": null
+    },
+    {
+      "index": 7,
+      "category": "puzzle clue",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "What's a good way to give someone a hint without spoiling a riddle?",
+        "The answer to mine is an echo. The person guessing keeps thinking of a shadow.",
+        "They're getting closer. They just guessed a recording.",
+        "Write one gentle hint without using echo, sound or voice."
+      ],
+      "replies": [
+        "What do you like most about logic puzzles?",
+        "What made you pick the shadow?",
+        "What stood out about the recording?",
+        "Did you find another way to solve it?"
+      ],
+      "key": null
+    },
+    {
+      "index": 8,
+      "category": "bad day on the court",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "We lost the final by one point and I'm still annoyed.",
+        "I actually played pretty well. I just don't want to hear about next season yet.",
+        "Can you help me think of something to say to our captain? She looked crushed.",
+        "Keep it about how she made everyone feel included this year."
+      ],
+      "replies": [
+        "That sounds frustrating. What was the part that got to you?",
+        "Go ahead. How did it start?",
+        "Hey, can we talk about the final? Let me know when you have a minute.",
+        "Hey, can we talk about the final? Let me know when you have a minute."
+      ],
+      "key": null
+    },
+    {
+      "index": 9,
+      "category": "pocket dictionary",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "What does it mean if someone says they're on the fence?",
+        "Is it basically the same as saying no?",
+        "I'm deciding whether to be in the school play or help backstage.",
+        "Show me how I'd use that phrase in a sentence about my choice."
+      ],
+      "replies": [
+        "I'm not sure about if says fence yet. What would you like me to know about it?",
+        "So there's a connection between if says fence and same. How does that work?",
+        "What was class like today?",
+        "Hey, can we talk about the fence? Let me know when you have a minute."
+      ],
+      "key": null
+    },
+    {
+      "index": 10,
+      "category": "new address",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "In my comic there's a town called Pine Bay with a post office in a tree.",
+        "The postmaster is a crow named Ink. Who could deliver mail underwater?",
+        "I'll use a turtle named Pearl. Actually, let's call the town Reed Bay.",
+        "Can you recap the town name, where the post office is and who does each job?"
+      ],
+      "replies": [
+        "So you call it Pine. What do you want people to notice first about Pine?",
+        "A detail about the ocean is that a wave can travel a long distance while a floating object mostly bobs in place. What matters more to you, the creatures near the surface or the mysteries of the depths?",
+        "Pearl is a fun name for a turtle. What is Pearl like?",
+        "Unknown"
+      ],
+      "key": null
+    },
+    {
+      "index": 11,
+      "category": "drum practice",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I'd like to get better at keeping a steady beat.",
+        "I can tap on my knees but I don't have drums or a metronome.",
+        "I do have a clock that ticks every second.",
+        "What's a one minute exercise I could try right now with that clock?"
+      ],
+      "replies": [
+        "Was it close?",
+        "To get better at keeping a steady beat, I would start by working out which part actually needs the missing piece. What is the smallest version you could try?",
+        "What stood out about the clock?",
+        "I can see why you feel that way. Playing a difficult passage slowly can make it easier to hear where the rhythm slips."
+      ],
+      "key": null
+    },
+    {
+      "index": 12,
+      "category": "trail choice",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "My cousin and I have an hour for a walk before lunch.",
+        "The hill loop takes 55 minutes and the lake loop takes 35.",
+        "We want to stop somewhere for 15 minutes to draw.",
+        "Which loop fits, and how much time would we have to spare?"
+      ],
+      "replies": [
+        "What was their reaction?",
+        "What was the water like?",
+        "With 15 minutes, I would draw the nearest object without looking at the paper. What do you like to draw?",
+        "What about the shapes? It might be worth trying to draw a shoe without lifting your pencil."
+      ],
+      "key": null
+    },
+    {
+      "index": 13,
+      "category": "tiny review",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "Can you help me review a game where you play as a lost suitcase?",
+        "The puzzles are clever but the airport music repeats every twenty seconds.",
+        "I want the review to sound like the suitcase wrote it.",
+        "Give me a two sentence version with a compliment and a complaint."
+      ],
+      "replies": [
+        "Color hunt. Pick a color and find five things in different shades of it. Arrange the colors from light to dark in your mind.",
+        "To save time, you could practice just the first line after each cue. Which bit feels hardest to remember?",
+        "What does the main character want?",
+        "What stood out about the complaint?"
+      ],
+      "key": null
+    },
+    {
+      "index": 14,
+      "category": "recipe notes",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I want to write down my aunt's pancake recipe but she measures everything by eye.",
+        "She'll let me watch the next batch. What's worth writing down?",
+        "She doesn't want to pause to measure things for me.",
+        "Can you make a blank note template I can fill in as she cooks? Four lines max."
+      ],
+      "replies": [
+        "One way to get started is to try a small batch before making enough for everyone. What ingredients are on hand?",
+        "What about following a recipe? One way to explore it is to plan a meal with something creamy and something crunchy.",
+        "I would write one scene where two people want different things. Do you have a character in mind?",
+        "What about following a recipe? It might be worth trying to plan a meal with something creamy and something crunchy."
+      ],
+      "key": null
+    },
+    {
+      "index": 15,
+      "category": "misread text",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "My teammate replied with just 'fine' and now I think he's mad.",
+        "We were talking about switching which part of the presentation we each do.",
+        "Maybe he was in a hurry. I really can't tell.",
+        "What could I text to check that the switch works for him without guessing his mood?"
+      ],
+      "replies": [
+        "That sounds frustrating. What was the part that got to you?",
+        "How did the audience react?",
+        "What stood out about the hurry?",
+        "Hey, I've been thinking about what happened. Can we talk it over?"
+      ],
+      "key": null
+    },
+    {
+      "index": 16,
+      "category": "word lengths",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I keep mixing up the mean and the median.",
+        "Say I have three words with lengths 2, 3 and 10.",
+        "Could you find both values and show me where each comes from?",
+        "What if that last word had 16 letters instead? Which value stays the same and why?"
+      ],
+      "replies": [
+        "I think I misread that. You mean the median, right?",
+        "Go on. How did that turn out?",
+        "As an experiment, you could move the word only through a short sentence.",
+        "Hey, can we talk about the mean? Could we pick another day?"
+      ],
+      "key": null
+    },
+    {
+      "index": 17,
+      "category": "radio drama",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "Can we do a scene set in an elevator stuck between the moon and Earth?",
+        "You're the operator and I'm the passenger. Tell me why we've stopped.",
+        "I press the button marked Tuesday. Stay in character and tell me what happens.",
+        "Pause the scene. Suggest two possible titles that refer to that button."
+      ],
+      "replies": [
+        "I'd write one scene where two people want different things. That can help you get a first draft moving without planning every detail.",
+        "Tell me a little more about the passenger.",
+        "Let the tuesday discover a sealed envelope at the end of the road. Who else wants it, and what would they trade for it?",
+        "The tuesday and the button, the silent tuesday"
+      ],
+      "key": null
+    },
+    {
+      "index": 18,
+      "category": "shoe mixup",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I came home from practice with somebody else's sneakers by mistake.",
+        "They're white with a green stripe. Mine look the same but have blue laces.",
+        "I'll bring them back to the gym before tomorrow's practice.",
+        "Write a short team chat message that says sorry and explains how to tell the pairs apart."
+      ],
+      "replies": [
+        "Tell me what you want to finish first.",
+        "That changes the picture. What are you leaning toward now?",
+        "Choose one small result. Then work on that one thing without switching tasks. Finally, note the next step for later.",
+        "I'm sorry about the green stripe."
+      ],
+      "key": null
+    },
+    {
+      "index": 19,
+      "category": "window seat",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I'm trying to make a reading spot in my room.",
+        "I can use the chair next to the window or the beanbag by the door.",
+        "There's good light by the window, but I keep looking out and losing my place.",
+        "What's one small change I can try with the chair before giving up on it?"
+      ],
+      "replies": [
+        "One way to get started is to mock up one small section before committing to the whole thing. What would a successful first attempt look like?",
+        "What stood out about the door?",
+        "You can feel good about one part and still be unsure about the rest. Which part keeps coming to mind?",
+        "You could mock up one small section before committing to the whole thing. What would a successful first attempt look like?"
+      ],
+      "key": null
+    },
+    {
+      "index": 20,
+      "category": "art swap",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "We're doing a postcard exchange in art class.",
+        "My partner likes sea creatures and I can barely draw a fish.",
+        "I've got a blue marker, a pencil and a round lid to trace.",
+        "Could you talk me through a jellyfish design using just those things?"
+      ],
+      "replies": [
+        "What was class like today?",
+        "What are you trying to capture?",
+        "What stood out about the round lid?",
+        "A detail about design is that a handle can tell you how to open a door without any words. Which would you rather explore, the way something looks or the way it feels to use?"
+      ],
+      "key": null
+    },
+    {
+      "index": 21,
+      "category": "unlikely headline",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "My cousin says goldfish forget everything after three seconds. Really?",
+        "How could anyone even tell what a fish remembers?",
+        "Suppose a fish learned to go to a certain color for food.",
+        "What would you look for the next day to see if it remembered the color instead of the location?"
+      ],
+      "replies": [
+        "One thing about fish is that a turn by a group of fish can make their sides flash together. Which interests you more, the patterns on their bodies or the way they move together?",
+        "For fish, one way to explore it is to draw a school of fish turning around an obstacle.",
+        "If a fish learned to go to a certain color for food, I would start with the everyday consequences. One thing that could change is bold contrasts.",
+        "Unknown"
+      ],
+      "key": null
+    },
+    {
+      "index": 22,
+      "category": "credit where due",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "Our teacher loved my poster and I forgot to mention Sam helped.",
+        "Sam came up with the title and I did the artwork.",
+        "It feels awkward bringing it up a day later.",
+        "Draft a quick note to the teacher that gives Sam credit for the right part."
+      ],
+      "replies": [
+        "Sounds like your poster made an impression. What was class like today?",
+        "What are you trying to capture?",
+        "I can see why you'd want to disappear for a second. How did your teacher react?",
+        "Thank you so much for the teacher loved."
+      ],
+      "key": null
+    },
+    {
+      "index": 23,
+      "category": "sound poem",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "Help me write a little poem about a laundromat.",
+        "I want it to sound like the machines going round.",
+        "There's also a single red sock thumping against the glass.",
+        "Try four lines with the same first and last line. Include the sock."
+      ],
+      "replies": [
+        "Past the horizon, the laundromat waits, the echo returns, soft as a footstep at the end of the road.",
+        "One way to get started is to write one scene where two people want different things. Do you have a character in mind?",
+        "Tell me a little more about the glass.",
+        "Tell me a little more about the sock."
+      ],
+      "key": null
+    },
+    {
+      "index": 24,
+      "category": "deciding what to keep",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I have a whole drawer full of birthday cards.",
+        "I don't want to throw away the ones with little stories written inside.",
+        "I have room for about ten and maybe thirty have stories. I can take photos.",
+        "How could I pick the ten originals to keep without reading everything three times?"
+      ],
+      "replies": [
+        "What was the reaction?",
+        "What does the main character want?",
+        "How did you settle on that plan?",
+        "A detail about photography is that a puddle can put the whole skyline at your feet."
+      ],
+      "key": null
+    },
+    {
+      "index": 25,
+      "category": "late start",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "Can you plan a quick warmup for our drawing group?",
+        "We have 12 minutes, six people and a pile of old magazines.",
+        "Actually we started late, so now we have seven minutes including cleanup.",
+        "Give me a schedule I can read out loud with no cutting or gluing."
+      ],
+      "replies": [
+        "Choose one object and block in its shape. Then add just the largest areas of light and shadow. Finally, step back to check the balance.",
+        "3 minutes to start. Choose one object and block in its shape. Then take 6 minutes to add just the largest areas of light and shadow. Use the last 3 minutes to step back to check the balance.",
+        "1 minute to start. Choose one object and block in its shape. Then take 5 minutes to add just the largest areas of light and shadow. Use the last 1 minute to step back to check the balance.",
+        "1 minute to start. Choose one object and block in its shape. Then take 5 minutes to add just the largest areas of light and shadow. Use the last 1 minute to step back to check the balance."
+      ],
+      "key": null
+    },
+    {
+      "index": 26,
+      "category": "happy news",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "My photo made it into the school calendar!",
+        "It's a closeup of a snail and they picked it for March.",
+        "I want to tell my grandma. She's the one who noticed the snail first.",
+        "Can you make it a playful thank you that mentions which month to look for?"
+      ],
+      "replies": [
+        "Congratulations! Who did you tell first?",
+        "What stood out about the snail?",
+        "Hey Grandma, can we talk about the photo? Let me know when you have a minute.",
+        "Hey Grandma, thank you so much for the photo. I owe you a snack at the very least."
+      ],
+      "key": null
+    },
+    {
+      "index": 27,
+      "category": "quiet invitation",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I'm inviting the new kid to eat lunch with us.",
+        "Our usual table gets pretty loud and he said he likes quiet places.",
+        "A couple of us could sit out in the courtyard instead.",
+        "How can I offer that option without making him feel like he's putting us out?"
+      ],
+      "replies": [
+        "What did it taste like?",
+        "What stood out about your usual table gets?",
+        "That changes the picture. What are you leaning toward now?",
+        "You might mock up one small section before committing to the whole thing. That can help you find out what needs changing while it is easy to change."
+      ],
+      "key": null
+    },
+    {
+      "index": 28,
+      "category": "mystery box",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "Let's play a guessing game. I have something in a box.",
+        "It's smaller than a tennis ball, made of metal and has a hole in it.",
+        "I just realized 'metal' was wrong. It's plastic, and I use it when I sew.",
+        "Give me your best guess and one question that would help check it."
+      ],
+      "replies": [
+        "What is the part that keeps you coming back?",
+        "You made the hole yourself? What was the trickiest part to get right?",
+        "What do you think changed?",
+        "Sounds like your best guess made an impression. What made it stand out for you?"
+      ],
+      "key": null
+    },
+    {
+      "index": 29,
+      "category": "field notes",
+      "depth": 4,
+      "ok": null,
+      "input": [
+        "I'm keeping a notebook of birds I see from my kitchen.",
+        "This morning there were three crows at eight and two robins at nine.",
+        "One correction, those first birds were ravens. At noon I saw another robin.",
+        "List the sightings in time order and give me a total count of birds seen, counting each sighting."
+      ],
+      "replies": [
+        "What was it doing?",
+        "Did it seem to notice you?",
+        "Did it seem to notice you?",
+        "What caught your eye about the total count?"
+      ],
+      "key": null
+    }
+  ]
+}

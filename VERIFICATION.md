@@ -1,81 +1,30 @@
-# Checking the zero-training claim
+# Rebuild the fixed weights
 
-The central claim is specific. **The V5 archives can be constructed from the published compiler and its authored definitions without a dataset, a pretrained checkpoint, gradient updates or a call to a teacher model.** Producing the byte-identical files is the strongest check a reader can run. Source review answers a different question about where the constants, rules and output text came from.
+This experiment asks whether the published compiler and its definitions suffice to construct the released weights. The source-only procedure needs Python and NumPy. It does not need an existing model, the compiled inference DLLs, benchmarks, a GPU, a network connection during construction or a training run.
 
-## 1. Build independently
+## Check a release
 
-Use the Git repository or GitHub's automatic source ZIP. Both omit weights. From the top-level folder on Windows x64 with CPython 3.12.10 installed, run the following commands.
+For a downloaded ZIP, run `Get-FileHash .\Zero-backpropagation-500m-V6.zip -Algorithm SHA256` in PowerShell and compare it with the [published checksums](https://github.com/augustd0112-stack/Zero-backpropagation-500m/releases/download/v6.0.0/SHA256SUMS.txt). Inside an extracted research ZIP, `SHA256.json` lists each bundled file. Each file's integrity can be checked independently. A checksum from the same publisher verifies file identity, not authorship.
 
-```powershell
+## Reconstruct V6 from source
+
+Use a fresh checkout or GitHub’s source ZIP on Windows x64 with CPython 3.12.10 and zlib 1.3.1. From the repository root, run the following in PowerShell. If you already extracted a research ZIP, start in the folder containing `v6_verify_construction.py` and skip the directory change.
+
+~~~powershell
+Set-Location V6
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install numpy==2.5.1
-.\.venv\Scripts\python.exe verify_construction.py --out-dir models
-```
+.\.venv\Scripts\python.exe -B v6_verify_construction.py --small
+.\.venv\Scripts\python.exe -B v6_verify_construction.py --out-dir models
+Get-FileHash .\models\v6-500m.npz -Algorithm SHA256
+~~~
 
-Disconnect from the network after installing NumPy for a stronger independent check. The compiled chat DLL and the Python test dependencies are unnecessary for construction. A shorter run with `--small` checks just the compact archive. The reference build used zlib 1.3.1. Different ZIP compression and NumPy formats can affect file hashes. The verifier treats every mismatch as a failure. Preserve the original bytes when moving the source files.
+The compact pass is optional. Use a fresh output directory. For V6 or V7, substitute the desired number in both folder and file names. For V5, follow [the original guide](VERIFICATION_V5.md). Once NumPy is installed, you can disconnect the machine before running the verifier. Preserve line endings. Changes in Python, NumPy or compression libraries may change archive bytes and fail the check.
 
-The verifier reads the pinned [manifest](v5_results/freeze.json), verifies its SHA-256 and the 45 compiler inputs, then copies only those inputs into an empty temporary folder. It launches isolated Python there. The compiler receives a destination and model-size selection. It receives neither the manifest nor the expected hashes. An audit hook rejects ordinary Python socket operations, subprocess starts and reads of common data and weight formats in the compiler. This hook is a diagnostic. Native calls could bypass it. Use a disconnected, isolated machine if you need a stronger boundary.
-
-After compilation the verifier inspects the serialized threshold rows, counts their input connections, checks the register table and recomputes the attention array size from row lengths. It compares the resulting parameter count and raw archive hash with the recorded values. The script will refuse to overwrite a different model at the chosen destination.
-
-| Archive | Bytes | Count | SHA-256 |
-|---|---:|---:|---|
-| v5-small.npz | 18,736,877 | 12,907,483 | `0ef7ca23aebfdc6fa9b12d52f66900faca0cb25d9ec2038d641522455be33050` |
-| v5-500m.npz | 263,299,968 | 500,000,000 | `d8493af2d257fa4b17dbada3986d44cf1b4d8b4cc3573bd715fd3f5310af1b38` |
-
-[Verifier source](verify_construction.py) · [Original two-size rebuild records](v5_results/rebuild.json) · [Independent rerun log](https://github.com/augustd0112-stack/Zero-backpropagation-500m/releases/download/v5.0.0/construction-log.txt)
-
-## 2. Review what is being compiled
-
-| Files | What to inspect |
+| Full model and build record | Expected SHA-256 |
 |---|---|
-| [Entry point](dialogue_v5/compile_v5.py) and [assembly](dialogue_v5/chat_compile.py) | Selection of capacity, deterministic integer weights and NumPy serialization |
-| [Gate definitions](circuits.py) and [arithmetic](arithmetic.py) | Thresholds, addition, subtraction, shifts and register writes |
-| [Grammar](dialogue_v5/conversation.py), [dialogue](dialogue_v5/chat5.py) and [knowledge](knowledge.py) | Human-readable rules, topic facts and phrases that supply prior knowledge |
-| [Relations](dialogue_v5/graph.py), [quantities](dialogue_v5/semantic_math.py), [calendar](dialogue_v5/civiltime.py) | Domain-specific algorithms translated into gates before inference |
-| [Input/readout](v5_engine.py), [base engine](chat_engine.py), [kernel](turn_kernel.c) | Runtime tokenizer, candidate stems, state updates, exact token attention and numerical gate execution |
-| [Intermediate projections](dialogue_v5/witness.py) | Which computed values and fixed labels appear in Reasoning |
-| [Development](dialogue_v5/dev_math.py), [evaluation](v5_eval.py), [baselines](v5_baselines.py) | Test-only inputs, reference solutions and scoring. Randomizing a control never writes a production weight file. |
+| [V6](V6/v6_results/CONSTRUCTION.md) | `f8b395b3924a4fb93022f1b05b272abb8cad84bfab00c1838117150829479e61` |
 
-The archive has no conventional learned embedding or transformer checkpoint. It includes explicit linguistic choices and prior knowledge. The memory layout intentionally uses the remaining capacity after the reasoning circuits have been allocated. Repeated positional coefficients account for 380,029,981 of the 500,000,000 parameters, and 431,844 additional links have implicit unit gains. Do not interpret that number as the number of distinct learned degrees of freedom.
+The [V6 verifier](V6/v6_verify_construction.py) checks the [manifest](V6/v6_results/freeze.json), copies an explicit set of compiler sources into an empty temporary directory, runs the compiler in an isolated interpreter, recounts coefficients and checks both hashes. Its audit hook rejects common data files, network operations and subprocess launches. The verifier is an inspection aid and cannot intercept every possible native operation.
 
-## 3. Check downloads, run the model and reproduce the scores
-
-Compare the [published release hashes](https://github.com/augustd0112-stack/Zero-backpropagation-500m/releases/download/v5.0.0/SHA256SUMS.txt) with your downloads before opening them.
-
-```powershell
-Get-FileHash -Algorithm SHA256 .\Neural-Lego-V5-Research.zip
-Get-FileHash -Algorithm SHA256 .\v5-500m.npz
-```
-
-The research ZIP has a directory named `Neural-Lego-V5`. From that directory use the included DLLs for the exact evaluation setup. If you prefer to compile native code, inspect `turn_kernel.c` and run `turn_native.cmd` in a second copy with MSVC installed. The original freeze includes the exact DLL hash. A new native build can have different bytes. The source-only weight check remains independent of that DLL.
-
-```powershell
-py -3.12 -m pip install numpy==2.5.1 psutil==7.2.2
-py -3.12 v5_freeze.py
-py -3.12 v5_rates.py
-py -3.12 v5_report.py
-py -3.12 v5.py --window
-```
-
-`v5_report.py` regenerates tables from archived measurements. To repeat inference on the fresh custom suites, run the following in a copy.
-
-```powershell
-py -3.12 v5_eval.py v4-500m chat reasoning easy
-py -3.12 v5_eval.py v5-500m chat reasoning easy
-py -3.12 v5_eval.py blind
-py -3.12 v5_rates.py
-py -3.12 v5_witness_check.py
-py -3.12 v5_properties.py
-```
-
-[All evaluation commands](V5.md#evaluation-and-reporting) include public benchmarks, optional GPU tests and memory checks. The first public benchmark run downloads test files from the original data providers and checks the bytes. This happens in the scoring process. Model construction and chat need no network.
-
-## 4. Understand the evidence limits
-
-- The code and test records were developed with AI assistance. The zero-training claim applies to the model being released. Other models helped write code and judge transcripts. They do not participate in inference.
-- Exact reconstruction establishes a sufficient build path. A hash cannot prove the history of the authors' knowledge, rule design or every prior experiment. This repository is a release snapshot, without a backdated commit history.
-- Development exercises were used to debug mathematical mechanisms. The new test sets were prepared separately. The release includes the prompts, labels, scoring code, failures, and two AI reviewers' decisions. Treat the published tests as known tests in future development.
-- BBH and other public task families were familiar during design. Comparisons to differently prompted models cannot establish a leaderboard position.
-- The archived [original V5 package record](release/v5-release.json) describes the earlier local ZIP. The expanded GitHub research ZIP includes additional research history, license notices, this verifier and the source snapshot. Its package hash differs. The model and executable hashes remain the same.
-- Older documentation is historical. Earlier executables, build caches, personal files, chat histories and external benchmark datasets are excluded from this release.
+A matching reconstruction demonstrates a complete route to these exact weights from the published inputs. It cannot prove every event in development. Review the [compiler](V6/dialogue_v6/), [threshold operations](V6/circuits.py), [execution loop](V6/v5_engine.py) and [native kernel](V6/turn_kernel.c) to examine the assumptions, authored knowledge, fixed templates and limits. The [benchmark report](V6/V6_RESULTS.md) documents both gains and regressions. Evaluation can fetch external public datasets separately from the build.

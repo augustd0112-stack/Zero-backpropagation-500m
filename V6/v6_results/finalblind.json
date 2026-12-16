@@ -1,0 +1,1464 @@
+{
+  "v5-500m": {
+    "summary": {
+      "n": 120,
+      "correct": 16,
+      "perfect_templates": 4,
+      "any_templates": 4,
+      "model_sha256": "d8493af2d257fa4b17dbada3986d44cf1b4d8b4cc3573bd715fd3f5310af1b38"
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "inventory-pears",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "category": "inventory-pens",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 2,
+        "category": "inventory-tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "inventory-muffins",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "inventory-kites",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "inventory-soap",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "category": "inventory-cards",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "inventory-paint",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "inventory-books",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "inventory-aprons",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "units-ribbon",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "units-clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "units-eggs",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "category": "units-wheels",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 14,
+        "category": "units-seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "units-socks",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "units-water",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "units-days",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "units-coins",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "category": "units-pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "mixed-race",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 21,
+        "category": "mixed-park",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "mixed-art",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "mixed-savings",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 24,
+        "category": "mixed-bus",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "mixed-reading",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "mixed-points",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "mixed-distance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "mixed-votes",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "mixed-practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "inventory-pears",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 31,
+        "category": "inventory-pens",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "inventory-tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "inventory-muffins",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "inventory-kites",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "inventory-soap",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 36,
+        "category": "inventory-cards",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "inventory-paint",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "inventory-books",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "inventory-aprons",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "units-ribbon",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "units-clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "units-eggs",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 43,
+        "category": "units-wheels",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "units-seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "units-socks",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "units-water",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "units-days",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "units-coins",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 49,
+        "category": "units-pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "mixed-race",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "mixed-park",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "mixed-art",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "mixed-savings",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "mixed-bus",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "mixed-reading",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "mixed-points",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "mixed-distance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "mixed-votes",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "mixed-practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "inventory-pears",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 61,
+        "category": "inventory-pens",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "inventory-tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "inventory-muffins",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "inventory-kites",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "inventory-soap",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 66,
+        "category": "inventory-cards",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "inventory-paint",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "inventory-books",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "inventory-aprons",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "units-ribbon",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "units-clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "units-eggs",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 73,
+        "category": "units-wheels",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 74,
+        "category": "units-seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "units-socks",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 76,
+        "category": "units-water",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "units-days",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "units-coins",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 79,
+        "category": "units-pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "mixed-race",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "mixed-park",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "mixed-art",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "mixed-savings",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "mixed-bus",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "mixed-reading",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "mixed-points",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "mixed-distance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "mixed-votes",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "mixed-practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "inventory-pears",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 91,
+        "category": "inventory-pens",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "inventory-tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "inventory-muffins",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "inventory-kites",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "inventory-soap",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 96,
+        "category": "inventory-cards",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "inventory-paint",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 98,
+        "category": "inventory-books",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "inventory-aprons",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "units-ribbon",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "units-clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "units-eggs",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 103,
+        "category": "units-wheels",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "units-seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "units-socks",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "units-water",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "units-days",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "units-coins",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 109,
+        "category": "units-pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "mixed-race",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "mixed-park",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "mixed-art",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "mixed-savings",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "mixed-bus",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "mixed-reading",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "mixed-points",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "mixed-distance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "mixed-votes",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "mixed-practice",
+        "depth": 3,
+        "ok": false
+      }
+    ]
+  },
+  "v6-500m": {
+    "summary": {
+      "n": 120,
+      "correct": 32,
+      "perfect_templates": 6,
+      "any_templates": 10,
+      "model_sha256": "f8b395b3924a4fb93022f1b05b272abb8cad84bfab00c1838117150829479e61"
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "inventory-pears",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "category": "inventory-pens",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "category": "inventory-tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 3,
+        "category": "inventory-muffins",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 4,
+        "category": "inventory-kites",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "inventory-soap",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "category": "inventory-cards",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "inventory-paint",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "category": "inventory-books",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "inventory-aprons",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "units-ribbon",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "category": "units-clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "units-eggs",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "category": "units-wheels",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "category": "units-seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 15,
+        "category": "units-socks",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 16,
+        "category": "units-water",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "units-days",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "units-coins",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "category": "units-pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "mixed-race",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "category": "mixed-park",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "mixed-art",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "mixed-savings",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 24,
+        "category": "mixed-bus",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "mixed-reading",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "mixed-points",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "mixed-distance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "mixed-votes",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "mixed-practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "inventory-pears",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 31,
+        "category": "inventory-pens",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 32,
+        "category": "inventory-tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "inventory-muffins",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "inventory-kites",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "inventory-soap",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 36,
+        "category": "inventory-cards",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "inventory-paint",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 38,
+        "category": "inventory-books",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "inventory-aprons",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "units-ribbon",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 41,
+        "category": "units-clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "units-eggs",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 43,
+        "category": "units-wheels",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "units-seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "units-socks",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "units-water",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "units-days",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "units-coins",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 49,
+        "category": "units-pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "mixed-race",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 51,
+        "category": "mixed-park",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "mixed-art",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "mixed-savings",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "mixed-bus",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "mixed-reading",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "mixed-points",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "mixed-distance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "mixed-votes",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "mixed-practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "inventory-pears",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 61,
+        "category": "inventory-pens",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "inventory-tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "inventory-muffins",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "inventory-kites",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "inventory-soap",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 66,
+        "category": "inventory-cards",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "inventory-paint",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 68,
+        "category": "inventory-books",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "inventory-aprons",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "units-ribbon",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 71,
+        "category": "units-clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "units-eggs",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 73,
+        "category": "units-wheels",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 74,
+        "category": "units-seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 75,
+        "category": "units-socks",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 76,
+        "category": "units-water",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "units-days",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "units-coins",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 79,
+        "category": "units-pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "mixed-race",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "mixed-park",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "mixed-art",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "mixed-savings",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "mixed-bus",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "mixed-reading",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "mixed-points",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 87,
+        "category": "mixed-distance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "mixed-votes",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "mixed-practice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "inventory-pears",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 91,
+        "category": "inventory-pens",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "inventory-tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "inventory-muffins",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "inventory-kites",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "inventory-soap",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 96,
+        "category": "inventory-cards",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "inventory-paint",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 98,
+        "category": "inventory-books",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "inventory-aprons",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "units-ribbon",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 101,
+        "category": "units-clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "units-eggs",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 103,
+        "category": "units-wheels",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "units-seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "units-socks",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "units-water",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "units-days",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "units-coins",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 109,
+        "category": "units-pages",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "mixed-race",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "mixed-park",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "mixed-art",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "mixed-savings",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "mixed-bus",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "mixed-reading",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "mixed-points",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 117,
+        "category": "mixed-distance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "mixed-votes",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "mixed-practice",
+        "depth": 3,
+        "ok": false
+      }
+    ]
+  }
+}

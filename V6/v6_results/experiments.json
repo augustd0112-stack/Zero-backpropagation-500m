@@ -1,0 +1,104 @@
+[
+  {
+    "model": "0e8a4c0a54e10d8ad920c0836b65e85d4f790886095aa6c3337669ab623b0c5c",
+    "parameters": 500000000,
+    "scores": {
+      "gsm": {
+        "correct": 117,
+        "n": 1319
+      },
+      "svamp": {
+        "correct": 308,
+        "n": 1000
+      },
+      "bbh": {
+        "correct": 3101,
+        "n": 6511
+      },
+      "easy": {
+        "correct": 50,
+        "n": 200
+      },
+      "reasoning": {
+        "correct": 18,
+        "n": 180
+      },
+      "legacy": {
+        "correct": 290,
+        "n": 334
+      },
+      "stress": {
+        "correct": 160,
+        "n": 160
+      }
+    }
+  },
+  {
+    "model": "47fb835eeaec1b4f0b2b45cf87ce256b9c7256bee74de1e8ac8565b898ea0652",
+    "parameters": 500000000,
+    "scores": {
+      "gsm": {
+        "correct": 155,
+        "n": 1319
+      },
+      "svamp": {
+        "correct": 327,
+        "n": 1000
+      },
+      "bbh": {
+        "correct": 3101,
+        "n": 6511
+      },
+      "easy": {
+        "correct": 51,
+        "n": 200
+      },
+      "reasoning": {
+        "correct": 22,
+        "n": 180
+      },
+      "legacy": {
+        "correct": 288,
+        "n": 334
+      },
+      "stress": {
+        "correct": 160,
+        "n": 160
+      }
+    }
+  },
+  {
+    "model": "e8298d298b8cb7ad38b6589884e4ca3cc44ffc63ed38790057ca7102cabc8837",
+    "parameters": 500000000,
+    "scores": {
+      "gsm": {
+        "n": 1319,
+        "correct": 160
+      },
+      "svamp": {
+        "n": 1000,
+        "correct": 325
+      },
+      "bbh": {
+        "n": 6511,
+        "correct": 3101
+      },
+      "easy": {
+        "n": 200,
+        "correct": 51
+      },
+      "reasoning": {
+        "n": 180,
+        "correct": 22
+      },
+      "legacy": {
+        "n": 334,
+        "correct": 288
+      },
+      "stress": {
+        "n": 160,
+        "correct": 160
+      }
+    }
+  }
+]
