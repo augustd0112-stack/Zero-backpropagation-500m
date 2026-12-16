@@ -1,0 +1,33 @@
+{
+  "model": "Offline  \u00b7  499,960,172 parameters  \u00b7  R9700 hybrid",
+  "turns": [
+    [
+      "Hi, my name is Wrenley.",
+      "Hi, Wrenley! How is your day going?"
+    ],
+    [
+      "I like taking photos.",
+      "What draws you to taking photos, the light or the moment you capture?"
+    ],
+    [
+      "the first one",
+      "Let's focus on the light. A puddle can put the whole skyline at your feet."
+    ],
+    [
+      "what is my name?",
+      "You asked me to call you Wrenley."
+    ],
+    [
+      "What is 87 + 6?",
+      "93"
+    ]
+  ],
+  "name": "Zero-backpropagation-500m V8 Experimental",
+  "introduction": "I am Zero-backpropagation-500m V8 Experimental. I can follow a topic, remember details and work through ideas. What is on your mind?",
+  "calculation": {
+    "content": "70",
+    "reasoning_content": "8 + 2 = 10\n10 * 7 = 70\nInverse arithmetic check passed."
+  },
+  "reasoning_toggle": true,
+  "after_reset": "I don't know your name yet. What should I call you?"
+}

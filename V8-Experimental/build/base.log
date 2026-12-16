@@ -1,0 +1,4 @@
+Built V8 core 30253276
+Total 67595336 additions {}
+compiled 67595336 {'arithmetic': 81007, 'language': 115027, 'list_processing': 177286, 'clause_encoder': 906017, 'edge_memory': 737083, 'associative_attention': 11187323, 'reachability_and_proof': 10786630, 'relational_readout': 6164859, 'decoder': 45417, 'dialogue_encoder': 52491, 'retrieval_keys': 136, 'dialogue_generator': 15175896, 'turn_attention_and_registers': 22166164} 10671 in 36.59881759999962
+models\base.npz 083477d722ae52ff7db6bf3785584153db401414e46a444a3df364b2ec7caad8 38.7857726999996

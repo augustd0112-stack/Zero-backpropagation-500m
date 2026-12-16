@@ -1,0 +1,99 @@
+{
+  "original_slots": 11736,
+  "new_slots": 11752,
+  "unchanged_or_longer": 11736,
+  "original_words": 420773,
+  "new_words": 422341,
+  "original_params": 343644168,
+  "new_params": 22166164,
+  "pack": 952,
+  "unpack": 3696,
+  "per_word": 52,
+  "per_excerpt": 17,
+  "original_history_bytes": 9013248,
+  "packed_history_bytes": 1128192,
+  "original_attention_bytes": 343644168,
+  "packed_attention_bytes": 88664656,
+  "word_ids_roundtripped": 65536,
+  "original_full_cpu_ms": 61.7239,
+  "packed_same_size_cpu_ms": 7.4797,
+  "original_full_shift_ms": 4.3875,
+  "packed_same_size_shift_ms": 0.8655,
+  "cpu_old_vs_new_same_lengths": 54,
+  "same_shifts": true,
+  "board": "AMD Radeon AI PRO R9700",
+  "results": [
+    {
+      "n": 1,
+      "trials": 9,
+      "cpu_ms": 0.0089,
+      "gpu_ms": 0.2264,
+      "shift_cpu_ms": 0.0064,
+      "shift_gpu_ms": 0.0929
+    },
+    {
+      "n": 128,
+      "trials": 9,
+      "cpu_ms": 0.0844,
+      "gpu_ms": 0.2328,
+      "shift_cpu_ms": 0.0094,
+      "shift_gpu_ms": 0.1553
+    },
+    {
+      "n": 512,
+      "trials": 9,
+      "cpu_ms": 0.3501,
+      "gpu_ms": 0.2936,
+      "shift_cpu_ms": 0.0223,
+      "shift_gpu_ms": 0.1534
+    },
+    {
+      "n": 1024,
+      "trials": 9,
+      "cpu_ms": 0.8288,
+      "gpu_ms": 0.3987,
+      "shift_cpu_ms": 0.0635,
+      "shift_gpu_ms": 0.1903
+    },
+    {
+      "n": 1536,
+      "trials": 9,
+      "cpu_ms": 1.1597,
+      "gpu_ms": 0.4584,
+      "shift_cpu_ms": 0.0948,
+      "shift_gpu_ms": 0.215
+    },
+    {
+      "n": 2048,
+      "trials": 9,
+      "cpu_ms": 1.9363,
+      "gpu_ms": 0.484,
+      "shift_cpu_ms": 0.1431,
+      "shift_gpu_ms": 0.23
+    },
+    {
+      "n": 4096,
+      "trials": 9,
+      "cpu_ms": 3.9553,
+      "gpu_ms": 0.8276,
+      "shift_cpu_ms": 0.4048,
+      "shift_gpu_ms": 0.3455
+    },
+    {
+      "n": 8192,
+      "trials": 9,
+      "cpu_ms": 6.4207,
+      "gpu_ms": 0.9889,
+      "shift_cpu_ms": 0.8694,
+      "shift_gpu_ms": 0.493
+    },
+    {
+      "n": 11752,
+      "trials": 9,
+      "cpu_ms": 7.0982,
+      "gpu_ms": 1.2376,
+      "shift_cpu_ms": 1.0516,
+      "shift_gpu_ms": 0.6401
+    }
+  ]
+}

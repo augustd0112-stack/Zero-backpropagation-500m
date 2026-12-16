@@ -1,0 +1,615 @@
+{
+  "gsm": {
+    "n": 1319,
+    "v8": 184,
+    "experiment": 188,
+    "points": 0.3032600454890068,
+    "gain": 35,
+    "loss": 31,
+    "v8_strict": 184,
+    "experiment_strict": 188,
+    "details": {
+      "GSM8K": {
+        "n": 1319,
+        "v8": 184,
+        "experiment": 188,
+        "points": 0.3032600454890068,
+        "gain": 35,
+        "loss": 31,
+        "v8_strict": 184,
+        "experiment_strict": 188
+      }
+    }
+  },
+  "svamp": {
+    "n": 1000,
+    "v8": 316,
+    "experiment": 332,
+    "points": 1.6,
+    "gain": 41,
+    "loss": 25,
+    "v8_strict": 316,
+    "experiment_strict": 332,
+    "details": {
+      "Addition": {
+        "n": 195,
+        "v8": 67,
+        "experiment": 66,
+        "points": -0.5128205128205128,
+        "gain": 4,
+        "loss": 5,
+        "v8_strict": 67,
+        "experiment_strict": 66
+      },
+      "Common-Division": {
+        "n": 165,
+        "v8": 65,
+        "experiment": 77,
+        "points": 7.2727272727272725,
+        "gain": 14,
+        "loss": 2,
+        "v8_strict": 65,
+        "experiment_strict": 77
+      },
+      "Common-Divison": {
+        "n": 1,
+        "v8": 0,
+        "experiment": 0,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 0,
+        "experiment_strict": 0
+      },
+      "Multiplication": {
+        "n": 108,
+        "v8": 31,
+        "experiment": 30,
+        "points": -0.9259259259259259,
+        "gain": 2,
+        "loss": 3,
+        "v8_strict": 31,
+        "experiment_strict": 30
+      },
+      "Subtraction": {
+        "n": 531,
+        "v8": 153,
+        "experiment": 159,
+        "points": 1.1299435028248588,
+        "gain": 21,
+        "loss": 15,
+        "v8_strict": 153,
+        "experiment_strict": 159
+      }
+    }
+  },
+  "easy": {
+    "n": 200,
+    "v8": 60,
+    "experiment": 57,
+    "points": -1.5,
+    "gain": 0,
+    "loss": 3,
+    "v8_strict": 60,
+    "experiment_strict": 57,
+    "details": {
+      "arithmetic": {
+        "n": 20,
+        "v8": 9,
+        "experiment": 9,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 9,
+        "experiment_strict": 9
+      },
+      "calendar and time": {
+        "n": 20,
+        "v8": 13,
+        "experiment": 13,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 13,
+        "experiment_strict": 13
+      },
+      "comparisons": {
+        "n": 20,
+        "v8": 7,
+        "experiment": 7,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 7,
+        "experiment_strict": 7
+      },
+      "family": {
+        "n": 20,
+        "v8": 0,
+        "experiment": 0,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 0,
+        "experiment_strict": 0
+      },
+      "memory": {
+        "n": 20,
+        "v8": 2,
+        "experiment": 2,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 2,
+        "experiment_strict": 2
+      },
+      "ordered collections": {
+        "n": 20,
+        "v8": 2,
+        "experiment": 2,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 2,
+        "experiment_strict": 2
+      },
+      "spatial": {
+        "n": 20,
+        "v8": 5,
+        "experiment": 5,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 5,
+        "experiment_strict": 5
+      },
+      "syllogism": {
+        "n": 20,
+        "v8": 1,
+        "experiment": 1,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 1,
+        "experiment_strict": 1
+      },
+      "vocabulary and grammar": {
+        "n": 20,
+        "v8": 3,
+        "experiment": 3,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 3,
+        "experiment_strict": 3
+      },
+      "word problems": {
+        "n": 20,
+        "v8": 18,
+        "experiment": 15,
+        "points": -15.0,
+        "gain": 0,
+        "loss": 3,
+        "v8_strict": 18,
+        "experiment_strict": 15
+      }
+    }
+  },
+  "reasoning": {
+    "n": 180,
+    "v8": 21,
+    "experiment": 20,
+    "points": -0.5555555555555556,
+    "gain": 1,
+    "loss": 2,
+    "v8_strict": 21,
+    "experiment_strict": 20,
+    "details": {
+      "calendar": {
+        "n": 12,
+        "v8": 1,
+        "experiment": 1,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 1,
+        "experiment_strict": 1
+      },
+      "clock": {
+        "n": 12,
+        "v8": 1,
+        "experiment": 1,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 1,
+        "experiment_strict": 1
+      },
+      "comparison": {
+        "n": 12,
+        "v8": 1,
+        "experiment": 1,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 1,
+        "experiment_strict": 1
+      },
+      "conditions": {
+        "n": 12,
+        "v8": 0,
+        "experiment": 0,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 0,
+        "experiment_strict": 0
+      },
+      "correction": {
+        "n": 12,
+        "v8": 1,
+        "experiment": 1,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 1,
+        "experiment_strict": 1
+      },
+      "family": {
+        "n": 12,
+        "v8": 0,
+        "experiment": 0,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 0,
+        "experiment_strict": 0
+      },
+      "household": {
+        "n": 12,
+        "v8": 5,
+        "experiment": 5,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 5,
+        "experiment_strict": 5
+      },
+      "logic": {
+        "n": 12,
+        "v8": 0,
+        "experiment": 0,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 0,
+        "experiment_strict": 0
+      },
+      "money": {
+        "n": 12,
+        "v8": 3,
+        "experiment": 2,
+        "points": -8.333333333333334,
+        "gain": 0,
+        "loss": 1,
+        "v8_strict": 3,
+        "experiment_strict": 2
+      },
+      "ordering": {
+        "n": 12,
+        "v8": 1,
+        "experiment": 1,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 1,
+        "experiment_strict": 1
+      },
+      "practical": {
+        "n": 12,
+        "v8": 3,
+        "experiment": 2,
+        "points": -8.333333333333334,
+        "gain": 0,
+        "loss": 1,
+        "v8_strict": 3,
+        "experiment_strict": 2
+      },
+      "rates": {
+        "n": 12,
+        "v8": 3,
+        "experiment": 4,
+        "points": 8.333333333333334,
+        "gain": 1,
+        "loss": 0,
+        "v8_strict": 3,
+        "experiment_strict": 4
+      },
+      "reference": {
+        "n": 12,
+        "v8": 0,
+        "experiment": 0,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 0,
+        "experiment_strict": 0
+      },
+      "spatial": {
+        "n": 12,
+        "v8": 0,
+        "experiment": 0,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 0,
+        "experiment_strict": 0
+      },
+      "tracking": {
+        "n": 12,
+        "v8": 2,
+        "experiment": 2,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 2,
+        "experiment_strict": 2
+      }
+    }
+  },
+  "stress": {
+    "n": 160,
+    "v8": 152,
+    "experiment": 160,
+    "points": 5.0,
+    "gain": 8,
+    "loss": 0,
+    "v8_strict": 152,
+    "experiment_strict": 160,
+    "details": {
+      "age": {
+        "n": 32,
+        "v8": 32,
+        "experiment": 32,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 32,
+        "experiment_strict": 32
+      },
+      "age_reworded": {
+        "n": 32,
+        "v8": 32,
+        "experiment": 32,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 32,
+        "experiment_strict": 32
+      },
+      "boolean": {
+        "n": 32,
+        "v8": 32,
+        "experiment": 32,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 32,
+        "experiment_strict": 32
+      },
+      "deduction": {
+        "n": 32,
+        "v8": 24,
+        "experiment": 32,
+        "points": 25.0,
+        "gain": 8,
+        "loss": 0,
+        "v8_strict": 24,
+        "experiment_strict": 32
+      },
+      "integer": {
+        "n": 32,
+        "v8": 32,
+        "experiment": 32,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 32,
+        "experiment_strict": 32
+      }
+    }
+  },
+  "external": {
+    "n": 160,
+    "v8": 55,
+    "experiment": 53,
+    "points": -1.25,
+    "gain": 1,
+    "loss": 3,
+    "v8_strict": 43,
+    "experiment_strict": 41,
+    "details": {
+      "language": {
+        "n": 40,
+        "v8": 12,
+        "experiment": 12,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 12,
+        "experiment_strict": 12
+      },
+      "logic": {
+        "n": 40,
+        "v8": 13,
+        "experiment": 13,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 13,
+        "experiment_strict": 13
+      },
+      "math": {
+        "n": 40,
+        "v8": 14,
+        "experiment": 12,
+        "points": -5.0,
+        "gain": 1,
+        "loss": 3,
+        "v8_strict": 14,
+        "experiment_strict": 12
+      },
+      "memory": {
+        "n": 40,
+        "v8": 16,
+        "experiment": 16,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 4,
+        "experiment_strict": 4
+      }
+    }
+  },
+  "fresh": {
+    "n": 120,
+    "v8": 51,
+    "experiment": 49,
+    "points": -1.6666666666666667,
+    "gain": 5,
+    "loss": 7,
+    "v8_strict": 42,
+    "experiment_strict": 40,
+    "details": {
+      "language": {
+        "n": 20,
+        "v8": 7,
+        "experiment": 7,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 4,
+        "experiment_strict": 4
+      },
+      "logic": {
+        "n": 20,
+        "v8": 12,
+        "experiment": 12,
+        "points": 0.0,
+        "gain": 2,
+        "loss": 2,
+        "v8_strict": 12,
+        "experiment_strict": 12
+      },
+      "math": {
+        "n": 60,
+        "v8": 22,
+        "experiment": 20,
+        "points": -3.3333333333333335,
+        "gain": 3,
+        "loss": 5,
+        "v8_strict": 22,
+        "experiment_strict": 20
+      },
+      "memory": {
+        "n": 20,
+        "v8": 10,
+        "experiment": 10,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "v8_strict": 4,
+        "experiment_strict": 4
+      }
+    }
+  },
+  "control_vs_final": {
+    "n": 120,
+    "experiment": 49,
+    "points": 0.8333333333333334,
+    "gain": 2,
+    "loss": 1,
+    "experiment_strict": 40,
+    "details": {
+      "language": {
+        "n": 20,
+        "experiment": 7,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "experiment_strict": 4,
+        "control": 7,
+        "control_strict": 4
+      },
+      "logic": {
+        "n": 20,
+        "experiment": 12,
+        "points": 0.0,
+        "gain": 1,
+        "loss": 1,
+        "experiment_strict": 12,
+        "control": 12,
+        "control_strict": 12
+      },
+      "math": {
+        "n": 60,
+        "experiment": 20,
+        "points": 1.6666666666666667,
+        "gain": 1,
+        "loss": 0,
+        "experiment_strict": 20,
+        "control": 19,
+        "control_strict": 19
+      },
+      "memory": {
+        "n": 20,
+        "experiment": 10,
+        "points": 0.0,
+        "gain": 0,
+        "loss": 0,
+        "experiment_strict": 4,
+        "control": 10,
+        "control_strict": 4
+      }
+    },
+    "control": 48,
+    "control_strict": 39
+  },
+  "development": {
+    "search": {
+      "v8": 8,
+      "experimental": 18,
+      "n": 18
+    },
+    "events": {
+      "v8": 32,
+      "experimental": 40,
+      "n": 42
+    },
+    "fraction": {
+      "v8": 18,
+      "experimental": 44,
+      "n": 44
+    },
+    "other": {
+      "v8": 26,
+      "experimental": 96,
+      "n": 96
+    },
+    "units": {
+      "v8": 16,
+      "experimental": 33,
+      "n": 35
+    },
+    "comparison": {
+      "v8": 14,
+      "experimental": 38,
+      "n": 38
+    },
+    "order": {
+      "v8": 10,
+      "experimental": 26,
+      "n": 26
+    }
+  }
+}

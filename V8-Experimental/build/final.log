@@ -1,0 +1,24 @@
+Built V8 core 30253276
+xlogic 14263667
+logic 72583726
+continuation8 52276 running: 124615525
+scope7 108649 running: 124724174
+xcomparative 1356008 running: 126080182
+xratio 29893688 running: 155973870
+xunits 43865222 running: 199839092
+xevents 9373332 running: 209212424
+Search reader and inverses 209888903
+Three-state chart 14220 179364392 at 389296074
+Interval chart 34 6325 11368 470670074
+xsearch 261457650 running: 470670074
+focus8 115092 running: 470785166
+rational7 783465 running: 471568631
+finance7 315194 running: 471883825
+affine7 155788 running: 472039613
+timeline7 684105 running: 472723718
+chart7 632403 running: 473356121
+people 949329
+companion 219635
+Total 499960172 additions {'xlogic': 14263667, 'logic': 72583726, 'xcomparative': 1356008, 'xratio': 29893688, 'xunits': 43865222, 'xevents': 9373332, 'xsearch': 261457650, 'people': 949329, 'companion': 219635}
+compiled 499960172 {'arithmetic': 81007, 'language': 115027, 'list_processing': 177286, 'clause_encoder': 906017, 'edge_memory': 737083, 'associative_attention': 11187323, 'reachability_and_proof': 10786630, 'relational_readout': 6164859, 'decoder': 45417, 'dialogue_encoder': 52491, 'retrieval_keys': 136, 'dialogue_generator': 447540732, 'turn_attention_and_registers': 22166164} 10716 in 149.37353789999997
+models\final.npz 43a92535a56c8c32b5418291d2c7a3f6b193de498b7136467c04210fa2791ab8 172.99455220000027

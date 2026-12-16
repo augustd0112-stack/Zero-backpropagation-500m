@@ -1,0 +1,19 @@
+logic 38412267
+continuation8 239883 running: 177931163
+scope7 445939 running: 178377102
+xevents 42324317 running: 220701419
+Search reader and inverses 221396551
+Interval chart 19 1139 53968 286072921
+xsearch 65371502 running: 286072921
+xratio 29956723 running: 316029644
+focus8 357857 running: 316387501
+rational7 3812243 running: 320199744
+finance7 1082106 running: 321281850
+affine7 646781 running: 321928631
+timeline7 2752499 running: 324681130
+chart7 2302283 running: 326983413
+people 1208212
+companion 224238
+Total 490520208 additions {'logic': 38412267, 'xevents': 42324317, 'xsearch': 65371502, 'xratio': 29956723, 'people': 1208212, 'companion': 224238}
+compiled 490520208 {'arithmetic': 200225, 'language': 115027, 'list_processing': 180565, 'clause_encoder': 906206, 'edge_memory': 869952, 'associative_attention': 92386705, 'reachability_and_proof': 10915044, 'relational_readout': 8011860, 'decoder': 45417, 'dialogue_encoder': 52491, 'retrieval_keys': 136, 'dialogue_generator': 217836580, 'turn_attention_and_registers': 159000000} 10690 in 79.43746980000014
+models\trial.npz 2e5fa5ce80a77e79043ee2f295a3d3b662b46ade426e2de4b00cb0f31b2091c2 93.82846239999981

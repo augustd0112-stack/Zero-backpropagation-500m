@@ -1,0 +1,68 @@
+{
+  "original_slots": 11736,
+  "new_slots": 11752,
+  "unchanged_or_longer": 11736,
+  "original_words": 420773,
+  "new_words": 422341,
+  "original_params": 343644168,
+  "new_params": 159000000,
+  "cpu_old_vs_new_same_lengths": 48,
+  "same_shifts": true,
+  "board": "AMD Radeon AI PRO R9700",
+  "results": [
+    {
+      "n": 1,
+      "trials": 9,
+      "cpu_ms": 0.009,
+      "gpu_ms": 0.175
+    },
+    {
+      "n": 128,
+      "trials": 9,
+      "cpu_ms": 0.379,
+      "gpu_ms": 0.171
+    },
+    {
+      "n": 512,
+      "trials": 9,
+      "cpu_ms": 1.511,
+      "gpu_ms": 0.265
+    },
+    {
+      "n": 1024,
+      "trials": 9,
+      "cpu_ms": 3.133,
+      "gpu_ms": 0.405
+    },
+    {
+      "n": 1536,
+      "trials": 9,
+      "cpu_ms": 5.417,
+      "gpu_ms": 0.724
+    },
+    {
+      "n": 2048,
+      "trials": 9,
+      "cpu_ms": 6.748,
+      "gpu_ms": 0.732
+    },
+    {
+      "n": 4096,
+      "trials": 9,
+      "cpu_ms": 15.001,
+      "gpu_ms": 1.132
+    },
+    {
+      "n": 8192,
+      "trials": 9,
+      "cpu_ms": 25.965,
+      "gpu_ms": 1.58
+    },
+    {
+      "n": 11752,
+      "trials": 9,
+      "cpu_ms": 32.268,
+      "gpu_ms": 1.679
+    }
+  ]
+}

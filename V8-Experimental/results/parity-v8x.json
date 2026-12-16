@@ -1,0 +1,622 @@
+{
+  "mode": "v8x",
+  "model": "v8x.npz",
+  "sha256": "43a92535a56c8c32b5418291d2c7a3f6b193de498b7136467c04210fa2791ab8",
+  "reference": "same archive with all guard addresses cleared",
+  "reference_sha256": "43a92535a56c8c32b5418291d2c7a3f6b193de498b7136467c04210fa2791ab8",
+  "board": "AMD Radeon AI PRO R9700",
+  "driver": "3686.0 (PAL,LC)",
+  "guards": 166,
+  "active_counts": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    8,
+    12,
+    22,
+    25,
+    28,
+    75
+  ],
+  "matched": 32,
+  "common_slots": 11752,
+  "graph_calls": 4,
+  "attention_calls": 3,
+  "checks": [
+    "reply",
+    "readout",
+    "output wires",
+    "recall bits",
+    "query IDs and mask",
+    "episode bits",
+    "guard activity",
+    "winning index",
+    "turn",
+    "word ID cursor",
+    "prior",
+    "context",
+    "all live scores",
+    "all shared history words",
+    "full packed CPU/GPU history and scores"
+  ],
+  "turns": [
+    {
+      "script": "dev-7",
+      "turn": 1,
+      "prompt": "Let us talk about flimberstones",
+      "reply": "You mentioned flimberstones. What would you like me to know about it?",
+      "readout": "",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 462.34,
+        "cpu": 27.332,
+        "hybrid": 62.707
+      }
+    },
+    {
+      "script": "dev-7",
+      "turn": 2,
+      "prompt": "They are blue stones that float in water",
+      "reply": "So Flimberstones are blue stones that float in water. How does that work?",
+      "readout": "",
+      "history_before": 1,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 391.145,
+        "cpu": 51.511,
+        "hybrid": 31.147
+      }
+    },
+    {
+      "script": "dev-7",
+      "turn": 3,
+      "prompt": "Why do you think they float?",
+      "reply": "You mentioned that Flimberstones are blue stones that float in water. I do not know the cause yet. What changes just before it happens?",
+      "readout": "",
+      "history_before": 2,
+      "highest_injected_id": null,
+      "winner": 0,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 390.478,
+        "cpu": 66.073,
+        "hybrid": 30.496
+      }
+    },
+    {
+      "script": "dev-7",
+      "turn": 4,
+      "prompt": "what did I tell you about flimberstones?",
+      "reply": "Flimberstones are blue stones that float in water.",
+      "readout": "",
+      "history_before": 3,
+      "highest_injected_id": null,
+      "winner": 2,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 455.33,
+        "cpu": 78.574,
+        "hybrid": 48.553
+      }
+    },
+    {
+      "script": "dev-12",
+      "turn": 1,
+      "prompt": "a is taller than b",
+      "reply": "Got it. I'll keep that relationship in mind.",
+      "readout": "",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 349.364,
+        "cpu": 29.277,
+        "hybrid": 27.023
+      }
+    },
+    {
+      "script": "dev-12",
+      "turn": 2,
+      "prompt": "b is taller than c",
+      "reply": "Okay. I'll keep that relationship in mind.",
+      "readout": "",
+      "history_before": 1,
+      "highest_injected_id": null,
+      "winner": 0,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 558.286,
+        "cpu": 28.101,
+        "hybrid": 27.165
+      }
+    },
+    {
+      "script": "dev-12",
+      "turn": 3,
+      "prompt": "is a taller than c?",
+      "reply": "Yes",
+      "readout": "A is taller than b. B is taller than c.",
+      "history_before": 2,
+      "highest_injected_id": null,
+      "winner": 0,
+      "active_guarded_blocks": 0,
+      "graph_calls": 1,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 397.569,
+        "cpu": 73.433,
+        "hybrid": 215.56
+      }
+    },
+    {
+      "script": "dev-12",
+      "turn": 4,
+      "prompt": "17 plus 3",
+      "reply": "20",
+      "readout": "17 + 3 = 20\nInverse arithmetic check passed.",
+      "history_before": 3,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 1,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 377.1,
+        "cpu": 23.182,
+        "hybrid": 58.075
+      }
+    },
+    {
+      "script": "dev-12",
+      "turn": 5,
+      "prompt": "8/0",
+      "reply": "Error",
+      "readout": "An arithmetic or range check failed.",
+      "history_before": 4,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 1,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 427.72,
+        "cpu": 57.848,
+        "hybrid": 24.491
+      }
+    },
+    {
+      "script": "dev-12",
+      "turn": 6,
+      "prompt": "Blue implies cold. Jem is blue.",
+      "reply": "Okay. I can use that rule.",
+      "readout": "",
+      "history_before": 5,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 1,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 506.129,
+        "cpu": 47.378,
+        "hybrid": 32.109
+      }
+    },
+    {
+      "script": "dev-12",
+      "turn": 7,
+      "prompt": "why is jem cold?",
+      "reply": "Jem is blue. Blue implies cold. Therefore Jem is cold.",
+      "readout": "",
+      "history_before": 6,
+      "highest_injected_id": null,
+      "winner": 0,
+      "active_guarded_blocks": 1,
+      "graph_calls": 1,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 436.527,
+        "cpu": 69.398,
+        "hybrid": 201.419
+      }
+    },
+    {
+      "script": "dev-17",
+      "turn": 1,
+      "prompt": "A key is in a box.",
+      "reply": "Got it. I'll remember that location.",
+      "readout": "",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 1,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 399.29,
+        "cpu": 32.511,
+        "hybrid": 33.43
+      }
+    },
+    {
+      "script": "dev-17",
+      "turn": 2,
+      "prompt": "The box is in the hall.",
+      "reply": "Okay. I'll remember that location.",
+      "readout": "",
+      "history_before": 1,
+      "highest_injected_id": null,
+      "winner": 0,
+      "active_guarded_blocks": 2,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 462.96,
+        "cpu": 32.134,
+        "hybrid": 32.965
+      }
+    },
+    {
+      "script": "dev-17",
+      "turn": 3,
+      "prompt": "Where is the key?",
+      "reply": "Hall",
+      "readout": "Key is in box. Box is in hall.",
+      "history_before": 2,
+      "highest_injected_id": null,
+      "winner": 1,
+      "active_guarded_blocks": 2,
+      "graph_calls": 1,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 664.368,
+        "cpu": 73.535,
+        "hybrid": 135.852
+      }
+    },
+    {
+      "script": "dev-17",
+      "turn": 4,
+      "prompt": "The box is in the attic.",
+      "reply": "Okay. I'll remember that location.",
+      "readout": "",
+      "history_before": 3,
+      "highest_injected_id": null,
+      "winner": 1,
+      "active_guarded_blocks": 2,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 300.663,
+        "cpu": 29.128,
+        "hybrid": 28.906
+      }
+    },
+    {
+      "script": "dev-17",
+      "turn": 5,
+      "prompt": "where is the key?",
+      "reply": "Attic",
+      "readout": "Key is in box. Box is in attic.",
+      "history_before": 4,
+      "highest_injected_id": null,
+      "winner": 1,
+      "active_guarded_blocks": 2,
+      "graph_calls": 1,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 330.221,
+        "cpu": 64.716,
+        "hybrid": 98.284
+      }
+    },
+    {
+      "script": "dev-progression",
+      "turn": 1,
+      "prompt": "Mina walks 5 miles on the first day and walks 7 more each day for 6 days. How many miles does she walk in total?",
+      "reply": "135",
+      "readout": "Starting amount 5\nPeriods 6\nLast amount 40\nSelected result 135",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 8,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 440.749,
+        "cpu": 66.076,
+        "hybrid": 66.518
+      }
+    },
+    {
+      "script": "dev-long price list",
+      "turn": 1,
+      "prompt": "Mira buys 5 items at $6 each, 7 items at $8 each, 9 items at $10 each, 11 items at $12 each, 13 items at $14 each. How much did she spend in total?",
+      "reply": "490",
+      "readout": "Grouped amount 490\nDivisor 1\n490 div 1 = 490",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 75,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 818.75,
+        "cpu": 228.793,
+        "hybrid": 264.082
+      }
+    },
+    {
+      "script": "dev-basket",
+      "turn": 1,
+      "prompt": "Zoe buys 4 notebooks at $7 each and 3 erasers at $6 each. How much did she spend in total?",
+      "reply": "46",
+      "readout": "Grouped amount 46\nDivisor 1\n46 div 1 = 46",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 22,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 693.521,
+        "cpu": 134.446,
+        "hybrid": 136.546
+      }
+    },
+    {
+      "script": "dev-aggregate inverse",
+      "turn": 1,
+      "prompt": "Nico owns twice as many tickets as Mika. Mika owns 10% more tickets than Sora. Yuki owns 12 fewer tickets than Nico. Together they own 46788 tickets. How many tickets does Sora own?",
+      "reply": "7200",
+      "readout": "Observed amount in hundredths 4678800\nSolved base in hundredths 720000\nRelated amount in hundredths 792000\nRelated amount in hundredths 1584000\nRelated amount in hundredths 1582800\nFixed-point amount in hundredths 720000",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 28,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 762.978,
+        "cpu": 165.968,
+        "hybrid": 204.324
+      }
+    },
+    {
+      "script": "dev-deferred fraction",
+      "turn": 1,
+      "prompt": "Sora has 10 tickets. Mika has one third as many tickets as Sora. Nico has triple what Mika has. How many tickets does Nico have?",
+      "reply": "10",
+      "readout": "Observed amount in hundredths 1000\nSolved base in hundredths 1000\nRelated amount in hundredths 1000\nFixed-point amount in hundredths 1000",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 25,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 709.387,
+        "cpu": 184.315,
+        "hybrid": 149.958
+      }
+    },
+    {
+      "script": "dev-inverse",
+      "turn": 1,
+      "prompt": "Each parcel weighs 4 pounds. How many parcels weigh 128 ounces?",
+      "reply": "2",
+      "readout": "4 * 16 = 64\n128 * 1 = 128\n1 * 64 = 64\n128 div 64 = 2",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 5,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 686.9,
+        "cpu": 78.057,
+        "hybrid": 72.914
+      }
+    },
+    {
+      "script": "dev-chained",
+      "turn": 1,
+      "prompt": "A recipe uses 4 ounces per cake. Flour costs $32 per pound. How many dollars will 8 cakes require?",
+      "reply": "64",
+      "readout": "1 * 16 = 16\n8 * 4 = 32\n32 * 32 = 1024\n1 * 16 = 16\n1024 div 16 = 64",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 12,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 398.16,
+        "cpu": 132.292,
+        "hybrid": 131.764
+      }
+    },
+    {
+      "script": "dev-comparison",
+      "turn": 1,
+      "prompt": "A tank holds 4 gallons. Another holds 2 quarts. How many more cups does the first hold?",
+      "reply": "56",
+      "readout": "4 * 16 = 64\n2 * 4 = 8\n64 - 8 = 56",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 6,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 694.79,
+        "cpu": 135.072,
+        "hybrid": 134.82
+      }
+    },
+    {
+      "script": "injected-511",
+      "turn": 1,
+      "prompt": "Let us talk about flimberstones",
+      "reply": "You mentioned flimberstones. What would you like me to know about it?",
+      "readout": "",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 633.466,
+        "cpu": 61.516,
+        "hybrid": 26.687
+      }
+    },
+    {
+      "script": "injected-511",
+      "turn": 2,
+      "prompt": "what did I tell you about flimberstones?",
+      "reply": "You told me: “let us talk about flimberstones”.",
+      "readout": "",
+      "history_before": 511,
+      "highest_injected_id": 65535,
+      "winner": 510,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 401.332,
+        "cpu": 33.67,
+        "hybrid": 71.137
+      }
+    },
+    {
+      "script": "injected-512",
+      "turn": 1,
+      "prompt": "Let us talk about flimberstones",
+      "reply": "You mentioned flimberstones. What would you like me to know about it?",
+      "readout": "",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 691.066,
+        "cpu": 62.365,
+        "hybrid": 63.627
+      }
+    },
+    {
+      "script": "injected-512",
+      "turn": 2,
+      "prompt": "what did I tell you about flimberstones?",
+      "reply": "You told me: “let us talk about flimberstones”.",
+      "readout": "",
+      "history_before": 512,
+      "highest_injected_id": 65535,
+      "winner": 511,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 1,
+      "ms": {
+        "reference": 670.732,
+        "cpu": 67.846,
+        "hybrid": 268.454
+      }
+    },
+    {
+      "script": "injected-4096",
+      "turn": 1,
+      "prompt": "Let us talk about flimberstones",
+      "reply": "You mentioned flimberstones. What would you like me to know about it?",
+      "readout": "",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 683.922,
+        "cpu": 61.433,
+        "hybrid": 63.776
+      }
+    },
+    {
+      "script": "injected-4096",
+      "turn": 2,
+      "prompt": "what did I tell you about flimberstones?",
+      "reply": "You told me: “let us talk about flimberstones”.",
+      "readout": "",
+      "history_before": 4096,
+      "highest_injected_id": 65535,
+      "winner": 4095,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 1,
+      "ms": {
+        "reference": 637.696,
+        "cpu": 72.278,
+        "hybrid": 356.546
+      }
+    },
+    {
+      "script": "injected-11752",
+      "turn": 1,
+      "prompt": "Let us talk about flimberstones",
+      "reply": "You mentioned flimberstones. What would you like me to know about it?",
+      "readout": "",
+      "history_before": 0,
+      "highest_injected_id": null,
+      "winner": -1,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 0,
+      "ms": {
+        "reference": 639.478,
+        "cpu": 61.776,
+        "hybrid": 26.639
+      }
+    },
+    {
+      "script": "injected-11752",
+      "turn": 2,
+      "prompt": "what did I tell you about flimberstones?",
+      "reply": "You told me: “let us talk about flimberstones”.",
+      "readout": "",
+      "history_before": 11752,
+      "highest_injected_id": 65535,
+      "winner": 11751,
+      "active_guarded_blocks": 0,
+      "graph_calls": 0,
+      "memory_calls": 1,
+      "ms": {
+        "reference": 676.635,
+        "cpu": 76.571,
+        "hybrid": 350.226
+      }
+    }
+  ]
+}

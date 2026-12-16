@@ -1,0 +1,4376 @@
+{
+  "model_sha256": "f3481c345368b1ba70f478ab11e995cc5216b34e3ebff97c121c9e3bae9cedf9",
+  "board": "AMD Radeon AI PRO R9700",
+  "graph_calls": 81,
+  "groups": {
+    "search": {
+      "n": 18,
+      "correct": 8,
+      "cases": [
+        {
+          "group": "progression",
+          "turns": [
+            "Mina walks 5 miles on the first day and walks 7 more each day for 6 days. How many miles does she walk in total?"
+          ],
+          "expected": "135",
+          "replies": [
+            "135"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "6 - 1 = 5\n5 * 7 = 35\n5 + 35 = 40\n5 + 40 = 45\n45 * 6 = 270\n270 div 2 = 135"
+        },
+        {
+          "group": "end",
+          "turns": [
+            "A row starts with 5 trees. The count increases by 7 each row. For 6 rows, how many trees are in the last row?"
+          ],
+          "expected": "40",
+          "replies": [
+            "210"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "5 * 7 = 35\n35 * 6 = 210"
+        },
+        {
+          "group": "average",
+          "turns": [
+            "The scores are 5, 9, 10 and 12. What is the average?"
+          ],
+          "expected": "9",
+          "replies": [
+            "9"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "5 + 9 = 14\n14 + 10 = 24\n24 + 12 = 36\n36 div 4 = 9"
+        },
+        {
+          "group": "inverse mean",
+          "turns": [
+            "Dana scored 58 and 66 on two tests. What score does she need on her next test to reach an average of 68?"
+          ],
+          "expected": "80",
+          "replies": [
+            "One thing about studying is that recognizing an answer on a page can feel different from recalling it without help. Which interests you more, understanding the idea or remembering it later?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "parallel",
+          "turns": [
+            "One pipe can fill a tank in 15 hours. A second can fill it in 30 hours. Working together, how many hours do they need?"
+          ],
+          "expected": "10",
+          "replies": [
+            "15"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "30 - 15 = 15\n15 div 1 = 15\n15 + 0 = 15"
+        },
+        {
+          "group": "drain",
+          "turns": [
+            "A pipe can fill a tank in 5 hours and a drain empties it in 10 hours. How many hours will both take together?"
+          ],
+          "expected": "10",
+          "replies": [
+            "10"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "5 * 10 = 50\n50 * 1 = 50\n10 - 5 = 5\n5 * 1 = 5\n50 div 5 = 10"
+        },
+        {
+          "group": "profit",
+          "turns": [
+            "A store bought 6 lamps for $5 each and sold them for $7 each. How much profit did it earn?"
+          ],
+          "expected": "12",
+          "replies": [
+            "12"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "700 * 6 = 4200\n500 * 6 = 3000\n4200 - 3000 = 1200\nFixed-point amount in hundredths 1200"
+        },
+        {
+          "group": "long price list",
+          "turns": [
+            "Mira buys 5 items at $6 each, 7 items at $8 each, 9 items at $10 each, 11 items at $12 each, 13 items at $14 each. How much did she spend in total?"
+          ],
+          "expected": "490",
+          "replies": [
+            "5"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long sum",
+          "turns": [
+            "The groups have 5 students, 6 students, 7 students, 8 students, 9 students, 10 students, 11 students, 12 students, 13 students, 14 students. How many students are there altogether?"
+          ],
+          "expected": "95",
+          "replies": [
+            "5"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "progression",
+          "turns": [
+            "Mina walks 6 miles on the first day and walks 9 more each day for 7 days. How many miles does she walk in total?"
+          ],
+          "expected": "231",
+          "replies": [
+            "231"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "7 - 1 = 6\n6 * 9 = 54\n6 + 54 = 60\n6 + 60 = 66\n66 * 7 = 462\n462 div 2 = 231"
+        },
+        {
+          "group": "end",
+          "turns": [
+            "A row starts with 6 trees. The count increases by 9 each row. For 7 rows, how many trees are in the last row?"
+          ],
+          "expected": "60",
+          "replies": [
+            "378"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "6 * 9 = 54\n54 * 7 = 378"
+        },
+        {
+          "group": "average",
+          "turns": [
+            "The scores are 6, 10, 11 and 13. What is the average?"
+          ],
+          "expected": "10",
+          "replies": [
+            "10"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "6 + 10 = 16\n16 + 11 = 27\n27 + 13 = 40\n40 div 4 = 10"
+        },
+        {
+          "group": "inverse mean",
+          "turns": [
+            "Dana scored 59 and 67 on two tests. What score does she need on her next test to reach an average of 69?"
+          ],
+          "expected": "81",
+          "replies": [
+            "One thing about studying is that recognizing an answer on a page can feel different from recalling it without help. Which interests you more, understanding the idea or remembering it later?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "parallel",
+          "turns": [
+            "One pipe can fill a tank in 18 hours. A second can fill it in 36 hours. Working together, how many hours do they need?"
+          ],
+          "expected": "12",
+          "replies": [
+            "18"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "36 - 18 = 18\n18 div 1 = 18\n18 + 0 = 18"
+        },
+        {
+          "group": "drain",
+          "turns": [
+            "A pipe can fill a tank in 6 hours and a drain empties it in 12 hours. How many hours will both take together?"
+          ],
+          "expected": "12",
+          "replies": [
+            "12"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "6 * 12 = 72\n72 * 1 = 72\n12 - 6 = 6\n6 * 1 = 6\n72 div 6 = 12"
+        },
+        {
+          "group": "profit",
+          "turns": [
+            "A store bought 7 lamps for $6 each and sold them for $9 each. How much profit did it earn?"
+          ],
+          "expected": "21",
+          "replies": [
+            "21"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "900 * 7 = 6300\n600 * 7 = 4200\n6300 - 4200 = 2100\nFixed-point amount in hundredths 2100"
+        },
+        {
+          "group": "long price list",
+          "turns": [
+            "Mira buys 6 items at $7 each, 8 items at $9 each, 10 items at $11 each, 12 items at $13 each, 14 items at $15 each. How much did she spend in total?"
+          ],
+          "expected": "590",
+          "replies": [
+            "6"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long sum",
+          "turns": [
+            "The groups have 6 students, 7 students, 8 students, 9 students, 10 students, 11 students, 12 students, 13 students, 14 students, 15 students. How many students are there altogether?"
+          ],
+          "expected": "105",
+          "replies": [
+            "6"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        }
+      ]
+    },
+    "events": {
+      "n": 42,
+      "correct": 32,
+      "cases": [
+        {
+          "group": "basket",
+          "turns": [
+            "Zoe buys 4 notebooks at $7 each and 3 erasers at $6 each. How much did she spend in total?"
+          ],
+          "expected": "46",
+          "replies": [
+            "46"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "700 * 4 = 2800\n600 * 3 = 1800\nCharges in cents 4600\nFixed-point amount in hundredths 4600"
+        },
+        {
+          "group": "price join",
+          "turns": [
+            "Ada orders 4 notebooks and 3 erasers. The erasers cost $6 each. The notebooks cost $7 each. How much did she spend?"
+          ],
+          "expected": "46",
+          "replies": [
+            "46"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "600 * 3 = 1800\n700 * 4 = 2800\nCharges in cents 4600\nFixed-point amount in hundredths 4600"
+        },
+        {
+          "group": "price join",
+          "turns": [
+            "The notebooks cost $7 each and the erasers cost $6 each. Mina buys 4 notebooks and 3 erasers. How much does Mina pay in all?"
+          ],
+          "expected": "46",
+          "replies": [
+            "46"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "700 * 4 = 2800\n600 * 3 = 1800\nCharges in cents 4600\nFixed-point amount in hundredths 4600"
+        },
+        {
+          "group": "balance",
+          "turns": [
+            "Pia has $224. She buys 4 notebooks at $7 each and 3 erasers at $6 each. How much money does she have left?"
+          ],
+          "expected": "178",
+          "replies": [
+            "178"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "700 * 4 = 2800\n600 * 3 = 1800\nCharges in cents 4600\nAvailable in cents 22400\nFixed-point amount in hundredths 17800"
+        },
+        {
+          "group": "fee",
+          "turns": [
+            "A store charges $7 for each pen plus $3 for shipping. If I buy 6 pens, how much do I pay?"
+          ],
+          "expected": "45",
+          "replies": [
+            "45"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "700 * 6 = 4200\n4200 + 300 = 4500\nFixed-point amount in hundredths 4500"
+        },
+        {
+          "group": "bundle",
+          "turns": [
+            "Ada has 4 boxes of 7 notebooks and 3 packs of 6 erasers. How many items does Ada have in total?"
+          ],
+          "expected": "46",
+          "replies": [
+            "17"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "assembly",
+          "turns": [
+            "There are 4 bags containing 7 packets each. Each packet contains 3 candies. How many candies are there in all?"
+          ],
+          "expected": "84",
+          "replies": [
+            "84"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 7 = 28\n28 * 3 = 84"
+        },
+        {
+          "group": "ledger",
+          "turns": [
+            "Tara has 4 boxes of 7 notebooks. She gave away 3 notebooks. How many notebooks does she have left?"
+          ],
+          "expected": "25",
+          "replies": [
+            "25"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 7 = 28\n28 - 3 = 25"
+        },
+        {
+          "group": "wages",
+          "turns": [
+            "Max earns $7 per hour. Max works 6 hours each day for 4 days. How much does Max earn?"
+          ],
+          "expected": "168",
+          "replies": [
+            "168"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "6 * 4 = 24\n700 * 24 = 16800\n16800 * 1 = 16800\nFixed-point amount in hundredths 16800"
+        },
+        {
+          "group": "double shift",
+          "turns": [
+            "Arlo works 4 hours at $7 per hour and 3 hours at $6 per hour. How much does he earn?"
+          ],
+          "expected": "46",
+          "replies": [
+            "46"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "700 * 4 = 2800\n600 * 3 = 1800\n2800 + 1800 = 4600\nFixed-point amount in hundredths 4600"
+        },
+        {
+          "group": "production",
+          "turns": [
+            "A mill makes 7 boards per hour for 4 hours and 6 boards per hour for 3 hours. How many boards does it make in total?"
+          ],
+          "expected": "46",
+          "replies": [
+            "46"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "7 * 4 = 28\n28 * 1 = 28\n28 div 1 = 28\n6 * 3 = 18\n18 * 1 = 18\n18 div 1 = 18\n28 + 18 = 46"
+        },
+        {
+          "group": "schedule",
+          "turns": [
+            "Jade reads 7 pages each day for 4 days a week for 3 weeks. How many pages does Jade read total?"
+          ],
+          "expected": "84",
+          "replies": [
+            "84"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "7 * 4 = 28\n28 * 3 = 84\n84 * 1 = 84\n1 * 1 = 1\n84 div 1 = 84"
+        },
+        {
+          "group": "distribution",
+          "turns": [
+            "Parker has 4 bags of 21 seeds. He divides the seeds equally among 3 friends. How many seeds does each friend get?"
+          ],
+          "expected": "28",
+          "replies": [
+            "28"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 21 = 84\n84 div 3 = 28"
+        },
+        {
+          "group": "six operands",
+          "turns": [
+            "I buy 4 pens for $7 each, 3 rulers for $6 each and 8 cups for $2 each. How much money do I spend?"
+          ],
+          "expected": "62",
+          "replies": [
+            "62"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "700 * 4 = 2800\n600 * 3 = 1800\n200 * 8 = 1600\nCharges in cents 6200\nFixed-point amount in hundredths 6200"
+        },
+        {
+          "group": "difference",
+          "turns": [
+            "Lara has 4 boxes of 7 cards. Jules has 3 packs of 6 cards. How many more cards does Lara have than Jules?"
+          ],
+          "expected": "10",
+          "replies": [
+            "10"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 7 = 28\n3 * 6 = 18\n28 - 18 = 10"
+        },
+        {
+          "group": "shared rate",
+          "turns": [
+            "Ria studies 4 hours on Monday and 3 hours on Tuesday. She completes 6 tasks per hour. How many tasks does she complete in all?"
+          ],
+          "expected": "42",
+          "replies": [
+            "22"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "3 * 6 = 18\n4 + 18 = 22"
+        },
+        {
+          "group": "exact ratio",
+          "turns": [
+            "Yun carries 4 boxes with 21 beads each. She splits them evenly among 3 friends. How many beads does each friend get?"
+          ],
+          "expected": "28",
+          "replies": [
+            "28"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 21 = 84\n84 div 3 = 28"
+        },
+        {
+          "group": "capacity",
+          "turns": [
+            "The bakery makes 4 trays of 7 cookies. Each bag holds 3 cookies. How many full bags can they fill?"
+          ],
+          "expected": "9",
+          "replies": [
+            "31"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 7 = 28\n28 + 3 = 31"
+        },
+        {
+          "group": "ceiling",
+          "turns": [
+            "The farm packed 7 baskets of 4 apples. Each box holds 3 apples. How many boxes are needed?"
+          ],
+          "expected": "10",
+          "replies": [
+            "1"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 + 3 = 7\n7 div 7 = 1"
+        },
+        {
+          "group": "residue",
+          "turns": [
+            "The farmer has 4 crates of 7 plums. Each bag holds 3 plums. How many plums are left over after making full bags?"
+          ],
+          "expected": "1",
+          "replies": [
+            "25"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 7 = 28\n28 - 3 = 25"
+        },
+        {
+          "group": "rate transfer",
+          "turns": [
+            "4 pens sell for $28. How much would 3 pens cost?"
+          ],
+          "expected": "21",
+          "replies": [
+            "21"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "2800 * 3 = 8400\n8400 div 4 = 2100\nFixed-point amount in hundredths 2100"
+        },
+        {
+          "group": "basket",
+          "turns": [
+            "Zoe buys 5 socks at $8 each and 4 scarves at $7 each. How much did she spend in total?"
+          ],
+          "expected": "68",
+          "replies": [
+            "68"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "800 * 5 = 4000\n700 * 4 = 2800\nCharges in cents 6800\nFixed-point amount in hundredths 6800"
+        },
+        {
+          "group": "price join",
+          "turns": [
+            "Ada orders 5 socks and 4 scarves. The scarves cost $7 each. The socks cost $8 each. How much did she spend?"
+          ],
+          "expected": "68",
+          "replies": [
+            "68"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "700 * 4 = 2800\n800 * 5 = 4000\nCharges in cents 6800\nFixed-point amount in hundredths 6800"
+        },
+        {
+          "group": "price join",
+          "turns": [
+            "The socks cost $8 each and the scarves cost $7 each. Mina buys 5 socks and 4 scarves. How much does Mina pay in all?"
+          ],
+          "expected": "68",
+          "replies": [
+            "68"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "800 * 5 = 4000\n700 * 4 = 2800\nCharges in cents 6800\nFixed-point amount in hundredths 6800"
+        },
+        {
+          "group": "balance",
+          "turns": [
+            "Pia has $360. She buys 5 socks at $8 each and 4 scarves at $7 each. How much money does she have left?"
+          ],
+          "expected": "292",
+          "replies": [
+            "292"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "800 * 5 = 4000\n700 * 4 = 2800\nCharges in cents 6800\nAvailable in cents 36000\nFixed-point amount in hundredths 29200"
+        },
+        {
+          "group": "fee",
+          "turns": [
+            "A store charges $8 for each pen plus $4 for shipping. If I buy 7 pens, how much do I pay?"
+          ],
+          "expected": "60",
+          "replies": [
+            "60"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "800 * 7 = 5600\n5600 + 400 = 6000\nFixed-point amount in hundredths 6000"
+        },
+        {
+          "group": "bundle",
+          "turns": [
+            "Ada has 5 boxes of 8 socks and 4 packs of 7 scarves. How many items does Ada have in total?"
+          ],
+          "expected": "68",
+          "replies": [
+            "20"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "assembly",
+          "turns": [
+            "There are 5 bags containing 8 packets each. Each packet contains 4 candies. How many candies are there in all?"
+          ],
+          "expected": "160",
+          "replies": [
+            "160"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "5 * 8 = 40\n40 * 4 = 160"
+        },
+        {
+          "group": "ledger",
+          "turns": [
+            "Tara has 5 boxes of 8 socks. She gave away 4 socks. How many socks does she have left?"
+          ],
+          "expected": "36",
+          "replies": [
+            "36"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "5 * 8 = 40\n40 - 4 = 36"
+        },
+        {
+          "group": "wages",
+          "turns": [
+            "Max earns $8 per hour. Max works 7 hours each day for 5 days. How much does Max earn?"
+          ],
+          "expected": "280",
+          "replies": [
+            "280"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "7 * 5 = 35\n800 * 35 = 28000\n28000 * 1 = 28000\nFixed-point amount in hundredths 28000"
+        },
+        {
+          "group": "double shift",
+          "turns": [
+            "Arlo works 5 hours at $8 per hour and 4 hours at $7 per hour. How much does he earn?"
+          ],
+          "expected": "68",
+          "replies": [
+            "68"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "800 * 5 = 4000\n700 * 4 = 2800\n4000 + 2800 = 6800\nFixed-point amount in hundredths 6800"
+        },
+        {
+          "group": "production",
+          "turns": [
+            "A mill makes 8 boards per hour for 5 hours and 7 boards per hour for 4 hours. How many boards does it make in total?"
+          ],
+          "expected": "68",
+          "replies": [
+            "68"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "8 * 5 = 40\n40 * 1 = 40\n40 div 1 = 40\n7 * 4 = 28\n28 * 1 = 28\n28 div 1 = 28\n40 + 28 = 68"
+        },
+        {
+          "group": "schedule",
+          "turns": [
+            "Jade reads 8 pages each day for 5 days a week for 4 weeks. How many pages does Jade read total?"
+          ],
+          "expected": "160",
+          "replies": [
+            "160"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "8 * 5 = 40\n40 * 4 = 160\n160 * 1 = 160\n1 * 1 = 1\n160 div 1 = 160"
+        },
+        {
+          "group": "distribution",
+          "turns": [
+            "Parker has 5 bags of 32 seeds. He divides the seeds equally among 4 friends. How many seeds does each friend get?"
+          ],
+          "expected": "40",
+          "replies": [
+            "40"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "5 * 32 = 160\n160 div 4 = 40"
+        },
+        {
+          "group": "six operands",
+          "turns": [
+            "I buy 5 pens for $8 each, 4 rulers for $7 each and 9 cups for $3 each. How much money do I spend?"
+          ],
+          "expected": "95",
+          "replies": [
+            "95"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "800 * 5 = 4000\n700 * 4 = 2800\n300 * 9 = 2700\nCharges in cents 9500\nFixed-point amount in hundredths 9500"
+        },
+        {
+          "group": "difference",
+          "turns": [
+            "Lara has 5 boxes of 8 cards. Jules has 4 packs of 7 cards. How many more cards does Lara have than Jules?"
+          ],
+          "expected": "12",
+          "replies": [
+            "12"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "5 * 8 = 40\n4 * 7 = 28\n40 - 28 = 12"
+        },
+        {
+          "group": "shared rate",
+          "turns": [
+            "Ria studies 5 hours on Monday and 4 hours on Tuesday. She completes 7 tasks per hour. How many tasks does she complete in all?"
+          ],
+          "expected": "63",
+          "replies": [
+            "33"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 7 = 28\n5 + 28 = 33"
+        },
+        {
+          "group": "exact ratio",
+          "turns": [
+            "Yun carries 5 boxes with 32 beads each. She splits them evenly among 4 friends. How many beads does each friend get?"
+          ],
+          "expected": "40",
+          "replies": [
+            "40"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "5 * 32 = 160\n160 div 4 = 40"
+        },
+        {
+          "group": "capacity",
+          "turns": [
+            "The bakery makes 5 trays of 8 cookies. Each bag holds 4 cookies. How many full bags can they fill?"
+          ],
+          "expected": "10",
+          "replies": [
+            "44"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "5 * 8 = 40\n40 + 4 = 44"
+        },
+        {
+          "group": "ceiling",
+          "turns": [
+            "The farm packed 8 baskets of 5 apples. Each box holds 4 apples. How many boxes are needed?"
+          ],
+          "expected": "10",
+          "replies": [
+            "36"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "5 * 8 = 40\n40 - 4 = 36"
+        },
+        {
+          "group": "residue",
+          "turns": [
+            "The farmer has 5 crates of 8 plums. Each bag holds 4 plums. How many plums are left over after making full bags?"
+          ],
+          "expected": "0",
+          "replies": [
+            "36"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "5 * 8 = 40\n40 - 4 = 36"
+        },
+        {
+          "group": "rate transfer",
+          "turns": [
+            "5 pens sell for $40. How much would 4 pens cost?"
+          ],
+          "expected": "32",
+          "replies": [
+            "32"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4000 * 4 = 16000\n16000 div 5 = 3200\nFixed-point amount in hundredths 3200"
+        }
+      ]
+    },
+    "fraction": {
+      "n": 44,
+      "correct": 18,
+      "cases": [
+        {
+          "group": "aggregate inverse",
+          "turns": [
+            "Nico owns twice as many tickets as Mika. Mika owns 10% more tickets than Sora. Yuki owns 12 fewer tickets than Nico. Together they own 46788 tickets. How many tickets does Sora own?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "Error"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "aggregate inverse",
+          "turns": [
+            "Nico owns twice as many tickets as Mika. Mika owns 10% more tickets than Sora. Yuki owns 12 fewer tickets than Nico. Together they own 46788 tickets. How many tickets does Mika own?"
+          ],
+          "expected": "7920",
+          "replies": [
+            "46798"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "aggregate inverse",
+          "turns": [
+            "Nico owns twice as many tickets as Mika. Mika owns 10% more tickets than Sora. Yuki owns 12 fewer tickets than Nico. Together they own 46788 tickets. How many tickets does Nico own?"
+          ],
+          "expected": "15840",
+          "replies": [
+            "46798"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "aggregate inverse",
+          "turns": [
+            "Nico owns twice as many tickets as Mika. Mika owns 10% more tickets than Sora. Yuki owns 12 fewer tickets than Nico. Together they own 46788 tickets. How many tickets does Yuki own?"
+          ],
+          "expected": "15828",
+          "replies": [
+            "46798"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "observed leaf",
+          "turns": [
+            "Nico owns twice as many tickets as Mika. Mika owns 10% more tickets than Sora. Yuki owns 12 fewer tickets than Nico. Yuki owns 15828 tickets. How many tickets does Sora own?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "Error"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "sum subset",
+          "turns": [
+            "Nico owns twice as many tickets as Mika. Mika owns 10% more tickets than Sora. Yuki owns 12 fewer tickets than Nico. Yuki owns 15828 tickets. How many tickets do Sora and Mika own together?"
+          ],
+          "expected": "15120",
+          "replies": [
+            "Error"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "difference pair",
+          "turns": [
+            "Nico owns twice as many tickets as Mika. Mika owns 10% more tickets than Sora. Yuki owns 12 fewer tickets than Nico. Yuki owns 15828 tickets. How many more tickets does Nico own than Sora?"
+          ],
+          "expected": "8640",
+          "replies": [
+            "0"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "deferred fraction",
+          "turns": [
+            "Sora has 10 tickets. Mika has one third as many tickets as Sora. Nico has triple what Mika has. How many tickets does Nico have?"
+          ],
+          "expected": "10",
+          "replies": [
+            "10"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "10 * 3 = 30\n30 * 1 = 30\n30 div 3 = 10"
+        },
+        {
+          "group": "reverse chain",
+          "turns": [
+            "Sora donated one third of her tickets, then gave away a quarter of the rest, then lost 12. She has 3588 left. How many did she start with?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "7200"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Final amount in hundredths 358800\nPrior amount in hundredths 360000\nPrior amount in hundredths 480000\nPrior amount in hundredths 720000\nFixed-point amount in hundredths 720000"
+        },
+        {
+          "group": "reverse independent",
+          "turns": [
+            "Sora spends 20% of her savings on rent and 35% of her original savings on supplies. She has $3240 left. How much did she have at first?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "7200"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "100 * 100 = 10000\n3240 * 10000 = 32400000\n100 * 100 = 10000\n20 * 100 = 2000\n100 * 35 = 3500\n2000 + 3500 = 5500\n10000 - 5500 = 4500\n32400000 div 4500 = 7200"
+        },
+        {
+          "group": "nested shares",
+          "turns": [
+            "A farm has 7200 trees. 25% of them are pears. 20% of those are mature. Half of those have fruit. How many trees have fruit?"
+          ],
+          "expected": "180",
+          "replies": [
+            "180"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "25 * 20 = 500\n500 * 1 = 500\n7200 * 500 = 3600000\n100 * 100 = 10000\n10000 * 2 = 20000\n3600000 div 20000 = 180"
+        },
+        {
+          "group": "successive discounts",
+          "turns": [
+            "A bicycle costs $7200. Its price drops by 20%, then rises by 25%, then drops by 10%. What is its final price?"
+          ],
+          "expected": "6480",
+          "replies": [
+            "3960"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "20 + 25 = 45\n45 + 10 = 55\n7200 * 55 = 396000\nFixed-point amount in hundredths 396000"
+        },
+        {
+          "group": "cohort",
+          "turns": [
+            "A group has 7200 members. 20% are adults. 25% of the remaining members are teens. The rest are children. How many children are there?"
+          ],
+          "expected": "4320",
+          "replies": [
+            "4320"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "100 - 20 = 80\n100 - 25 = 75\n80 * 75 = 6000\n7200 * 6000 = 43200000\n43200000 div 100 = 432000\nFixed-point amount in hundredths 432000"
+        },
+        {
+          "group": "cohort difference",
+          "turns": [
+            "A group has 7200 members. 20% are adults. 50% of the remaining members are teens. How many more teens than adults are there?"
+          ],
+          "expected": "1440",
+          "replies": [
+            "1440"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "100 - 20 = 80\n80 * 50 = 4000\n20 * 100 = 2000\n4000 - 2000 = 2000\n7200 * 2000 = 14400000\n14400000 div 100 = 144000\nFixed-point amount in hundredths 144000"
+        },
+        {
+          "group": "repeated growth",
+          "turns": [
+            "A tank starts with 7200 cells and the population doubles each day. How many cells will there be after 5 days?"
+          ],
+          "expected": "230400",
+          "replies": [
+            "230400"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "7200 * 2 = 14400\n2 * 2 = 4\n4 * 4 = 16\n14400 * 16 = 230400"
+        },
+        {
+          "group": "inverse growth",
+          "turns": [
+            "A plant grows by 50% each week. After 4 weeks it is 36450 cm tall. How tall was it originally?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "218700"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 36450 = 145800\n100 + 50 = 150\n145800 * 150 = 21870000\n21870000 div 100 = 218700"
+        },
+        {
+          "group": "repeated loss",
+          "turns": [
+            "A stock of 7200 labels decreases by 50% every day. How many labels remain after 3 days?"
+          ],
+          "expected": "900",
+          "replies": [
+            "10800"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "7200 * 3 = 21600\n100 - 50 = 50\n21600 * 50 = 1080000\n1080000 * 100 = 108000000\n108000000 div 100 = 1080000\nFixed-point amount in hundredths 1080000"
+        },
+        {
+          "group": "split sale",
+          "turns": [
+            "Sora has 7200 tickets. She sold one quarter of them for $12 each and sold the rest for $15 each. How much revenue did she earn?"
+          ],
+          "expected": "102600",
+          "replies": [
+            "102600"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "First allocation in hundredths 180000\nFirst sale in hundredths 2160000\nSecond allocation in hundredths 540000\nSecond sale in hundredths 8100000\nFixed-point amount in hundredths 10260000"
+        },
+        {
+          "group": "tiered sale",
+          "turns": [
+            "Sora had 7200 tickets. She sold 20% for $12 each and 25% of the remaining stock for $13 each and sold the rest for $16 each. What was her total revenue?"
+          ],
+          "expected": "105120",
+          "replies": [
+            "68768"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Opening amount in hundredths 720000\nFraction applied to hundredths 720000\nOperation amount in hundredths 144000\nNew balance in hundredths 576000\nOperation amount in hundredths 1200\nNew balance in hundredths 574800\nFraction applied to hundredths 574800\nOperation amount in hundredths 143700\nNew balance in hundredths 431100\nOperation amount in hundredths 1300\nNew balance in hundredths 429800\nSale price in hundredths 1600\nFixed-point amount in hundredths 6876800"
+        },
+        {
+          "group": "compound rates",
+          "turns": [
+            "The population begins at 7200 and rises by 50% each month. How large is the population after 3 months?"
+          ],
+          "expected": "24300",
+          "replies": [
+            "10800"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "7200 * 3 = 21600\n21600 * 50 = 1080000\n1080000 * 100 = 108000000\n108000000 div 100 = 1080000\nFixed-point amount in hundredths 1080000"
+        },
+        {
+          "group": "proportional component",
+          "turns": [
+            "The ratio of gold to blue to silver is 3:5:7. There are 21600 gold beads. How many beads are silver?"
+          ],
+          "expected": "50400",
+          "replies": [
+            "I'm not sure about beads many beads silver yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "mixed ratio",
+          "turns": [
+            "The ratio of red to green to blue is 3:5:7. A bin contains 7200 counters in total. How many are green?"
+          ],
+          "expected": "2400",
+          "replies": [
+            "2400"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "7200 * 5 = 36000\n3 + 5 = 8\n8 + 7 = 15\n36000 div 15 = 2400"
+        },
+        {
+          "group": "aggregate inverse",
+          "turns": [
+            "Nina owns twice as many stones as Yuki. Yuki owns 30% more stones than Sora. Kira owns 15 fewer stones than Nina. Together they own 53985 stones. How many stones does Sora own?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "Error"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "aggregate inverse",
+          "turns": [
+            "Nina owns twice as many stones as Yuki. Yuki owns 30% more stones than Sora. Kira owns 15 fewer stones than Nina. Together they own 53985 stones. How many stones does Yuki own?"
+          ],
+          "expected": "9360",
+          "replies": [
+            "54015"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "aggregate inverse",
+          "turns": [
+            "Nina owns twice as many stones as Yuki. Yuki owns 30% more stones than Sora. Kira owns 15 fewer stones than Nina. Together they own 53985 stones. How many stones does Nina own?"
+          ],
+          "expected": "18720",
+          "replies": [
+            "54015"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "aggregate inverse",
+          "turns": [
+            "Nina owns twice as many stones as Yuki. Yuki owns 30% more stones than Sora. Kira owns 15 fewer stones than Nina. Together they own 53985 stones. How many stones does Kira own?"
+          ],
+          "expected": "18705",
+          "replies": [
+            "54015"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "observed leaf",
+          "turns": [
+            "Nina owns twice as many stones as Yuki. Yuki owns 30% more stones than Sora. Kira owns 15 fewer stones than Nina. Kira owns 18705 stones. How many stones does Sora own?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "Error"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "sum subset",
+          "turns": [
+            "Nina owns twice as many stones as Yuki. Yuki owns 30% more stones than Sora. Kira owns 15 fewer stones than Nina. Kira owns 18705 stones. How many stones do Sora and Yuki own together?"
+          ],
+          "expected": "16560",
+          "replies": [
+            "Error"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "difference pair",
+          "turns": [
+            "Nina owns twice as many stones as Yuki. Yuki owns 30% more stones than Sora. Kira owns 15 fewer stones than Nina. Kira owns 18705 stones. How many more stones does Nina own than Sora?"
+          ],
+          "expected": "11520",
+          "replies": [
+            "0"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "deferred fraction",
+          "turns": [
+            "Sora has 10 stones. Yuki has one third as many stones as Sora. Nina has triple what Yuki has. How many stones does Nina have?"
+          ],
+          "expected": "10",
+          "replies": [
+            "10"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "10 * 3 = 30\n30 * 1 = 30\n30 div 3 = 10"
+        },
+        {
+          "group": "reverse chain",
+          "turns": [
+            "Sora donated one third of her stones, then gave away a quarter of the rest, then lost 15. She has 3585 left. How many did she start with?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "7200"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Final amount in hundredths 358500\nPrior amount in hundredths 360000\nPrior amount in hundredths 480000\nPrior amount in hundredths 720000\nFixed-point amount in hundredths 720000"
+        },
+        {
+          "group": "reverse independent",
+          "turns": [
+            "Sora spends 20% of her savings on rent and 35% of her original savings on supplies. She has $3240 left. How much did she have at first?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "7200"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "100 * 100 = 10000\n3240 * 10000 = 32400000\n100 * 100 = 10000\n20 * 100 = 2000\n100 * 35 = 3500\n2000 + 3500 = 5500\n10000 - 5500 = 4500\n32400000 div 4500 = 7200"
+        },
+        {
+          "group": "nested shares",
+          "turns": [
+            "A farm has 7200 trees. 25% of them are pears. 20% of those are mature. Half of those have fruit. How many trees have fruit?"
+          ],
+          "expected": "180",
+          "replies": [
+            "180"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "25 * 20 = 500\n500 * 1 = 500\n7200 * 500 = 3600000\n100 * 100 = 10000\n10000 * 2 = 20000\n3600000 div 20000 = 180"
+        },
+        {
+          "group": "successive discounts",
+          "turns": [
+            "A bicycle costs $7200. Its price drops by 20%, then rises by 25%, then drops by 10%. What is its final price?"
+          ],
+          "expected": "6480",
+          "replies": [
+            "3960"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "20 + 25 = 45\n45 + 10 = 55\n7200 * 55 = 396000\nFixed-point amount in hundredths 396000"
+        },
+        {
+          "group": "cohort",
+          "turns": [
+            "A group has 7200 members. 20% are adults. 25% of the remaining members are teens. The rest are children. How many children are there?"
+          ],
+          "expected": "4320",
+          "replies": [
+            "4320"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "100 - 20 = 80\n100 - 25 = 75\n80 * 75 = 6000\n7200 * 6000 = 43200000\n43200000 div 100 = 432000\nFixed-point amount in hundredths 432000"
+        },
+        {
+          "group": "cohort difference",
+          "turns": [
+            "A group has 7200 members. 20% are adults. 50% of the remaining members are teens. How many more teens than adults are there?"
+          ],
+          "expected": "1440",
+          "replies": [
+            "1440"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "100 - 20 = 80\n80 * 50 = 4000\n20 * 100 = 2000\n4000 - 2000 = 2000\n7200 * 2000 = 14400000\n14400000 div 100 = 144000\nFixed-point amount in hundredths 144000"
+        },
+        {
+          "group": "repeated growth",
+          "turns": [
+            "A tank starts with 7200 cells and the population doubles each day. How many cells will there be after 5 days?"
+          ],
+          "expected": "230400",
+          "replies": [
+            "230400"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "7200 * 2 = 14400\n2 * 2 = 4\n4 * 4 = 16\n14400 * 16 = 230400"
+        },
+        {
+          "group": "inverse growth",
+          "turns": [
+            "A plant grows by 50% each week. After 4 weeks it is 36450 cm tall. How tall was it originally?"
+          ],
+          "expected": "7200",
+          "replies": [
+            "218700"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 36450 = 145800\n100 + 50 = 150\n145800 * 150 = 21870000\n21870000 div 100 = 218700"
+        },
+        {
+          "group": "repeated loss",
+          "turns": [
+            "A stock of 7200 labels decreases by 50% every day. How many labels remain after 3 days?"
+          ],
+          "expected": "900",
+          "replies": [
+            "10800"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "7200 * 3 = 21600\n100 - 50 = 50\n21600 * 50 = 1080000\n1080000 * 100 = 108000000\n108000000 div 100 = 1080000\nFixed-point amount in hundredths 1080000"
+        },
+        {
+          "group": "split sale",
+          "turns": [
+            "Sora has 7200 stones. She sold one quarter of them for $15 each and sold the rest for $18 each. How much revenue did she earn?"
+          ],
+          "expected": "124200",
+          "replies": [
+            "124200"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "First allocation in hundredths 180000\nFirst sale in hundredths 2700000\nSecond allocation in hundredths 540000\nSecond sale in hundredths 9720000\nFixed-point amount in hundredths 12420000"
+        },
+        {
+          "group": "tiered sale",
+          "turns": [
+            "Sora had 7200 stones. She sold 20% for $15 each and 25% of the remaining stock for $16 each and sold the rest for $19 each. What was her total revenue?"
+          ],
+          "expected": "126720",
+          "replies": [
+            "81562.25"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Opening amount in hundredths 720000\nFraction applied to hundredths 720000\nOperation amount in hundredths 144000\nNew balance in hundredths 576000\nOperation amount in hundredths 1500\nNew balance in hundredths 574500\nFraction applied to hundredths 574500\nOperation amount in hundredths 143625\nNew balance in hundredths 430875\nOperation amount in hundredths 1600\nNew balance in hundredths 429275\nSale price in hundredths 1900\nFixed-point amount in hundredths 8156225"
+        },
+        {
+          "group": "compound rates",
+          "turns": [
+            "The population begins at 7200 and rises by 50% each month. How large is the population after 3 months?"
+          ],
+          "expected": "24300",
+          "replies": [
+            "10800"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "7200 * 3 = 21600\n21600 * 50 = 1080000\n1080000 * 100 = 108000000\n108000000 div 100 = 1080000\nFixed-point amount in hundredths 1080000"
+        },
+        {
+          "group": "proportional component",
+          "turns": [
+            "The ratio of gold to blue to silver is 3:5:7. There are 21600 gold beads. How many beads are silver?"
+          ],
+          "expected": "50400",
+          "replies": [
+            "I'm not sure about beads many beads silver yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "mixed ratio",
+          "turns": [
+            "The ratio of red to green to blue is 3:5:7. A bin contains 7200 counters in total. How many are green?"
+          ],
+          "expected": "2400",
+          "replies": [
+            "2400"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "7200 * 5 = 36000\n3 + 5 = 8\n8 + 7 = 15\n36000 div 15 = 2400"
+        }
+      ]
+    },
+    "other": {
+      "n": 96,
+      "correct": 26,
+      "cases": [
+        {
+          "group": "long closure",
+          "turns": [
+            "Every flut is a unzel. Every flerm is a jurn. Every foop is a nim. Every bilk is a frin. Every scrae is a zaf. Every zaf is a troon. Every bogla is a bilk. Every unzel is a flerm. Every troon is a pird. Every frin is a scrae. Every lith is a glank. Every jurn is a bogla. Every nim is a flut. Every glank is a foop.",
+            "Uli is a lith.",
+            "Is Uli a pird?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the lith.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long opposite",
+          "turns": [
+            "Every flut is a unzel. Every flerm is a jurn. Every foop is a nim. Every bilk is a frin. Every scrae is a zaf. Every zaf is a troon. Every bogla is a bilk. Every unzel is a flerm. Every troon is a pird. Every frin is a scrae. Every lith is a glank. Every jurn is a bogla. Every nim is a flut. Every glank is a foop.",
+            "Uli is not a pird.",
+            "Is Uli a lith?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the pird.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long inversion",
+          "turns": [
+            "Every flut is a unzel. Every flerm is a jurn. Every foop is a nim. Every bilk is a frin. Every scrae is a zaf. Every zaf is a troon. Every bogla is a bilk. Every unzel is a flerm. Every troon is a pird. Every frin is a scrae. Every lith is a glank. Every jurn is a bogla. Every nim is a flut. Every glank is a foop.",
+            "Uli is a pird.",
+            "Is Uli a lith?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the pird.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "long closure",
+          "turns": [
+            "Every nall is a jolt. Every jurn is a greb. Every zaf is a unzel. Every nim is a lith. Every flut is a nall. Every lith is a wop. Every unzel is a doman. Every vif is a hont. Every hont is a zaf. Every lome is a nim. Every wop is a flut. Every jolt is a troon. Every greb is a lome. Every doman is a jurn.",
+            "Ren is a vif.",
+            "Is Ren a troon?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the vif.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long opposite",
+          "turns": [
+            "Every nall is a jolt. Every jurn is a greb. Every zaf is a unzel. Every nim is a lith. Every flut is a nall. Every lith is a wop. Every unzel is a doman. Every vif is a hont. Every hont is a zaf. Every lome is a nim. Every wop is a flut. Every jolt is a troon. Every greb is a lome. Every doman is a jurn.",
+            "Ren is not a troon.",
+            "Is Ren a vif?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the troon.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long inversion",
+          "turns": [
+            "Every nall is a jolt. Every jurn is a greb. Every zaf is a unzel. Every nim is a lith. Every flut is a nall. Every lith is a wop. Every unzel is a doman. Every vif is a hont. Every hont is a zaf. Every lome is a nim. Every wop is a flut. Every jolt is a troon. Every greb is a lome. Every doman is a jurn.",
+            "Ren is a troon.",
+            "Is Ren a vif?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the troon.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "long closure",
+          "turns": [
+            "Every lith is a troon. Every dari is a nela. Every troon is a flut. Every jolt is a ralp. Every nim is a lome. Every nela is a greb. Every bogla is a hont. Every foop is a bilk. Every greb is a frin. Every unzel is a jolt. Every bilk is a wop. Every pird is a bogla. Every hont is a lith. Every wop is a nim. Every koda is a pird. Every ralp is a foop. Every flut is a dari. Every frin is a unzel. Every lome is a glank.",
+            "Uli is a koda.",
+            "Is Uli a glank?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the koda.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long opposite",
+          "turns": [
+            "Every lith is a troon. Every dari is a nela. Every troon is a flut. Every jolt is a ralp. Every nim is a lome. Every nela is a greb. Every bogla is a hont. Every foop is a bilk. Every greb is a frin. Every unzel is a jolt. Every bilk is a wop. Every pird is a bogla. Every hont is a lith. Every wop is a nim. Every koda is a pird. Every ralp is a foop. Every flut is a dari. Every frin is a unzel. Every lome is a glank.",
+            "Uli is not a glank.",
+            "Is Uli a koda?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the glank.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long inversion",
+          "turns": [
+            "Every lith is a troon. Every dari is a nela. Every troon is a flut. Every jolt is a ralp. Every nim is a lome. Every nela is a greb. Every bogla is a hont. Every foop is a bilk. Every greb is a frin. Every unzel is a jolt. Every bilk is a wop. Every pird is a bogla. Every hont is a lith. Every wop is a nim. Every koda is a pird. Every ralp is a foop. Every flut is a dari. Every frin is a unzel. Every lome is a glank.",
+            "Uli is a glank.",
+            "Is Uli a koda?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the glank.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "long closure",
+          "turns": [
+            "Every pird is a unzel. Every dari is a doman. Every doman is a koda. Every wop is a dari. Every koda is a pird. Every jolt is a nela. Every jurn is a jolt. Every nela is a torba. Every troon is a wop. Every zaf is a troon. Every torba is a rame. Every lith is a yatt. Every rame is a zaf. Every vif is a hont. Every flerm is a bilk. Every hont is a glank. Every bilk is a lith. Every yatt is a jurn. Every glank is a flerm.",
+            "Ren is a vif.",
+            "Is Ren a unzel?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the vif.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long opposite",
+          "turns": [
+            "Every pird is a unzel. Every dari is a doman. Every doman is a koda. Every wop is a dari. Every koda is a pird. Every jolt is a nela. Every jurn is a jolt. Every nela is a torba. Every troon is a wop. Every zaf is a troon. Every torba is a rame. Every lith is a yatt. Every rame is a zaf. Every vif is a hont. Every flerm is a bilk. Every hont is a glank. Every bilk is a lith. Every yatt is a jurn. Every glank is a flerm.",
+            "Ren is not a unzel.",
+            "Is Ren a vif?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the unzel.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long inversion",
+          "turns": [
+            "Every pird is a unzel. Every dari is a doman. Every doman is a koda. Every wop is a dari. Every koda is a pird. Every jolt is a nela. Every jurn is a jolt. Every nela is a torba. Every troon is a wop. Every zaf is a troon. Every torba is a rame. Every lith is a yatt. Every rame is a zaf. Every vif is a hont. Every flerm is a bilk. Every hont is a glank. Every bilk is a lith. Every yatt is a jurn. Every glank is a flerm.",
+            "Ren is a unzel.",
+            "Is Ren a vif?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the unzel.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "long closure",
+          "turns": [
+            "Every hont is a rame. Every lith is a flerm. Every flut is a nela. Every doman is a yatt. Every pird is a jolt. Every flerm is a hont. Every foop is a jurn. Every wop is a sefan. Every koda is a glank. Every troon is a lith. Every jurn is a lome. Every lome is a bogla. Every nela is a wop. Every sefan is a pird. Every vif is a bilk. Every greb is a foop. Every dari is a zaf. Every rame is a flut. Every jolt is a dari. Every zaf is a vif. Every bogla is a doman. Every glank is a troon. Every yatt is a koda.",
+            "Uli is a greb.",
+            "Is Uli a bilk?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the greb.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long opposite",
+          "turns": [
+            "Every hont is a rame. Every lith is a flerm. Every flut is a nela. Every doman is a yatt. Every pird is a jolt. Every flerm is a hont. Every foop is a jurn. Every wop is a sefan. Every koda is a glank. Every troon is a lith. Every jurn is a lome. Every lome is a bogla. Every nela is a wop. Every sefan is a pird. Every vif is a bilk. Every greb is a foop. Every dari is a zaf. Every rame is a flut. Every jolt is a dari. Every zaf is a vif. Every bogla is a doman. Every glank is a troon. Every yatt is a koda.",
+            "Uli is not a bilk.",
+            "Is Uli a greb?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the bilk.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long inversion",
+          "turns": [
+            "Every hont is a rame. Every lith is a flerm. Every flut is a nela. Every doman is a yatt. Every pird is a jolt. Every flerm is a hont. Every foop is a jurn. Every wop is a sefan. Every koda is a glank. Every troon is a lith. Every jurn is a lome. Every lome is a bogla. Every nela is a wop. Every sefan is a pird. Every vif is a bilk. Every greb is a foop. Every dari is a zaf. Every rame is a flut. Every jolt is a dari. Every zaf is a vif. Every bogla is a doman. Every glank is a troon. Every yatt is a koda.",
+            "Uli is a bilk.",
+            "Is Uli a greb?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the bilk.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "long closure",
+          "turns": [
+            "Every jolt is a dari. Every glank is a yatt. Every sefan is a pird. Every bogla is a zaf. Every dari is a nela. Every zaf is a jolt. Every pird is a vif. Every nim is a doman. Every flerm is a bogla. Every lith is a flerm. Every flut is a rame. Every yatt is a hont. Every frin is a greb. Every troon is a koda. Every vif is a troon. Every jurn is a unzel. Every scrae is a lith. Every unzel is a scrae. Every nela is a frin. Every greb is a flut. Every koda is a nim. Every rame is a glank. Every hont is a sefan.",
+            "Ren is a jurn.",
+            "Is Ren a doman?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the jurn.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long opposite",
+          "turns": [
+            "Every jolt is a dari. Every glank is a yatt. Every sefan is a pird. Every bogla is a zaf. Every dari is a nela. Every zaf is a jolt. Every pird is a vif. Every nim is a doman. Every flerm is a bogla. Every lith is a flerm. Every flut is a rame. Every yatt is a hont. Every frin is a greb. Every troon is a koda. Every vif is a troon. Every jurn is a unzel. Every scrae is a lith. Every unzel is a scrae. Every nela is a frin. Every greb is a flut. Every koda is a nim. Every rame is a glank. Every hont is a sefan.",
+            "Ren is not a doman.",
+            "Is Ren a jurn?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the doman.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long inversion",
+          "turns": [
+            "Every jolt is a dari. Every glank is a yatt. Every sefan is a pird. Every bogla is a zaf. Every dari is a nela. Every zaf is a jolt. Every pird is a vif. Every nim is a doman. Every flerm is a bogla. Every lith is a flerm. Every flut is a rame. Every yatt is a hont. Every frin is a greb. Every troon is a koda. Every vif is a troon. Every jurn is a unzel. Every scrae is a lith. Every unzel is a scrae. Every nela is a frin. Every greb is a flut. Every koda is a nim. Every rame is a glank. Every hont is a sefan.",
+            "Ren is a doman.",
+            "Is Ren a jurn?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the doman.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "long closure",
+          "turns": [
+            "Every rame is a foop. Every glank is a yatt. Every bogla is a jolt. Every flut is a wop. Every flerm is a unzel. Every yatt is a sefan. Every lome is a nela. Every torba is a greb. Every greb is a hont. Every nela is a jurn. Every hont is a flerm. Every bilk is a nim. Every dari is a troon. Every wop is a torba. Every scrae is a doman. Every lith is a scrae. Every pird is a bilk. Every sefan is a lith. Every unzel is a lome. Every nall is a pird. Every nim is a glank. Every foop is a dari. Every vif is a rame. Every jolt is a zaf. Every troon is a bogla. Every doman is a vif. Every zaf is a flut.",
+            "Uli is a nall.",
+            "Is Uli a jurn?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the nall.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long opposite",
+          "turns": [
+            "Every rame is a foop. Every glank is a yatt. Every bogla is a jolt. Every flut is a wop. Every flerm is a unzel. Every yatt is a sefan. Every lome is a nela. Every torba is a greb. Every greb is a hont. Every nela is a jurn. Every hont is a flerm. Every bilk is a nim. Every dari is a troon. Every wop is a torba. Every scrae is a doman. Every lith is a scrae. Every pird is a bilk. Every sefan is a lith. Every unzel is a lome. Every nall is a pird. Every nim is a glank. Every foop is a dari. Every vif is a rame. Every jolt is a zaf. Every troon is a bogla. Every doman is a vif. Every zaf is a flut.",
+            "Uli is not a jurn.",
+            "Is Uli a nall?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the jurn.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long inversion",
+          "turns": [
+            "Every rame is a foop. Every glank is a yatt. Every bogla is a jolt. Every flut is a wop. Every flerm is a unzel. Every yatt is a sefan. Every lome is a nela. Every torba is a greb. Every greb is a hont. Every nela is a jurn. Every hont is a flerm. Every bilk is a nim. Every dari is a troon. Every wop is a torba. Every scrae is a doman. Every lith is a scrae. Every pird is a bilk. Every sefan is a lith. Every unzel is a lome. Every nall is a pird. Every nim is a glank. Every foop is a dari. Every vif is a rame. Every jolt is a zaf. Every troon is a bogla. Every doman is a vif. Every zaf is a flut.",
+            "Uli is a jurn.",
+            "Is Uli a nall?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the jurn.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "long closure",
+          "turns": [
+            "Every unzel is a koda. Every zaf is a sefan. Every scrae is a torba. Every torba is a lome. Every rame is a jolt. Every nall is a scrae. Every glank is a troon. Every bilk is a frin. Every troon is a dari. Every ralp is a zaf. Every lome is a pird. Every doman is a ralp. Every koda is a rame. Every jolt is a jurn. Every wop is a hont. Every greb is a vif. Every foop is a nall. Every pird is a glank. Every frin is a greb. Every sefan is a flut. Every vif is a lith. Every flerm is a bilk. Every dari is a flerm. Every hont is a foop. Every jurn is a wop. Every yatt is a unzel. Every lith is a doman.",
+            "Ren is a yatt.",
+            "Is Ren a flut?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the yatt.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long opposite",
+          "turns": [
+            "Every unzel is a koda. Every zaf is a sefan. Every scrae is a torba. Every torba is a lome. Every rame is a jolt. Every nall is a scrae. Every glank is a troon. Every bilk is a frin. Every troon is a dari. Every ralp is a zaf. Every lome is a pird. Every doman is a ralp. Every koda is a rame. Every jolt is a jurn. Every wop is a hont. Every greb is a vif. Every foop is a nall. Every pird is a glank. Every frin is a greb. Every sefan is a flut. Every vif is a lith. Every flerm is a bilk. Every dari is a flerm. Every hont is a foop. Every jurn is a wop. Every yatt is a unzel. Every lith is a doman.",
+            "Ren is not a flut.",
+            "Is Ren a yatt?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the flut.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long inversion",
+          "turns": [
+            "Every unzel is a koda. Every zaf is a sefan. Every scrae is a torba. Every torba is a lome. Every rame is a jolt. Every nall is a scrae. Every glank is a troon. Every bilk is a frin. Every troon is a dari. Every ralp is a zaf. Every lome is a pird. Every doman is a ralp. Every koda is a rame. Every jolt is a jurn. Every wop is a hont. Every greb is a vif. Every foop is a nall. Every pird is a glank. Every frin is a greb. Every sefan is a flut. Every vif is a lith. Every flerm is a bilk. Every dari is a flerm. Every hont is a foop. Every jurn is a wop. Every yatt is a unzel. Every lith is a doman.",
+            "Ren is a flut.",
+            "Is Ren a yatt?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Tell me a little more about the flut.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "refute negative",
+          "turns": [
+            "Moya is either hont or yatt.",
+            "Every hont is doman. Every yatt is doman.",
+            "Is Moya doman?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "So Moya is either hont or yatt. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "refute positive",
+          "turns": [
+            "Moya is either hont or yatt.",
+            "No hont is doman. No yatt is doman.",
+            "Is Moya doman?"
+          ],
+          "expected": "no",
+          "replies": [
+            "So Moya is either hont or yatt. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "case missing",
+          "turns": [
+            "Moya is either hont or yatt.",
+            "Every hont is doman.",
+            "Is Moya doman?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "So Moya is either hont or yatt. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "no explosion",
+          "turns": [
+            "Moya is either hont or yatt.",
+            "Every hont is doman.",
+            "Moya is bogla. Moya is not bogla.",
+            "Is Moya doman?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "So Moya is either hont or yatt. How does that work?",
+            "I will keep that rule in mind.",
+            "So Moya is not bogla. What happens next?",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "suffix condition",
+          "turns": [
+            "doman if hont. hont. Is doman true?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "necessary condition",
+          "turns": [
+            "Only honts are domans. Moya is doman. Is Moya hont?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "unless",
+          "turns": [
+            "Unless hont, doman. Not hont. Is doman true?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about doman hont doman true yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "negated quantifier",
+          "turns": [
+            "Not all honts are yatts. Are some honts not yatts?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "relative rule",
+          "turns": [
+            "Every hont who is yatt is doman. Moya is hont and yatt.",
+            "Is Moya doman?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Given Moya  Hont\nGiven Moya  Yatt\nRound 1  Yatt\nRound 1  Doman"
+        },
+        {
+          "group": "personal reference",
+          "turns": [
+            "Every hont is doman. Every yatt is doman.",
+            "Moya is yatt.",
+            "Is she doman?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "If I understand you, Moya is yatt. What does that change for Moya?",
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Moya is yatt. Yatt implies doman."
+        },
+        {
+          "group": "subject switch",
+          "turns": [
+            "No hont is doman. No yatt is doman.",
+            "Moya is hont. Benn is not hont.",
+            "Is Moya doman?",
+            "What about Benn?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Could you walk me through one example of hont?",
+            "No",
+            "I'm not sure about Benn yet. How did that come up?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "properties",
+          "turns": [
+            "Moya speaks Dutch.",
+            "Benn speaks Swedish.",
+            "What does Moya speak?"
+          ],
+          "expected": "Dutch",
+          "replies": [
+            "You mentioned Moya speaks dutch. What would you like me to know about it?",
+            "So there's a connection between Moya speaks dutch and swedish. How does that work?",
+            "Where does speak come in with Moya speaks dutch?"
+          ],
+          "ok": true,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "join residence",
+          "turns": [
+            "Moya plays cello.",
+            "Benn plays piano.",
+            "Moya lives in Riga.",
+            "Benn lives in Turin.",
+            "Where does the person who plays cello live?"
+          ],
+          "expected": "Riga",
+          "replies": [
+            "Moya plays cello. What got them started?",
+            "Benn plays piano. What got them started?",
+            "Moya lives in riga.",
+            "Benn lives in Turin.",
+            "One thing about orchestral music is that a single triangle can stand out above a whole group of strings. Which interests you more, a single instrument standing out or the sound of the whole group?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "join activity",
+          "turns": [
+            "Moya plays cello.",
+            "Benn plays piano.",
+            "Moya lives in Riga.",
+            "Benn lives in Turin.",
+            "What does the person who lives in Turin play?"
+          ],
+          "expected": "piano",
+          "replies": [
+            "Moya plays cello. What got them started?",
+            "Benn plays piano. What got them started?",
+            "Moya lives in riga.",
+            "Benn lives in Turin.",
+            "What about the melody? In some cases, a change in the bass note can lead to a new color in the melody."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "two owners",
+          "turns": [
+            "Moya plays cello.",
+            "Benn plays piano.",
+            "Moya lives in Riga.",
+            "Benn lives in Turin.",
+            "Benn plays cello.",
+            "Who plays cello?"
+          ],
+          "expected": "Moya",
+          "replies": [
+            "Moya plays cello. What got them started?",
+            "Benn plays piano. What got them started?",
+            "Moya lives in riga.",
+            "Benn lives in Turin.",
+            "Updated. Benn plays cello.",
+            "Benn."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Matched value Cello to Benn"
+        },
+        {
+          "group": "two owners",
+          "turns": [
+            "Moya plays cello.",
+            "Benn plays piano.",
+            "Moya lives in Riga.",
+            "Benn lives in Turin.",
+            "Benn plays cello.",
+            "Who plays cello?"
+          ],
+          "expected": "Benn",
+          "replies": [
+            "Moya plays cello. What got them started?",
+            "Benn plays piano. What got them started?",
+            "Moya lives in riga.",
+            "Benn lives in Turin.",
+            "Updated. Benn plays cello.",
+            "Benn."
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Matched value Cello to Benn"
+        },
+        {
+          "group": "property difference",
+          "turns": [
+            "Moya plays cello.",
+            "Benn plays piano.",
+            "Moya lives in Riga.",
+            "Benn lives in Turin.",
+            "Do Moya and Benn play the same instrument?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Moya plays cello. What got them started?",
+            "Benn plays piano. What got them started?",
+            "Moya lives in riga.",
+            "Benn lives in Turin.",
+            "Benn plays piano."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "property match",
+          "turns": [
+            "Moya plays cello.",
+            "Benn plays piano.",
+            "Moya lives in Riga.",
+            "Benn lives in Turin.",
+            "Benn plays cello.",
+            "Do Moya and Benn play the same instrument?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Moya plays cello. What got them started?",
+            "Benn plays piano. What got them started?",
+            "Moya lives in riga.",
+            "Benn lives in Turin.",
+            "Updated. Benn plays cello.",
+            "Benn plays cello."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "matching peer",
+          "turns": [
+            "Moya plays cello.",
+            "Benn plays piano.",
+            "Moya lives in Riga.",
+            "Benn lives in Turin.",
+            "Benn plays cello.",
+            "Who plays the same instrument as Moya?"
+          ],
+          "expected": "Benn",
+          "replies": [
+            "Moya plays cello. What got them started?",
+            "Benn plays piano. What got them started?",
+            "Moya lives in riga.",
+            "Benn lives in Turin.",
+            "Updated. Benn plays cello.",
+            "I don't have a matching name for that."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "refute negative",
+          "turns": [
+            "Zim is either nim or ralp.",
+            "Every nim is frin. Every ralp is frin.",
+            "Is Zim frin?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "So Zim is either nim or ralp. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "refute positive",
+          "turns": [
+            "Zim is either nim or ralp.",
+            "No nim is frin. No ralp is frin.",
+            "Is Zim frin?"
+          ],
+          "expected": "no",
+          "replies": [
+            "So Zim is either nim or ralp. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "case missing",
+          "turns": [
+            "Zim is either nim or ralp.",
+            "Every nim is frin.",
+            "Is Zim frin?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "So Zim is either nim or ralp. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "no explosion",
+          "turns": [
+            "Zim is either nim or ralp.",
+            "Every nim is frin.",
+            "Zim is flut. Zim is not flut.",
+            "Is Zim frin?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "So Zim is either nim or ralp. How does that work?",
+            "I will keep that rule in mind.",
+            "So Zim is not flut. What happens next?",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "suffix condition",
+          "turns": [
+            "frin if nim. nim. Is frin true?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "necessary condition",
+          "turns": [
+            "Only nims are frins. Zim is frin. Is Zim nim?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "unless",
+          "turns": [
+            "Unless nim, frin. Not nim. Is frin true?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about frin nim frin true yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "negated quantifier",
+          "turns": [
+            "Not all nims are ralps. Are some nims not ralps?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "relative rule",
+          "turns": [
+            "Every nim who is ralp is frin. Zim is nim and ralp.",
+            "Is Zim frin?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Given Zim  Nim\nGiven Zim  Ralp\nRound 1  Ralp\nRound 1  Frin"
+        },
+        {
+          "group": "personal reference",
+          "turns": [
+            "Every nim is frin. Every ralp is frin.",
+            "Zim is ralp.",
+            "Is she frin?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "If I understand you, Zim is ralp. What does that change for Zim?",
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Zim is ralp. Ralp implies frin."
+        },
+        {
+          "group": "subject switch",
+          "turns": [
+            "No nim is frin. No ralp is frin.",
+            "Zim is nim. Tayla is not nim.",
+            "Is Zim frin?",
+            "What about Tayla?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Could you walk me through one example of nim?",
+            "No",
+            "I'm not sure about Tayla yet. How did that come up?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "properties",
+          "turns": [
+            "Zim speaks Dutch.",
+            "Tayla speaks Swedish.",
+            "What does Zim speak?"
+          ],
+          "expected": "Dutch",
+          "replies": [
+            "You mentioned Zim speaks dutch. What would you like me to know about it?",
+            "So there's a connection between Zim speaks dutch and swedish. How does that work?",
+            "Where does speak come in with Zim speaks dutch?"
+          ],
+          "ok": true,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "join residence",
+          "turns": [
+            "Zim plays cello.",
+            "Tayla plays piano.",
+            "Zim lives in Riga.",
+            "Tayla lives in Turin.",
+            "Where does the person who plays cello live?"
+          ],
+          "expected": "Riga",
+          "replies": [
+            "Zim plays cello. What got them started?",
+            "Tayla plays piano. What got them started?",
+            "Zim lives in riga.",
+            "Tayla lives in Turin.",
+            "One thing about orchestral music is that a single triangle can stand out above a whole group of strings. Which interests you more, a single instrument standing out or the sound of the whole group?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "join activity",
+          "turns": [
+            "Zim plays cello.",
+            "Tayla plays piano.",
+            "Zim lives in Riga.",
+            "Tayla lives in Turin.",
+            "What does the person who lives in Turin play?"
+          ],
+          "expected": "piano",
+          "replies": [
+            "Zim plays cello. What got them started?",
+            "Tayla plays piano. What got them started?",
+            "Zim lives in riga.",
+            "Tayla lives in Turin.",
+            "What about the melody? In some cases, a change in the bass note can lead to a new color in the melody."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "two owners",
+          "turns": [
+            "Zim plays cello.",
+            "Tayla plays piano.",
+            "Zim lives in Riga.",
+            "Tayla lives in Turin.",
+            "Tayla plays cello.",
+            "Who plays cello?"
+          ],
+          "expected": "Zim",
+          "replies": [
+            "Zim plays cello. What got them started?",
+            "Tayla plays piano. What got them started?",
+            "Zim lives in riga.",
+            "Tayla lives in Turin.",
+            "Updated. Tayla plays cello.",
+            "Tayla."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Matched value Cello to Tayla"
+        },
+        {
+          "group": "two owners",
+          "turns": [
+            "Zim plays cello.",
+            "Tayla plays piano.",
+            "Zim lives in Riga.",
+            "Tayla lives in Turin.",
+            "Tayla plays cello.",
+            "Who plays cello?"
+          ],
+          "expected": "Tayla",
+          "replies": [
+            "Zim plays cello. What got them started?",
+            "Tayla plays piano. What got them started?",
+            "Zim lives in riga.",
+            "Tayla lives in Turin.",
+            "Updated. Tayla plays cello.",
+            "Tayla."
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Matched value Cello to Tayla"
+        },
+        {
+          "group": "property difference",
+          "turns": [
+            "Zim plays cello.",
+            "Tayla plays piano.",
+            "Zim lives in Riga.",
+            "Tayla lives in Turin.",
+            "Do Zim and Tayla play the same instrument?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Zim plays cello. What got them started?",
+            "Tayla plays piano. What got them started?",
+            "Zim lives in riga.",
+            "Tayla lives in Turin.",
+            "Tayla plays piano."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "property match",
+          "turns": [
+            "Zim plays cello.",
+            "Tayla plays piano.",
+            "Zim lives in Riga.",
+            "Tayla lives in Turin.",
+            "Tayla plays cello.",
+            "Do Zim and Tayla play the same instrument?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Zim plays cello. What got them started?",
+            "Tayla plays piano. What got them started?",
+            "Zim lives in riga.",
+            "Tayla lives in Turin.",
+            "Updated. Tayla plays cello.",
+            "Tayla plays cello."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "matching peer",
+          "turns": [
+            "Zim plays cello.",
+            "Tayla plays piano.",
+            "Zim lives in Riga.",
+            "Tayla lives in Turin.",
+            "Tayla plays cello.",
+            "Who plays the same instrument as Zim?"
+          ],
+          "expected": "Tayla",
+          "replies": [
+            "Zim plays cello. What got them started?",
+            "Tayla plays piano. What got them started?",
+            "Zim lives in riga.",
+            "Tayla lives in Turin.",
+            "Updated. Tayla plays cello.",
+            "I don't have a matching name for that."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "refute negative",
+          "turns": [
+            "Kari is either flut or yatt.",
+            "Every flut is nim. Every yatt is nim.",
+            "Is Kari nim?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "So Kari is either flut or yatt. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "refute positive",
+          "turns": [
+            "Kari is either flut or yatt.",
+            "No flut is nim. No yatt is nim.",
+            "Is Kari nim?"
+          ],
+          "expected": "no",
+          "replies": [
+            "So Kari is either flut or yatt. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "case missing",
+          "turns": [
+            "Kari is either flut or yatt.",
+            "Every flut is nim.",
+            "Is Kari nim?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "So Kari is either flut or yatt. How does that work?",
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "no explosion",
+          "turns": [
+            "Kari is either flut or yatt.",
+            "Every flut is nim.",
+            "Kari is unzel. Kari is not unzel.",
+            "Is Kari nim?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "So Kari is either flut or yatt. How does that work?",
+            "I will keep that rule in mind.",
+            "So Kari is not unzel. What happens next?",
+            "Unknown"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": ""
+        },
+        {
+          "group": "suffix condition",
+          "turns": [
+            "nim if flut. flut. Is nim true?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "necessary condition",
+          "turns": [
+            "Only fluts are nims. Kari is nim. Is Kari flut?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "unless",
+          "turns": [
+            "Unless flut, nim. Not flut. Is nim true?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about nim flut nim true yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "negated quantifier",
+          "turns": [
+            "Not all fluts are yatts. Are some fluts not yatts?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "relative rule",
+          "turns": [
+            "Every flut who is yatt is nim. Kari is flut and yatt.",
+            "Is Kari nim?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Given Kari  Flut\nGiven Kari  Yatt\nRound 1  Yatt\nRound 1  Nim"
+        },
+        {
+          "group": "personal reference",
+          "turns": [
+            "Every flut is nim. Every yatt is nim.",
+            "Kari is yatt.",
+            "Is she nim?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "If I understand you, Kari is yatt. What does that change for Kari?",
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Kari is yatt. Yatt implies nim."
+        },
+        {
+          "group": "subject switch",
+          "turns": [
+            "No flut is nim. No yatt is nim.",
+            "Kari is flut. Ren is not flut.",
+            "Is Kari nim?",
+            "What about Ren?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Could you walk me through one example of flut?",
+            "No",
+            "I'm not sure about Ren yet. How did that come up?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "properties",
+          "turns": [
+            "Kari speaks Dutch.",
+            "Ren speaks Swedish.",
+            "What does Kari speak?"
+          ],
+          "expected": "Dutch",
+          "replies": [
+            "You mentioned Kari speaks dutch. What would you like me to know about it?",
+            "So there's a connection between Kari speaks dutch and swedish. How does that work?",
+            "Where does speak come in with Kari speaks dutch?"
+          ],
+          "ok": true,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "join residence",
+          "turns": [
+            "Kari plays cello.",
+            "Ren plays piano.",
+            "Kari lives in Riga.",
+            "Ren lives in Turin.",
+            "Where does the person who plays cello live?"
+          ],
+          "expected": "Riga",
+          "replies": [
+            "Kari plays cello. What got them started?",
+            "Ren plays piano. What got them started?",
+            "Kari lives in riga.",
+            "Ren lives in Turin.",
+            "One thing about orchestral music is that a single triangle can stand out above a whole group of strings. Which interests you more, a single instrument standing out or the sound of the whole group?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "join activity",
+          "turns": [
+            "Kari plays cello.",
+            "Ren plays piano.",
+            "Kari lives in Riga.",
+            "Ren lives in Turin.",
+            "What does the person who lives in Turin play?"
+          ],
+          "expected": "piano",
+          "replies": [
+            "Kari plays cello. What got them started?",
+            "Ren plays piano. What got them started?",
+            "Kari lives in riga.",
+            "Ren lives in Turin.",
+            "What about the melody? In some cases, a change in the bass note can lead to a new color in the melody."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "two owners",
+          "turns": [
+            "Kari plays cello.",
+            "Ren plays piano.",
+            "Kari lives in Riga.",
+            "Ren lives in Turin.",
+            "Ren plays cello.",
+            "Who plays cello?"
+          ],
+          "expected": "Kari",
+          "replies": [
+            "Kari plays cello. What got them started?",
+            "Ren plays piano. What got them started?",
+            "Kari lives in riga.",
+            "Ren lives in Turin.",
+            "Updated. Ren plays cello.",
+            "Ren."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Matched value Cello to Ren"
+        },
+        {
+          "group": "two owners",
+          "turns": [
+            "Kari plays cello.",
+            "Ren plays piano.",
+            "Kari lives in Riga.",
+            "Ren lives in Turin.",
+            "Ren plays cello.",
+            "Who plays cello?"
+          ],
+          "expected": "Ren",
+          "replies": [
+            "Kari plays cello. What got them started?",
+            "Ren plays piano. What got them started?",
+            "Kari lives in riga.",
+            "Ren lives in Turin.",
+            "Updated. Ren plays cello.",
+            "Ren."
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Matched value Cello to Ren"
+        },
+        {
+          "group": "property difference",
+          "turns": [
+            "Kari plays cello.",
+            "Ren plays piano.",
+            "Kari lives in Riga.",
+            "Ren lives in Turin.",
+            "Do Kari and Ren play the same instrument?"
+          ],
+          "expected": "no",
+          "replies": [
+            "Kari plays cello. What got them started?",
+            "Ren plays piano. What got them started?",
+            "Kari lives in riga.",
+            "Ren lives in Turin.",
+            "Ren plays piano."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "property match",
+          "turns": [
+            "Kari plays cello.",
+            "Ren plays piano.",
+            "Kari lives in Riga.",
+            "Ren lives in Turin.",
+            "Ren plays cello.",
+            "Do Kari and Ren play the same instrument?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Kari plays cello. What got them started?",
+            "Ren plays piano. What got them started?",
+            "Kari lives in riga.",
+            "Ren lives in Turin.",
+            "Updated. Ren plays cello.",
+            "Ren plays cello."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "matching peer",
+          "turns": [
+            "Kari plays cello.",
+            "Ren plays piano.",
+            "Kari lives in Riga.",
+            "Ren lives in Turin.",
+            "Ren plays cello.",
+            "Who plays the same instrument as Kari?"
+          ],
+          "expected": "Ren",
+          "replies": [
+            "Kari plays cello. What got them started?",
+            "Ren plays piano. What got them started?",
+            "Kari lives in riga.",
+            "Ren lives in Turin.",
+            "Updated. Ren plays cello.",
+            "I don't have a matching name for that."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "enumerate people",
+          "turns": [
+            "All flinks are quiet. Vera is a flink. Pio is blue. Ida is blue. Rana is blue. Hila is blue. Fred is blue.",
+            "Who is quiet?"
+          ],
+          "expected": "Vera",
+          "replies": [
+            "I will keep that rule in mind.",
+            "What about a familiar place? One way to explore it is to notice three sounds before returning to your next task."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "existential search",
+          "turns": [
+            "All flinks are quiet. Vera is a flink. Pio is blue. Ida is blue. Rana is blue. Hila is blue. Fred is blue.",
+            "Are some flinks quiet?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "enumerate people",
+          "turns": [
+            "All flinks are quiet. Vera is a flink. Pio is blue. Ida is blue. Rana is blue. Hila is blue. Fred is blue. Tavi is blue. Nael is blue. Hana is blue.",
+            "Who is quiet?"
+          ],
+          "expected": "Vera",
+          "replies": [
+            "I will keep that rule in mind.",
+            "What about a familiar place? One way to explore it is to notice three sounds before returning to your next task."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "existential search",
+          "turns": [
+            "All flinks are quiet. Vera is a flink. Pio is blue. Ida is blue. Rana is blue. Hila is blue. Fred is blue. Tavi is blue. Nael is blue. Hana is blue.",
+            "Are some flinks quiet?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "enumerate people",
+          "turns": [
+            "All flinks are quiet. Vera is a flink. Pio is blue. Ida is blue. Rana is blue. Hila is blue. Fred is blue. Tavi is blue. Nael is blue. Hana is blue. Jorin is blue. Zoya is blue.",
+            "Who is quiet?"
+          ],
+          "expected": "Vera",
+          "replies": [
+            "I will keep that rule in mind.",
+            "What about a familiar place? One way to explore it is to notice three sounds before returning to your next task."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "existential search",
+          "turns": [
+            "All flinks are quiet. Vera is a flink. Pio is blue. Ida is blue. Rana is blue. Hila is blue. Fred is blue. Tavi is blue. Nael is blue. Hana is blue. Jorin is blue. Zoya is blue.",
+            "Are some flinks quiet?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I will keep that rule in mind.",
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long checklist",
+          "turns": [
+            "My tasks are stitch, pack, ship, sort, archive and label.",
+            "How many tasks are left?"
+          ],
+          "expected": "6",
+          "replies": [
+            "Here is the order. Stitch. Then pack. Then ship. Then sort. Then archive.",
+            "5 left. Stitch. Then pack. Then ship. Then sort. Then archive."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "later prerequisite",
+          "turns": [
+            "My tasks are stitch, pack, ship, sort, archive and label.",
+            "label before stitch.",
+            "What is next?"
+          ],
+          "expected": "pack",
+          "replies": [
+            "Here is the order. Stitch. Then pack. Then ship. Then sort. Then archive.",
+            "How does stitch fit into sorting algorithms? One way to explore it is to compare sorting numbered cards one at a time and in pairs.",
+            "Next, stitch."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "deferred task",
+          "turns": [
+            "My tasks are stitch, pack, ship, sort, archive and label.",
+            "label before stitch.",
+            "Can I stitch now?"
+          ],
+          "expected": "label",
+          "replies": [
+            "Here is the order. Stitch. Then pack. Then ship. Then sort. Then archive.",
+            "How does stitch fit into sorting algorithms? One way to explore it is to compare sorting numbered cards one at a time and in pairs.",
+            "Yes, you can stitch now."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long checklist",
+          "turns": [
+            "My tasks are record, pack, fold, stitch, archive, label, wrap and check.",
+            "How many tasks are left?"
+          ],
+          "expected": "8",
+          "replies": [
+            "Here is the order. Record. Then pack. Then fold. Then stitch. Then archive.",
+            "5 left. Record. Then pack. Then fold. Then stitch. Then archive."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "later prerequisite",
+          "turns": [
+            "My tasks are record, pack, fold, stitch, archive, label, wrap and check.",
+            "check before record.",
+            "What is next?"
+          ],
+          "expected": "pack",
+          "replies": [
+            "Here is the order. Record. Then pack. Then fold. Then stitch. Then archive.",
+            "So there's a connection between archive label wrap check and record. How does that work?",
+            "Next, record."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "deferred task",
+          "turns": [
+            "My tasks are record, pack, fold, stitch, archive, label, wrap and check.",
+            "check before record.",
+            "Can I record now?"
+          ],
+          "expected": "check",
+          "replies": [
+            "Here is the order. Record. Then pack. Then fold. Then stitch. Then archive.",
+            "So there's a connection between archive label wrap check and record. How does that work?",
+            "Yes, you can record now."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "long checklist",
+          "turns": [
+            "My tasks are check, label, pack, fold, record, ship, wrap, archive, sort and stitch.",
+            "How many tasks are left?"
+          ],
+          "expected": "10",
+          "replies": [
+            "Here is the order. Check. Then label. Then pack. Then fold. Then record.",
+            "5 left. Check. Then label. Then pack. Then fold. Then record."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "later prerequisite",
+          "turns": [
+            "My tasks are check, label, pack, fold, record, ship, wrap, archive, sort and stitch.",
+            "stitch before check.",
+            "What is next?"
+          ],
+          "expected": "label",
+          "replies": [
+            "Here is the order. Check. Then label. Then pack. Then fold. Then record.",
+            "How does check fit into sorting algorithms? One way to explore it is to compare sorting numbered cards one at a time and in pairs.",
+            "Next, check."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "deferred task",
+          "turns": [
+            "My tasks are check, label, pack, fold, record, ship, wrap, archive, sort and stitch.",
+            "stitch before check.",
+            "Can I check now?"
+          ],
+          "expected": "stitch",
+          "replies": [
+            "Here is the order. Check. Then label. Then pack. Then fold. Then record.",
+            "How does check fit into sorting algorithms? One way to explore it is to compare sorting numbered cards one at a time and in pairs.",
+            "Yes, you can check now."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        }
+      ]
+    },
+    "units": {
+      "n": 35,
+      "correct": 16,
+      "cases": [
+        {
+          "group": "conversion",
+          "turns": [
+            "How many ounces are in 4 pounds?"
+          ],
+          "expected": "64",
+          "replies": [
+            "64"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 16 = 64\n64 * 100 = 6400\n6400 div 1 = 6400\nFixed-point amount in hundredths 6400"
+        },
+        {
+          "group": "conversion",
+          "turns": [
+            "Convert 4 kilometers into meters."
+          ],
+          "expected": "4000",
+          "replies": [
+            "You mentioned convert 4 kilometers meters. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "conversion",
+          "turns": [
+            "How many feet are there in 4 miles?"
+          ],
+          "expected": "21120",
+          "replies": [
+            "21120"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 63360 = 253440\n253440 * 100 = 25344000\n25344000 div 12 = 2112000\nFixed-point amount in hundredths 2112000"
+        },
+        {
+          "group": "conversion",
+          "turns": [
+            "Convert 4000 grams to kg."
+          ],
+          "expected": "4",
+          "replies": [
+            "4"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4000 div 1000 = 4"
+        },
+        {
+          "group": "conversion",
+          "turns": [
+            "How many cups are in 4 gallons?"
+          ],
+          "expected": "64",
+          "replies": [
+            "64"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 768 = 3072\n3072 * 100 = 307200\n307200 div 48 = 6400\nFixed-point amount in hundredths 6400"
+        },
+        {
+          "group": "conversion",
+          "turns": [
+            "How many hours are in 4 weeks?"
+          ],
+          "expected": "672",
+          "replies": [
+            "672 hours"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "conversion",
+          "turns": [
+            "How many years are in 48 months?"
+          ],
+          "expected": "4",
+          "replies": [
+            "4"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "48 div 12 = 4"
+        },
+        {
+          "group": "conversion",
+          "turns": [
+            "How many cents are in $4?"
+          ],
+          "expected": "400",
+          "replies": [
+            "I could not work out which quantities go together."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "conversion",
+          "turns": [
+            "How many milliliters are in 4 liters?"
+          ],
+          "expected": "4000",
+          "replies": [
+            "4000"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 1000 = 4000\n4000 * 100 = 400000\n400000 div 1 = 400000\nFixed-point amount in hundredths 400000"
+        },
+        {
+          "group": "sum",
+          "turns": [
+            "A beam is 4 feet and 2 inches long. How many inches is it?"
+          ],
+          "expected": "50",
+          "replies": [
+            "50"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 12 = 48\n2 * 1 = 2\n48 + 2 = 50\n50 * 100 = 5000\n5000 div 1 = 5000\nFixed-point amount in hundredths 5000"
+        },
+        {
+          "group": "sum",
+          "turns": [
+            "The barrel has 4 gallons and 2 quarts. How many cups is that?"
+          ],
+          "expected": "72",
+          "replies": [
+            "72"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 768 = 3072\n2 * 192 = 384\n3072 + 384 = 3456\n3456 * 100 = 345600\n345600 div 48 = 7200\nFixed-point amount in hundredths 7200"
+        },
+        {
+          "group": "sum",
+          "turns": [
+            "Mia had 4 meters of rope and used 2 centimeters. How many centimeters are left?"
+          ],
+          "expected": "398",
+          "replies": [
+            "398"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 1000 = 4000\n2 * 10 = 20\n4000 - 20 = 3980\n3980 * 100 = 398000\n398000 div 10 = 39800\nFixed-point amount in hundredths 39800"
+        },
+        {
+          "group": "rate",
+          "turns": [
+            "Fruit costs $8 per pound. How much does 16 ounces cost?"
+          ],
+          "expected": "8",
+          "replies": [
+            "128"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "800 * 16 = 12800\nCharges in cents 12800\nFixed-point amount in hundredths 12800"
+        },
+        {
+          "group": "rate",
+          "turns": [
+            "The store charges 100 cents per pencil. How many dollars for 8 pencils?"
+          ],
+          "expected": "8",
+          "replies": [
+            "8"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "100 * 1 = 100\n100 * 8 = 800\n800 * 100 = 80000\n80000 div 100 = 800\nFixed-point amount in hundredths 800"
+        },
+        {
+          "group": "rate",
+          "turns": [
+            "A press makes 4 sheets per minute. How many sheets can it make in 2 hours?"
+          ],
+          "expected": "480",
+          "replies": [
+            "480"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 2 = 8\n8 * 60 = 480\n480 * 1 = 480\n1 * 1 = 1\n480 div 1 = 480"
+        },
+        {
+          "group": "inverse",
+          "turns": [
+            "It takes 4 cups per pie. How many pies can I make with 8 cups?"
+          ],
+          "expected": "2",
+          "replies": [
+            "32"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 8 = 32"
+        },
+        {
+          "group": "inverse",
+          "turns": [
+            "A drone travels 4 km per hour. How many minutes will it take to travel 8 km?"
+          ],
+          "expected": "120",
+          "replies": [
+            "120"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "8 * 1 = 8\n8 * 60 = 480\n480 div 4 = 120"
+        },
+        {
+          "group": "inverse",
+          "turns": [
+            "Each parcel weighs 4 pounds. How many parcels weigh 128 ounces?"
+          ],
+          "expected": "2",
+          "replies": [
+            "0"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Rows matching the filter 0"
+        },
+        {
+          "group": "rate pair",
+          "turns": [
+            "A copier prints 4 pages per 2 minutes. How many pages in 16 minutes?"
+          ],
+          "expected": "32",
+          "replies": [
+            "32"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 16 = 64\n64 div 2 = 32"
+        },
+        {
+          "group": "chained",
+          "turns": [
+            "A recipe uses 32 ounces per loaf. Butter costs $4 per pound. How much does butter cost for 8 loaves?"
+          ],
+          "expected": "64",
+          "replies": [
+            "1024"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 8 = 32\n32 * 32 = 1024"
+        },
+        {
+          "group": "chained",
+          "turns": [
+            "A recipe uses 4 ounces per cake. Flour costs $32 per pound. How many dollars will 8 cakes require?"
+          ],
+          "expected": "64",
+          "replies": [
+            "0"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Rows matching the filter 0"
+        },
+        {
+          "group": "chained",
+          "turns": [
+            "A toy uses 4 gears per unit. The gears cost $2 per gear. How many dollars for 8 units?"
+          ],
+          "expected": "64",
+          "replies": [
+            "0"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Rows matching the filter 0"
+        },
+        {
+          "group": "chained",
+          "turns": [
+            "Each crate contains 4 boxes. Each box holds 2 pears. How many pears are there in 8 crates?"
+          ],
+          "expected": "64",
+          "replies": [
+            "40"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "2 + 8 = 10\n4 * 10 = 40"
+        },
+        {
+          "group": "chained",
+          "turns": [
+            "There are 4 cups per jar, 2 jars per box and 8 boxes per pallet. How many cups are in 6 pallets?"
+          ],
+          "expected": "384",
+          "replies": [
+            "384"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "8 * 6 = 48\n4 * 2 = 8\n8 * 48 = 384"
+        },
+        {
+          "group": "chained",
+          "turns": [
+            "It takes 4 bolts per robot, 2 robots per crate and 8 crates per truck. How many trucks are needed for 384 bolts?"
+          ],
+          "expected": "6",
+          "replies": [
+            "3080"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 2 = 8\n8 * 384 = 3072\n8 + 3072 = 3080"
+        },
+        {
+          "group": "depth",
+          "turns": [
+            "There are 4 pins per bag, 2 bags per box, 8 boxes per crate, 6 crates per pallet and 4 pallets per truck. How many pins in 2 trucks?"
+          ],
+          "expected": "3072",
+          "replies": [
+            "1664"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "6 * 4 = 24\n4 * 2 = 8\n24 + 2 = 26\n8 * 26 = 208\n8 * 208 = 1664"
+        },
+        {
+          "group": "speed",
+          "turns": [
+            "How many feet per minute is 4 miles per hour?"
+          ],
+          "expected": "352",
+          "replies": [
+            "21120"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 63360 = 253440\n253440 * 100 = 25344000\n25344000 div 12 = 2112000\nFixed-point amount in hundredths 2112000"
+        },
+        {
+          "group": "speed",
+          "turns": [
+            "How many meters per second is 72 kph?"
+          ],
+          "expected": "20",
+          "replies": [
+            "I could not work out which quantities go together."
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "subtotal",
+          "turns": [
+            "A machine makes 4 sheets per hour for 2 hours and 8 sheets per hour for 6 hours. How many sheets did it make?"
+          ],
+          "expected": "56",
+          "replies": [
+            "56"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "4 * 2 = 8\n8 * 6 = 48\n8 + 48 = 56"
+        },
+        {
+          "group": "subtotal",
+          "turns": [
+            "Ryan earns $8 per hour for 60 minutes and $8 per hour for 6 hours. How much did he earn?"
+          ],
+          "expected": "56",
+          "replies": [
+            "528"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "800 * 60 = 48000\n800 * 6 = 4800\n48000 + 4800 = 52800\nFixed-point amount in hundredths 52800"
+        },
+        {
+          "group": "subtotal",
+          "turns": [
+            "Rice costs $8 per pound and oats cost $8 per cup. How many dollars for 16 ounces of rice and 6 cups of oats?"
+          ],
+          "expected": "56",
+          "replies": [
+            "0"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Rows matching the filter 0"
+        },
+        {
+          "group": "comparison",
+          "turns": [
+            "A tank holds 4 gallons. Another holds 2 quarts. How many more cups does the first hold?"
+          ],
+          "expected": "56",
+          "replies": [
+            "8"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "4 * 768 = 3072\n2 * 192 = 384\n3072 div 384 = 8\n8 + 0 = 8"
+        },
+        {
+          "group": "comparison",
+          "turns": [
+            "Lane earns $4 per hour for 2 hours. Lynn earns $8 per hour for 6 hours. What is the difference in dollars?"
+          ],
+          "expected": "40",
+          "replies": [
+            "40"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "800 * 6 = 4800\n400 * 2 = 800\n4800 - 800 = 4000\nFixed-point amount in hundredths 4000"
+        },
+        {
+          "group": "last rate",
+          "turns": [
+            "There are 4 pears per bag and 2 pears per crate. If pears cost $8 per pear, how many dollars for 6 bags and 4 crates?"
+          ],
+          "expected": "256",
+          "replies": [
+            "0"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Rows matching the filter 0"
+        },
+        {
+          "group": "fractional sums",
+          "turns": [
+            "A vendor sells 9 ounces of raisins at $8 per pound and 5 cups of milk at $2 per quart. How many dollars is the total?"
+          ],
+          "expected": "7",
+          "replies": [
+            "82"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "800 * 9 = 7200\n200 * 5 = 1000\nCharges in cents 8200\nFixed-point amount in hundredths 8200"
+        }
+      ]
+    },
+    "comparison": {
+      "n": 38,
+      "correct": 14,
+      "cases": [
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Lux has 13 pears. Ren has 7 more pears than Lux. How many pears does Ren have?"
+          ],
+          "expected": "20",
+          "replies": [
+            "20"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "13 + 7 = 20"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Ira has 5 fewer shells than Van. Van has 13 shells. How many shells does Ira have?"
+          ],
+          "expected": "8",
+          "replies": [
+            "8"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "13 - 5 = 8"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Kai has 9 gems. Vix has twice as many gems as Kai. How many gems do they have?"
+          ],
+          "expected": "27",
+          "replies": [
+            "27"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "9 * 2 = 18\n9 + 18 = 27"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Moe has 3 times as many pins as Fin. Together they have 24 pins. How many pins does Moe have?"
+          ],
+          "expected": "18",
+          "replies": [
+            "18"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "3 + 1 = 4\n24 div 4 = 6\n6 * 3 = 18"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Vera has 22 stamps. Vera has twice as many stamps as Eve. How many stamps does Eve have?"
+          ],
+          "expected": "11",
+          "replies": [
+            "11"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "22 div 2 = 11"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Fay has 5 more coins than Pia. Rey has 2 fewer coins than Fay. Together they have 89 coins. How many coins does Fay have?"
+          ],
+          "expected": "32",
+          "replies": [
+            "32"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Common denominator 1\n81 div 3 = 27\nPia = 27\nFay = 32\nRey = 30\nVerified total 89"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Noe and Wil have 28 cups. Wil and Ori have 30 cups. Noe and Ori have 36 cups. How many cups does Noe have?"
+          ],
+          "expected": "17",
+          "replies": [
+            "94"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "28 + 30 = 58\n58 + 36 = 94"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Tia is 5 years older than Rui. In 5 years their ages will total 35. How old is Tia now?"
+          ],
+          "expected": "15",
+          "replies": [
+            "15"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Current age sum 25\n20 div 2 = 10\n25 - 10 = 15\nRequested age 15"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Aru is 7 years older than Sol. Sol is 12 years old. How old will Aru be in 4 years?"
+          ],
+          "expected": "23",
+          "replies": [
+            "23"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "12 + 7 = 19\n19 + 4 = 23"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Ali is 5 years older than Bo. Bo is 10 years old. How old is Ali?"
+          ],
+          "expected": "15",
+          "replies": [
+            "15"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "10 + 5 = 15"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Sage is 8 years older than Ray. In 4 years Sage will be twice as old as Ray. How old is Sage?"
+          ],
+          "expected": "12",
+          "replies": [
+            "12"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "2 - 1 = 1\n8 div 1 = 8\n8 + 8 = 16\n16 - 4 = 12"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Bex has 23 toys. Kay has 5 fewer toys than Bex. How many more toys does Bex have than Kay?"
+          ],
+          "expected": "5",
+          "replies": [
+            "18"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "23 - 5 = 18"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Eli has 10 points. Gio has 4 more points than Eli. Jan has as many points as Eli. How many points do they have altogether?"
+          ],
+          "expected": "34",
+          "replies": [
+            "24"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "10 + 4 = 14\n10 + 14 = 24"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Umi has 4 fewer leaves than twice as many as Zin. Zin has 22 leaves. How many leaves does Umi have?"
+          ],
+          "expected": "40",
+          "replies": [
+            "40"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "22 * 2 = 44\n44 - 4 = 40"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Bex has 20 shells. Jai has twice as many shells as Bex. Ren has 4 more shells than Jai. How many shells do Jai and Ren have?"
+          ],
+          "expected": "84",
+          "replies": [
+            "44"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "20 * 2 = 40\n40 + 4 = 44"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Ton has 10 pins. Ji has 20 more pins than Ton. Ma has twice as many pins as Ji. Po has as many pins as Ji. Em has three times as many as Ton. Vie has 7 fewer pins than Ma. Val has 3 more pins than Em. Glo has as many pins as Ton. How many pins do they have together?"
+          ],
+          "expected": "256",
+          "replies": [
+            "216"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "Initial value in hundredths 1000\nResolved value in hundredths 3000\nComparison base in hundredths 3000\nMultiplier numerator 2\nMultiplier denominator 1\nResolved value in hundredths 6000\nComparison base in hundredths 1000\nMultiplier numerator 3\nMultiplier denominator 1\nResolved value in hundredths 3000\nResolved value in hundredths 5300\nResolved value in hundredths 3300\nFixed-point amount in hundredths 21600"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Vee is 31 years old. Len is 9 years younger than Vee. How old was Len 7 years ago?"
+          ],
+          "expected": "15",
+          "replies": [
+            "15"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "31 - 9 = 22\n22 - 7 = 15"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Four years ago Fia was twice as old as Lul. Fia is 6 years older than Lul. How old is Fia now?"
+          ],
+          "expected": "16",
+          "replies": [
+            "10"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "2 - 1 = 1\n6 div 1 = 6\n6 + 4 = 10"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Tya has 500000 hats. Shey has 4200 fewer hats than Tya. How many hats does Shey have?"
+          ],
+          "expected": "495800",
+          "replies": [
+            "495800"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "500000 - 4200 = 495800"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Tai has 12 pins. Ren has 15 pins. Oji has twice as many pins as Tai and Ren combined. How many pins does Oji have?"
+          ],
+          "expected": "54",
+          "replies": [
+            "54"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "12 + 15 = 27\n27 * 2 = 54"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Lee and Vin have 30 shells. Vin and Jim have 11 shells. Jim and Lee have 23 shells. How many shells does Lee have?"
+          ],
+          "expected": "21",
+          "replies": [
+            "23"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 0 = 0\n0 + 23 = 23\n23 + 0 = 23\n0 + 0 = 0\n23 - 0 = 23"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Lee and Vin have 30 shells. Jim and Lee have 23 shells. Vin and Jim have 11 shells. How many shells does Lee have?"
+          ],
+          "expected": "21",
+          "replies": [
+            "23"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 23 = 23\n23 + 0 = 23\n0 + 0 = 0\n23 - 0 = 23"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Vin and Jim have 11 shells. Lee and Vin have 30 shells. Jim and Lee have 23 shells. How many shells does Lee have?"
+          ],
+          "expected": "21",
+          "replies": [
+            "23"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 0 = 0\n0 + 23 = 23\n23 + 0 = 23\n0 + 0 = 0\n23 - 0 = 23"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Vin and Jim have 11 shells. Jim and Lee have 23 shells. Lee and Vin have 30 shells. How many shells does Lee have?"
+          ],
+          "expected": "21",
+          "replies": [
+            "23"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 23 = 23\n23 + 0 = 23\n0 + 0 = 0\n23 - 0 = 23"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Jim and Lee have 23 shells. Lee and Vin have 30 shells. Vin and Jim have 11 shells. How many shells does Lee have?"
+          ],
+          "expected": "21",
+          "replies": [
+            "23"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "23 + 0 = 23\n0 + 0 = 0\n23 - 0 = 23"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Jim and Lee have 23 shells. Vin and Jim have 11 shells. Lee and Vin have 30 shells. How many shells does Lee have?"
+          ],
+          "expected": "21",
+          "replies": [
+            "23"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "23 + 0 = 23\n0 + 0 = 0\n23 - 0 = 23"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Lee and Vin have 44 shells. Vin and Jim have 28 shells. Jim and Lee have 50 shells. How many shells does Vin have?"
+          ],
+          "expected": "11",
+          "replies": [
+            "44"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "44 + 0 = 44\n0 + 0 = 0\n44 - 0 = 44"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Lee and Vin have 44 shells. Jim and Lee have 50 shells. Vin and Jim have 28 shells. How many shells does Vin have?"
+          ],
+          "expected": "11",
+          "replies": [
+            "44"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "44 + 0 = 44\n0 + 0 = 0\n44 - 0 = 44"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Vin and Jim have 28 shells. Lee and Vin have 44 shells. Jim and Lee have 50 shells. How many shells does Vin have?"
+          ],
+          "expected": "11",
+          "replies": [
+            "44"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 44 = 44\n44 + 0 = 44\n0 + 0 = 0\n44 - 0 = 44"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Vin and Jim have 28 shells. Jim and Lee have 50 shells. Lee and Vin have 44 shells. How many shells does Vin have?"
+          ],
+          "expected": "11",
+          "replies": [
+            "44"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 0 = 0\n0 + 44 = 44\n44 + 0 = 44\n0 + 0 = 0\n44 - 0 = 44"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Jim and Lee have 50 shells. Lee and Vin have 44 shells. Vin and Jim have 28 shells. How many shells does Vin have?"
+          ],
+          "expected": "11",
+          "replies": [
+            "44"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 44 = 44\n44 + 0 = 44\n0 + 0 = 0\n44 - 0 = 44"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Jim and Lee have 50 shells. Vin and Jim have 28 shells. Lee and Vin have 44 shells. How many shells does Vin have?"
+          ],
+          "expected": "11",
+          "replies": [
+            "44"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 0 = 0\n0 + 44 = 44\n44 + 0 = 44\n0 + 0 = 0\n44 - 0 = 44"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Lee and Vin have 179 shells. Vin and Jim have 154 shells. Jim and Lee have 165 shells. How many shells does Jim have?"
+          ],
+          "expected": "70",
+          "replies": [
+            "154"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 154 = 154\n154 + 0 = 154\n0 + 0 = 0\n154 - 0 = 154"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Lee and Vin have 179 shells. Jim and Lee have 165 shells. Vin and Jim have 154 shells. How many shells does Jim have?"
+          ],
+          "expected": "70",
+          "replies": [
+            "154"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 0 = 0\n0 + 154 = 154\n154 + 0 = 154\n0 + 0 = 0\n154 - 0 = 154"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Vin and Jim have 154 shells. Lee and Vin have 179 shells. Jim and Lee have 165 shells. How many shells does Jim have?"
+          ],
+          "expected": "70",
+          "replies": [
+            "154"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "154 + 0 = 154\n0 + 0 = 0\n154 - 0 = 154"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Vin and Jim have 154 shells. Jim and Lee have 165 shells. Lee and Vin have 179 shells. How many shells does Jim have?"
+          ],
+          "expected": "70",
+          "replies": [
+            "154"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "154 + 0 = 154\n0 + 0 = 0\n154 - 0 = 154"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Jim and Lee have 165 shells. Lee and Vin have 179 shells. Vin and Jim have 154 shells. How many shells does Jim have?"
+          ],
+          "expected": "70",
+          "replies": [
+            "154"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 0 = 0\n0 + 154 = 154\n154 + 0 = 154\n0 + 0 = 0\n154 - 0 = 154"
+        },
+        {
+          "group": "simultaneous",
+          "turns": [
+            "Jim and Lee have 165 shells. Vin and Jim have 154 shells. Lee and Vin have 179 shells. How many shells does Jim have?"
+          ],
+          "expected": "70",
+          "replies": [
+            "154"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": "0 + 154 = 154\n154 + 0 = 154\n0 + 0 = 0\n154 - 0 = 154"
+        }
+      ]
+    },
+    "order": {
+      "n": 26,
+      "correct": 10,
+      "cases": [
+        {
+          "group": "order",
+          "turns": [
+            "Ula is wider than Paz. Paz is wider than Ro. Is Ro narrower than Ula?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Ula is wider than Paz. Paz is wider than Ro."
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Isak is quicker than Bea. Bea is quicker than Uma. Is Uma faster than Isak?"
+          ],
+          "expected": "no",
+          "replies": [
+            "No"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Isak is faster than Bea. Bea is faster than Uma."
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Ivy is the same age as Rae. Rae is older than Miki. Is Ivy older than Miki?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about Miki Ivy older Miki yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Juno is equally fast as Fia. Is Juno faster than Fia?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I'm not sure about Fia Juno faster Fia yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Sia is no weaker than Rio. Rio is stronger than Eli. Is Sia stronger than Eli?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about Eli Sia stronger Eli yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Sia is no weaker than Rio. Is Sia stronger than Rio?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I'm not sure about Rio Sia stronger Rio yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Sol is dimmer than Wyn. Vera is dimmer than Wyn. Is Vera brighter than Sol?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I'm not sure about Wyn Vera brighter Sol yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Ara is colder than Gio. Gio is slower than Ian. Is Ara colder than Ian?"
+          ],
+          "expected": "unknown",
+          "replies": [
+            "I'm not sure about Ian Ara colder Ian yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Rin is at most as old as Min. Is Rin older than Min?"
+          ],
+          "expected": "no",
+          "replies": [
+            "I'm not sure about min Rin older min yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "A is ahead of B, B is ahead of C. Is C behind A?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "A precedes b. B precedes c."
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Evie is as fast as Cai. Cai is as fast as Miro. Is Evie as fast as Miro?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Jae is less flexible than Yaz. Yaz is less flexible than Bo. Is Bo more flexible than Jae?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about Bo Bo flexible Jae yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "A is fresher than B. B is fresher than C. Is A fresher than C?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about fresher c fresher c yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Birch is more expensive than Pine. Pine costs more than Yew. Is Yew cheaper than Birch?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Yew is cheaper than pine. Pine is cheaper than birch."
+        },
+        {
+          "group": "order",
+          "turns": [
+            "The red car is faster than the blue car. The blue car is faster than the white car. Is the white car slower than the red car?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "One thing about cars is that the shape of a window changes how much of the surroundings passengers can see. Which interests you more, the shape of the design or how the interior feels?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Kai is as loud as Suki. Suki is not as loud as Ven. Is Kai quieter than Ven?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about Ven Kai quieter Ven yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Axel precedes Vera. Zed follows Vera. Does Axel precede Zed?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Axel precedes Vera. Vera precedes Zed."
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Jax is east of Teo. Teo is east of Kam. Is Kam west of Jax?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Horizontal offset east -2 and vertical offset north 0"
+        },
+        {
+          "group": "order",
+          "turns": [
+            "X is not smaller than Y. Y is not smaller than X. Are X and Y the same size?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "I'm not sure about x y same size yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Kit is louder than Opal. Opal is louder than Kit. Is Kit louder than Opal?"
+          ],
+          "expected": "contradiction",
+          "replies": [
+            "I'm not sure about kit kit louder Opal yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Tim is thicker than Gus. Pat is thinner than Gus. Who is thickest?"
+          ],
+          "expected": "tim",
+          "replies": [
+            "I'm not sure about Pat thinner Gus thickest yet. What would you like me to know about it?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Tim is thicker than Gus. Pat is thinner than Gus. Who is thinnest?"
+          ],
+          "expected": "pat",
+          "replies": [
+            "I'm not sure about Pat thinner Gus thinnest yet. What would you like me to know about it?"
+          ],
+          "ok": true,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Tim is thicker than Gus. Pat is thinner than Gus. Which is thicker, Pat or Gus?"
+          ],
+          "expected": "gus",
+          "replies": [
+            "Between Pat and Gus, I'd compare what you gain and what you give up. What matters most to you?"
+          ],
+          "ok": true,
+          "exact": false,
+          "trace": ""
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Mia is stronger than Lou.",
+            "Lou is stronger than Tai.",
+            "Is Mia stronger than Tai?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "You mentioned Mia stronger Lou. What would you like me to know about it?",
+            "So there's a connection between Mia stronger Lou and Tai. How does that work?",
+            "Yes"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "Mia is stronger than Lou. Lou is stronger than Tai."
+        },
+        {
+          "group": "order",
+          "turns": [
+            "A is larger than B.",
+            "Is A larger than B?",
+            "Is B larger than A?"
+          ],
+          "expected": "no",
+          "replies": [
+            "You mentioned larger b. What would you like me to know about it?",
+            "Yes",
+            "No"
+          ],
+          "ok": true,
+          "exact": true,
+          "trace": "A is larger than b."
+        },
+        {
+          "group": "order",
+          "turns": [
+            "Maa is higher than Mab. Mab is higher than Mac. Mac is higher than Mad. Mad is higher than Mae. Mae is higher than Maf. Maf is higher than Mag. Mag is higher than Mah. Mah is higher than Mai. Mai is higher than Maj. Maj is higher than Mak. Mak is higher than Mal. Mal is higher than Mam. Mam is higher than Man. Man is higher than Mao. Mao is higher than Map. Map is higher than Maq. Maq is higher than Mar. Mar is higher than Mas. Mas is higher than Mat. Mat is higher than Mau. Mau is higher than Mav. Mav is higher than Maw. Maw is higher than Max. Max is higher than May. May is higher than Maz. Maz is higher than Mba. Mba is higher than Mbb. Mbb is higher than Mbc. Mbc is higher than Mbd. Mbd is higher than Mbe. Mbe is higher than Mbf. Mbf is higher than Mbg. Mbg is higher than Mbh. Mbh is higher than Mbi. Mbi is higher than Mbj. Mbj is higher than Mbk. Mbk is higher than Mbl. Mbl is higher than Mbm. Mbm is higher than Mbn. Mbn is higher than Mbo. Mbo is higher than Mbp. Mbp is higher than Mbq. Mbq is higher than Mbr. Mbr is higher than Mbs. Mbs is higher than Mbt. Mbt is higher than Mbu. Mbu is higher than Mbv. Mbv is higher than Mbw. Is Mbw below Maa?"
+          ],
+          "expected": "yes",
+          "replies": [
+            "That sounds frustrating. What was the hardest part?"
+          ],
+          "ok": false,
+          "exact": false,
+          "trace": ""
+        }
+      ]
+    }
+  }
+}

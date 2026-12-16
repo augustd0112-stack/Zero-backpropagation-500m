@@ -1,0 +1,15 @@
+xlogic 14263667
+logic 72583726
+continuation8 52276 running: 124615461
+scope7 108653 running: 124724114
+focus8 115440 running: 124839554
+rational7 785029 running: 125624583
+finance7 315333 running: 125939916
+affine7 155812 running: 126095728
+timeline7 684563 running: 126780291
+chart7 632706 running: 127412997
+people 949259
+companion 219643
+Total 153221877 additions {'xlogic': 14263667, 'logic': 72583726, 'people': 949259, 'companion': 219643}
+compiled 153221877 {'arithmetic': 81007, 'language': 115027, 'list_processing': 177286, 'clause_encoder': 906017, 'edge_memory': 737083, 'associative_attention': 11187323, 'reachability_and_proof': 10786630, 'relational_readout': 6164859, 'decoder': 45417, 'dialogue_encoder': 52491, 'retrieval_keys': 136, 'dialogue_generator': 100802437, 'turn_attention_and_registers': 22166164} 10689 in 89.1095465000003
+models\other.npz 001824359a029ec41f456b3a9bd24f798d403d0d30cbbe1fce7094e4234bea88 94.9952844000004

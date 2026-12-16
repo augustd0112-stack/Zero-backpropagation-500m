@@ -1,0 +1,33 @@
+{
+  "version": "V8-Experimental",
+  "assets": {
+    "v8x.npz": {
+      "sha256": "43a92535a56c8c32b5418291d2c7a3f6b193de498b7136467c04210fa2791ab8",
+      "size": 1166839643
+    },
+    "Zero-backpropagation-500m-V8-Experimental.exe": {
+      "sha256": "1d7b7e939b5d32af6d843cb775d4b275223f6c3d65b7b70e744e3ac44eeea70f",
+      "size": 856797740
+    },
+    "V8-Experimental-Research.zip": {
+      "sha256": "b6aacfc880fbc8cfd354d68dc79f0f7d41bad748d0658b125655eb2770dedd98",
+      "size": 1163821
+    },
+    "trial.npz": {
+      "sha256": "2e5fa5ce80a77e79043ee2f295a3d3b662b46ade426e2de4b00cb0f31b2091c2",
+      "size": 718397522
+    },
+    "base.npz": {
+      "sha256": "083477d722ae52ff7db6bf3785584153db401414e46a444a3df364b2ec7caad8",
+      "size": 101392962
+    },
+    "other.npz": {
+      "sha256": "001824359a029ec41f456b3a9bd24f798d403d0d30cbbe1fce7094e4234bea88",
+      "size": 295622650
+    },
+    "V8X-Control-Research.zip": {
+      "sha256": "ce6cfe702249f41fe36f47670f13615ab3db214ce28cb4eef2b36b557e1415ab",
+      "size": 893118
+    }
+  }
+}
