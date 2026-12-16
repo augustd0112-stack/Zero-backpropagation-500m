@@ -1,0 +1,108 @@
+{
+  "sha256": "b4a609edad2e767fb47e64663ba33837a0638c6c8b8aad1f49b3ac586832a8af",
+  "integer_wires": 1222,
+  "hundredth_wires": 360,
+  "gsm": {
+    "n": 1319,
+    "correct": 183,
+    "miss_with_matching_candidate": 56,
+    "miss_without_candidate": 505,
+    "miss_with_only_wrong_candidates": 575,
+    "distinct_counts": {
+      "0": 509,
+      "1": 273,
+      "2": 243,
+      "3": 144,
+      "4": 85,
+      "5": 37,
+      "6": 16,
+      "7": 4,
+      "8": 7,
+      "9": 1
+    },
+    "chosen": {
+      "affine7": {
+        "n": 3,
+        "correct": 3
+      },
+      "chart7": {
+        "n": 158,
+        "correct": 18
+      },
+      "finance7": {
+        "n": 18,
+        "correct": 7
+      },
+      "legacy": {
+        "n": 551,
+        "correct": 133
+      },
+      "other": {
+        "n": 528,
+        "correct": 5
+      },
+      "rational7": {
+        "n": 40,
+        "correct": 7
+      },
+      "scope7": {
+        "n": 2,
+        "correct": 1
+      },
+      "timeline7": {
+        "n": 19,
+        "correct": 9
+      }
+    }
+  },
+  "svamp": {
+    "n": 1000,
+    "correct": 315,
+    "miss_with_matching_candidate": 130,
+    "miss_without_candidate": 23,
+    "miss_with_only_wrong_candidates": 532,
+    "distinct_counts": {
+      "0": 23,
+      "1": 135,
+      "2": 372,
+      "3": 276,
+      "4": 113,
+      "5": 53,
+      "6": 14,
+      "7": 5,
+      "8": 3,
+      "9": 5,
+      "10": 1
+    },
+    "chosen": {
+      "affine7": {
+        "n": 1,
+        "correct": 0
+      },
+      "chart7": {
+        "n": 458,
+        "correct": 119
+      },
+      "finance7": {
+        "n": 5,
+        "correct": 0
+      },
+      "legacy": {
+        "n": 467,
+        "correct": 179
+      },
+      "other": {
+        "n": 43,
+        "correct": 0
+      },
+      "scope7": {
+        "n": 12,
+        "correct": 10
+      },
+      "timeline7": {
+        "n": 14,
+        "correct": 7
+      }
+    }
+  }
+}

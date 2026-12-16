@@ -1,0 +1,5709 @@
+{
+  "seed": 191193431,
+  "results": {
+    "v6-500m": {
+      "summary": {
+        "adjacency": 40,
+        "calendar shifts": 40,
+        "invented plural nouns": 37,
+        "inventory": 0,
+        "measurements": 40,
+        "possessives": 40
+      },
+      "cases": [
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 224 days before 1808-04-27?"
+          ],
+          "key": "September 16, 1807",
+          "replies": [
+            "September 16, 1807"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal mirror, a gray jar, a yellow cup, a brown scarf, a white glove, a purple kite, a pink bowl, a gold coin. What color is the object to the left of the kite?"
+          ],
+          "key": "white",
+          "replies": [
+            "White"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Klcvaqw weighs 187 kg. Knaotdd weighs 30 kg. Klctajc weighs 12 kg. Kbcjhhw weighs 169 kg. Klqbrad weighs 123 kg. Who is the heaviest?"
+          ],
+          "key": "Klcvaqw",
+          "replies": [
+            "Klcvaqw"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Klcvaqw's friend is Knaotdd.",
+            "Klctajc's friend is Kbcjhhw.",
+            "Who is Klcvaqw's friend?"
+          ],
+          "key": "Knaotdd",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Knaotdd"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Knaotdd is a vonkbrlt. All vonkbrlts are vongeirls. All vongeirls are votbkhhns. Is Knaotdd a votbkhhn?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 5 boxes of 11 pencils each. I bought 14 more pencils and gave away 39 pencils. How many pencils do I have now?"
+          ],
+          "key": "30",
+          "replies": [
+            "491"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 120 days after 2155-01-27?"
+          ],
+          "key": "May 27, 2155",
+          "replies": [
+            "May 27, 2155"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a silver glove, a white disc, a teal scarf, a black bowl, a blue kite, a violet drum.",
+            "What color is the object to the left of the bowl?"
+          ],
+          "key": "teal",
+          "replies": [
+            "Tell me a little more about the violet drum.",
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Klbaeuk weighs 156 kg. Kftjkpm weighs 144 kg. Kukiwwl weighs 117 kg. Klkrajo weighs 132 kg. Kfovtjp weighs 134 kg. Who is the heaviest?"
+          ],
+          "key": "Klbaeuk",
+          "replies": [
+            "Klbaeuk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Klbaeuk's friend is Kftjkpm.",
+            "Kukiwwl's friend is Klkrajo.",
+            "Who is Klbaeuk's friend?"
+          ],
+          "key": "Kftjkpm",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kftjkpm"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kftjkpm is a voibnllg. All voibnllgs are vohndlegs. All vohndlegs are vodeciiis. Is Kftjkpm a vodeciii?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 11 boxes of 23 pencils each. I bought 20 more pencils and gave away 184 pencils. How many pencils do I have now?"
+          ],
+          "key": "89",
+          "replies": [
+            "3427"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 466 days before 1837-07-11?"
+          ],
+          "key": "April 1, 1836",
+          "replies": [
+            "April 1, 1836"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a violet cup, a yellow bowl, a red glove, a pink coin, a brown kite, a gold plate, a silver mug, a black flag, a white mirror, a green jar, a gray drum. What color is the object to the left of the kite?"
+          ],
+          "key": "pink",
+          "replies": [
+            "Pink"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kjmgswk weighs 27 kg. Kalmakw weighs 167 kg. Kfoifqi weighs 70 kg. Kvjbsem weighs 156 kg. Kauhhwr weighs 65 kg. Who is the heaviest?"
+          ],
+          "key": "Kalmakw",
+          "replies": [
+            "Kalmakw"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kjmgswk's friend is Kalmakw.",
+            "Kfoifqi's friend is Kvjbsem.",
+            "Who is Kjmgswk's friend?"
+          ],
+          "key": "Kalmakw",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kalmakw"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kalmakw is a vokcabhe. All vokcabhes are votkhkeps. All votkhkeps are volbtpegs. Is Kalmakw a volbtpeg?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 9 boxes of 6 pencils each. I bought 8 more pencils and gave away 31 pencils. How many pencils do I have now?"
+          ],
+          "key": "31",
+          "replies": [
+            "194"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 501 days after 2189-11-18?"
+          ],
+          "key": "April 3, 2191",
+          "replies": [
+            "April 3, 2191"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a white coin, a black cube, a red mug, a blue scarf, a pink mirror, a gold flag, a teal disc, a green plate, a brown kite, a yellow glove.",
+            "What color is the object to the right of the mug?"
+          ],
+          "key": "blue",
+          "replies": [
+            "Tell me a little more about the yellow glove.",
+            "Blue"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Khvaswe weighs 95 kg. Kfspifg weighs 172 kg. Kaimhcg weighs 170 kg. Keheoli weighs 80 kg. Korsbuu weighs 148 kg. Who is the lightest?"
+          ],
+          "key": "Keheoli",
+          "replies": [
+            "Keheoli"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Khvaswe's friend is Kfspifg.",
+            "Kaimhcg's friend is Keheoli.",
+            "Who is Khvaswe's friend?"
+          ],
+          "key": "Kfspifg",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kfspifg"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kfspifg is a vorbrkig. All vorbrkigs are voikommbs. All voikommbs are voccnfpms. Is Kfspifg a voccnfpm?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 4 boxes of 19 pencils each. I bought 6 more pencils and gave away 17 pencils. How many pencils do I have now?"
+          ],
+          "key": "65",
+          "replies": [
+            "26"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 639 days before 1918-09-18?"
+          ],
+          "key": "December 18, 1916",
+          "replies": [
+            "December 18, 1916"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a green flag, a white disc, a violet mirror, a teal plate. What color is the object to the right of the disc?"
+          ],
+          "key": "violet",
+          "replies": [
+            "Violet"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kkmhtvo weighs 102 kg. Kkorgec weighs 79 kg. Kiqcfbq weighs 37 kg. Kpblmpi weighs 186 kg. Kuabvfg weighs 101 kg. Who is the lightest?"
+          ],
+          "key": "Kiqcfbq",
+          "replies": [
+            "Kiqcfbq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kkmhtvo's friend is Kkorgec.",
+            "Kiqcfbq's friend is Kpblmpi.",
+            "Who is Kkmhtvo's friend?"
+          ],
+          "key": "Kkorgec",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kkorgec"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kkorgec is a votfbrdl. All votfbrdls are votcppgos. All votcppgos are votgmefps. Is Kkorgec a votgmefp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 3 boxes of 1 pencils each. I bought 18 more pencils and gave away 1 pencils. How many pencils do I have now?"
+          ],
+          "key": "20",
+          "replies": [
+            "15"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 725 days after 2036-10-22?"
+          ],
+          "key": "October 17, 2038",
+          "replies": [
+            "October 17, 2038"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gold book, a silver coin, a white disc, a green scarf, a teal cup, a red ball, a purple glove.",
+            "What color is the object to the right of the disc?"
+          ],
+          "key": "green",
+          "replies": [
+            "What does the main character want?",
+            "Green"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Katovdi weighs 10 kg. Kijphfe weighs 143 kg. Kdravgw weighs 190 kg. Kfmtljn weighs 179 kg. Kuitlrt weighs 138 kg. Who is the heaviest?"
+          ],
+          "key": "Kdravgw",
+          "replies": [
+            "Kdravgw"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Katovdi's friend is Kijphfe.",
+            "Kdravgw's friend is Kfmtljn.",
+            "Who is Katovdi's friend?"
+          ],
+          "key": "Kijphfe",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kijphfe"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kijphfe is a vorncbfb. All vorncbfbs are vomtpdies. All vomtpdies are vokrtmobs. Is Kijphfe a vokrtmob?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 7 boxes of 22 pencils each. I bought 19 more pencils and gave away 94 pencils. How many pencils do I have now?"
+          ],
+          "key": "79",
+          "replies": [
+            "1632"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 384 days before 2120-03-06?"
+          ],
+          "key": "February 16, 2119",
+          "replies": [
+            "February 16, 2119"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray mirror, a white jar, a red plate, a teal mug, a brown kite, a green scarf, a gold coin, a yellow bowl. What color is the object to the right of the kite?"
+          ],
+          "key": "green",
+          "replies": [
+            "Green"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kvlhojv weighs 126 kg. Kcdtafr weighs 134 kg. Ktwsocu weighs 136 kg. Kscrgnt weighs 170 kg. Kjrwvkd weighs 36 kg. Who is the lightest?"
+          ],
+          "key": "Kjrwvkd",
+          "replies": [
+            "Kjrwvkd"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kvlhojv's friend is Kcdtafr.",
+            "Ktwsocu's friend is Kscrgnt.",
+            "Who is Kvlhojv's friend?"
+          ],
+          "key": "Kcdtafr",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kcdtafr"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kcdtafr is a votfamlr. All votfamlrs are votfbmkcs. All votfbmkcs are votgcgpms. Is Kcdtafr a votgcgpm?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 8 pencils each. I bought 9 more pencils and gave away 25 pencils. How many pencils do I have now?"
+          ],
+          "key": "32",
+          "replies": [
+            "177"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 800 days after 2026-11-25?"
+          ],
+          "key": "February 2, 2029",
+          "replies": [
+            "February 2, 2029"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a green drum, a violet disc, a teal jar, a blue scarf, a gold bowl, a brown cube, a purple cup.",
+            "What color is the object to the right of the disc?"
+          ],
+          "key": "teal",
+          "replies": [
+            "Tell me a little more about the purple cup.",
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Ksphwks weighs 122 kg. Kqtjglh weighs 43 kg. Kfofhvb weighs 90 kg. Kmnobbc weighs 112 kg. Khjuuag weighs 173 kg. Who is the lightest?"
+          ],
+          "key": "Kqtjglh",
+          "replies": [
+            "Kqtjglh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Ksphwks's friend is Kqtjglh.",
+            "Kfofhvb's friend is Kmnobbc.",
+            "Who is Ksphwks's friend?"
+          ],
+          "key": "Kqtjglh",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kqtjglh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kqtjglh is a vofchtac. All vofchtacs are vollkdnns. All vollkdnns are vohriniis. Is Kqtjglh a vohrinii?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 12 boxes of 6 pencils each. I bought 17 more pencils and gave away 44 pencils. How many pencils do I have now?"
+          ],
+          "key": "45",
+          "replies": [
+            "676"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 492 days before 2019-12-28?"
+          ],
+          "key": "August 23, 2018",
+          "replies": [
+            "August 23, 2018"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray cube, a violet ball, a yellow jar, a silver bowl, a red mug. What color is the object to the left of the jar?"
+          ],
+          "key": "violet",
+          "replies": [
+            "Violet"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kdglqci weighs 136 kg. Kqslwpq weighs 177 kg. Kehqwtw weighs 165 kg. Kbjdgsf weighs 95 kg. Kbbsrsf weighs 150 kg. Who is the heaviest?"
+          ],
+          "key": "Kqslwpq",
+          "replies": [
+            "Kqslwpq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kdglqci's friend is Kqslwpq.",
+            "Kehqwtw's friend is Kbjdgsf.",
+            "Who is Kdglqci's friend?"
+          ],
+          "key": "Kqslwpq",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kqslwpq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kqslwpq is a voamrmtp. All voamrmtps are vooirccds. All vooirccds are vokgarfks. Is Kqslwpq a vokgarfk?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 12 pencils each. I bought 2 more pencils and gave away 57 pencils. How many pencils do I have now?"
+          ],
+          "key": "17",
+          "replies": [
+            "42"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 326 days after 2192-01-25?"
+          ],
+          "key": "December 16, 2192",
+          "replies": [
+            "December 16, 2192"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a blue flag, a green jar, a violet cube, a brown scarf, a yellow drum, a gray bowl, a teal mug, a gold ball, a black mirror, a purple plate, a red book.",
+            "What color is the object to the right of the mug?"
+          ],
+          "key": "gold",
+          "replies": [
+            "What does the main character want?",
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Krseufn weighs 174 kg. Ketdvgu weighs 82 kg. Kpmksww weighs 186 kg. Kddkkag weighs 161 kg. Kgvnose weighs 144 kg. Who is the heaviest?"
+          ],
+          "key": "Kpmksww",
+          "replies": [
+            "Kpmksww"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Krseufn's friend is Ketdvgu.",
+            "Kpmksww's friend is Kddkkag.",
+            "Who is Krseufn's friend?"
+          ],
+          "key": "Ketdvgu",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Ketdvgu"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Ketdvgu is a vonomdig. All vonomdigs are voktncids. All voktncids are voklfcans. Is Ketdvgu a voklfcan?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 13 boxes of 22 pencils each. I bought 17 more pencils and gave away 85 pencils. How many pencils do I have now?"
+          ],
+          "key": "218",
+          "replies": [
+            "1159"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 463 days before 2057-02-05?"
+          ],
+          "key": "October 31, 2055",
+          "replies": [
+            "October 31, 2055"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal plate, a white kite, a violet mug, a purple glove, a black disc, a gold jar, a green scarf, a blue drum, a pink mirror, a silver bowl, a red cup, a gray flag. What color is the object to the left of the mug?"
+          ],
+          "key": "white",
+          "replies": [
+            "White"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kiojtck weighs 134 kg. Ktnasii weighs 90 kg. Kcqnndp weighs 116 kg. Kjnbslh weighs 126 kg. Kckogao weighs 146 kg. Who is the lightest?"
+          ],
+          "key": "Ktnasii",
+          "replies": [
+            "Ktnasii"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kiojtck's friend is Ktnasii.",
+            "Kcqnndp's friend is Kjnbslh.",
+            "Who is Kiojtck's friend?"
+          ],
+          "key": "Ktnasii",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Ktnasii"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Ktnasii is a vobgngho. All vobgnghos are volfhirps. All volfhirps are votbbatms. Is Ktnasii a votbbatm?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 16 boxes of 14 pencils each. I bought 16 more pencils and gave away 54 pencils. How many pencils do I have now?"
+          ],
+          "key": "186",
+          "replies": [
+            "640"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 697 days after 2270-10-09?"
+          ],
+          "key": "September 5, 2272",
+          "replies": [
+            "September 5, 2272"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal bowl, a pink cup, a gray cube, a blue mirror, a white coin, a gold ball, a yellow disc, a violet plate.",
+            "What color is the object to the right of the disc?"
+          ],
+          "key": "violet",
+          "replies": [
+            "Tell me a little more about the violet plate.",
+            "Violet"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Klvdrhc weighs 195 kg. Khjvccf weighs 35 kg. Ksrlfwq weighs 135 kg. Kccbnbv weighs 22 kg. Kblraet weighs 53 kg. Who is the heaviest?"
+          ],
+          "key": "Klvdrhc",
+          "replies": [
+            "Klvdrhc"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Klvdrhc's friend is Khjvccf.",
+            "Ksrlfwq's friend is Kccbnbv.",
+            "Who is Klvdrhc's friend?"
+          ],
+          "key": "Khjvccf",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Khjvccf"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Khjvccf is a vopiegoo. All vopiegoos are votmioafs. All votmioafs are vobtbbbgs. Is Khjvccf a vobtbbbg?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 17 boxes of 5 pencils each. I bought 17 more pencils and gave away 18 pencils. How many pencils do I have now?"
+          ],
+          "key": "84",
+          "replies": [
+            "221"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 418 days before 1983-11-09?"
+          ],
+          "key": "September 17, 1982",
+          "replies": [
+            "September 17, 1982"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a pink mirror, a purple bowl, a yellow mug, a blue cube, a teal book, a white glove, a brown plate, a red flag, a violet scarf, a gold coin. What color is the object to the left of the flag?"
+          ],
+          "key": "brown",
+          "replies": [
+            "Brown"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kpdbgob weighs 179 kg. Ktumjvk weighs 89 kg. Ktwkrrl weighs 20 kg. Kjuepcu weighs 132 kg. Khewjpp weighs 12 kg. Who is the lightest?"
+          ],
+          "key": "Khewjpp",
+          "replies": [
+            "Khewjpp"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kpdbgob's friend is Ktumjvk.",
+            "Ktwkrrl's friend is Kjuepcu.",
+            "Who is Kpdbgob's friend?"
+          ],
+          "key": "Ktumjvk",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Ktumjvk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Ktumjvk is a vooghcgo. All vooghcgos are vomiorkbs. All vomiorkbs are vomnpabhs. Is Ktumjvk a vomnpabh?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 7 boxes of 1 pencils each. I bought 21 more pencils and gave away 26 pencils. How many pencils do I have now?"
+          ],
+          "key": "2",
+          "replies": [
+            "539"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 47 days after 1949-10-14?"
+          ],
+          "key": "November 30, 1949",
+          "replies": [
+            "November 30, 1949"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal flag, a black jar, a silver drum, a brown book, a blue bowl.",
+            "What color is the object to the right of the drum?"
+          ],
+          "key": "brown",
+          "replies": [
+            "What does the main character want?",
+            "Brown"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kpojepi weighs 60 kg. Kioivdp weighs 42 kg. Kausqhi weighs 94 kg. Kdqatsp weighs 188 kg. Ktiwihd weighs 115 kg. Who is the lightest?"
+          ],
+          "key": "Kioivdp",
+          "replies": [
+            "Kioivdp"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kpojepi's friend is Kioivdp.",
+            "Kausqhi's friend is Kdqatsp.",
+            "Who is Kpojepi's friend?"
+          ],
+          "key": "Kioivdp",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kioivdp"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kioivdp is a vopifrdk. All vopifrdks are votrgdohs. All votrgdohs are vorlrpeis. Is Kioivdp a vorlrpei?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 4 boxes of 16 pencils each. I bought 20 more pencils and gave away 8 pencils. How many pencils do I have now?"
+          ],
+          "key": "76",
+          "replies": [
+            "96"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 129 days before 1935-11-20?"
+          ],
+          "key": "July 14, 1935",
+          "replies": [
+            "July 14, 1935"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal glove, a blue book, a red mug, a gray plate, a gold jar, a violet cup, a silver ball, a purple mirror, a white drum, a yellow flag, a green scarf, a brown disc. What color is the object to the left of the cup?"
+          ],
+          "key": "gold",
+          "replies": [
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Knwibqv weighs 184 kg. Kdkndat weighs 181 kg. Kfnurji weighs 183 kg. Kmuemss weighs 2 kg. Ktofcav weighs 78 kg. Who is the lightest?"
+          ],
+          "key": "Kmuemss",
+          "replies": [
+            "Kmuemss"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Knwibqv's friend is Kdkndat.",
+            "Kfnurji's friend is Kmuemss.",
+            "Who is Knwibqv's friend?"
+          ],
+          "key": "Kdkndat",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kdkndat"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kdkndat is a vongiakm. All vongiakms are vorfopngs. All vorfopngs are voebrigts. Is Kdkndat a voebrigt?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 12 boxes of 5 pencils each. I bought 19 more pencils and gave away 7 pencils. How many pencils do I have now?"
+          ],
+          "key": "72",
+          "replies": [
+            "73"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 574 days after 2182-02-01?"
+          ],
+          "key": "August 29, 2183",
+          "replies": [
+            "August 29, 2183"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a red glove, a teal book, a gold ball, a yellow cup, a purple disc, a black coin.",
+            "What color is the object to the right of the book?"
+          ],
+          "key": "gold",
+          "replies": [
+            "What does the main character want?",
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kemtrrh weighs 125 kg. Kwhhqak weighs 117 kg. Krprfno weighs 101 kg. Kabjssj weighs 186 kg. Kmpsucl weighs 21 kg. Who is the heaviest?"
+          ],
+          "key": "Kabjssj",
+          "replies": [
+            "Kabjssj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kemtrrh's friend is Kwhhqak.",
+            "Krprfno's friend is Kabjssj.",
+            "Who is Kemtrrh's friend?"
+          ],
+          "key": "Kwhhqak",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kwhhqak"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kwhhqak is a vogmddmm. All vogmddmms are volrlgiks. All volrlgiks are vohrgknps. Is Kwhhqak a vohrgknp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 15 boxes of 17 pencils each. I bought 5 more pencils and gave away 23 pencils. How many pencils do I have now?"
+          ],
+          "key": "237",
+          "replies": [
+            "140"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 669 days before 1835-03-02?"
+          ],
+          "key": "May 2, 1833",
+          "replies": [
+            "May 2, 1833"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gold mirror, a yellow cup, a purple scarf, a green coin, a blue book. What color is the object to the right of the cup?"
+          ],
+          "key": "purple",
+          "replies": [
+            "Purple"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Khbeqlp weighs 31 kg. Kmvnsuv weighs 54 kg. Kckncji weighs 72 kg. Kppcted weighs 191 kg. Kfbtiqr weighs 43 kg. Who is the heaviest?"
+          ],
+          "key": "Kppcted",
+          "replies": [
+            "Kppcted"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Khbeqlp's friend is Kmvnsuv.",
+            "Kckncji's friend is Kppcted.",
+            "Who is Khbeqlp's friend?"
+          ],
+          "key": "Kmvnsuv",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kmvnsuv"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kmvnsuv is a voocdilf. All voocdilfs are voldggots. All voldggots are vomnikhls. Is Kmvnsuv a vomnikhl?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 12 boxes of 18 pencils each. I bought 7 more pencils and gave away 126 pencils. How many pencils do I have now?"
+          ],
+          "key": "97",
+          "replies": [
+            "666"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 486 days after 2125-05-24?"
+          ],
+          "key": "September 22, 2126",
+          "replies": [
+            "September 22, 2126"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a white mirror, a brown jar, a violet cup, a teal glove, a gold mug.",
+            "What color is the object to the right of the cup?"
+          ],
+          "key": "teal",
+          "replies": [
+            "Tell me a little more about the gold mug.",
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kflnbtb weighs 192 kg. Kjnrwqg weighs 55 kg. Kfsnpch weighs 9 kg. Kaadlns weighs 183 kg. Kpvaull weighs 109 kg. Who is the lightest?"
+          ],
+          "key": "Kfsnpch",
+          "replies": [
+            "Kfsnpch"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kflnbtb's friend is Kjnrwqg.",
+            "Kfsnpch's friend is Kaadlns.",
+            "Who is Kflnbtb's friend?"
+          ],
+          "key": "Kjnrwqg",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kjnrwqg"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kjnrwqg is a votcatgc. All votcatgcs are vodkmocls. All vodkmocls are vocrrpors. Is Kjnrwqg a vocrrpor?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 15 boxes of 13 pencils each. I bought 12 more pencils and gave away 194 pencils. How many pencils do I have now?"
+          ],
+          "key": "13",
+          "replies": [
+            "2133"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 34 days before 2261-11-15?"
+          ],
+          "key": "October 12, 2261",
+          "replies": [
+            "October 12, 2261"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a brown cup, a purple cube, a green bowl, a yellow glove, a teal mirror, a white book, a silver drum, a pink coin. What color is the object to the left of the book?"
+          ],
+          "key": "teal",
+          "replies": [
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kgamlrp weighs 8 kg. Koprmmt weighs 159 kg. Klbnjse weighs 69 kg. Knwuerr weighs 182 kg. Kpojkmo weighs 36 kg. Who is the lightest?"
+          ],
+          "key": "Kgamlrp",
+          "replies": [
+            "Kgamlrp"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kgamlrp's friend is Koprmmt.",
+            "Klbnjse's friend is Knwuerr.",
+            "Who is Kgamlrp's friend?"
+          ],
+          "key": "Koprmmt",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Koprmmt"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Koprmmt is a vohmhdat. All vohmhdats are vodrdlbns. All vodrdlbns are volecrkls. Is Koprmmt a volecrkl?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 8 boxes of 11 pencils each. I bought 13 more pencils and gave away 55 pencils. How many pencils do I have now?"
+          ],
+          "key": "46",
+          "replies": [
+            "627"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 638 days after 1727-05-22?"
+          ],
+          "key": "February 18, 1729",
+          "replies": [
+            "February 18, 1729"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a silver mirror, a gold bowl, a yellow kite, a red scarf, a black flag, a green mug.",
+            "What color is the object to the left of the flag?"
+          ],
+          "key": "red",
+          "replies": [
+            "Tell me a little more about the green mug.",
+            "Red"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kdktqvi weighs 139 kg. Kduuiuu weighs 190 kg. Kowqsrm weighs 98 kg. Kjnccun weighs 188 kg. Kekhnfh weighs 79 kg. Who is the lightest?"
+          ],
+          "key": "Kekhnfh",
+          "replies": [
+            "Kekhnfh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kdktqvi's friend is Kduuiuu.",
+            "Kowqsrm's friend is Kjnccun.",
+            "Who is Kdktqvi's friend?"
+          ],
+          "key": "Kduuiuu",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kduuiuu"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kduuiuu is a vogedfhb. All vogedfhbs are vonlalpds. All vonlalpds are vokktcnms. Is Kduuiuu a vokktcnm?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 14 boxes of 5 pencils each. I bought 18 more pencils and gave away 8 pencils. How many pencils do I have now?"
+          ],
+          "key": "80",
+          "replies": [
+            "74"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 378 days before 1736-04-22?"
+          ],
+          "key": "April 10, 1735",
+          "replies": [
+            "April 10, 1735"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a violet scarf, a yellow mug, a purple flag, a white glove, a green mirror, a gray book, a gold bowl, a teal plate. What color is the object to the right of the book?"
+          ],
+          "key": "gold",
+          "replies": [
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kpqkkgb weighs 27 kg. Kleruoo weighs 25 kg. Kdmnnfq weighs 58 kg. Krfnhip weighs 122 kg. Ktwuipg weighs 14 kg. Who is the lightest?"
+          ],
+          "key": "Ktwuipg",
+          "replies": [
+            "Ktwuipg"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kpqkkgb's friend is Kleruoo.",
+            "Kdmnnfq's friend is Krfnhip.",
+            "Who is Kpqkkgb's friend?"
+          ],
+          "key": "Kleruoo",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kleruoo"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kleruoo is a volfonop. All volfonops are vodaaihds. All vodaaihds are voonhcfds. Is Kleruoo a voonhcfd?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 9 boxes of 4 pencils each. I bought 20 more pencils and gave away 21 pencils. How many pencils do I have now?"
+          ],
+          "key": "35",
+          "replies": [
+            "384"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 153 days after 1916-07-25?"
+          ],
+          "key": "December 25, 1916",
+          "replies": [
+            "December 25, 1916"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a brown flag, a pink book, a black ball, a gray scarf, a purple jar, a gold mirror, a green mug, a yellow drum, a red cube, a blue kite.",
+            "What color is the object to the right of the jar?"
+          ],
+          "key": "gold",
+          "replies": [
+            "What does the main character want?",
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kovbtbi weighs 4 kg. Kmrdcut weighs 194 kg. Kjpaadk weighs 77 kg. Kmsrnhf weighs 59 kg. Kplpnsj weighs 28 kg. Who is the lightest?"
+          ],
+          "key": "Kovbtbi",
+          "replies": [
+            "Kovbtbi"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kovbtbi's friend is Kmrdcut.",
+            "Kjpaadk's friend is Kmsrnhf.",
+            "Who is Kovbtbi's friend?"
+          ],
+          "key": "Kmrdcut",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kmrdcut"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kmrdcut is a voblrcle. All voblrcles are vodnkkfds. All vodnkkfds are vondmhmes. Is Kmrdcut a vondmhme?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 15 boxes of 13 pencils each. I bought 16 more pencils and gave away 10 pencils. How many pencils do I have now?"
+          ],
+          "key": "201",
+          "replies": [
+            "35"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 612 days before 1990-04-23?"
+          ],
+          "key": "August 19, 1988",
+          "replies": [
+            "August 19, 1988"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a brown drum, a gray plate, a teal bowl, a blue disc, a yellow cube, a silver glove, a pink book, a red mug, a gold flag, a black coin, a purple jar. What color is the object to the right of the flag?"
+          ],
+          "key": "black",
+          "replies": [
+            "Black"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kcdivga weighs 177 kg. Kaadbrv weighs 107 kg. Ktvpcar weighs 86 kg. Kavbmig weighs 46 kg. Keoniof weighs 132 kg. Who is the lightest?"
+          ],
+          "key": "Kavbmig",
+          "replies": [
+            "Kavbmig"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kcdivga's friend is Kaadbrv.",
+            "Ktvpcar's friend is Kavbmig.",
+            "Who is Kcdivga's friend?"
+          ],
+          "key": "Kaadbrv",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kaadbrv"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kaadbrv is a vopbihpe. All vopbihpes are vobagtoms. All vobagtoms are voomadlbs. Is Kaadbrv a voomadlb?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 4 boxes of 8 pencils each. I bought 21 more pencils and gave away 22 pencils. How many pencils do I have now?"
+          ],
+          "key": "31",
+          "replies": [
+            "430"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 412 days after 1746-07-26?"
+          ],
+          "key": "September 11, 1747",
+          "replies": [
+            "September 11, 1747"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a yellow scarf, a gold flag, a black ball, a red kite, a violet drum, a white disc, a gray mirror, a purple cup, a blue book, a green bowl, a brown coin.",
+            "What color is the object to the left of the flag?"
+          ],
+          "key": "yellow",
+          "replies": [
+            "What does the main character want?",
+            "Yellow"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kaiewco weighs 117 kg. Koiudrf weighs 132 kg. Krplvac weighs 13 kg. Khbvosr weighs 81 kg. Kjutmwo weighs 44 kg. Who is the heaviest?"
+          ],
+          "key": "Koiudrf",
+          "replies": [
+            "Koiudrf"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kaiewco's friend is Koiudrf.",
+            "Krplvac's friend is Khbvosr.",
+            "Who is Kaiewco's friend?"
+          ],
+          "key": "Koiudrf",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Koiudrf"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Koiudrf is a voiigcca. All voiigccas are vohdbhics. All vohdbhics are voocmegks. Is Koiudrf a voocmegk?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 4 boxes of 13 pencils each. I bought 22 more pencils and gave away 69 pencils. How many pencils do I have now?"
+          ],
+          "key": "5",
+          "replies": [
+            "1466"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 114 days before 1914-05-03?"
+          ],
+          "key": "January 9, 1914",
+          "replies": [
+            "January 9, 1914"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a purple scarf, a pink disc, a red coin, a gray glove, a blue flag, a silver book, a violet cube, a gold mirror. What color is the object to the right of the glove?"
+          ],
+          "key": "blue",
+          "replies": [
+            "Blue"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kbnuwcv weighs 127 kg. Kfrhcbh weighs 78 kg. Kudvipc weighs 176 kg. Kgmnvdj weighs 32 kg. Kvqowpf weighs 195 kg. Who is the lightest?"
+          ],
+          "key": "Kgmnvdj",
+          "replies": [
+            "Kgmnvdj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kbnuwcv's friend is Kfrhcbh.",
+            "Kudvipc's friend is Kgmnvdj.",
+            "Who is Kbnuwcv's friend?"
+          ],
+          "key": "Kfrhcbh",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kfrhcbh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kfrhcbh is a vohggrbf. All vohggrbfs are vogkofdis. All vogkofdis are vocmtcrhs. Is Kfrhcbh a vocmtcrh?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 8 boxes of 13 pencils each. I bought 5 more pencils and gave away 105 pencils. How many pencils do I have now?"
+          ],
+          "key": "4",
+          "replies": [
+            "421"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 268 days after 2289-02-03?"
+          ],
+          "key": "October 29, 2289",
+          "replies": [
+            "October 29, 2289"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a yellow drum, a gray cube, a green scarf, a teal ball, a white book, a black mirror, a brown mug, a blue plate, a red kite, a purple cup.",
+            "What color is the object to the left of the plate?"
+          ],
+          "key": "brown",
+          "replies": [
+            "What does the main character want?",
+            "Brown"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Krwqthv weighs 117 kg. Kdtgkov weighs 5 kg. Knpsdrs weighs 143 kg. Ktklnfh weighs 142 kg. Kmeqash weighs 38 kg. Who is the heaviest?"
+          ],
+          "key": "Knpsdrs",
+          "replies": [
+            "Knpsdrs"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Krwqthv's friend is Kdtgkov.",
+            "Knpsdrs's friend is Ktklnfh.",
+            "Who is Krwqthv's friend?"
+          ],
+          "key": "Kdtgkov",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kdtgkov"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kdtgkov is a vodbetam. All vodbetams are voomeooes. All voomeooes are vomtbftgs. Is Kdtgkov a vomtbftg?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 17 boxes of 18 pencils each. I bought 16 more pencils and gave away 162 pencils. How many pencils do I have now?"
+          ],
+          "key": "160",
+          "replies": [
+            "2286"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 66 days before 2222-07-08?"
+          ],
+          "key": "May 3, 2222",
+          "replies": [
+            "May 3, 2222"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray flag, a purple cup, a brown plate, a pink disc, a violet ball, a yellow glove, a green cube. What color is the object to the right of the ball?"
+          ],
+          "key": "yellow",
+          "replies": [
+            "Yellow"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kqpolmi weighs 72 kg. Keaqnnq weighs 58 kg. Kndwmkq weighs 120 kg. Kbqbram weighs 65 kg. Kllipbm weighs 174 kg. Who is the heaviest?"
+          ],
+          "key": "Kllipbm",
+          "replies": [
+            "Kllipbm"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kqpolmi's friend is Keaqnnq.",
+            "Kndwmkq's friend is Kbqbram.",
+            "Who is Kqpolmi's friend?"
+          ],
+          "key": "Keaqnnq",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Keaqnnq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Keaqnnq is a voiteeid. All voiteeids are voahglfps. All voahglfps are vogedenps. Is Keaqnnq a vogedenp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 14 boxes of 14 pencils each. I bought 10 more pencils and gave away 117 pencils. How many pencils do I have now?"
+          ],
+          "key": "89",
+          "replies": [
+            "974"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 249 days after 1945-06-15?"
+          ],
+          "key": "February 19, 1946",
+          "replies": [
+            "February 19, 1946"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray book, a teal jar, a red cup, a brown kite, a gold mug.",
+            "What color is the object to the left of the cup?"
+          ],
+          "key": "teal",
+          "replies": [
+            "What does the main character want?",
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kvqjdcr weighs 123 kg. Kamiqfv weighs 28 kg. Kovraos weighs 119 kg. Kdgpqjc weighs 90 kg. Kjgbaup weighs 197 kg. Who is the heaviest?"
+          ],
+          "key": "Kjgbaup",
+          "replies": [
+            "Kjgbaup"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kvqjdcr's friend is Kamiqfv.",
+            "Kovraos's friend is Kdgpqjc.",
+            "Who is Kvqjdcr's friend?"
+          ],
+          "key": "Kamiqfv",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kamiqfv"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kamiqfv is a vocoamgt. All vocoamgts are vormrmnis. All vormrmnis are vobhelfps. Is Kamiqfv a vobhelfp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 16 boxes of 10 pencils each. I bought 11 more pencils and gave away 3 pencils. How many pencils do I have now?"
+          ],
+          "key": "168",
+          "replies": [
+            "127"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 470 days before 1759-07-18?"
+          ],
+          "key": "April 4, 1758",
+          "replies": [
+            "April 4, 1758"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a violet bowl, a white jar, a blue ball, a black disc, a yellow drum, a red book, a brown cube, a green glove, a gold mug, a purple flag, a teal plate. What color is the object to the left of the flag?"
+          ],
+          "key": "gold",
+          "replies": [
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Krndins weighs 122 kg. Kakhvds weighs 46 kg. Ktolbgj weighs 79 kg. Kajmrit weighs 90 kg. Kvfswsn weighs 199 kg. Who is the heaviest?"
+          ],
+          "key": "Kvfswsn",
+          "replies": [
+            "Kvfswsn"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Krndins's friend is Kakhvds.",
+            "Ktolbgj's friend is Kajmrit.",
+            "Who is Krndins's friend?"
+          ],
+          "key": "Kakhvds",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kakhvds"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kakhvds is a vobgiapg. All vobgiapgs are vohtkites. All vohtkites are voakrghrs. Is Kakhvds a voakrghr?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 5 boxes of 16 pencils each. I bought 13 more pencils and gave away 88 pencils. How many pencils do I have now?"
+          ],
+          "key": "5",
+          "replies": [
+            "1064"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 482 days after 1755-04-01?"
+          ],
+          "key": "July 26, 1756",
+          "replies": [
+            "July 26, 1756"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a pink scarf, a purple cup, a green plate, a black kite, a brown bowl, a yellow glove.",
+            "What color is the object to the left of the plate?"
+          ],
+          "key": "purple",
+          "replies": [
+            "Tell me a little more about the yellow glove.",
+            "Purple"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kruvfjd weighs 149 kg. Keecbgb weighs 152 kg. Krhokce weighs 45 kg. Kllekcp weighs 58 kg. Kldwvhw weighs 132 kg. Who is the lightest?"
+          ],
+          "key": "Krhokce",
+          "replies": [
+            "Krhokce"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kruvfjd's friend is Keecbgb.",
+            "Krhokce's friend is Kllekcp.",
+            "Who is Kruvfjd's friend?"
+          ],
+          "key": "Keecbgb",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Keecbgb"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Keecbgb is a voefobfn. All voefobfns are vorplikks. All vorplikks are vornaicgs. Is Keecbgb a vornaicg?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 11 boxes of 20 pencils each. I bought 23 more pencils and gave away 27 pencils. How many pencils do I have now?"
+          ],
+          "key": "216",
+          "replies": [
+            "401"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 406 days before 1656-03-06?"
+          ],
+          "key": "January 25, 1655",
+          "replies": [
+            "January 25, 1655"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a silver cube, a blue mug, a gray jar, a red coin, a brown mirror, a yellow drum, a violet plate, a black glove, a teal scarf, a white kite, a pink bowl, a gold book. What color is the object to the left of the glove?"
+          ],
+          "key": "violet",
+          "replies": [
+            "Violet"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kfhipvh weighs 140 kg. Kbffkfc weighs 75 kg. Kldvogg weighs 124 kg. Keelfli weighs 187 kg. Kmqudjb weighs 8 kg. Who is the lightest?"
+          ],
+          "key": "Kmqudjb",
+          "replies": [
+            "Kmqudjb"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kfhipvh's friend is Kbffkfc.",
+            "Kldvogg's friend is Keelfli.",
+            "Who is Kfhipvh's friend?"
+          ],
+          "key": "Kbffkfc",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kbffkfc"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kbffkfc is a vopctccp. All vopctccps are vodlpbhts. All vodlpbhts are vodftimds. Is Kbffkfc a vodftimd?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 13 boxes of 6 pencils each. I bought 7 more pencils and gave away 63 pencils. How many pencils do I have now?"
+          ],
+          "key": "22",
+          "replies": [
+            "363"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 793 days after 2275-07-19?"
+          ],
+          "key": "September 19, 2277",
+          "replies": [
+            "September 19, 2277"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray cube, a pink scarf, a black kite, a silver jar, a purple glove, a violet plate.",
+            "What color is the object to the left of the scarf?"
+          ],
+          "key": "gray",
+          "replies": [
+            "Tell me a little more about the violet plate.",
+            "Gray"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kaivovh weighs 194 kg. Kcfodel weighs 17 kg. Kmklkkq weighs 16 kg. Kiwnolw weighs 107 kg. Kvcmhuv weighs 112 kg. Who is the lightest?"
+          ],
+          "key": "Kmklkkq",
+          "replies": [
+            "Kmklkkq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kaivovh's friend is Kcfodel.",
+            "Kmklkkq's friend is Kiwnolw.",
+            "Who is Kaivovh's friend?"
+          ],
+          "key": "Kcfodel",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kcfodel"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kcfodel is a voohnggh. All voohngghs are vormofeds. All vormofeds are vomtrints. Is Kcfodel a vomtrint?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 14 pencils each. I bought 22 more pencils and gave away 41 pencils. How many pencils do I have now?"
+          ],
+          "key": "65",
+          "replies": [
+            "818"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 268 days before 2004-09-02?"
+          ],
+          "key": "December 9, 2003",
+          "replies": [
+            "December 9, 2003"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gold jar, a silver mug, a brown ball, a yellow bowl, a teal flag, a green cup. What color is the object to the left of the flag?"
+          ],
+          "key": "yellow",
+          "replies": [
+            "Yellow"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kalpwnb weighs 52 kg. Kqffmtk weighs 148 kg. Kjwwbrj weighs 197 kg. Kenlhww weighs 180 kg. Kpocnfm weighs 103 kg. Who is the heaviest?"
+          ],
+          "key": "Kjwwbrj",
+          "replies": [
+            "Kjwwbrj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kalpwnb's friend is Kqffmtk.",
+            "Kjwwbrj's friend is Kenlhww.",
+            "Who is Kalpwnb's friend?"
+          ],
+          "key": "Kqffmtk",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kqffmtk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kqffmtk is a vocoggem. All vocoggems are voakrcfms. All voakrcfms are voeatfhes. Is Kqffmtk a voeatfhe?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 5 boxes of 21 pencils each. I bought 17 more pencils and gave away 41 pencils. How many pencils do I have now?"
+          ],
+          "key": "81",
+          "replies": [
+            "592"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 397 days after 2146-05-18?"
+          ],
+          "key": "June 19, 2147",
+          "replies": [
+            "June 19, 2147"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a yellow scarf, a black mirror, a gold drum, a red flag, a blue coin, a brown cube, a teal bowl, a gray cup, a silver kite, a pink jar.",
+            "What color is the object to the left of the coin?"
+          ],
+          "key": "red",
+          "replies": [
+            "Tell me a little more about the pink jar.",
+            "Red"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kidoeip weighs 21 kg. Koqjtip weighs 115 kg. Kiianms weighs 51 kg. Kbeudkn weighs 67 kg. Kddlime weighs 114 kg. Who is the lightest?"
+          ],
+          "key": "Kidoeip",
+          "replies": [
+            "Kidoeip"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kidoeip's friend is Koqjtip.",
+            "Kiianms's friend is Kbeudkn.",
+            "Who is Kidoeip's friend?"
+          ],
+          "key": "Koqjtip",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Koqjtip"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Koqjtip is a vodtrtel. All vodtrtels are voilphtas. All voilphtas are vohamdhks. Is Koqjtip a vohamdhk?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 7 boxes of 17 pencils each. I bought 21 more pencils and gave away 137 pencils. How many pencils do I have now?"
+          ],
+          "key": "3",
+          "replies": [
+            "2758"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 623 days before 1916-09-22?"
+          ],
+          "key": "January 8, 1915",
+          "replies": [
+            "January 8, 1915"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gold coin, a gray bowl, a purple disc, a blue ball, a white flag, a green cup, a silver jar, a black mug. What color is the object to the left of the ball?"
+          ],
+          "key": "purple",
+          "replies": [
+            "Purple"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Ktggfkj weighs 188 kg. Knawtws weighs 115 kg. Kvghgul weighs 83 kg. Kqhkvlm weighs 30 kg. Kvqiiqa weighs 120 kg. Who is the heaviest?"
+          ],
+          "key": "Ktggfkj",
+          "replies": [
+            "Ktggfkj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Ktggfkj's friend is Knawtws.",
+            "Kvghgul's friend is Kqhkvlm.",
+            "Who is Ktggfkj's friend?"
+          ],
+          "key": "Knawtws",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Knawtws"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Knawtws is a vopafkrb. All vopafkrbs are vodpiglgs. All vodpiglgs are vobkkgpes. Is Knawtws a vobkkgpe?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 17 boxes of 11 pencils each. I bought 18 more pencils and gave away 50 pencils. How many pencils do I have now?"
+          ],
+          "key": "155",
+          "replies": [
+            "713"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 93 days after 1665-06-27?"
+          ],
+          "key": "September 28, 1665",
+          "replies": [
+            "September 28, 1665"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal cube, a blue jar, a gray bowl, a green kite, a gold book, a white glove, a pink drum, a yellow mug, a violet ball, a black scarf, a red coin.",
+            "What color is the object to the right of the glove?"
+          ],
+          "key": "pink",
+          "replies": [
+            "What does the main character want?",
+            "Pink"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Klkbpor weighs 87 kg. Kwqlwcc weighs 114 kg. Ktgtvbu weighs 18 kg. Kwhrikq weighs 69 kg. Kgnrgms weighs 73 kg. Who is the lightest?"
+          ],
+          "key": "Ktgtvbu",
+          "replies": [
+            "Ktgtvbu"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Klkbpor's friend is Kwqlwcc.",
+            "Ktgtvbu's friend is Kwhrikq.",
+            "Who is Klkbpor's friend?"
+          ],
+          "key": "Kwqlwcc",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kwqlwcc"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kwqlwcc is a vodracbo. All vodracbos are vogdmfeas. All vogdmfeas are voofcrpps. Is Kwqlwcc a voofcrpp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 8 boxes of 15 pencils each. I bought 8 more pencils and gave away 16 pencils. How many pencils do I have now?"
+          ],
+          "key": "112",
+          "replies": [
+            "8"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 363 days before 1734-02-24?"
+          ],
+          "key": "February 26, 1733",
+          "replies": [
+            "February 26, 1733"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a red scarf, a silver disc, a pink cup, a yellow ball, a blue bowl, a black glove, a violet mirror, a brown mug, a white flag, a gray coin, a purple drum. What color is the object to the left of the ball?"
+          ],
+          "key": "pink",
+          "replies": [
+            "Pink"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kgawvlc weighs 81 kg. Kepbeku weighs 16 kg. Kwgdvpq weighs 80 kg. Kpugggi weighs 41 kg. Krmvogp weighs 61 kg. Who is the heaviest?"
+          ],
+          "key": "Kgawvlc",
+          "replies": [
+            "Kgawvlc"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kgawvlc's friend is Kepbeku.",
+            "Kwgdvpq's friend is Kpugggi.",
+            "Who is Kgawvlc's friend?"
+          ],
+          "key": "Kepbeku",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kepbeku"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kepbeku is a voaokkmn. All voaokkmns are vofnibtps. All vofnibtps are voeccgads. Is Kepbeku a voeccgad?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 11 pencils each. I bought 16 more pencils and gave away 65 pencils. How many pencils do I have now?"
+          ],
+          "key": "17",
+          "replies": [
+            "974"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 249 days after 2170-05-24?"
+          ],
+          "key": "January 28, 2171",
+          "replies": [
+            "January 28, 2171"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray flag, a pink bowl, a blue coin, a purple book, a green cube, a gold plate, a teal ball, a yellow cup, a black kite, a red scarf, a silver disc, a white mug.",
+            "What color is the object to the right of the kite?"
+          ],
+          "key": "red",
+          "replies": [
+            "What does the main character want?",
+            "Red"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Ktvfnkb weighs 146 kg. Kmmwfuk weighs 53 kg. Knpngcm weighs 139 kg. Kndandu weighs 76 kg. Kwbegks weighs 181 kg. Who is the lightest?"
+          ],
+          "key": "Kmmwfuk",
+          "replies": [
+            "Kmmwfuk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Ktvfnkb's friend is Kmmwfuk.",
+            "Knpngcm's friend is Kndandu.",
+            "Who is Ktvfnkb's friend?"
+          ],
+          "key": "Kmmwfuk",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kmmwfuk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kmmwfuk is a vociakkb. All vociakkbs are vofgplhns. All vofgplhns are voabeaocs. Is Kmmwfuk a voabeaoc?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 14 boxes of 15 pencils each. I bought 16 more pencils and gave away 137 pencils. How many pencils do I have now?"
+          ],
+          "key": "89",
+          "replies": [
+            "1982"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 606 days before 1919-06-02?"
+          ],
+          "key": "October 4, 1917",
+          "replies": [
+            "October 4, 1917"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a pink ball, a yellow scarf, a green cup, a purple mug, a gray jar, a white cube, a blue coin, a gold kite, a brown flag, a red bowl. What color is the object to the left of the cup?"
+          ],
+          "key": "yellow",
+          "replies": [
+            "Yellow"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kjttumt weighs 77 kg. Kmnderj weighs 48 kg. Klirtmm weighs 38 kg. Kkjtkvs weighs 88 kg. Kgbnaqb weighs 61 kg. Who is the lightest?"
+          ],
+          "key": "Klirtmm",
+          "replies": [
+            "Klirtmm"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kjttumt's friend is Kmnderj.",
+            "Klirtmm's friend is Kkjtkvs.",
+            "Who is Kjttumt's friend?"
+          ],
+          "key": "Kmnderj",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kmnderj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kmnderj is a vopoaoag. All vopoaoags are vohhdkids. All vohhdkids are vooamaces. Is Kmnderj a vooamace?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 11 boxes of 8 pencils each. I bought 4 more pencils and gave away 59 pencils. How many pencils do I have now?"
+          ],
+          "key": "33",
+          "replies": [
+            "148"
+          ],
+          "ok": false
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 6 days after 1942-08-01?"
+          ],
+          "key": "August 7, 1942",
+          "replies": [
+            "August 7, 1942"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a red bowl, a gold ball, a white mirror, a black coin.",
+            "What color is the object to the left of the mirror?"
+          ],
+          "key": "gold",
+          "replies": [
+            "Tell me a little more about the black coin.",
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kfadrqc weighs 47 kg. Ktmfvqb weighs 110 kg. Kwnqwio weighs 193 kg. Kllkdvh weighs 26 kg. Kcfgapu weighs 194 kg. Who is the lightest?"
+          ],
+          "key": "Kllkdvh",
+          "replies": [
+            "Kllkdvh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kfadrqc's friend is Ktmfvqb.",
+            "Kwnqwio's friend is Kllkdvh.",
+            "Who is Kfadrqc's friend?"
+          ],
+          "key": "Ktmfvqb",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Ktmfvqb"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Ktmfvqb is a vodpcogc. All vodpcogcs are vordhnbks. All vordhnbks are voelertfs. Is Ktmfvqb a voelertf?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 11 pencils each. I bought 20 more pencils and gave away 15 pencils. How many pencils do I have now?"
+          ],
+          "key": "71",
+          "replies": [
+            "234"
+          ],
+          "ok": false
+        }
+      ]
+    },
+    "v7-500m": {
+      "summary": {
+        "adjacency": 40,
+        "calendar shifts": 40,
+        "invented plural nouns": 37,
+        "inventory": 40,
+        "measurements": 40,
+        "possessives": 40
+      },
+      "cases": [
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 224 days before 1808-04-27?"
+          ],
+          "key": "September 16, 1807",
+          "replies": [
+            "September 16, 1807"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal mirror, a gray jar, a yellow cup, a brown scarf, a white glove, a purple kite, a pink bowl, a gold coin. What color is the object to the left of the kite?"
+          ],
+          "key": "white",
+          "replies": [
+            "White"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Klcvaqw weighs 187 kg. Knaotdd weighs 30 kg. Klctajc weighs 12 kg. Kbcjhhw weighs 169 kg. Klqbrad weighs 123 kg. Who is the heaviest?"
+          ],
+          "key": "Klcvaqw",
+          "replies": [
+            "Klcvaqw"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Klcvaqw's friend is Knaotdd.",
+            "Klctajc's friend is Kbcjhhw.",
+            "Who is Klcvaqw's friend?"
+          ],
+          "key": "Knaotdd",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Knaotdd"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Knaotdd is a vonkbrlt. All vonkbrlts are vongeirls. All vongeirls are votbkhhns. Is Knaotdd a votbkhhn?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 5 boxes of 11 pencils each. I bought 14 more pencils and gave away 39 pencils. How many pencils do I have now?"
+          ],
+          "key": "30",
+          "replies": [
+            "30"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 120 days after 2155-01-27?"
+          ],
+          "key": "May 27, 2155",
+          "replies": [
+            "May 27, 2155"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a silver glove, a white disc, a teal scarf, a black bowl, a blue kite, a violet drum.",
+            "What color is the object to the left of the bowl?"
+          ],
+          "key": "teal",
+          "replies": [
+            "Tell me a little more about the violet drum.",
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Klbaeuk weighs 156 kg. Kftjkpm weighs 144 kg. Kukiwwl weighs 117 kg. Klkrajo weighs 132 kg. Kfovtjp weighs 134 kg. Who is the heaviest?"
+          ],
+          "key": "Klbaeuk",
+          "replies": [
+            "Klbaeuk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Klbaeuk's friend is Kftjkpm.",
+            "Kukiwwl's friend is Klkrajo.",
+            "Who is Klbaeuk's friend?"
+          ],
+          "key": "Kftjkpm",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kftjkpm"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kftjkpm is a voibnllg. All voibnllgs are vohndlegs. All vohndlegs are vodeciiis. Is Kftjkpm a vodeciii?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 11 boxes of 23 pencils each. I bought 20 more pencils and gave away 184 pencils. How many pencils do I have now?"
+          ],
+          "key": "89",
+          "replies": [
+            "89"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 466 days before 1837-07-11?"
+          ],
+          "key": "April 1, 1836",
+          "replies": [
+            "April 1, 1836"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a violet cup, a yellow bowl, a red glove, a pink coin, a brown kite, a gold plate, a silver mug, a black flag, a white mirror, a green jar, a gray drum. What color is the object to the left of the kite?"
+          ],
+          "key": "pink",
+          "replies": [
+            "Pink"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kjmgswk weighs 27 kg. Kalmakw weighs 167 kg. Kfoifqi weighs 70 kg. Kvjbsem weighs 156 kg. Kauhhwr weighs 65 kg. Who is the heaviest?"
+          ],
+          "key": "Kalmakw",
+          "replies": [
+            "Kalmakw"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kjmgswk's friend is Kalmakw.",
+            "Kfoifqi's friend is Kvjbsem.",
+            "Who is Kjmgswk's friend?"
+          ],
+          "key": "Kalmakw",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kalmakw"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kalmakw is a vokcabhe. All vokcabhes are votkhkeps. All votkhkeps are volbtpegs. Is Kalmakw a volbtpeg?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 9 boxes of 6 pencils each. I bought 8 more pencils and gave away 31 pencils. How many pencils do I have now?"
+          ],
+          "key": "31",
+          "replies": [
+            "31"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 501 days after 2189-11-18?"
+          ],
+          "key": "April 3, 2191",
+          "replies": [
+            "April 3, 2191"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a white coin, a black cube, a red mug, a blue scarf, a pink mirror, a gold flag, a teal disc, a green plate, a brown kite, a yellow glove.",
+            "What color is the object to the right of the mug?"
+          ],
+          "key": "blue",
+          "replies": [
+            "Tell me a little more about the yellow glove.",
+            "Blue"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Khvaswe weighs 95 kg. Kfspifg weighs 172 kg. Kaimhcg weighs 170 kg. Keheoli weighs 80 kg. Korsbuu weighs 148 kg. Who is the lightest?"
+          ],
+          "key": "Keheoli",
+          "replies": [
+            "Keheoli"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Khvaswe's friend is Kfspifg.",
+            "Kaimhcg's friend is Keheoli.",
+            "Who is Khvaswe's friend?"
+          ],
+          "key": "Kfspifg",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kfspifg"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kfspifg is a vorbrkig. All vorbrkigs are voikommbs. All voikommbs are voccnfpms. Is Kfspifg a voccnfpm?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 4 boxes of 19 pencils each. I bought 6 more pencils and gave away 17 pencils. How many pencils do I have now?"
+          ],
+          "key": "65",
+          "replies": [
+            "65"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 639 days before 1918-09-18?"
+          ],
+          "key": "December 18, 1916",
+          "replies": [
+            "December 18, 1916"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a green flag, a white disc, a violet mirror, a teal plate. What color is the object to the right of the disc?"
+          ],
+          "key": "violet",
+          "replies": [
+            "Violet"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kkmhtvo weighs 102 kg. Kkorgec weighs 79 kg. Kiqcfbq weighs 37 kg. Kpblmpi weighs 186 kg. Kuabvfg weighs 101 kg. Who is the lightest?"
+          ],
+          "key": "Kiqcfbq",
+          "replies": [
+            "Kiqcfbq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kkmhtvo's friend is Kkorgec.",
+            "Kiqcfbq's friend is Kpblmpi.",
+            "Who is Kkmhtvo's friend?"
+          ],
+          "key": "Kkorgec",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kkorgec"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kkorgec is a votfbrdl. All votfbrdls are votcppgos. All votcppgos are votgmefps. Is Kkorgec a votgmefp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 3 boxes of 1 pencils each. I bought 18 more pencils and gave away 1 pencils. How many pencils do I have now?"
+          ],
+          "key": "20",
+          "replies": [
+            "20"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 725 days after 2036-10-22?"
+          ],
+          "key": "October 17, 2038",
+          "replies": [
+            "October 17, 2038"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gold book, a silver coin, a white disc, a green scarf, a teal cup, a red ball, a purple glove.",
+            "What color is the object to the right of the disc?"
+          ],
+          "key": "green",
+          "replies": [
+            "What does the main character want?",
+            "Green"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Katovdi weighs 10 kg. Kijphfe weighs 143 kg. Kdravgw weighs 190 kg. Kfmtljn weighs 179 kg. Kuitlrt weighs 138 kg. Who is the heaviest?"
+          ],
+          "key": "Kdravgw",
+          "replies": [
+            "Kdravgw"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Katovdi's friend is Kijphfe.",
+            "Kdravgw's friend is Kfmtljn.",
+            "Who is Katovdi's friend?"
+          ],
+          "key": "Kijphfe",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kijphfe"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kijphfe is a vorncbfb. All vorncbfbs are vomtpdies. All vomtpdies are vokrtmobs. Is Kijphfe a vokrtmob?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 7 boxes of 22 pencils each. I bought 19 more pencils and gave away 94 pencils. How many pencils do I have now?"
+          ],
+          "key": "79",
+          "replies": [
+            "79"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 384 days before 2120-03-06?"
+          ],
+          "key": "February 16, 2119",
+          "replies": [
+            "February 16, 2119"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray mirror, a white jar, a red plate, a teal mug, a brown kite, a green scarf, a gold coin, a yellow bowl. What color is the object to the right of the kite?"
+          ],
+          "key": "green",
+          "replies": [
+            "Green"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kvlhojv weighs 126 kg. Kcdtafr weighs 134 kg. Ktwsocu weighs 136 kg. Kscrgnt weighs 170 kg. Kjrwvkd weighs 36 kg. Who is the lightest?"
+          ],
+          "key": "Kjrwvkd",
+          "replies": [
+            "Kjrwvkd"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kvlhojv's friend is Kcdtafr.",
+            "Ktwsocu's friend is Kscrgnt.",
+            "Who is Kvlhojv's friend?"
+          ],
+          "key": "Kcdtafr",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kcdtafr"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kcdtafr is a votfamlr. All votfamlrs are votfbmkcs. All votfbmkcs are votgcgpms. Is Kcdtafr a votgcgpm?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 8 pencils each. I bought 9 more pencils and gave away 25 pencils. How many pencils do I have now?"
+          ],
+          "key": "32",
+          "replies": [
+            "32"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 800 days after 2026-11-25?"
+          ],
+          "key": "February 2, 2029",
+          "replies": [
+            "February 2, 2029"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a green drum, a violet disc, a teal jar, a blue scarf, a gold bowl, a brown cube, a purple cup.",
+            "What color is the object to the right of the disc?"
+          ],
+          "key": "teal",
+          "replies": [
+            "Tell me a little more about the purple cup.",
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Ksphwks weighs 122 kg. Kqtjglh weighs 43 kg. Kfofhvb weighs 90 kg. Kmnobbc weighs 112 kg. Khjuuag weighs 173 kg. Who is the lightest?"
+          ],
+          "key": "Kqtjglh",
+          "replies": [
+            "Kqtjglh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Ksphwks's friend is Kqtjglh.",
+            "Kfofhvb's friend is Kmnobbc.",
+            "Who is Ksphwks's friend?"
+          ],
+          "key": "Kqtjglh",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kqtjglh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kqtjglh is a vofchtac. All vofchtacs are vollkdnns. All vollkdnns are vohriniis. Is Kqtjglh a vohrinii?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 12 boxes of 6 pencils each. I bought 17 more pencils and gave away 44 pencils. How many pencils do I have now?"
+          ],
+          "key": "45",
+          "replies": [
+            "45"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 492 days before 2019-12-28?"
+          ],
+          "key": "August 23, 2018",
+          "replies": [
+            "August 23, 2018"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray cube, a violet ball, a yellow jar, a silver bowl, a red mug. What color is the object to the left of the jar?"
+          ],
+          "key": "violet",
+          "replies": [
+            "Violet"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kdglqci weighs 136 kg. Kqslwpq weighs 177 kg. Kehqwtw weighs 165 kg. Kbjdgsf weighs 95 kg. Kbbsrsf weighs 150 kg. Who is the heaviest?"
+          ],
+          "key": "Kqslwpq",
+          "replies": [
+            "Kqslwpq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kdglqci's friend is Kqslwpq.",
+            "Kehqwtw's friend is Kbjdgsf.",
+            "Who is Kdglqci's friend?"
+          ],
+          "key": "Kqslwpq",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kqslwpq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kqslwpq is a voamrmtp. All voamrmtps are vooirccds. All vooirccds are vokgarfks. Is Kqslwpq a vokgarfk?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 12 pencils each. I bought 2 more pencils and gave away 57 pencils. How many pencils do I have now?"
+          ],
+          "key": "17",
+          "replies": [
+            "17"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 326 days after 2192-01-25?"
+          ],
+          "key": "December 16, 2192",
+          "replies": [
+            "December 16, 2192"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a blue flag, a green jar, a violet cube, a brown scarf, a yellow drum, a gray bowl, a teal mug, a gold ball, a black mirror, a purple plate, a red book.",
+            "What color is the object to the right of the mug?"
+          ],
+          "key": "gold",
+          "replies": [
+            "What does the main character want?",
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Krseufn weighs 174 kg. Ketdvgu weighs 82 kg. Kpmksww weighs 186 kg. Kddkkag weighs 161 kg. Kgvnose weighs 144 kg. Who is the heaviest?"
+          ],
+          "key": "Kpmksww",
+          "replies": [
+            "Kpmksww"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Krseufn's friend is Ketdvgu.",
+            "Kpmksww's friend is Kddkkag.",
+            "Who is Krseufn's friend?"
+          ],
+          "key": "Ketdvgu",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Ketdvgu"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Ketdvgu is a vonomdig. All vonomdigs are voktncids. All voktncids are voklfcans. Is Ketdvgu a voklfcan?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 13 boxes of 22 pencils each. I bought 17 more pencils and gave away 85 pencils. How many pencils do I have now?"
+          ],
+          "key": "218",
+          "replies": [
+            "218"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 463 days before 2057-02-05?"
+          ],
+          "key": "October 31, 2055",
+          "replies": [
+            "October 31, 2055"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal plate, a white kite, a violet mug, a purple glove, a black disc, a gold jar, a green scarf, a blue drum, a pink mirror, a silver bowl, a red cup, a gray flag. What color is the object to the left of the mug?"
+          ],
+          "key": "white",
+          "replies": [
+            "White"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kiojtck weighs 134 kg. Ktnasii weighs 90 kg. Kcqnndp weighs 116 kg. Kjnbslh weighs 126 kg. Kckogao weighs 146 kg. Who is the lightest?"
+          ],
+          "key": "Ktnasii",
+          "replies": [
+            "Ktnasii"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kiojtck's friend is Ktnasii.",
+            "Kcqnndp's friend is Kjnbslh.",
+            "Who is Kiojtck's friend?"
+          ],
+          "key": "Ktnasii",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Ktnasii"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Ktnasii is a vobgngho. All vobgnghos are volfhirps. All volfhirps are votbbatms. Is Ktnasii a votbbatm?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 16 boxes of 14 pencils each. I bought 16 more pencils and gave away 54 pencils. How many pencils do I have now?"
+          ],
+          "key": "186",
+          "replies": [
+            "186"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 697 days after 2270-10-09?"
+          ],
+          "key": "September 5, 2272",
+          "replies": [
+            "September 5, 2272"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal bowl, a pink cup, a gray cube, a blue mirror, a white coin, a gold ball, a yellow disc, a violet plate.",
+            "What color is the object to the right of the disc?"
+          ],
+          "key": "violet",
+          "replies": [
+            "Tell me a little more about the violet plate.",
+            "Violet"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Klvdrhc weighs 195 kg. Khjvccf weighs 35 kg. Ksrlfwq weighs 135 kg. Kccbnbv weighs 22 kg. Kblraet weighs 53 kg. Who is the heaviest?"
+          ],
+          "key": "Klvdrhc",
+          "replies": [
+            "Klvdrhc"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Klvdrhc's friend is Khjvccf.",
+            "Ksrlfwq's friend is Kccbnbv.",
+            "Who is Klvdrhc's friend?"
+          ],
+          "key": "Khjvccf",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Khjvccf"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Khjvccf is a vopiegoo. All vopiegoos are votmioafs. All votmioafs are vobtbbbgs. Is Khjvccf a vobtbbbg?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 17 boxes of 5 pencils each. I bought 17 more pencils and gave away 18 pencils. How many pencils do I have now?"
+          ],
+          "key": "84",
+          "replies": [
+            "84"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 418 days before 1983-11-09?"
+          ],
+          "key": "September 17, 1982",
+          "replies": [
+            "September 17, 1982"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a pink mirror, a purple bowl, a yellow mug, a blue cube, a teal book, a white glove, a brown plate, a red flag, a violet scarf, a gold coin. What color is the object to the left of the flag?"
+          ],
+          "key": "brown",
+          "replies": [
+            "Brown"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kpdbgob weighs 179 kg. Ktumjvk weighs 89 kg. Ktwkrrl weighs 20 kg. Kjuepcu weighs 132 kg. Khewjpp weighs 12 kg. Who is the lightest?"
+          ],
+          "key": "Khewjpp",
+          "replies": [
+            "Khewjpp"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kpdbgob's friend is Ktumjvk.",
+            "Ktwkrrl's friend is Kjuepcu.",
+            "Who is Kpdbgob's friend?"
+          ],
+          "key": "Ktumjvk",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Ktumjvk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Ktumjvk is a vooghcgo. All vooghcgos are vomiorkbs. All vomiorkbs are vomnpabhs. Is Ktumjvk a vomnpabh?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 7 boxes of 1 pencils each. I bought 21 more pencils and gave away 26 pencils. How many pencils do I have now?"
+          ],
+          "key": "2",
+          "replies": [
+            "2"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 47 days after 1949-10-14?"
+          ],
+          "key": "November 30, 1949",
+          "replies": [
+            "November 30, 1949"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal flag, a black jar, a silver drum, a brown book, a blue bowl.",
+            "What color is the object to the right of the drum?"
+          ],
+          "key": "brown",
+          "replies": [
+            "What does the main character want?",
+            "Brown"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kpojepi weighs 60 kg. Kioivdp weighs 42 kg. Kausqhi weighs 94 kg. Kdqatsp weighs 188 kg. Ktiwihd weighs 115 kg. Who is the lightest?"
+          ],
+          "key": "Kioivdp",
+          "replies": [
+            "Kioivdp"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kpojepi's friend is Kioivdp.",
+            "Kausqhi's friend is Kdqatsp.",
+            "Who is Kpojepi's friend?"
+          ],
+          "key": "Kioivdp",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kioivdp"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kioivdp is a vopifrdk. All vopifrdks are votrgdohs. All votrgdohs are vorlrpeis. Is Kioivdp a vorlrpei?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Unknown"
+          ],
+          "ok": false
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 4 boxes of 16 pencils each. I bought 20 more pencils and gave away 8 pencils. How many pencils do I have now?"
+          ],
+          "key": "76",
+          "replies": [
+            "76"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 129 days before 1935-11-20?"
+          ],
+          "key": "July 14, 1935",
+          "replies": [
+            "July 14, 1935"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal glove, a blue book, a red mug, a gray plate, a gold jar, a violet cup, a silver ball, a purple mirror, a white drum, a yellow flag, a green scarf, a brown disc. What color is the object to the left of the cup?"
+          ],
+          "key": "gold",
+          "replies": [
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Knwibqv weighs 184 kg. Kdkndat weighs 181 kg. Kfnurji weighs 183 kg. Kmuemss weighs 2 kg. Ktofcav weighs 78 kg. Who is the lightest?"
+          ],
+          "key": "Kmuemss",
+          "replies": [
+            "Kmuemss"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Knwibqv's friend is Kdkndat.",
+            "Kfnurji's friend is Kmuemss.",
+            "Who is Knwibqv's friend?"
+          ],
+          "key": "Kdkndat",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kdkndat"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kdkndat is a vongiakm. All vongiakms are vorfopngs. All vorfopngs are voebrigts. Is Kdkndat a voebrigt?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 12 boxes of 5 pencils each. I bought 19 more pencils and gave away 7 pencils. How many pencils do I have now?"
+          ],
+          "key": "72",
+          "replies": [
+            "72"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 574 days after 2182-02-01?"
+          ],
+          "key": "August 29, 2183",
+          "replies": [
+            "August 29, 2183"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a red glove, a teal book, a gold ball, a yellow cup, a purple disc, a black coin.",
+            "What color is the object to the right of the book?"
+          ],
+          "key": "gold",
+          "replies": [
+            "What does the main character want?",
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kemtrrh weighs 125 kg. Kwhhqak weighs 117 kg. Krprfno weighs 101 kg. Kabjssj weighs 186 kg. Kmpsucl weighs 21 kg. Who is the heaviest?"
+          ],
+          "key": "Kabjssj",
+          "replies": [
+            "Kabjssj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kemtrrh's friend is Kwhhqak.",
+            "Krprfno's friend is Kabjssj.",
+            "Who is Kemtrrh's friend?"
+          ],
+          "key": "Kwhhqak",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kwhhqak"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kwhhqak is a vogmddmm. All vogmddmms are volrlgiks. All volrlgiks are vohrgknps. Is Kwhhqak a vohrgknp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 15 boxes of 17 pencils each. I bought 5 more pencils and gave away 23 pencils. How many pencils do I have now?"
+          ],
+          "key": "237",
+          "replies": [
+            "237"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 669 days before 1835-03-02?"
+          ],
+          "key": "May 2, 1833",
+          "replies": [
+            "May 2, 1833"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gold mirror, a yellow cup, a purple scarf, a green coin, a blue book. What color is the object to the right of the cup?"
+          ],
+          "key": "purple",
+          "replies": [
+            "Purple"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Khbeqlp weighs 31 kg. Kmvnsuv weighs 54 kg. Kckncji weighs 72 kg. Kppcted weighs 191 kg. Kfbtiqr weighs 43 kg. Who is the heaviest?"
+          ],
+          "key": "Kppcted",
+          "replies": [
+            "Kppcted"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Khbeqlp's friend is Kmvnsuv.",
+            "Kckncji's friend is Kppcted.",
+            "Who is Khbeqlp's friend?"
+          ],
+          "key": "Kmvnsuv",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kmvnsuv"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kmvnsuv is a voocdilf. All voocdilfs are voldggots. All voldggots are vomnikhls. Is Kmvnsuv a vomnikhl?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 12 boxes of 18 pencils each. I bought 7 more pencils and gave away 126 pencils. How many pencils do I have now?"
+          ],
+          "key": "97",
+          "replies": [
+            "97"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 486 days after 2125-05-24?"
+          ],
+          "key": "September 22, 2126",
+          "replies": [
+            "September 22, 2126"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a white mirror, a brown jar, a violet cup, a teal glove, a gold mug.",
+            "What color is the object to the right of the cup?"
+          ],
+          "key": "teal",
+          "replies": [
+            "Tell me a little more about the gold mug.",
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kflnbtb weighs 192 kg. Kjnrwqg weighs 55 kg. Kfsnpch weighs 9 kg. Kaadlns weighs 183 kg. Kpvaull weighs 109 kg. Who is the lightest?"
+          ],
+          "key": "Kfsnpch",
+          "replies": [
+            "Kfsnpch"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kflnbtb's friend is Kjnrwqg.",
+            "Kfsnpch's friend is Kaadlns.",
+            "Who is Kflnbtb's friend?"
+          ],
+          "key": "Kjnrwqg",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kjnrwqg"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kjnrwqg is a votcatgc. All votcatgcs are vodkmocls. All vodkmocls are vocrrpors. Is Kjnrwqg a vocrrpor?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 15 boxes of 13 pencils each. I bought 12 more pencils and gave away 194 pencils. How many pencils do I have now?"
+          ],
+          "key": "13",
+          "replies": [
+            "13"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 34 days before 2261-11-15?"
+          ],
+          "key": "October 12, 2261",
+          "replies": [
+            "October 12, 2261"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a brown cup, a purple cube, a green bowl, a yellow glove, a teal mirror, a white book, a silver drum, a pink coin. What color is the object to the left of the book?"
+          ],
+          "key": "teal",
+          "replies": [
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kgamlrp weighs 8 kg. Koprmmt weighs 159 kg. Klbnjse weighs 69 kg. Knwuerr weighs 182 kg. Kpojkmo weighs 36 kg. Who is the lightest?"
+          ],
+          "key": "Kgamlrp",
+          "replies": [
+            "Kgamlrp"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kgamlrp's friend is Koprmmt.",
+            "Klbnjse's friend is Knwuerr.",
+            "Who is Kgamlrp's friend?"
+          ],
+          "key": "Koprmmt",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Koprmmt"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Koprmmt is a vohmhdat. All vohmhdats are vodrdlbns. All vodrdlbns are volecrkls. Is Koprmmt a volecrkl?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 8 boxes of 11 pencils each. I bought 13 more pencils and gave away 55 pencils. How many pencils do I have now?"
+          ],
+          "key": "46",
+          "replies": [
+            "46"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 638 days after 1727-05-22?"
+          ],
+          "key": "February 18, 1729",
+          "replies": [
+            "February 18, 1729"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a silver mirror, a gold bowl, a yellow kite, a red scarf, a black flag, a green mug.",
+            "What color is the object to the left of the flag?"
+          ],
+          "key": "red",
+          "replies": [
+            "Tell me a little more about the green mug.",
+            "Red"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kdktqvi weighs 139 kg. Kduuiuu weighs 190 kg. Kowqsrm weighs 98 kg. Kjnccun weighs 188 kg. Kekhnfh weighs 79 kg. Who is the lightest?"
+          ],
+          "key": "Kekhnfh",
+          "replies": [
+            "Kekhnfh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kdktqvi's friend is Kduuiuu.",
+            "Kowqsrm's friend is Kjnccun.",
+            "Who is Kdktqvi's friend?"
+          ],
+          "key": "Kduuiuu",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kduuiuu"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kduuiuu is a vogedfhb. All vogedfhbs are vonlalpds. All vonlalpds are vokktcnms. Is Kduuiuu a vokktcnm?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 14 boxes of 5 pencils each. I bought 18 more pencils and gave away 8 pencils. How many pencils do I have now?"
+          ],
+          "key": "80",
+          "replies": [
+            "80"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 378 days before 1736-04-22?"
+          ],
+          "key": "April 10, 1735",
+          "replies": [
+            "April 10, 1735"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a violet scarf, a yellow mug, a purple flag, a white glove, a green mirror, a gray book, a gold bowl, a teal plate. What color is the object to the right of the book?"
+          ],
+          "key": "gold",
+          "replies": [
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kpqkkgb weighs 27 kg. Kleruoo weighs 25 kg. Kdmnnfq weighs 58 kg. Krfnhip weighs 122 kg. Ktwuipg weighs 14 kg. Who is the lightest?"
+          ],
+          "key": "Ktwuipg",
+          "replies": [
+            "Ktwuipg"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kpqkkgb's friend is Kleruoo.",
+            "Kdmnnfq's friend is Krfnhip.",
+            "Who is Kpqkkgb's friend?"
+          ],
+          "key": "Kleruoo",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kleruoo"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kleruoo is a volfonop. All volfonops are vodaaihds. All vodaaihds are voonhcfds. Is Kleruoo a voonhcfd?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 9 boxes of 4 pencils each. I bought 20 more pencils and gave away 21 pencils. How many pencils do I have now?"
+          ],
+          "key": "35",
+          "replies": [
+            "35"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 153 days after 1916-07-25?"
+          ],
+          "key": "December 25, 1916",
+          "replies": [
+            "December 25, 1916"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a brown flag, a pink book, a black ball, a gray scarf, a purple jar, a gold mirror, a green mug, a yellow drum, a red cube, a blue kite.",
+            "What color is the object to the right of the jar?"
+          ],
+          "key": "gold",
+          "replies": [
+            "What does the main character want?",
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kovbtbi weighs 4 kg. Kmrdcut weighs 194 kg. Kjpaadk weighs 77 kg. Kmsrnhf weighs 59 kg. Kplpnsj weighs 28 kg. Who is the lightest?"
+          ],
+          "key": "Kovbtbi",
+          "replies": [
+            "Kovbtbi"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kovbtbi's friend is Kmrdcut.",
+            "Kjpaadk's friend is Kmsrnhf.",
+            "Who is Kovbtbi's friend?"
+          ],
+          "key": "Kmrdcut",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kmrdcut"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kmrdcut is a voblrcle. All voblrcles are vodnkkfds. All vodnkkfds are vondmhmes. Is Kmrdcut a vondmhme?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 15 boxes of 13 pencils each. I bought 16 more pencils and gave away 10 pencils. How many pencils do I have now?"
+          ],
+          "key": "201",
+          "replies": [
+            "201"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 612 days before 1990-04-23?"
+          ],
+          "key": "August 19, 1988",
+          "replies": [
+            "August 19, 1988"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a brown drum, a gray plate, a teal bowl, a blue disc, a yellow cube, a silver glove, a pink book, a red mug, a gold flag, a black coin, a purple jar. What color is the object to the right of the flag?"
+          ],
+          "key": "black",
+          "replies": [
+            "Black"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kcdivga weighs 177 kg. Kaadbrv weighs 107 kg. Ktvpcar weighs 86 kg. Kavbmig weighs 46 kg. Keoniof weighs 132 kg. Who is the lightest?"
+          ],
+          "key": "Kavbmig",
+          "replies": [
+            "Kavbmig"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kcdivga's friend is Kaadbrv.",
+            "Ktvpcar's friend is Kavbmig.",
+            "Who is Kcdivga's friend?"
+          ],
+          "key": "Kaadbrv",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kaadbrv"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kaadbrv is a vopbihpe. All vopbihpes are vobagtoms. All vobagtoms are voomadlbs. Is Kaadbrv a voomadlb?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 4 boxes of 8 pencils each. I bought 21 more pencils and gave away 22 pencils. How many pencils do I have now?"
+          ],
+          "key": "31",
+          "replies": [
+            "31"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 412 days after 1746-07-26?"
+          ],
+          "key": "September 11, 1747",
+          "replies": [
+            "September 11, 1747"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a yellow scarf, a gold flag, a black ball, a red kite, a violet drum, a white disc, a gray mirror, a purple cup, a blue book, a green bowl, a brown coin.",
+            "What color is the object to the left of the flag?"
+          ],
+          "key": "yellow",
+          "replies": [
+            "What does the main character want?",
+            "Yellow"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kaiewco weighs 117 kg. Koiudrf weighs 132 kg. Krplvac weighs 13 kg. Khbvosr weighs 81 kg. Kjutmwo weighs 44 kg. Who is the heaviest?"
+          ],
+          "key": "Koiudrf",
+          "replies": [
+            "Koiudrf"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kaiewco's friend is Koiudrf.",
+            "Krplvac's friend is Khbvosr.",
+            "Who is Kaiewco's friend?"
+          ],
+          "key": "Koiudrf",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Koiudrf"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Koiudrf is a voiigcca. All voiigccas are vohdbhics. All vohdbhics are voocmegks. Is Koiudrf a voocmegk?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 4 boxes of 13 pencils each. I bought 22 more pencils and gave away 69 pencils. How many pencils do I have now?"
+          ],
+          "key": "5",
+          "replies": [
+            "5"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 114 days before 1914-05-03?"
+          ],
+          "key": "January 9, 1914",
+          "replies": [
+            "January 9, 1914"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a purple scarf, a pink disc, a red coin, a gray glove, a blue flag, a silver book, a violet cube, a gold mirror. What color is the object to the right of the glove?"
+          ],
+          "key": "blue",
+          "replies": [
+            "Blue"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kbnuwcv weighs 127 kg. Kfrhcbh weighs 78 kg. Kudvipc weighs 176 kg. Kgmnvdj weighs 32 kg. Kvqowpf weighs 195 kg. Who is the lightest?"
+          ],
+          "key": "Kgmnvdj",
+          "replies": [
+            "Kgmnvdj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kbnuwcv's friend is Kfrhcbh.",
+            "Kudvipc's friend is Kgmnvdj.",
+            "Who is Kbnuwcv's friend?"
+          ],
+          "key": "Kfrhcbh",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kfrhcbh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kfrhcbh is a vohggrbf. All vohggrbfs are vogkofdis. All vogkofdis are vocmtcrhs. Is Kfrhcbh a vocmtcrh?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 8 boxes of 13 pencils each. I bought 5 more pencils and gave away 105 pencils. How many pencils do I have now?"
+          ],
+          "key": "4",
+          "replies": [
+            "4"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 268 days after 2289-02-03?"
+          ],
+          "key": "October 29, 2289",
+          "replies": [
+            "October 29, 2289"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a yellow drum, a gray cube, a green scarf, a teal ball, a white book, a black mirror, a brown mug, a blue plate, a red kite, a purple cup.",
+            "What color is the object to the left of the plate?"
+          ],
+          "key": "brown",
+          "replies": [
+            "What does the main character want?",
+            "Brown"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Krwqthv weighs 117 kg. Kdtgkov weighs 5 kg. Knpsdrs weighs 143 kg. Ktklnfh weighs 142 kg. Kmeqash weighs 38 kg. Who is the heaviest?"
+          ],
+          "key": "Knpsdrs",
+          "replies": [
+            "Knpsdrs"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Krwqthv's friend is Kdtgkov.",
+            "Knpsdrs's friend is Ktklnfh.",
+            "Who is Krwqthv's friend?"
+          ],
+          "key": "Kdtgkov",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kdtgkov"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kdtgkov is a vodbetam. All vodbetams are voomeooes. All voomeooes are vomtbftgs. Is Kdtgkov a vomtbftg?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 17 boxes of 18 pencils each. I bought 16 more pencils and gave away 162 pencils. How many pencils do I have now?"
+          ],
+          "key": "160",
+          "replies": [
+            "160"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 66 days before 2222-07-08?"
+          ],
+          "key": "May 3, 2222",
+          "replies": [
+            "May 3, 2222"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray flag, a purple cup, a brown plate, a pink disc, a violet ball, a yellow glove, a green cube. What color is the object to the right of the ball?"
+          ],
+          "key": "yellow",
+          "replies": [
+            "Yellow"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kqpolmi weighs 72 kg. Keaqnnq weighs 58 kg. Kndwmkq weighs 120 kg. Kbqbram weighs 65 kg. Kllipbm weighs 174 kg. Who is the heaviest?"
+          ],
+          "key": "Kllipbm",
+          "replies": [
+            "Kllipbm"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kqpolmi's friend is Keaqnnq.",
+            "Kndwmkq's friend is Kbqbram.",
+            "Who is Kqpolmi's friend?"
+          ],
+          "key": "Keaqnnq",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Keaqnnq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Keaqnnq is a voiteeid. All voiteeids are voahglfps. All voahglfps are vogedenps. Is Keaqnnq a vogedenp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 14 boxes of 14 pencils each. I bought 10 more pencils and gave away 117 pencils. How many pencils do I have now?"
+          ],
+          "key": "89",
+          "replies": [
+            "89"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 249 days after 1945-06-15?"
+          ],
+          "key": "February 19, 1946",
+          "replies": [
+            "February 19, 1946"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray book, a teal jar, a red cup, a brown kite, a gold mug.",
+            "What color is the object to the left of the cup?"
+          ],
+          "key": "teal",
+          "replies": [
+            "What does the main character want?",
+            "Teal"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kvqjdcr weighs 123 kg. Kamiqfv weighs 28 kg. Kovraos weighs 119 kg. Kdgpqjc weighs 90 kg. Kjgbaup weighs 197 kg. Who is the heaviest?"
+          ],
+          "key": "Kjgbaup",
+          "replies": [
+            "Kjgbaup"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kvqjdcr's friend is Kamiqfv.",
+            "Kovraos's friend is Kdgpqjc.",
+            "Who is Kvqjdcr's friend?"
+          ],
+          "key": "Kamiqfv",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kamiqfv"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kamiqfv is a vocoamgt. All vocoamgts are vormrmnis. All vormrmnis are vobhelfps. Is Kamiqfv a vobhelfp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 16 boxes of 10 pencils each. I bought 11 more pencils and gave away 3 pencils. How many pencils do I have now?"
+          ],
+          "key": "168",
+          "replies": [
+            "168"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 470 days before 1759-07-18?"
+          ],
+          "key": "April 4, 1758",
+          "replies": [
+            "April 4, 1758"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a violet bowl, a white jar, a blue ball, a black disc, a yellow drum, a red book, a brown cube, a green glove, a gold mug, a purple flag, a teal plate. What color is the object to the left of the flag?"
+          ],
+          "key": "gold",
+          "replies": [
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Krndins weighs 122 kg. Kakhvds weighs 46 kg. Ktolbgj weighs 79 kg. Kajmrit weighs 90 kg. Kvfswsn weighs 199 kg. Who is the heaviest?"
+          ],
+          "key": "Kvfswsn",
+          "replies": [
+            "Kvfswsn"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Krndins's friend is Kakhvds.",
+            "Ktolbgj's friend is Kajmrit.",
+            "Who is Krndins's friend?"
+          ],
+          "key": "Kakhvds",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kakhvds"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kakhvds is a vobgiapg. All vobgiapgs are vohtkites. All vohtkites are voakrghrs. Is Kakhvds a voakrghr?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 5 boxes of 16 pencils each. I bought 13 more pencils and gave away 88 pencils. How many pencils do I have now?"
+          ],
+          "key": "5",
+          "replies": [
+            "5"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 482 days after 1755-04-01?"
+          ],
+          "key": "July 26, 1756",
+          "replies": [
+            "July 26, 1756"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a pink scarf, a purple cup, a green plate, a black kite, a brown bowl, a yellow glove.",
+            "What color is the object to the left of the plate?"
+          ],
+          "key": "purple",
+          "replies": [
+            "Tell me a little more about the yellow glove.",
+            "Purple"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kruvfjd weighs 149 kg. Keecbgb weighs 152 kg. Krhokce weighs 45 kg. Kllekcp weighs 58 kg. Kldwvhw weighs 132 kg. Who is the lightest?"
+          ],
+          "key": "Krhokce",
+          "replies": [
+            "Krhokce"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kruvfjd's friend is Keecbgb.",
+            "Krhokce's friend is Kllekcp.",
+            "Who is Kruvfjd's friend?"
+          ],
+          "key": "Keecbgb",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Keecbgb"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Keecbgb is a voefobfn. All voefobfns are vorplikks. All vorplikks are vornaicgs. Is Keecbgb a vornaicg?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 11 boxes of 20 pencils each. I bought 23 more pencils and gave away 27 pencils. How many pencils do I have now?"
+          ],
+          "key": "216",
+          "replies": [
+            "216"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 406 days before 1656-03-06?"
+          ],
+          "key": "January 25, 1655",
+          "replies": [
+            "January 25, 1655"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a silver cube, a blue mug, a gray jar, a red coin, a brown mirror, a yellow drum, a violet plate, a black glove, a teal scarf, a white kite, a pink bowl, a gold book. What color is the object to the left of the glove?"
+          ],
+          "key": "violet",
+          "replies": [
+            "Violet"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kfhipvh weighs 140 kg. Kbffkfc weighs 75 kg. Kldvogg weighs 124 kg. Keelfli weighs 187 kg. Kmqudjb weighs 8 kg. Who is the lightest?"
+          ],
+          "key": "Kmqudjb",
+          "replies": [
+            "Kmqudjb"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kfhipvh's friend is Kbffkfc.",
+            "Kldvogg's friend is Keelfli.",
+            "Who is Kfhipvh's friend?"
+          ],
+          "key": "Kbffkfc",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kbffkfc"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kbffkfc is a vopctccp. All vopctccps are vodlpbhts. All vodlpbhts are vodftimds. Is Kbffkfc a vodftimd?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 13 boxes of 6 pencils each. I bought 7 more pencils and gave away 63 pencils. How many pencils do I have now?"
+          ],
+          "key": "22",
+          "replies": [
+            "22"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 793 days after 2275-07-19?"
+          ],
+          "key": "September 19, 2277",
+          "replies": [
+            "September 19, 2277"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray cube, a pink scarf, a black kite, a silver jar, a purple glove, a violet plate.",
+            "What color is the object to the left of the scarf?"
+          ],
+          "key": "gray",
+          "replies": [
+            "Tell me a little more about the violet plate.",
+            "Gray"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kaivovh weighs 194 kg. Kcfodel weighs 17 kg. Kmklkkq weighs 16 kg. Kiwnolw weighs 107 kg. Kvcmhuv weighs 112 kg. Who is the lightest?"
+          ],
+          "key": "Kmklkkq",
+          "replies": [
+            "Kmklkkq"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kaivovh's friend is Kcfodel.",
+            "Kmklkkq's friend is Kiwnolw.",
+            "Who is Kaivovh's friend?"
+          ],
+          "key": "Kcfodel",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kcfodel"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kcfodel is a voohnggh. All voohngghs are vormofeds. All vormofeds are vomtrints. Is Kcfodel a vomtrint?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 14 pencils each. I bought 22 more pencils and gave away 41 pencils. How many pencils do I have now?"
+          ],
+          "key": "65",
+          "replies": [
+            "65"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 268 days before 2004-09-02?"
+          ],
+          "key": "December 9, 2003",
+          "replies": [
+            "December 9, 2003"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gold jar, a silver mug, a brown ball, a yellow bowl, a teal flag, a green cup. What color is the object to the left of the flag?"
+          ],
+          "key": "yellow",
+          "replies": [
+            "Yellow"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kalpwnb weighs 52 kg. Kqffmtk weighs 148 kg. Kjwwbrj weighs 197 kg. Kenlhww weighs 180 kg. Kpocnfm weighs 103 kg. Who is the heaviest?"
+          ],
+          "key": "Kjwwbrj",
+          "replies": [
+            "Kjwwbrj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kalpwnb's friend is Kqffmtk.",
+            "Kjwwbrj's friend is Kenlhww.",
+            "Who is Kalpwnb's friend?"
+          ],
+          "key": "Kqffmtk",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kqffmtk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kqffmtk is a vocoggem. All vocoggems are voakrcfms. All voakrcfms are voeatfhes. Is Kqffmtk a voeatfhe?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 5 boxes of 21 pencils each. I bought 17 more pencils and gave away 41 pencils. How many pencils do I have now?"
+          ],
+          "key": "81",
+          "replies": [
+            "81"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 397 days after 2146-05-18?"
+          ],
+          "key": "June 19, 2147",
+          "replies": [
+            "June 19, 2147"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a yellow scarf, a black mirror, a gold drum, a red flag, a blue coin, a brown cube, a teal bowl, a gray cup, a silver kite, a pink jar.",
+            "What color is the object to the left of the coin?"
+          ],
+          "key": "red",
+          "replies": [
+            "Tell me a little more about the pink jar.",
+            "Red"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kidoeip weighs 21 kg. Koqjtip weighs 115 kg. Kiianms weighs 51 kg. Kbeudkn weighs 67 kg. Kddlime weighs 114 kg. Who is the lightest?"
+          ],
+          "key": "Kidoeip",
+          "replies": [
+            "Kidoeip"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kidoeip's friend is Koqjtip.",
+            "Kiianms's friend is Kbeudkn.",
+            "Who is Kidoeip's friend?"
+          ],
+          "key": "Koqjtip",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Koqjtip"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Koqjtip is a vodtrtel. All vodtrtels are voilphtas. All voilphtas are vohamdhks. Is Koqjtip a vohamdhk?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 7 boxes of 17 pencils each. I bought 21 more pencils and gave away 137 pencils. How many pencils do I have now?"
+          ],
+          "key": "3",
+          "replies": [
+            "3"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 623 days before 1916-09-22?"
+          ],
+          "key": "January 8, 1915",
+          "replies": [
+            "January 8, 1915"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gold coin, a gray bowl, a purple disc, a blue ball, a white flag, a green cup, a silver jar, a black mug. What color is the object to the left of the ball?"
+          ],
+          "key": "purple",
+          "replies": [
+            "Purple"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Ktggfkj weighs 188 kg. Knawtws weighs 115 kg. Kvghgul weighs 83 kg. Kqhkvlm weighs 30 kg. Kvqiiqa weighs 120 kg. Who is the heaviest?"
+          ],
+          "key": "Ktggfkj",
+          "replies": [
+            "Ktggfkj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Ktggfkj's friend is Knawtws.",
+            "Kvghgul's friend is Kqhkvlm.",
+            "Who is Ktggfkj's friend?"
+          ],
+          "key": "Knawtws",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Knawtws"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Knawtws is a vopafkrb. All vopafkrbs are vodpiglgs. All vodpiglgs are vobkkgpes. Is Knawtws a vobkkgpe?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 17 boxes of 11 pencils each. I bought 18 more pencils and gave away 50 pencils. How many pencils do I have now?"
+          ],
+          "key": "155",
+          "replies": [
+            "155"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 93 days after 1665-06-27?"
+          ],
+          "key": "September 28, 1665",
+          "replies": [
+            "September 28, 1665"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a teal cube, a blue jar, a gray bowl, a green kite, a gold book, a white glove, a pink drum, a yellow mug, a violet ball, a black scarf, a red coin.",
+            "What color is the object to the right of the glove?"
+          ],
+          "key": "pink",
+          "replies": [
+            "What does the main character want?",
+            "Pink"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Klkbpor weighs 87 kg. Kwqlwcc weighs 114 kg. Ktgtvbu weighs 18 kg. Kwhrikq weighs 69 kg. Kgnrgms weighs 73 kg. Who is the lightest?"
+          ],
+          "key": "Ktgtvbu",
+          "replies": [
+            "Ktgtvbu"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Klkbpor's friend is Kwqlwcc.",
+            "Ktgtvbu's friend is Kwhrikq.",
+            "Who is Klkbpor's friend?"
+          ],
+          "key": "Kwqlwcc",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kwqlwcc"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kwqlwcc is a vodracbo. All vodracbos are vogdmfeas. All vogdmfeas are voofcrpps. Is Kwqlwcc a voofcrpp?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 8 boxes of 15 pencils each. I bought 8 more pencils and gave away 16 pencils. How many pencils do I have now?"
+          ],
+          "key": "112",
+          "replies": [
+            "112"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 363 days before 1734-02-24?"
+          ],
+          "key": "February 26, 1733",
+          "replies": [
+            "February 26, 1733"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a red scarf, a silver disc, a pink cup, a yellow ball, a blue bowl, a black glove, a violet mirror, a brown mug, a white flag, a gray coin, a purple drum. What color is the object to the left of the ball?"
+          ],
+          "key": "pink",
+          "replies": [
+            "Pink"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kgawvlc weighs 81 kg. Kepbeku weighs 16 kg. Kwgdvpq weighs 80 kg. Kpugggi weighs 41 kg. Krmvogp weighs 61 kg. Who is the heaviest?"
+          ],
+          "key": "Kgawvlc",
+          "replies": [
+            "Kgawvlc"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kgawvlc's friend is Kepbeku.",
+            "Kwgdvpq's friend is Kpugggi.",
+            "Who is Kgawvlc's friend?"
+          ],
+          "key": "Kepbeku",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kepbeku"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kepbeku is a voaokkmn. All voaokkmns are vofnibtps. All vofnibtps are voeccgads. Is Kepbeku a voeccgad?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 11 pencils each. I bought 16 more pencils and gave away 65 pencils. How many pencils do I have now?"
+          ],
+          "key": "17",
+          "replies": [
+            "17"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 249 days after 2170-05-24?"
+          ],
+          "key": "January 28, 2171",
+          "replies": [
+            "January 28, 2171"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a gray flag, a pink bowl, a blue coin, a purple book, a green cube, a gold plate, a teal ball, a yellow cup, a black kite, a red scarf, a silver disc, a white mug.",
+            "What color is the object to the right of the kite?"
+          ],
+          "key": "red",
+          "replies": [
+            "What does the main character want?",
+            "Red"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Ktvfnkb weighs 146 kg. Kmmwfuk weighs 53 kg. Knpngcm weighs 139 kg. Kndandu weighs 76 kg. Kwbegks weighs 181 kg. Who is the lightest?"
+          ],
+          "key": "Kmmwfuk",
+          "replies": [
+            "Kmmwfuk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Ktvfnkb's friend is Kmmwfuk.",
+            "Knpngcm's friend is Kndandu.",
+            "Who is Ktvfnkb's friend?"
+          ],
+          "key": "Kmmwfuk",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kmmwfuk"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kmmwfuk is a vociakkb. All vociakkbs are vofgplhns. All vofgplhns are voabeaocs. Is Kmmwfuk a voabeaoc?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 14 boxes of 15 pencils each. I bought 16 more pencils and gave away 137 pencils. How many pencils do I have now?"
+          ],
+          "key": "89",
+          "replies": [
+            "89"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 606 days before 1919-06-02?"
+          ],
+          "key": "October 4, 1917",
+          "replies": [
+            "October 4, 1917"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a pink ball, a yellow scarf, a green cup, a purple mug, a gray jar, a white cube, a blue coin, a gold kite, a brown flag, a red bowl. What color is the object to the left of the cup?"
+          ],
+          "key": "yellow",
+          "replies": [
+            "Yellow"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kjttumt weighs 77 kg. Kmnderj weighs 48 kg. Klirtmm weighs 38 kg. Kkjtkvs weighs 88 kg. Kgbnaqb weighs 61 kg. Who is the lightest?"
+          ],
+          "key": "Klirtmm",
+          "replies": [
+            "Klirtmm"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kjttumt's friend is Kmnderj.",
+            "Klirtmm's friend is Kkjtkvs.",
+            "Who is Kjttumt's friend?"
+          ],
+          "key": "Kmnderj",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Kmnderj"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Kmnderj is a vopoaoag. All vopoaoags are vohhdkids. All vohhdkids are vooamaces. Is Kmnderj a vooamace?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 11 boxes of 8 pencils each. I bought 4 more pencils and gave away 59 pencils. How many pencils do I have now?"
+          ],
+          "key": "33",
+          "replies": [
+            "33"
+          ],
+          "ok": true
+        },
+        {
+          "category": "calendar shifts",
+          "input": [
+            "What date is 6 days after 1942-08-01?"
+          ],
+          "key": "August 7, 1942",
+          "replies": [
+            "August 7, 1942"
+          ],
+          "ok": true
+        },
+        {
+          "category": "adjacency",
+          "input": [
+            "From left to right there is a red bowl, a gold ball, a white mirror, a black coin.",
+            "What color is the object to the left of the mirror?"
+          ],
+          "key": "gold",
+          "replies": [
+            "Tell me a little more about the black coin.",
+            "Gold"
+          ],
+          "ok": true
+        },
+        {
+          "category": "measurements",
+          "input": [
+            "Kfadrqc weighs 47 kg. Ktmfvqb weighs 110 kg. Kwnqwio weighs 193 kg. Kllkdvh weighs 26 kg. Kcfgapu weighs 194 kg. Who is the lightest?"
+          ],
+          "key": "Kllkdvh",
+          "replies": [
+            "Kllkdvh"
+          ],
+          "ok": true
+        },
+        {
+          "category": "possessives",
+          "input": [
+            "Kfadrqc's friend is Ktmfvqb.",
+            "Kwnqwio's friend is Kllkdvh.",
+            "Who is Kfadrqc's friend?"
+          ],
+          "key": "Ktmfvqb",
+          "replies": [
+            "Knowing someone well can make even an ordinary story funny. What was their reaction?",
+            "Do you two do that often?",
+            "Ktmfvqb"
+          ],
+          "ok": true
+        },
+        {
+          "category": "invented plural nouns",
+          "input": [
+            "Ktmfvqb is a vodpcogc. All vodpcogcs are vordhnbks. All vordhnbks are voelertfs. Is Ktmfvqb a voelertf?"
+          ],
+          "key": "yes",
+          "replies": [
+            "Yes"
+          ],
+          "ok": true
+        },
+        {
+          "category": "inventory",
+          "input": [
+            "I have 6 boxes of 11 pencils each. I bought 20 more pencils and gave away 15 pencils. How many pencils do I have now?"
+          ],
+          "key": "71",
+          "replies": [
+            "71"
+          ],
+          "ok": true
+        }
+      ]
+    }
+  }
+}

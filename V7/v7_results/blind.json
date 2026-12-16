@@ -1,0 +1,2424 @@
+{
+  "v6-500m": {
+    "summary": {
+      "n": 200,
+      "correct": 24,
+      "perfect_templates": 4,
+      "any_templates": 8,
+      "model_sha256": "f8b395b3924a4fb93022f1b05b272abb8cad84bfab00c1838117150829479e61"
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "pantry",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "category": "pantry",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "category": "pantry",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "category": "pantry",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "category": "coach_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "coach_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "coach_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "coach_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "baking_ratio",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "baking_ratio",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "baking_ratio",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "baking_ratio",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "cashier",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "category": "cashier",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "category": "cashier",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "category": "cashier",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "category": "cord_length",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "cord_length",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "cord_length",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "cord_length",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "picnic",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "category": "picnic",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "picnic",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "category": "picnic",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "category": "whole_packs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "whole_packs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "whole_packs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "whole_packs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "fence_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "fence_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "fence_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "fence_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "track_goal",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "track_goal",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "track_goal",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "track_goal",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "practice_clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "practice_clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "practice_clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "practice_clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "collectors",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "collectors",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "collectors",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "collectors",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "novel",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "novel",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "novel",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "novel",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "weekly_sales",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 49,
+        "category": "weekly_sales",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "weekly_sales",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "weekly_sales",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "saving_goal",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "saving_goal",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "saving_goal",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "saving_goal",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "missing_score",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "missing_score",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "missing_score",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "missing_score",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "packing_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "packing_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "packing_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "packing_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "original_supply",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "original_supply",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "original_supply",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "original_supply",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "shared_ride",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "shared_ride",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "shared_ride",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "shared_ride",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "admission",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 73,
+        "category": "admission",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 74,
+        "category": "admission",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 75,
+        "category": "admission",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 76,
+        "category": "basketball",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "basketball",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "basketball",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "basketball",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "regroup",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "regroup",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "regroup",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "regroup",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "coin_count",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "coin_count",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "coin_count",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "coin_count",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "planting",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "planting",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "planting",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "planting",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "square_tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "square_tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "square_tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "square_tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "queue",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "queue",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 98,
+        "category": "queue",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "queue",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "doubling",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "doubling",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "doubling",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "doubling",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "two_clubs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "two_clubs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "two_clubs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "two_clubs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "animal_legs",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "animal_legs",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "animal_legs",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "animal_legs",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "catch_up",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 113,
+        "category": "catch_up",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 114,
+        "category": "catch_up",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 115,
+        "category": "catch_up",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 116,
+        "category": "reading_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "reading_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "reading_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "reading_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 120,
+        "category": "battery",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "battery",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "battery",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "battery",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 124,
+        "category": "sale_price",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 125,
+        "category": "sale_price",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 126,
+        "category": "sale_price",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 127,
+        "category": "sale_price",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 128,
+        "category": "juice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "juice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "juice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "juice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "temperature",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "temperature",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "temperature",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "temperature",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "opening_inventory",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 137,
+        "category": "opening_inventory",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 138,
+        "category": "opening_inventory",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "opening_inventory",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 140,
+        "category": "seating",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "seating",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 142,
+        "category": "seating",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "seating",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "fair_profit",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "fair_profit",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "fair_profit",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "fair_profit",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 148,
+        "category": "smaller_collection",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "smaller_collection",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "smaller_collection",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "smaller_collection",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "printer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "printer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "printer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "printer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "snail_climb",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 157,
+        "category": "snail_climb",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "snail_climb",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "snail_climb",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "eggs_left",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "eggs_left",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "eggs_left",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "eggs_left",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "shelf_ratio",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 165,
+        "category": "shelf_ratio",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "shelf_ratio",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "shelf_ratio",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "growing_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "growing_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 170,
+        "category": "growing_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "growing_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "quiz_rules",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "quiz_rules",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 174,
+        "category": "quiz_rules",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "quiz_rules",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 176,
+        "category": "markers",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 177,
+        "category": "markers",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "markers",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "markers",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 180,
+        "category": "attendance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 181,
+        "category": "attendance",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 182,
+        "category": "attendance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 183,
+        "category": "attendance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 184,
+        "category": "round_trips",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 185,
+        "category": "round_trips",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 186,
+        "category": "round_trips",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 187,
+        "category": "round_trips",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 188,
+        "category": "equalize",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 189,
+        "category": "equalize",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 190,
+        "category": "equalize",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 191,
+        "category": "equalize",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 192,
+        "category": "free_items",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 193,
+        "category": "free_items",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 194,
+        "category": "free_items",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 195,
+        "category": "free_items",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 196,
+        "category": "cube_storage",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 197,
+        "category": "cube_storage",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 198,
+        "category": "cube_storage",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 199,
+        "category": "cube_storage",
+        "depth": 5,
+        "ok": false
+      }
+    ]
+  },
+  "v7-500m": {
+    "summary": {
+      "n": 200,
+      "correct": 27,
+      "perfect_templates": 5,
+      "any_templates": 9,
+      "model_sha256": "b4a609edad2e767fb47e64663ba33837a0638c6c8b8aad1f49b3ac586832a8af"
+    },
+    "cases": [
+      {
+        "index": 0,
+        "category": "pantry",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "category": "pantry",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "category": "pantry",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "category": "pantry",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "category": "coach_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 5,
+        "category": "coach_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 6,
+        "category": "coach_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 7,
+        "category": "coach_seats",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 8,
+        "category": "baking_ratio",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 9,
+        "category": "baking_ratio",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 10,
+        "category": "baking_ratio",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 11,
+        "category": "baking_ratio",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 12,
+        "category": "cashier",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "category": "cashier",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "category": "cashier",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "category": "cashier",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "category": "cord_length",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 17,
+        "category": "cord_length",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 18,
+        "category": "cord_length",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 19,
+        "category": "cord_length",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 20,
+        "category": "picnic",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "category": "picnic",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 22,
+        "category": "picnic",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 23,
+        "category": "picnic",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "category": "whole_packs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 25,
+        "category": "whole_packs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 26,
+        "category": "whole_packs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 27,
+        "category": "whole_packs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 28,
+        "category": "fence_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 29,
+        "category": "fence_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 30,
+        "category": "fence_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 31,
+        "category": "fence_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 32,
+        "category": "track_goal",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 33,
+        "category": "track_goal",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 34,
+        "category": "track_goal",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 35,
+        "category": "track_goal",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 36,
+        "category": "practice_clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 37,
+        "category": "practice_clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 38,
+        "category": "practice_clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 39,
+        "category": "practice_clock",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 40,
+        "category": "collectors",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 41,
+        "category": "collectors",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 42,
+        "category": "collectors",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 43,
+        "category": "collectors",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 44,
+        "category": "novel",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 45,
+        "category": "novel",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 46,
+        "category": "novel",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 47,
+        "category": "novel",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 48,
+        "category": "weekly_sales",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 49,
+        "category": "weekly_sales",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 50,
+        "category": "weekly_sales",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 51,
+        "category": "weekly_sales",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 52,
+        "category": "saving_goal",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 53,
+        "category": "saving_goal",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 54,
+        "category": "saving_goal",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 55,
+        "category": "saving_goal",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 56,
+        "category": "missing_score",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 57,
+        "category": "missing_score",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 58,
+        "category": "missing_score",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 59,
+        "category": "missing_score",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 60,
+        "category": "packing_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 61,
+        "category": "packing_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 62,
+        "category": "packing_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 63,
+        "category": "packing_weight",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 64,
+        "category": "original_supply",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 65,
+        "category": "original_supply",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 66,
+        "category": "original_supply",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 67,
+        "category": "original_supply",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 68,
+        "category": "shared_ride",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 69,
+        "category": "shared_ride",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 70,
+        "category": "shared_ride",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 71,
+        "category": "shared_ride",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 72,
+        "category": "admission",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 73,
+        "category": "admission",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 74,
+        "category": "admission",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 75,
+        "category": "admission",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 76,
+        "category": "basketball",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 77,
+        "category": "basketball",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 78,
+        "category": "basketball",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 79,
+        "category": "basketball",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 80,
+        "category": "regroup",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 81,
+        "category": "regroup",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 82,
+        "category": "regroup",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 83,
+        "category": "regroup",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 84,
+        "category": "coin_count",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 85,
+        "category": "coin_count",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 86,
+        "category": "coin_count",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 87,
+        "category": "coin_count",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 88,
+        "category": "planting",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 89,
+        "category": "planting",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 90,
+        "category": "planting",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 91,
+        "category": "planting",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 92,
+        "category": "square_tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 93,
+        "category": "square_tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 94,
+        "category": "square_tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 95,
+        "category": "square_tiles",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 96,
+        "category": "queue",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 97,
+        "category": "queue",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 98,
+        "category": "queue",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 99,
+        "category": "queue",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 100,
+        "category": "doubling",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 101,
+        "category": "doubling",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 102,
+        "category": "doubling",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 103,
+        "category": "doubling",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 104,
+        "category": "two_clubs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 105,
+        "category": "two_clubs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 106,
+        "category": "two_clubs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 107,
+        "category": "two_clubs",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 108,
+        "category": "animal_legs",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 109,
+        "category": "animal_legs",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 110,
+        "category": "animal_legs",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 111,
+        "category": "animal_legs",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 112,
+        "category": "catch_up",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 113,
+        "category": "catch_up",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 114,
+        "category": "catch_up",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 115,
+        "category": "catch_up",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 116,
+        "category": "reading_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 117,
+        "category": "reading_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 118,
+        "category": "reading_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 119,
+        "category": "reading_gap",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 120,
+        "category": "battery",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 121,
+        "category": "battery",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 122,
+        "category": "battery",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 123,
+        "category": "battery",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 124,
+        "category": "sale_price",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 125,
+        "category": "sale_price",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 126,
+        "category": "sale_price",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 127,
+        "category": "sale_price",
+        "depth": 4,
+        "ok": true
+      },
+      {
+        "index": 128,
+        "category": "juice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 129,
+        "category": "juice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 130,
+        "category": "juice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 131,
+        "category": "juice",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 132,
+        "category": "temperature",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 133,
+        "category": "temperature",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 134,
+        "category": "temperature",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 135,
+        "category": "temperature",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 136,
+        "category": "opening_inventory",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 137,
+        "category": "opening_inventory",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 138,
+        "category": "opening_inventory",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 139,
+        "category": "opening_inventory",
+        "depth": 2,
+        "ok": true
+      },
+      {
+        "index": 140,
+        "category": "seating",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 141,
+        "category": "seating",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 142,
+        "category": "seating",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 143,
+        "category": "seating",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 144,
+        "category": "fair_profit",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 145,
+        "category": "fair_profit",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 146,
+        "category": "fair_profit",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 147,
+        "category": "fair_profit",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 148,
+        "category": "smaller_collection",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 149,
+        "category": "smaller_collection",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 150,
+        "category": "smaller_collection",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 151,
+        "category": "smaller_collection",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 152,
+        "category": "printer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 153,
+        "category": "printer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 154,
+        "category": "printer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 155,
+        "category": "printer",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 156,
+        "category": "snail_climb",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 157,
+        "category": "snail_climb",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 158,
+        "category": "snail_climb",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 159,
+        "category": "snail_climb",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 160,
+        "category": "eggs_left",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 161,
+        "category": "eggs_left",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 162,
+        "category": "eggs_left",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 163,
+        "category": "eggs_left",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 164,
+        "category": "shelf_ratio",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 165,
+        "category": "shelf_ratio",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 166,
+        "category": "shelf_ratio",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 167,
+        "category": "shelf_ratio",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 168,
+        "category": "growing_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 169,
+        "category": "growing_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 170,
+        "category": "growing_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 171,
+        "category": "growing_rows",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 172,
+        "category": "quiz_rules",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 173,
+        "category": "quiz_rules",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 174,
+        "category": "quiz_rules",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 175,
+        "category": "quiz_rules",
+        "depth": 4,
+        "ok": false
+      },
+      {
+        "index": 176,
+        "category": "markers",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 177,
+        "category": "markers",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 178,
+        "category": "markers",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 179,
+        "category": "markers",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 180,
+        "category": "attendance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 181,
+        "category": "attendance",
+        "depth": 3,
+        "ok": true
+      },
+      {
+        "index": 182,
+        "category": "attendance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 183,
+        "category": "attendance",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 184,
+        "category": "round_trips",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 185,
+        "category": "round_trips",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 186,
+        "category": "round_trips",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 187,
+        "category": "round_trips",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 188,
+        "category": "equalize",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 189,
+        "category": "equalize",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 190,
+        "category": "equalize",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 191,
+        "category": "equalize",
+        "depth": 2,
+        "ok": false
+      },
+      {
+        "index": 192,
+        "category": "free_items",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 193,
+        "category": "free_items",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 194,
+        "category": "free_items",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 195,
+        "category": "free_items",
+        "depth": 3,
+        "ok": false
+      },
+      {
+        "index": 196,
+        "category": "cube_storage",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 197,
+        "category": "cube_storage",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 198,
+        "category": "cube_storage",
+        "depth": 5,
+        "ok": false
+      },
+      {
+        "index": 199,
+        "category": "cube_storage",
+        "depth": 5,
+        "ok": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "summary": {
+    "turns": 44,
+    "dialogs": 14,
+    "mismatches": 0,
+    "median_sparse_ms": 163.2401500000924,
+    "median_dense_ms": 168.61005000009754
+  },
+  "records": [
+    [
+      [
+        "My code is winter.",
+        "Noted. Your code is winter."
+      ],
+      [
+        "My dog is Ben.",
+        "Ben is a great name for a dog. How did you pick the name Ben?"
+      ],
+      [
+        "Change my code to violet.",
+        "Updated. Your code is violet."
+      ],
+      [
+        "What was my code before?",
+        "Winter"
+      ],
+      [
+        "What is my code?",
+        "Violet"
+      ]
+    ],
+    [
+      [
+        "The term solval means clouds in winter.",
+        "I'll remember that solval means clouds in winter."
+      ],
+      [
+        "What does solval mean?",
+        "Clouds in winter"
+      ]
+    ],
+    [
+      [
+        "Rin has a drum. Sid has a notebook.",
+        "Tell me a little more about the notebook."
+      ],
+      [
+        "Sid and Rin trade items.",
+        "Go on. How did that turn out?"
+      ],
+      [
+        "Who has the drum?",
+        "Sid"
+      ],
+      [
+        "What does Rin have?",
+        "Notebook"
+      ]
+    ],
+    [
+      [
+        "Sort alphabetically: blossom leaf petal apple blossom",
+        "Apple blossom blossom leaf petal"
+      ],
+      [
+        "How many times does l appear in lollipop?",
+        "3"
+      ],
+      [
+        "How many consonants in sleeping?",
+        "5"
+      ]
+    ],
+    [
+      [
+        "What is the square root of 841?",
+        "29"
+      ],
+      [
+        "What is the square root of 30?",
+        "Square root of 30"
+      ],
+      [
+        "How many minutes are in 5 days?",
+        "7200 minutes"
+      ]
+    ],
+    [
+      [
+        "My name is Rowan",
+        "Nice to meet you, Rowan! How is your day going?"
+      ],
+      [
+        "What is your name?",
+        "You can call me Zero-backpropagation V7 small. I can follow a topic, remember details and work through ideas. What would you like to explore?"
+      ],
+      [
+        "What is my name?",
+        "You asked me to call you Rowan."
+      ],
+      [
+        "Call me Fox now.",
+        "Nice to meet you, Fox! How are things going today?"
+      ],
+      [
+        "How are you?",
+        "I'm ready to chat. How is your day going?"
+      ]
+    ],
+    [
+      [
+        "I have to move to a different school tomorrow.",
+        "How did you settle on that plan?"
+      ],
+      [
+        "I just want to vent.",
+        "Okay. I'll listen."
+      ],
+      [
+        "I have known my class for years.",
+        "Is that typical for your school?"
+      ],
+      [
+        "thanks for listening",
+        "You're welcome!"
+      ]
+    ],
+    [
+      [
+        "I have some paint left.",
+        "What are you trying to capture?"
+      ],
+      [
+        "I used up 8 liters and have 6 left. How much did I have originally?",
+        "14"
+      ]
+    ],
+    [
+      [
+        "Zaina is older than Piri. Piri is older than Dara.",
+        "Got it. I'll keep that relationship in mind."
+      ],
+      [
+        "Which of Dara and Zaina is younger?",
+        "Dara"
+      ],
+      [
+        "Is Zaina older than Dara?",
+        "Yes"
+      ]
+    ],
+    [
+      [
+        "I walk north 3 steps, turn right and walk 4 steps. How far am I from the starting point?",
+        "5"
+      ]
+    ],
+    [
+      [
+        "(4 + 19) * (6 - 2)",
+        "92"
+      ],
+      [
+        "add 11",
+        "103"
+      ],
+      [
+        "double that",
+        "206"
+      ]
+    ],
+    [
+      [
+        "I need ideas for a story about a castle.",
+        "Let the castle discover a brass key under the floorboards. Who else wants it, and what would they trade for it?"
+      ],
+      [
+        "how should it end?",
+        "When I looked back, the castle had vanished. All I had left was a brass key."
+      ]
+    ],
+    [
+      [
+        "I am planning to build a robot.",
+        "Pick one function to test. Then try a simple version using what you have. Finally, record what worked and what changed."
+      ],
+      [
+        "It should carry my lunch.",
+        "What did it taste like?"
+      ],
+      [
+        "What is my project?",
+        "I don't have your goal yet. What should I remember about project?"
+      ]
+    ],
+    [
+      [
+        "Is there a comet in the sky?",
+        "One thing about astronomy is that looking farther into space also means seeing light from farther back in time. Which interests you more, the sheer distances or the things you can see from home?"
+      ],
+      [
+        "I have a cat called Jupiter",
+        "Jupiter is a great name for a cat. How did you pick the name Jupiter?"
+      ],
+      [
+        "Can you make up a story about it?",
+        "At dawn, I found a sealed envelope at the end of the road. When I touched it, Jupiter began to glow. A tiny map appeared on the window. Its only label was my name."
+      ],
+      [
+        "what next?",
+        "I followed Jupiter past the horizon. Someone was waiting there. They held a sealed envelope and asked if I wanted to start again."
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,4412 @@
+{
+  "summary": {
+    "correct": 280,
+    "n": 334,
+    "seconds": 30.05756839999958,
+    "workers": 10,
+    "load_seconds": 5.007846500000596,
+    "model_sha256": "b4a609edad2e767fb47e64663ba33837a0638c6c8b8aad1f49b3ac586832a8af",
+    "parameters": 500000000,
+    "peak_bytes": 2204110848
+  },
+  "categories": {
+    "primary": {
+      "correct": 190,
+      "n": 224
+    },
+    "supplementary": {
+      "correct": 90,
+      "n": 110
+    }
+  },
+  "depths": {
+    "0": {
+      "correct": 10,
+      "n": 19
+    },
+    "1": {
+      "correct": 102,
+      "n": 117
+    },
+    "2": {
+      "correct": 69,
+      "n": 91
+    },
+    "3": {
+      "correct": 50,
+      "n": 54
+    },
+    "4": {
+      "correct": 18,
+      "n": 22
+    },
+    "5": {
+      "correct": 5,
+      "n": 5
+    },
+    "6": {
+      "correct": 8,
+      "n": 8
+    },
+    "7": {
+      "correct": 5,
+      "n": 5
+    },
+    "8": {
+      "correct": 4,
+      "n": 4
+    },
+    "9": {
+      "correct": 3,
+      "n": 3
+    },
+    "10": {
+      "correct": 6,
+      "n": 6
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "category": "primary",
+      "depth": 9,
+      "ok": true,
+      "input": [
+        "bogup implies paloz. matev is fakib. horak implies bogup. pelup is susub. volav implies susub. paloz implies makuz. All nemab are tesim. If something is susub then it is nemab. If something is tesim then it is tisez. If something is tisez then it is horak. makuz implies jusub. Is pelup jusub?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 1,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "negate: the children drew the flowers"
+      ],
+      "replies": [
+        "The children did not draw the flowers"
+      ],
+      "key": "the children did not draw the flowers"
+    },
+    {
+      "index": 2,
+      "category": "primary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "begup implies zorob. kizak implies fitav. All zorob are zagib. numav is dozob. If something is fitav then it is begup. cibeb is fitav. Is cibeb dozob?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 3,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "mebaz has guzib. tumem has regoz. lebev has liniz. narab has juvob. Who has guzib?"
+      ],
+      "replies": [
+        "Mebaz"
+      ],
+      "key": "mebaz"
+    },
+    {
+      "index": 4,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "What comes next: 6, 10, 17, 27, 40, ?"
+      ],
+      "replies": [
+        "56"
+      ],
+      "key": "56"
+    },
+    {
+      "index": 5,
+      "category": "primary",
+      "depth": 5,
+      "ok": true,
+      "input": [
+        "kepem connects to nogik. mazem connects to kepem. cusub connects to vomuv. porez -> kogeb. nogik -> mogiv. kogeb -> zepuk. ganek -> cusub. nenez connects to lozik. kogeb -> porez. vomuv -> hazob. zepuk connects to mazem. rabam connects to bolom. porez connects to rabam. hazob connects to mogiv. bolom connects to ganek. Path from kogeb to mogiv?"
+      ],
+      "replies": [
+        "Kogeb zepuk mazem kepem nogik mogiv"
+      ],
+      "key": "kogeb zepuk mazem kepem nogik mogiv"
+    },
+    {
+      "index": 6,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "satez is taller than devap. nunam is taller than lotip. lotip is taller than satez. fenok is shorter than dobav. Is devap taller than nunam?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 7,
+      "category": "primary",
+      "depth": 10,
+      "ok": true,
+      "input": [
+        "takib is taller than cotep. vaseb is taller than takib. bigip is taller than puvaz. hozum is shorter than kinup. colib is shorter than cotep. hozum is taller than bitip. calev is shorter than putuv. bitip is taller than bigip. jolup is taller than futuk. vaseb is shorter than puvaz. jolup is shorter than colib. Is futuk shorter than kinup?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 8,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "future active: the old car is washed by my students"
+      ],
+      "replies": [
+        "My students will wash the old car"
+      ],
+      "key": "my students will wash the old car"
+    },
+    {
+      "index": 9,
+      "category": "primary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Compute 120 * (151 - (197 + (34 - 120)))"
+      ],
+      "replies": [
+        "4800"
+      ],
+      "key": "4800"
+    },
+    {
+      "index": 10,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "All fens are rens. No rens are gray. Can a fen be gray?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 11,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "passive: the children draw the flowers"
+      ],
+      "replies": [
+        "The flowers are drawn by the children"
+      ],
+      "key": "the flowers are drawn by the children"
+    },
+    {
+      "index": 12,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "future active: the flowers are drawn by the children"
+      ],
+      "replies": [
+        "The children will draw the flowers"
+      ],
+      "key": "the children will draw the flowers"
+    },
+    {
+      "index": 13,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Next 15 18 21 24 27"
+      ],
+      "replies": [
+        "30"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 14,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "rolav implies vobov. All rakik are puvez. All puvez are rolav. If something is livev then it is rakik. fulom is tinek. pimuv is livev. pimuv is not tinek. jusib implies livev. Is pimuv tinek?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 15,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Calculate 63 + 117 * 198 - 145."
+      ],
+      "replies": [
+        "23084"
+      ],
+      "key": "23084"
+    },
+    {
+      "index": 16,
+      "category": "primary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "jurev implies pupiz. All liseb are kanek. All kulem are gelik. If something is hozum then it is kulem. pakem is pupiz. All pupiz are hozum. If something is gelik then it is liseb. All kanek are melum. buveb is dokuk. All melum are tasib. If something is tasib then it is bemik. Is pakem dokuk?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 17,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Reverse the letters in planet."
+      ],
+      "replies": [
+        "Planet in letters the"
+      ],
+      "key": "tenalp"
+    },
+    {
+      "index": 18,
+      "category": "primary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "lemup is inside herap. nigiz is inside lemup. jupum went to kokep. bokuz is inside fanap. herap is inside jupum. jupum went to lokom. Where is nigiz?"
+      ],
+      "replies": [
+        "Lokom"
+      ],
+      "key": "lokom"
+    },
+    {
+      "index": 19,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "past passive: the girl takes your red books"
+      ],
+      "replies": [
+        "Your red books were taken by the girl"
+      ],
+      "key": "your red books were taken by the girl"
+    },
+    {
+      "index": 20,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "lenup connects to piguz. tibum connects to habez. fitob -> lenup. habez -> pezap. zuzok connects to jorip. pazuz -> porip. pezap -> nipep. jorip connects to gekub. fitob connects to giruz. viliv -> rusav. giruz connects to vekop. doteb -> gekub. piguz -> pazuz. giruz connects to fitob. vekop -> tibum. nipep connects to zuzok. porip -> doteb. Path from fitob to rusav?"
+      ],
+      "replies": [
+        "I'm not sure about doteb path fitob rusav yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 21,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "gunop is shorter than kigop. holov is shorter than gisob. Is kigop taller than gunop?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 22,
+      "category": "primary",
+      "depth": 10,
+      "ok": true,
+      "input": [
+        "zuruk is older than metub. zetum is older than fenok. fenok is older than nolip. batom is younger than metub. zigip is younger than dasap. nukok is younger than nolip. zigip is older than zetum. sivap is younger than norum. dasap is younger than sivap. batem is younger than hotez. norum is younger than batom. Is nukok younger than zuruk?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 23,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Mira has 53 oranges. She gets 6 oranges. She gives away 6 oranges. How many oranges does Mira have left?"
+      ],
+      "replies": [
+        "53"
+      ],
+      "key": "53"
+    },
+    {
+      "index": 24,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Next 3 12 48 192 768"
+      ],
+      "replies": [
+        "3072"
+      ],
+      "key": "3072"
+    },
+    {
+      "index": 25,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "jebab has pokop. lagek has donub. libev has lamub. resab has maruk. betip has dosov. lolob has repev. dupak has gavuv. sepup has piroz. cenuz has fivak. hatom has lopiv. zegik has hosib. pigib has vizez. hetiv has nirak. fevum has kurab. bozoz has cupom. mezuk has felab. bovip has lukom. suraz has zitov. mumuv has vivam. zilek has magem. pevop has sivez. nazuk has mativ. guzov has geguk. homik has munik. goneb has mupiz. vuvev has babeb. jolim has pupub. tesep has sevoz. zakev has zolov. tinab has lupap. selab has cisup. kokik has cigap. rizop has fisip. dogoz has delab. bagip has jezuz. zekum has mezom. forem has zazam. jazip has pomaz. cutik has tekib. cutap has ratek. tosim has zakam. gamiz has nimav. zumob has votez. zilop has galik. sosib has homip. mitov has nabib. fumuk has hizuv. Who has pokop?"
+      ],
+      "replies": [
+        "Jebab"
+      ],
+      "key": "jebab"
+    },
+    {
+      "index": 26,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "If a box holds 4 pens and I have 3 full boxes, then lose 2 pens, how many pens remain?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "10"
+    },
+    {
+      "index": 27,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "past passive: the young teacher catches a ball"
+      ],
+      "replies": [
+        "A ball was caught by the young teacher"
+      ],
+      "key": "a ball was caught by the young teacher"
+    },
+    {
+      "index": 28,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "active: the old car was washed by my students"
+      ],
+      "replies": [
+        "My students washed the old car"
+      ],
+      "key": "my students washed the old car"
+    },
+    {
+      "index": 29,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Compute 304 mod 0"
+      ],
+      "replies": [
+        "Error"
+      ],
+      "key": "error"
+    },
+    {
+      "index": 30,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "question: my students wash the old car"
+      ],
+      "replies": [
+        "Do my students wash the old car"
+      ],
+      "key": "do my students wash the old car"
+    },
+    {
+      "index": 31,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Ira is older than Jo but younger than Lin. Who is the oldest?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "Lin"
+    },
+    {
+      "index": 32,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Find the average of 14, 24, and 34."
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 33,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What is the greatest common divisor of 30 and 70?"
+      ],
+      "replies": [
+        "100"
+      ],
+      "key": "10"
+    },
+    {
+      "index": 34,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "negate: my students washed the old car"
+      ],
+      "replies": [
+        "My students did not wash the old car"
+      ],
+      "key": "my students did not wash the old car"
+    },
+    {
+      "index": 35,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "tumik is faster than hasik. levom is slower than hasik. civem is slower than levom. tumik is slower than digop. vekub is slower than hotev. Is digop slower than hotev?"
+      ],
+      "replies": [
+        "I'm not sure about hotev digop slower hotev yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 36,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the capital of Kenya?"
+      ],
+      "replies": [
+        "Nairobi"
+      ],
+      "key": "Nairobi"
+    },
+    {
+      "index": 37,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "famuz -> gurup. gurup connects to famuz. ravav -> gugub. gurup connects to dilam. beguv -> gosaz. capok connects to fabep. famuz connects to ravav. gugub connects to tibap. dilam connects to pezup. pezup connects to beguv. gosaz -> tibap. Path from famuz to tibap?"
+      ],
+      "replies": [
+        "Famuz ravav gugub tibap"
+      ],
+      "key": "famuz ravav gugub tibap"
+    },
+    {
+      "index": 38,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the symbol for chlorine?"
+      ],
+      "replies": [
+        "Cl"
+      ],
+      "key": "Cl"
+    },
+    {
+      "index": 39,
+      "category": "primary",
+      "depth": 8,
+      "ok": true,
+      "input": [
+        "finom is inside bukuz. nakeb went to feruk. The datep is in the ratuk. The kegek is in the jenaz. vobov is inside kubik. tivim is inside kegek. The ratuk is in the nakeb. kubik is inside datep. jenaz is inside vobov. nakeb went to takob. Where is tivim?"
+      ],
+      "replies": [
+        "Takob"
+      ],
+      "key": "takob"
+    },
+    {
+      "index": 40,
+      "category": "primary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "nesiv implies doguz. If something is kekuk then it is bariv. luvuk is josov. kukep is doguz. All hutop are kekuk. All doguz are hutop. Is kukep bariv?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 41,
+      "category": "primary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Compute 106 * (34 - (110 + (124 - 106)))"
+      ],
+      "replies": [
+        "-9964"
+      ],
+      "key": "-9964"
+    },
+    {
+      "index": 42,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "sobok is white. dilov is red. What color is dilov?"
+      ],
+      "replies": [
+        "Red"
+      ],
+      "key": "red"
+    },
+    {
+      "index": 43,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "lirik is inside nomiv. gukek is inside devop. nomiv is inside vumem. Where is lirik?"
+      ],
+      "replies": [
+        "Vumem"
+      ],
+      "key": "vumem"
+    },
+    {
+      "index": 44,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Compute 304 / (17 - 17)"
+      ],
+      "replies": [
+        "Error"
+      ],
+      "key": "error"
+    },
+    {
+      "index": 45,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the capital of Japan?"
+      ],
+      "replies": [
+        "Tokyo"
+      ],
+      "key": "Tokyo"
+    },
+    {
+      "index": 46,
+      "category": "primary",
+      "depth": 5,
+      "ok": true,
+      "input": [
+        "huvup is inside hurak. The sisez is in the novek. jenok is inside sisez. hurak is inside jenok. domuz is inside kusop. novek is inside ravok. Where is huvup?"
+      ],
+      "replies": [
+        "Ravok"
+      ],
+      "key": "ravok"
+    },
+    {
+      "index": 47,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "narem -> golup. golup -> narem. hizub connects to jegav. narem connects to fugob. jegav -> fugob. golup connects to hizub. bobeb -> supob. Path from narem to fugob?"
+      ],
+      "replies": [
+        "Narem fugob"
+      ],
+      "key": "narem fugob"
+    },
+    {
+      "index": 48,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "linap is younger than cuvim. depob is younger than zevub. nimeb is older than zevub. depob is older than zesov. Is zesov older than nimeb?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 49,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Calculate 141 + 141 * 60 - 190."
+      ],
+      "replies": [
+        "8411"
+      ],
+      "key": "8411"
+    },
+    {
+      "index": 50,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "The nasem is in the nomek. robip is inside catek. nomek went to tekok. nomek went to mapob. Where is nasem?"
+      ],
+      "replies": [
+        "Mapob"
+      ],
+      "key": "mapob"
+    },
+    {
+      "index": 51,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "dumiz is blue. lapik is pink. misav is orange. zunup is white. kagoz is blue. borim is yellow. masib is green. hazek is blue. What color is dumiz?"
+      ],
+      "replies": [
+        "Blue"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 52,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Put this in the past tense: the birds fly away."
+      ],
+      "replies": [
+        "The birds flew away"
+      ],
+      "key": "the birds flew away"
+    },
+    {
+      "index": 53,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "question: the girl takes your red books"
+      ],
+      "replies": [
+        "Does the girl take your red books"
+      ],
+      "key": "does the girl take your red books"
+    },
+    {
+      "index": 54,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "correct: the mice was quiet"
+      ],
+      "replies": [
+        "The mice were quiet"
+      ],
+      "key": "the mice were quiet"
+    },
+    {
+      "index": 55,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "A green cup sits next to a pink mug. What color is the mug?"
+      ],
+      "replies": [
+        "Pink"
+      ],
+      "key": "pink"
+    },
+    {
+      "index": 56,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What is 24 squared?"
+      ],
+      "replies": [
+        "I'm not sure about 24 squared yet. What would you like me to know about it?"
+      ],
+      "key": "576"
+    },
+    {
+      "index": 57,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "susiv implies hakap. zuviz implies zazov. All pukuk are bigiz. biguk is zazov. All bigiz are zutoz. biguk is not himam. tubiv is himam. If something is comak then it is fanab. zazov implies pukuk. All zutoz are susiv. All hakap are comak. Is biguk himam?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 58,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the capital of France?"
+      ],
+      "replies": [
+        "Paris"
+      ],
+      "key": "Paris"
+    },
+    {
+      "index": 59,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Ava has a kite. She loans it to Ben. Who has the kite now?"
+      ],
+      "replies": [
+        "Ava"
+      ],
+      "key": "Ben"
+    },
+    {
+      "index": 60,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The vase was red until I painted it blue. What color is the vase now?"
+      ],
+      "replies": [
+        "One thing about color is that two different shades of blue can suggest two different times of day. Which interests you more, bold contrasts or subtle changes in shade?"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 61,
+      "category": "primary",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Mira has 71 oranges. Mira buys 3 more oranges. She loses 9 oranges. She receives 8 more oranges. Mira gives away 5 oranges. How many oranges does Mira have left?"
+      ],
+      "replies": [
+        "57"
+      ],
+      "key": "68"
+    },
+    {
+      "index": 62,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "What is the first letter of the capital of France?"
+      ],
+      "replies": [
+        "I'm not sure about letter capital france yet. What would you like me to know about it?"
+      ],
+      "key": "p"
+    },
+    {
+      "index": 63,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "tegoz is tiriv. cubav is zipuz. revak implies zipuz. Is cubav zipuz?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 64,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "What is (141 minus 141) times (60 + 190)?"
+      ],
+      "replies": [
+        "0"
+      ],
+      "key": "0"
+    },
+    {
+      "index": 65,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Evaluate -3607 / 34 + 110 % 124"
+      ],
+      "replies": [
+        "4"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 66,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "active: your red books were taken by the girl"
+      ],
+      "replies": [
+        "The girl took your red books"
+      ],
+      "key": "the girl took your red books"
+    },
+    {
+      "index": 67,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "pemav is vetuz. jonom is fopop. jibap implies vetuz. vetuz implies fegak. Is pemav fegak?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 68,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Next 19 76 304 1216 4864"
+      ],
+      "replies": [
+        "19456"
+      ],
+      "key": "19456"
+    },
+    {
+      "index": 69,
+      "category": "primary",
+      "depth": 6,
+      "ok": true,
+      "input": [
+        "nosuv -> kosop. furek connects to razek. dugeb -> sitaz. turib -> ronuz. razek connects to cepoz. cepoz -> ronuz. peguv -> betav. fonap -> dugeb. kegiv connects to turib. letav connects to mutiv. mutiv -> furek. pisab connects to letav. fonap -> povum. dugeb connects to fonap. betav -> kegiv. sitaz -> peguv. povum connects to pisab. Path from dugeb to ronuz?"
+      ],
+      "replies": [
+        "Dugeb sitaz peguv betav kegiv turib ronuz"
+      ],
+      "key": "dugeb sitaz peguv betav kegiv turib ronuz"
+    },
+    {
+      "index": 70,
+      "category": "primary",
+      "depth": 6,
+      "ok": true,
+      "input": [
+        "nizob implies lisob. lurov is lisob. nilim is metov. If something is bipav then it is motuz. gusev implies bipav. If something is lisob then it is gusev. If something is cizaz then it is musok. All motuz are cizaz. Is lurov musok?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 71,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Next 14 21 32 47 66"
+      ],
+      "replies": [
+        "89"
+      ],
+      "key": "89"
+    },
+    {
+      "index": 72,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "future active: your red books are taken by the girl"
+      ],
+      "replies": [
+        "The girl will take your red books"
+      ],
+      "key": "the girl will take your red books"
+    },
+    {
+      "index": 73,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 9, 36, 144, 576, 2304, ?"
+      ],
+      "replies": [
+        "9216"
+      ],
+      "key": "9216"
+    },
+    {
+      "index": 74,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the symbol for gold?"
+      ],
+      "replies": [
+        "Au"
+      ],
+      "key": "Au"
+    },
+    {
+      "index": 75,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "What is (63 minus 117) times (198 + 145)?"
+      ],
+      "replies": [
+        "-18522"
+      ],
+      "key": "-18522"
+    },
+    {
+      "index": 76,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Is 16 * 19 - 47 > 256?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 77,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Kai placed the ticket in a book. He put that book in a bag. Where is the book?"
+      ],
+      "replies": [
+        "One thing about reading is that a letter inside a novel can give a different account of the same scene. Which interests you more, the characters or the world they live in?"
+      ],
+      "key": "bag"
+    },
+    {
+      "index": 78,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Owen has 65 pencils. Owen gives away 10 pencils. How many pencils does Owen have left?"
+      ],
+      "replies": [
+        "55"
+      ],
+      "key": "55"
+    },
+    {
+      "index": 79,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "cokuz is older than misup. vabak is younger than povib. Is cokuz older than misup?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 80,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "correct: the brown dog play"
+      ],
+      "replies": [
+        "The brown dog plays"
+      ],
+      "key": "the brown dog plays"
+    },
+    {
+      "index": 81,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the symbol for sodium?"
+      ],
+      "replies": [
+        "Na"
+      ],
+      "key": "Na"
+    },
+    {
+      "index": 82,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "cigev is yellow. hiruv is white. sotok is black. rineb is black. herav is orange. sosov is red. dekom is yellow. mapaz is blue. rimav is orange. fogup is orange. turez is orange. dutov is blue. negaz is yellow. What color is cigev?"
+      ],
+      "replies": [
+        "Yellow"
+      ],
+      "key": "yellow"
+    },
+    {
+      "index": 83,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "cugaz is white. zegav is red. minik is black. riguk is black. tonok is yellow. votip is green. huzaz is orange. kunam is white. leniv is green. kunuz is black. lisiv is orange. nizik is pink. musib is blue. zegip is red. savem is pink. mizem is orange. ferop is pink. fuvak is black. lotom is orange. kaneb is red. kelom is orange. vagav is green. zerep is yellow. jasub is red. bovuz is red. cunop is yellow. What color is cugaz?"
+      ],
+      "replies": [
+        "White"
+      ],
+      "key": "white"
+    },
+    {
+      "index": 84,
+      "category": "primary",
+      "depth": 6,
+      "ok": true,
+      "input": [
+        "The nugez is in the cugiz. gebom is inside jubiv. The rebiz is in the rekek. The rekek is in the gebom. futum is inside hagik. The jubiv is in the nugez. cugiz went to masiz. cugiz went to mubim. Where is rebiz?"
+      ],
+      "replies": [
+        "Mubim"
+      ],
+      "key": "mubim"
+    },
+    {
+      "index": 85,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Mo is the mother of Ada. Ada is the mother of Ty. Who is Ty's maternal grandmother?"
+      ],
+      "replies": [
+        "One thing about family life is that two generations can play the same game with slightly different rules. Which interests you more, the everyday routines or the stories people pass down?"
+      ],
+      "key": "Mo"
+    },
+    {
+      "index": 86,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "tesov -> munup. bigab -> ronuz. pozuv -> fapoz. sitop connects to tilap. riluz -> nizap. casuk -> favaz. zunam connects to feviv. geneb -> casuk. subap connects to pobop. namom connects to navip. vapib connects to subap. bigab connects to tesov. pobop -> jatup. jatup -> gokuk. favaz connects to zunam. jegik -> geneb. munup -> riluz. fapoz connects to feviv. tesov connects to bigab. gokuk connects to pozuv. tilap -> jegik. vakem connects to sitop. lepoz connects to vapib. ronuz -> vakem. nizap -> lepoz. Path from bigab to navip?"
+      ],
+      "replies": [
+        "I'm not sure about lepoz path bigab navip yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 87,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Owen has 74 cards. He loses 2 cards. Owen finds 11 cards. He loses 7 cards. How many cards does Owen have left?"
+      ],
+      "replies": [
+        "76"
+      ],
+      "key": "76"
+    },
+    {
+      "index": 88,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "One more symbol of the repeating pattern red blue green red blue green?"
+      ],
+      "replies": [
+        "I'm not sure about green red blue green yet. What would you like me to know about it?"
+      ],
+      "key": "red"
+    },
+    {
+      "index": 89,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Compute 100304 * 30017"
+      ],
+      "replies": [
+        "Error"
+      ],
+      "key": "error"
+    },
+    {
+      "index": 90,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "sapak is slower than cotum. dagiz is faster than hasoz. jobiz is slower than hasoz. dagiz is slower than jumab. Is jobiz faster than jumab?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 91,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Owen has 87 pencils. He loses 10 pencils. Owen gets 4 pencils. Owen gives away 6 pencils. How many pencils does Owen have left?"
+      ],
+      "replies": [
+        "75"
+      ],
+      "key": "75"
+    },
+    {
+      "index": 92,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "rivem went to mubup. vivem is inside lunab. rivem went to cosem. Where is rivem?"
+      ],
+      "replies": [
+        "Cosem"
+      ],
+      "key": "cosem"
+    },
+    {
+      "index": 93,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Compute (17 - 17) / 0"
+      ],
+      "replies": [
+        "Error"
+      ],
+      "key": "error"
+    },
+    {
+      "index": 94,
+      "category": "primary",
+      "depth": 5,
+      "ok": true,
+      "input": [
+        "neziz implies folib. folib implies pumov. All donip are tikok. covib is folib. tikok implies rotip. ripeb is mobiz. If something is pumov then it is donip. Is covib rotip?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 95,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "cugoz has jinap. nozam has huzuv. kalam has kurem. janev has citep. tomep has jilep. juzip has nonuv. sisap has hipak. jovak has vavem. liliv has tutep. gemum has jasek. ponam has tokuz. sapiv has kakak. figiz has kemak. gapap has sinap. hitav has lilev. moboz has voloz. ponom has zuruk. kotaz has futiv. lubaz has ganim. guvip has dimap. polak has ferov. mukav has furab. hotib has juvam. tugim has tolum. bisum has zonab. famov has luzak. jesov has vonup. felok has dekuv. motez has topob. burip has hobov. mugab has zerub. latek has mebem. bagum has cekaz. zukob has kuvev. Who has sinap?"
+      ],
+      "replies": [
+        "Gapap"
+      ],
+      "key": "gapap"
+    },
+    {
+      "index": 96,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Evaluate -18123 / 151 + 197 % 34"
+      ],
+      "replies": [
+        "-93"
+      ],
+      "key": "-93"
+    },
+    {
+      "index": 97,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "What is (106 minus 34) times (110 + 124)?"
+      ],
+      "replies": [
+        "16848"
+      ],
+      "key": "16848"
+    },
+    {
+      "index": 98,
+      "category": "primary",
+      "depth": 6,
+      "ok": true,
+      "input": [
+        "dubob is lighter than fozaz. dubob is heavier than dipab. cezap is heavier than cogub. finop is lighter than nezob. cezap is lighter than parab. dipab is heavier than nipok. nipok is heavier than parab. Is fozaz lighter than cogub?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 99,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Evaluate -7374 / 117 + 198 % 145"
+      ],
+      "replies": [
+        "-10"
+      ],
+      "key": "-10"
+    },
+    {
+      "index": 100,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "lasup is taller than suvop. lemub is shorter than botak. bebiz is shorter than mazum. cotop is shorter than lemub. lasup is shorter than cotop. Is botak shorter than mazum?"
+      ],
+      "replies": [
+        "I'm not sure about cotop botak shorter mazum yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 101,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "hovaz is inside nepez. lozov is inside dalep. Where is lozov?"
+      ],
+      "replies": [
+        "Dalep"
+      ],
+      "key": "dalep"
+    },
+    {
+      "index": 102,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "dunuk -> ligeb. buvev -> zorub. susab -> lukiz. mukab -> pasam. dunuk connects to buvev. lukiz -> pasam. favoz connects to susab. buvev -> dunuk. zorub -> mukab. ligeb -> favoz. megav -> nesib. Path from buvev to pasam?"
+      ],
+      "replies": [
+        "Buvev zorub mukab pasam"
+      ],
+      "key": "buvev zorub mukab pasam"
+    },
+    {
+      "index": 103,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "How many letters are in the chemical symbol for iron?"
+      ],
+      "replies": [
+        "4"
+      ],
+      "key": "2"
+    },
+    {
+      "index": 104,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "dizup is green. bukok is black. katuv is orange. hopak is pink. danib is blue. bikaz is green. kamev is white. jugab is blue. tugeb is green. cezip is red. ciruk is white. letem is white. gabuk is red. kupev is black. sezav is white. mulim is black. linop is pink. fivup is yellow. napeb is white. jareb is blue. tutum is red. tutek is blue. nurab is red. pitev is pink. bibav is white. danap is yellow. dotum is black. nabam is orange. ponam is black. renop is yellow. gerak is red. jaziv is orange. dakok is orange. bamab is white. What color is jaziv?"
+      ],
+      "replies": [
+        "Orange"
+      ],
+      "key": "orange"
+    },
+    {
+      "index": 105,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Is 95 * 87 - 57 <= 8208?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 106,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Passive: the fox steals the bread."
+      ],
+      "replies": [
+        "The bread is stolen by the fox"
+      ],
+      "key": "the bread is stolen by the fox"
+    },
+    {
+      "index": 107,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What is the first letter in the word lantern?"
+      ],
+      "replies": [
+        "I'm not sure about letter word lantern yet. What would you like me to know about it?"
+      ],
+      "key": "l"
+    },
+    {
+      "index": 108,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the capital of Canada?"
+      ],
+      "replies": [
+        "Ottawa"
+      ],
+      "key": "Ottawa"
+    },
+    {
+      "index": 109,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "cekaz implies covok. All covok are hakez. totiv is keniv. delom is covok. Is delom hakez?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 110,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "What is (120 minus 151) times (197 + 34)?"
+      ],
+      "replies": [
+        "-7161"
+      ],
+      "key": "-7161"
+    },
+    {
+      "index": 111,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Solve for x: 3x + 10 = 82."
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 112,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "savup is lighter than vabub. hutap is lighter than pireb. Is pireb heavier than hutap?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 113,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the capital of Peru?"
+      ],
+      "replies": [
+        "Lima"
+      ],
+      "key": "Lima"
+    },
+    {
+      "index": 114,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "correct: she are happy"
+      ],
+      "replies": [
+        "She is happy"
+      ],
+      "key": "she is happy"
+    },
+    {
+      "index": 115,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "hoboz has pomep. babok has rugoz. lenim has vamip. cuveb has kobom. nobim has gamik. mukuv has varop. torem has natez. cusem has gelop. nirip has tupez. jizuz has febub. hibom has fasez. fasob has tabom. bigib has keviz. pupav has kuviv. zomuk has pamoz. moluk has solim. kobup has ditum. notiv has jogev. tanek has hegup. colub has hubuz. zetov has mogob. junaz has rabek. javik has fanub. bamik has sepob. vateb has natak. jukab has movum. Who has pomep?"
+      ],
+      "replies": [
+        "Hoboz"
+      ],
+      "key": "hoboz"
+    },
+    {
+      "index": 116,
+      "category": "primary",
+      "depth": 6,
+      "ok": true,
+      "input": [
+        "tenev is younger than nizoz. kezik is older than kivub. hasum is older than catep. kivub is older than hasum. zesop is younger than tenev. caluv is younger than lamam. nizoz is younger than catep. Is kezik younger than zesop?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 117,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "jamap implies nalim. zulob is telak. hizak is not telak. pilev implies jamap. runev implies pilev. If something is nalim then it is duzem. hizak is pilev. Is hizak telak?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 118,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "negate: the girl took your red books"
+      ],
+      "replies": [
+        "The girl did not take your red books"
+      ],
+      "key": "the girl did not take your red books"
+    },
+    {
+      "index": 119,
+      "category": "primary",
+      "depth": 5,
+      "ok": true,
+      "input": [
+        "lisek -> vonup. kizep -> dapab. tituk connects to tesiz. zusam -> kizep. cuveb -> korub. pusam connects to zusam. dapab -> lusaz. korub connects to tituk. gebob connects to lisek. vonup connects to devez. kobiz connects to hegap. devez connects to lusaz. korub connects to cuveb. cuveb -> pusam. tesiz -> gebob. Path from cuveb to lusaz?"
+      ],
+      "replies": [
+        "Cuveb pusam zusam kizep dapab lusaz"
+      ],
+      "key": "cuveb pusam zusam kizep dapab lusaz"
+    },
+    {
+      "index": 120,
+      "category": "primary",
+      "depth": 10,
+      "ok": true,
+      "input": [
+        "dipuv is slower than kinap. balup is slower than bapip. timoz is faster than jivik. jimub is slower than kimup. kimup is slower than jivik. balup is faster than sabam. vizim is slower than cunem. nukeb is slower than vizim. pasiv is slower than nukeb. jimub is faster than cunem. pasiv is faster than bapip. Is sabam slower than timoz?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 121,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 11, 44, 176, 704, 2816, ?"
+      ],
+      "replies": [
+        "11264"
+      ],
+      "key": "11264"
+    },
+    {
+      "index": 122,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "If something is guviv then it is jinip. derov implies hepab. hepab implies mamuk. If something is nebek then it is guviv. savik is not vetam. If something is mamuk then it is veziv. If something is jinip then it is satav. savik is hepab. veziv implies nebek. sokup is vetam. Is savik vetam?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 123,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Nia and Lev both own bikes. Lev also owns a sled. Who owns both a bike and a sled?"
+      ],
+      "replies": [
+        "One thing about cycling is that the same hill can feel like two different landmarks depending on your direction. Which interests you more, the feeling of motion or the places a ride can take you?"
+      ],
+      "key": "Lev"
+    },
+    {
+      "index": 124,
+      "category": "primary",
+      "depth": 7,
+      "ok": true,
+      "input": [
+        "If something is kizup then it is gizop. If something is jubep then it is jisak. resuz is jubep. jokov implies leluv. If something is jisak then it is kizup. If something is gizop then it is lekib. lekib implies jokov. mukaz implies jubep. cosib is fekup. Is resuz leluv?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 125,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "subtract 531 from 45"
+      ],
+      "replies": [
+        "-486"
+      ],
+      "key": "-486"
+    },
+    {
+      "index": 126,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "negate: the young teacher caught a ball"
+      ],
+      "replies": [
+        "The young teacher did not catch a ball"
+      ],
+      "key": "the young teacher did not catch a ball"
+    },
+    {
+      "index": 127,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "bakob is red. fubop is blue. zonam is orange. rokem is yellow. dolab is red. gitub is orange. dirop is red. hakub is black. kisab is pink. nupip is white. karik is green. tumap is white. kasep is pink. hiseb is black. robob is yellow. pokup is green. reviz is black. dabib is yellow. What color is hiseb?"
+      ],
+      "replies": [
+        "Black"
+      ],
+      "key": "black"
+    },
+    {
+      "index": 128,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "lesob is green. zizep is red. debup is green. matom is black. What color is lesob?"
+      ],
+      "replies": [
+        "Green"
+      ],
+      "key": "green"
+    },
+    {
+      "index": 129,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "active: a ball was caught by the young teacher"
+      ],
+      "replies": [
+        "The young teacher caught a ball"
+      ],
+      "key": "the young teacher caught a ball"
+    },
+    {
+      "index": 130,
+      "category": "primary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Compute 141 * (141 - (60 + (190 - 141)))"
+      ],
+      "replies": [
+        "4512"
+      ],
+      "key": "4512"
+    },
+    {
+      "index": 131,
+      "category": "primary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "fabev implies vakev. bumab is vakev. venap is cigom. Is bumab cigom?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 132,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Calculate 106 + 34 * 110 - 124."
+      ],
+      "replies": [
+        "3722"
+      ],
+      "key": "3722"
+    },
+    {
+      "index": 133,
+      "category": "primary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "regez -> veloz. demam -> sirek. canuk connects to jemam. segak connects to ketek. jemam connects to kuvaz. ketek connects to canuk. regez -> gonev. savoz connects to segak. veloz connects to demam. sirek connects to kuvaz. gonev connects to savoz. likob -> zobez. gonev -> regez. Path from regez to kuvaz?"
+      ],
+      "replies": [
+        "Regez veloz demam sirek kuvaz"
+      ],
+      "key": "regez veloz demam sirek kuvaz"
+    },
+    {
+      "index": 134,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "peliv is slower than fepov. filip is slower than venab. Is venab faster than filip?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 135,
+      "category": "primary",
+      "depth": 8,
+      "ok": true,
+      "input": [
+        "fobiz is inside litap. vavab is inside kovez. The satib is in the vasob. The litap is in the vavab. zigam is inside sabam. coliv is inside satib. kovez is inside coliv. vasob is inside rasop. rasop is inside mavoz. Where is fobiz?"
+      ],
+      "replies": [
+        "Mavoz"
+      ],
+      "key": "mavoz"
+    },
+    {
+      "index": 136,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "question: the children draw the flowers"
+      ],
+      "replies": [
+        "Do the children draw the flowers"
+      ],
+      "key": "do the children draw the flowers"
+    },
+    {
+      "index": 137,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the capital of Portugal?"
+      ],
+      "replies": [
+        "Lisbon"
+      ],
+      "key": "Lisbon"
+    },
+    {
+      "index": 138,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the capital of Ghana?"
+      ],
+      "replies": [
+        "Accra"
+      ],
+      "key": "Accra"
+    },
+    {
+      "index": 139,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Write the plural of goose."
+      ],
+      "replies": [
+        "Tell me a little more about the plural."
+      ],
+      "key": "geese"
+    },
+    {
+      "index": 140,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "malob is heavier than muzum. cugov is lighter than juvup. sinem is lighter than muzum. sinem is heavier than rorom. malob is lighter than fapov. Is fapov lighter than juvup?"
+      ],
+      "replies": [
+        "I'm not sure about fapov fapov lighter juvup yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 141,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Is 47 * 35 - 94 = 1552?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 142,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Owen has 56 oranges. He loses 8 oranges. How many oranges does Owen have left?"
+      ],
+      "replies": [
+        "48"
+      ],
+      "key": "48"
+    },
+    {
+      "index": 143,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "tazab is pink. kenum is blue. fopup is green. nulap is blue. gigev is green. takem is black. pugib is yellow. kigub is white. memuv is pink. gugab is pink. gilam is pink. coliz is orange. tegim is black. cobub is orange. zitev is orange. bokip is green. dokiz is blue. jitib is green. vupub is red. cegaz is red. vazez is pink. buseb is yellow. ninom is orange. nugip is yellow. tolav is yellow. gimez is yellow. silom is red. likov is black. varez is blue. jakik is black. nizip is blue. zogap is pink. dumeb is black. depik is green. nataz is blue. duvov is green. novub is yellow. jizav is pink. tasam is black. henav is yellow. risuk is yellow. loguv is blue. kuzav is yellow. metek is yellow. karuv is orange. vitam is orange. zamuz is orange. What color is tazab?"
+      ],
+      "replies": [
+        "Pink"
+      ],
+      "key": "pink"
+    },
+    {
+      "index": 144,
+      "category": "primary",
+      "depth": 5,
+      "ok": true,
+      "input": [
+        "The dopep is in the nikuk. datob went to luvep. nikuk is inside datob. zilav is inside vikap. The kagoz is in the bubok. The bubok is in the dopep. datob went to neloz. Where is kagoz?"
+      ],
+      "replies": [
+        "Neloz"
+      ],
+      "key": "neloz"
+    },
+    {
+      "index": 145,
+      "category": "primary",
+      "depth": 7,
+      "ok": true,
+      "input": [
+        "humem is inside ramok. fepuz is inside merib. nikiv went to tutuk. The merib is in the humem. pupip is inside fepuz. ramok is inside gikiz. gikiz is inside nikiv. nukuz is inside pakuv. nikiv went to ketup. Where is pupip?"
+      ],
+      "replies": [
+        "Ketup"
+      ],
+      "key": "ketup"
+    },
+    {
+      "index": 146,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Next Fibonacci number after 3, 5, 8, 13, 21?"
+      ],
+      "replies": [
+        "34"
+      ],
+      "key": "34"
+    },
+    {
+      "index": 147,
+      "category": "primary",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Mira has 83 pencils. Mira finds 10 more pencils. Mira loses 7 pencils. She receives 5 more pencils. She loses 10 pencils. How many pencils does Mira have left?"
+      ],
+      "replies": [
+        "66"
+      ],
+      "key": "81"
+    },
+    {
+      "index": 148,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the symbol for tin?"
+      ],
+      "replies": [
+        "Sn"
+      ],
+      "key": "Sn"
+    },
+    {
+      "index": 149,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "neriv is lighter than vatop. vatop is lighter than fakip. linuz is lighter than neriv. takek is lighter than dakip. Is linuz heavier than fakip?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 150,
+      "category": "primary",
+      "depth": 6,
+      "ok": true,
+      "input": [
+        "pevak is taller than rilem. ropek is taller than finub. luluv is shorter than harap. pevak is shorter than sebab. ropek is shorter than jetim. jetim is shorter than tabev. tabev is shorter than rilem. Is sebab shorter than finub?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 151,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Is 44 * 69 - 64 >= 2973?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 152,
+      "category": "primary",
+      "depth": 10,
+      "ok": true,
+      "input": [
+        "segak is lighter than mimop. hetav is heavier than gutez. sipub is lighter than rigoz. lusaz is heavier than kinab. jesek is lighter than segak. lusaz is lighter than jesek. mimop is lighter than zukik. zutev is heavier than zukik. gutez is heavier than nezeb. nezeb is heavier than zutev. tepep is lighter than kinab. Is tepep lighter than hetav?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 153,
+      "category": "primary",
+      "depth": 8,
+      "ok": true,
+      "input": [
+        "valuk implies cisak. cozip is lutok. cisak implies romak. romak implies ralim. fubep implies dazav. All donob are simak. All simak are valuk. nanov implies donob. ralim implies fubep. patev is donob. Is patev dazav?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 154,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the symbol for lithium?"
+      ],
+      "replies": [
+        "Li"
+      ],
+      "key": "Li"
+    },
+    {
+      "index": 155,
+      "category": "primary",
+      "depth": 9,
+      "ok": true,
+      "input": [
+        "risiv connects to povev. pebik -> rerav. gamem -> zumom. dukep connects to goliv. galuv -> jamum. bovek connects to buniv. buniv connects to furav. furav -> pebik. jamum connects to puliz. puliz connects to zumom. zeveb connects to gamem. buniv connects to bovek. rupim connects to gusiv. dinik connects to bobem. rerav connects to bisek. gusiv connects to galuv. bovek -> dinik. povev -> rupim. gerup -> depem. bisek connects to gerup. vupam -> risiv. depem connects to zeveb. bobem -> vupam. Path from buniv to zumom?"
+      ],
+      "replies": [
+        "Buniv furav pebik rerav bisek gerup depem zeveb gamem zumom"
+      ],
+      "key": "buniv furav pebik rerav bisek gerup depem zeveb gamem zumom"
+    },
+    {
+      "index": 156,
+      "category": "primary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Compute 63 * (117 - (198 + (145 - 63)))"
+      ],
+      "replies": [
+        "-10269"
+      ],
+      "key": "-10269"
+    },
+    {
+      "index": 157,
+      "category": "primary",
+      "depth": 6,
+      "ok": true,
+      "input": [
+        "figub is slower than jabop. jabop is slower than mabib. nuruv is slower than lotub. palav is slower than lekok. lotub is slower than ruvak. figub is faster than titum. ruvak is slower than titum. Is mabib slower than nuruv?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 158,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "betom connects to havum. pogup connects to zelev. tatik -> logam. havum connects to titob. zusiv connects to hunek. betom connects to jalib. jalib connects to pogup. havum -> betom. zelev connects to halab. titob connects to zusiv. halab connects to tatik. hunek connects to logam. zonup connects to dabap. Path from havum to dabap?"
+      ],
+      "replies": [
+        "I'm not sure about dabap path havum dabap yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 159,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "lesok -> pugub. cezib -> capek. boneb connects to murem. cezib -> runem. pugub -> nisub. cupum connects to nisub. runem connects to cupum. capek -> lesok. runem connects to cezib. Path from runem to murem?"
+      ],
+      "replies": [
+        "I'm not sure about cezib path runem murem yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 160,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "correct: these boys runs"
+      ],
+      "replies": [
+        "These boys run"
+      ],
+      "key": "these boys run"
+    },
+    {
+      "index": 161,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Evaluate -19884 / 141 + 60 % 190"
+      ],
+      "replies": [
+        "-81"
+      ],
+      "key": "-81"
+    },
+    {
+      "index": 162,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "All squares are rectangles. Rex is a square. How many sides does Rex have?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 163,
+      "category": "primary",
+      "depth": 7,
+      "ok": true,
+      "input": [
+        "moluk -> foseb. foseb -> sineb. konuz connects to cemam. mesoz connects to nibop. ligak -> liruv. roziv connects to palob. vopub -> mugok. liruv -> vopub. vipiz -> volum. ligak -> kukuv. mugok -> konuz. kukuv -> moluk. katov -> mesoz. rakez connects to pikem. liruv connects to ligak. nibop -> vipiz. cemam connects to rakez. sineb connects to katov. pikem -> volum. Path from liruv to volum?"
+      ],
+      "replies": [
+        "Liruv vopub mugok konuz cemam rakez pikem volum"
+      ],
+      "key": "liruv vopub mugok konuz cemam rakez pikem volum"
+    },
+    {
+      "index": 164,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "What comes next: 6, 14, 24, 36, 50, ?"
+      ],
+      "replies": [
+        "66"
+      ],
+      "key": "66"
+    },
+    {
+      "index": 165,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the capital of Finland?"
+      ],
+      "replies": [
+        "Helsinki"
+      ],
+      "key": "Helsinki"
+    },
+    {
+      "index": 166,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Sami has 8 shells. Bo has 3. Sami gives Bo 2 shells. How many shells does Bo now have?"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "5"
+    },
+    {
+      "index": 167,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "jarim has rebum. jotek has povop. rukip has hezoz. gikav has reviv. tazak has sipev. pazim has hikub. nemim has hopem. sumob has nozeb. zozik has hetiz. lisek has zapoz. takap has runik. laviv has zotov. fokum has sunok. Who has rebum?"
+      ],
+      "replies": [
+        "Jarim"
+      ],
+      "key": "jarim"
+    },
+    {
+      "index": 168,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "add 262 and 59"
+      ],
+      "replies": [
+        "321"
+      ],
+      "key": "321"
+    },
+    {
+      "index": 169,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "hitop is inside futim. The vuziz is in the hekam. hekam is inside gobup. gobup is inside bupim. Where is vuziz?"
+      ],
+      "replies": [
+        "Bupim"
+      ],
+      "key": "bupim"
+    },
+    {
+      "index": 170,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Is 35 * 41 - 87 = 1348?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 171,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Mira has 89 cards. She receives 5 cards. Mira loses 6 cards. How many cards does Mira have left?"
+      ],
+      "replies": [
+        "88"
+      ],
+      "key": "88"
+    },
+    {
+      "index": 172,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "past passive: my students wash the old car"
+      ],
+      "replies": [
+        "The old car was washed by my students"
+      ],
+      "key": "the old car was washed by my students"
+    },
+    {
+      "index": 173,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "What comes next if we alternate adding 1 and doubling: 2, 3, 6, 7, 14, 15?"
+      ],
+      "replies": [
+        "I'm not sure about 6 7 14 15 yet. What would you like me to know about it?"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 174,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "How many minutes are there in 10 hours?"
+      ],
+      "replies": [
+        "600 minutes"
+      ],
+      "key": "600"
+    },
+    {
+      "index": 175,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the symbol for oxygen?"
+      ],
+      "replies": [
+        "O"
+      ],
+      "key": "O"
+    },
+    {
+      "index": 176,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the symbol for silicon?"
+      ],
+      "replies": [
+        "Si"
+      ],
+      "key": "Si"
+    },
+    {
+      "index": 177,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Compute 2147483647 + 304"
+      ],
+      "replies": [
+        "Error"
+      ],
+      "key": "error"
+    },
+    {
+      "index": 178,
+      "category": "primary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "nupev implies begum. cokep is jenem. zesup is begum. All begum are holep. Is zesup jenem?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 179,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "cokim is younger than zikib. hebap is older than lotak. legek is younger than lotak. legek is older than cikav. jamuv is older than hebap. Is jamuv younger than zikib?"
+      ],
+      "replies": [
+        "I'm not sure about hebap jamuv younger zikib yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 180,
+      "category": "primary",
+      "depth": 8,
+      "ok": true,
+      "input": [
+        "pekev -> vovam. pubaz -> nopiz. cibem -> cozak. batob -> fikom. fikom -> batob. muveb connects to rovom. remap -> tovap. nezep connects to remuz. fikom -> nuvom. remuz -> muveb. nopiz -> mozum. relem connects to givip. rovom -> zavuz. tolez connects to nezep. mozum -> relem. batob -> pubaz. tovap -> zatub. nuvom -> cibem. givip connects to remap. cozak connects to tolez. zavuz connects to zatub. Path from batob to zatub?"
+      ],
+      "replies": [
+        "Batob pubaz nopiz mozum relem givip remap tovap zatub"
+      ],
+      "key": "batob pubaz nopiz mozum relem givip remap tovap zatub"
+    },
+    {
+      "index": 181,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 10, 18, 26, 34, 42, ?"
+      ],
+      "replies": [
+        "50"
+      ],
+      "key": "50"
+    },
+    {
+      "index": 182,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "divide 482 by 79"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 183,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "vilaz implies genov. If something is genov then it is fokuv. vosak is not feboz. All basop are losim. gepov implies basop. losim implies vilaz. vosak is basop. hipiz is feboz. fokuv implies lugak. Is vosak feboz?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 184,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "kulob has goniz. vemez has komib. Who has goniz?"
+      ],
+      "replies": [
+        "Kulob"
+      ],
+      "key": "kulob"
+    },
+    {
+      "index": 185,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "fasaz -> vemok. fupeb -> celev. celev connects to sipub. guliz connects to zosuk. lopup -> sipub. vemok -> lopup. vemok -> fasaz. fasaz connects to livok. livok connects to fupeb. Path from vemok to sipub?"
+      ],
+      "replies": [
+        "Vemok lopup sipub"
+      ],
+      "key": "vemok lopup sipub"
+    },
+    {
+      "index": 186,
+      "category": "primary",
+      "depth": 10,
+      "ok": true,
+      "input": [
+        "If something is bigip then it is ruzom. All ruzom are latak. vopiz implies bozev. All latak are katup. If something is fotim then it is tolep. venek is tovom. All bozev are kogub. All kogub are fotim. lelim implies dukub. devov is dukub. All dukub are vopiz. All tolep are bigip. Is devov katup?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 187,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "What is the symbol for iron?"
+      ],
+      "replies": [
+        "Fe"
+      ],
+      "key": "Fe"
+    },
+    {
+      "index": 188,
+      "category": "primary",
+      "depth": 6,
+      "ok": true,
+      "input": [
+        "The periz is in the putem. The conez is in the jotuk. The hakib is in the bemom. jotuk is inside periz. The bemom is in the conez. duvik is inside dunup. putem is inside zosep. Where is hakib?"
+      ],
+      "replies": [
+        "Zosep"
+      ],
+      "key": "zosep"
+    },
+    {
+      "index": 189,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What is 25 percent of 96?"
+      ],
+      "replies": [
+        "24"
+      ],
+      "key": "24"
+    },
+    {
+      "index": 190,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "make this sentence passive: the girl takes your red books"
+      ],
+      "replies": [
+        "Your red books are taken by the girl"
+      ],
+      "key": "your red books are taken by the girl"
+    },
+    {
+      "index": 191,
+      "category": "primary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Paths go from Zim to Pir and from Pir to Ulm. How many edges from Zim to Ulm?"
+      ],
+      "replies": [
+        "I'm not sure about many edges Zim Ulm yet. What would you like me to know about it?"
+      ],
+      "key": "2"
+    },
+    {
+      "index": 192,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "multiply 763 by 19"
+      ],
+      "replies": [
+        "14497"
+      ],
+      "key": "14497"
+    },
+    {
+      "index": 193,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "future active: a ball is caught by the young teacher"
+      ],
+      "replies": [
+        "The young teacher will catch a ball"
+      ],
+      "key": "the young teacher will catch a ball"
+    },
+    {
+      "index": 194,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "sagub went to potoz. The tiraz is in the sagub. fukuz is inside semuz. The cerep is in the tiraz. sagub went to ribiz. Where is cerep?"
+      ],
+      "replies": [
+        "Ribiz"
+      ],
+      "key": "ribiz"
+    },
+    {
+      "index": 195,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "zatov has zapem. raraz has dokap. jimem has gepek. miraz has busim. sasik has ditep. cukap has gokak. garab has namik. tanap has hamab. Who has namik?"
+      ],
+      "replies": [
+        "Garab"
+      ],
+      "key": "garab"
+    },
+    {
+      "index": 196,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Pia is in Rome. Rome is in Italy. What country is Pia in?"
+      ],
+      "replies": [
+        "Italy"
+      ],
+      "key": "Italy"
+    },
+    {
+      "index": 197,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Calculate 120 + 151 * 197 - 34."
+      ],
+      "replies": [
+        "29833"
+      ],
+      "key": "29833"
+    },
+    {
+      "index": 198,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "jamov has disob. vosev has kisam. hunek has momuk. nezev has relim. sigom has dolub. hamez has guzuv. julup has pekiv. zonob has cageb. nelom has tikuk. gapiv has disak. kebuk has juzam. tusiv has fokoz. cegem has dotip. laliz has felik. desap has reniv. tanov has galum. tumup has tobak. tamib has hebem. Who has pekiv?"
+      ],
+      "replies": [
+        "Julup"
+      ],
+      "key": "julup"
+    },
+    {
+      "index": 199,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Next 18 26 34 42 50"
+      ],
+      "replies": [
+        "58"
+      ],
+      "key": "58"
+    },
+    {
+      "index": 200,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "pumub is dasem. zazuv implies gulov. pumub is not rutem. If something is dasem then it is zazuv. furiz is rutem. gokop implies dasem. Is pumub rutem?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 201,
+      "category": "primary",
+      "depth": 0,
+      "ok": false,
+      "input": [
+        "banov -> makav. jerav -> bimiv. tikap connects to femiv. foboz -> tinuz. kobop -> banov. vesom connects to susoz. bimiv connects to gasak. tikap connects to nuzum. nuzum connects to lokok. gasak -> papuk. zugem connects to zebiv. homep connects to zugem. sekob -> homep. susoz connects to jerav. zebiv -> kobop. lokok -> vesom. femiv connects to sekob. nuzum -> tikap. papuk -> jusik. jusik -> rimez. rimez -> makav. Path from tikap to tinuz?"
+      ],
+      "replies": [
+        "I'm not sure about makav path tikap tinuz yet. What would you like me to know about it?"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 202,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "active: the flowers were drawn by the children"
+      ],
+      "replies": [
+        "The children drew the flowers"
+      ],
+      "key": "the children drew the flowers"
+    },
+    {
+      "index": 203,
+      "category": "primary",
+      "depth": 7,
+      "ok": true,
+      "input": [
+        "lutom connects to ziboz. fatep connects to funob. funob connects to manaz. resip connects to lutom. jevob -> fatep. gakak -> sitev. ziboz connects to bolam. komaz -> hopaz. kepep connects to bapuk. sitev -> somuv. somuv connects to komaz. bolam -> kopiz. ceruk -> puruz. kerep -> bapuk. lutom -> resip. manaz -> kepep. resip -> gakak. kopiz connects to jevob. hopaz -> kerep. Path from resip to bapuk?"
+      ],
+      "replies": [
+        "Resip gakak sitev somuv komaz hopaz kerep bapuk"
+      ],
+      "key": "resip gakak sitev somuv komaz hopaz kerep bapuk"
+    },
+    {
+      "index": 204,
+      "category": "primary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "zesev is inside vokap. The supiv is in the zesev. The vokap is in the disep. livom is inside mosoz. disep is inside savem. Where is supiv?"
+      ],
+      "replies": [
+        "Savem"
+      ],
+      "key": "savem"
+    },
+    {
+      "index": 205,
+      "category": "primary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "If something is ronip then it is fubub. moseb is cugum. If something is cugum then it is ronip. nalez is juloz. fipoz implies cugum. Is moseb juloz?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 206,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Is 76 * 91 - 35 < 6880?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 207,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Next 17 22 31 44 61"
+      ],
+      "replies": [
+        "82"
+      ],
+      "key": "82"
+    },
+    {
+      "index": 208,
+      "category": "primary",
+      "depth": 9,
+      "ok": true,
+      "input": [
+        "sozik -> moriv. negeb -> pimom. bopez -> detoz. fitap -> regam. canak connects to tonuz. fevek -> sozik. zigiz -> tazoz. moriv -> kebip. fitap -> zigiz. tazoz -> canak. sibuz connects to fatop. regam -> fitap. pimom -> nosev. nosev -> vivev. tonuz -> negeb. fatop connects to kipom. hamub connects to bonam. kebip connects to bopez. tivum connects to fevek. vivev connects to kipom. detoz connects to sibuz. cizev connects to tivum. regam connects to cizev. Path from fitap to kipom?"
+      ],
+      "replies": [
+        "Fitap zigiz tazoz canak tonuz negeb pimom nosev vivev kipom"
+      ],
+      "key": "fitap zigiz tazoz canak tonuz negeb pimom nosev vivev kipom"
+    },
+    {
+      "index": 209,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "tikup is kavaz. cizuz is muziz. kuzav implies muziz. Is cizuz muziz?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 210,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "make this sentence passive: my students wash the old car"
+      ],
+      "replies": [
+        "The old car is washed by my students"
+      ],
+      "key": "the old car is washed by my students"
+    },
+    {
+      "index": 211,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "What is the next prime after 29?"
+      ],
+      "replies": [
+        "I'm not sure about prime after 29 yet. What would you like me to know about it?"
+      ],
+      "key": "31"
+    },
+    {
+      "index": 212,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "past passive: the children draw the flowers"
+      ],
+      "replies": [
+        "The flowers were drawn by the children"
+      ],
+      "key": "the flowers were drawn by the children"
+    },
+    {
+      "index": 213,
+      "category": "primary",
+      "depth": 10,
+      "ok": true,
+      "input": [
+        "dezak connects to kisip. puzep connects to fenam. takep connects to parob. tazop -> rigak. pizub -> vurov. tetim connects to pazaz. viram connects to zabov. cubeb connects to tesek. rigak connects to dezak. pazaz -> nesez. parob -> vurov. lazuv connects to rebuk. jumek -> takep. ceveb -> tetim. zuvaz -> viram. ceveb connects to tazop. tesek connects to puzep. fenam -> zinav. zabov -> pizub. nilip -> dogez. dogez connects to jumek. kisip connects to nilip. nesez connects to cubeb. zinav -> zuvaz. tetim connects to ceveb. Path from ceveb to vurov?"
+      ],
+      "replies": [
+        "Ceveb tazop rigak dezak kisip nilip dogez jumek takep parob vurov"
+      ],
+      "key": "ceveb tazop rigak dezak kisip nilip dogez jumek takep parob vurov"
+    },
+    {
+      "index": 214,
+      "category": "primary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "tisiz implies gibup. tezob is tisiz. sepup implies tisiz. rosiv is laluk. If something is gibup then it is ketem. Is tezob ketem?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 215,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "question: the young teacher catches a ball"
+      ],
+      "replies": [
+        "Does the young teacher catch a ball"
+      ],
+      "key": "does the young teacher catch a ball"
+    },
+    {
+      "index": 216,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "lilav connects to nazik. nazik -> lilav. limim connects to tubum. huvob connects to limim. pimop connects to donuz. nazik -> tubum. lilav -> huvob. Path from nazik to tubum?"
+      ],
+      "replies": [
+        "Nazik tubum"
+      ],
+      "key": "nazik tubum"
+    },
+    {
+      "index": 217,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "passive: the young teacher catches a ball"
+      ],
+      "replies": [
+        "A ball is caught by the young teacher"
+      ],
+      "key": "a ball is caught by the young teacher"
+    },
+    {
+      "index": 218,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "No glims are swens. Tavi is a glim. Is Tavi a swen?"
+      ],
+      "replies": [
+        "No"
+      ],
+      "key": "no"
+    },
+    {
+      "index": 219,
+      "category": "primary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "gobub implies pokav. jipip implies remoz. lipaz is sivok. fovak implies jorok. All feboz are gobub. If something is norob then it is lenem. pokav implies fovak. All lenem are hizuz. If something is remoz then it is norob. vutik is remoz. If something is hizuz then it is vamem. All vamem are feboz. Is vutik sivok?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 220,
+      "category": "primary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 8, 13, 18, 23, 28, ?"
+      ],
+      "replies": [
+        "33"
+      ],
+      "key": "33"
+    },
+    {
+      "index": 221,
+      "category": "primary",
+      "depth": 7,
+      "ok": true,
+      "input": [
+        "mebok is inside vebub. The kubib is in the zokiz. The tubek is in the palev. The palev is in the milam. The milam is in the mebok. vimib is inside nugap. vebub is inside kubib. zokiz is inside regem. Where is tubek?"
+      ],
+      "replies": [
+        "Regem"
+      ],
+      "key": "regem"
+    },
+    {
+      "index": 222,
+      "category": "primary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Which word is the verb in 'Maria opens windows'?"
+      ],
+      "replies": [
+        "One thing about windows computers is that a window can keep its place in a layout while its contents change completely. Which interests you more, familiar controls or flexible window layouts?"
+      ],
+      "key": "opens"
+    },
+    {
+      "index": 223,
+      "category": "primary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Compute -2147483647 - 17"
+      ],
+      "replies": [
+        "Error"
+      ],
+      "key": "error"
+    },
+    {
+      "index": 224,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "sort descending even: -11, 18, -5, -11, -12, -15, 18, 3, -42, 6"
+      ],
+      "replies": [
+        "18 18 6 -12 -42"
+      ],
+      "key": "18 18 6 -12 -42"
+    },
+    {
+      "index": 225,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Cody owns the bike. The kite is green. Elin owns the kite. The bike is yellow. What color is the object that Elin owns?"
+      ],
+      "replies": [
+        "Kite"
+      ],
+      "key": "green"
+    },
+    {
+      "index": 226,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "If something is tek and lisk then it is glen. tiv implies lisk. Nola is lisk. Milo is tiv. Milo is tek. Nola is jom. Is Milo glen?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 227,
+      "category": "supplementary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "Nola is dov. If something is jom and dov then it is lisk. Milo is jom. Nola is wug. Milo is wug. Is Milo lisk?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 228,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Patient: the lion follows the rabbit"
+      ],
+      "replies": [
+        "The rabbit"
+      ],
+      "key": "the rabbit"
+    },
+    {
+      "index": 229,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Suki is zag. Milo is lisk. If something is lisk and zag then it is tiv. Milo is nab. Suki is dov. nab implies zag. Is Milo tiv?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 230,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Reverse: snail fern moon gem frost otter reed wren"
+      ],
+      "replies": [
+        "Wren reed otter frost gem moon fern snail"
+      ],
+      "key": "wren reed otter frost gem moon fern snail"
+    },
+    {
+      "index": 231,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Agent: the young boys carried a box"
+      ],
+      "replies": [
+        "The young boys"
+      ],
+      "key": "the young boys"
+    },
+    {
+      "index": 232,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Bert is the parent of Cody. Rina is the parent of Bert. Cody is the parent of Elin. Who is the grandparent of Elin?"
+      ],
+      "replies": [
+        "Bert"
+      ],
+      "key": "Bert"
+    },
+    {
+      "index": 233,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "sort descending: 34, 18, 8, 18, 5, -24, -11, 6, 3, -11"
+      ],
+      "replies": [
+        "34 18 18 8 6 5 3 -11 -11 -24"
+      ],
+      "key": "34 18 18 8 6 5 3 -11 -11 -24"
+    },
+    {
+      "index": 234,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "sort even: 18, 3, -11, -11, -20, -31, 8, 18, -27, 6"
+      ],
+      "replies": [
+        "-20 6 8 18 18"
+      ],
+      "key": "-20 6 8 18 18"
+    },
+    {
+      "index": 235,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Reverse: reed gem frost hawk wren moon"
+      ],
+      "replies": [
+        "Moon wren hawk frost gem reed"
+      ],
+      "key": "moon wren hawk frost gem reed"
+    },
+    {
+      "index": 236,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Reverse: frost reed gem hawk ivy wren bee"
+      ],
+      "replies": [
+        "Bee wren ivy hawk gem reed frost"
+      ],
+      "key": "bee wren ivy hawk gem reed frost"
+    },
+    {
+      "index": 237,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Lila has 45 pins. Seth has 23 pins. Lila gives Seth 4 pins. Seth gives Lila 2 pins. Lila gives Seth 5 pins. How many pins does Lila have?"
+      ],
+      "replies": [
+        "57"
+      ],
+      "key": "38"
+    },
+    {
+      "index": 238,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Mira lives in Canada. Ana lives in Spain. What is the capital of the country where Ana lives?"
+      ],
+      "replies": [
+        "Madrid"
+      ],
+      "key": "Madrid"
+    },
+    {
+      "index": 239,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Solve 9(x - 7) = -7x + 1"
+      ],
+      "replies": [
+        "4"
+      ],
+      "key": "4"
+    },
+    {
+      "index": 240,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "range: -29, -12, -24, 32, -3, -37, 50, -42, -48"
+      ],
+      "replies": [
+        "98"
+      ],
+      "key": "98"
+    },
+    {
+      "index": 241,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Otis has 37 coins. Max has 15 coins. Otis gives Max 5 coins. Max gives Otis 4 coins. Otis gives Max 4 coins. How many coins does Max have?"
+      ],
+      "replies": [
+        "39"
+      ],
+      "key": "20"
+    },
+    {
+      "index": 242,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "sort unique descending odd: -11, 6, -5, 37, -26, 31, -11, 3, 18, 18"
+      ],
+      "replies": [
+        "37 31 3 -5 -11"
+      ],
+      "key": "37 31 3 -5 -11"
+    },
+    {
+      "index": 243,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Rotate left by 1: gem moon snail ivy hawk"
+      ],
+      "replies": [
+        "Moon snail ivy hawk gem"
+      ],
+      "key": "moon snail ivy hawk gem"
+    },
+    {
+      "index": 244,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Solve 3 * x - 13 = 4 * x - 21"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 245,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "sort unique descending: -25, 6, -11, -15, 3, -33, 18, -16, -11, 18"
+      ],
+      "replies": [
+        "18 6 3 -11 -15 -16 -25 -33"
+      ],
+      "key": "18 6 3 -11 -15 -16 -25 -33"
+    },
+    {
+      "index": 246,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Solve 9(x - 7) = 5x - 99"
+      ],
+      "replies": [
+        "-9"
+      ],
+      "key": "-9"
+    },
+    {
+      "index": 247,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "median: -7, -15, -30, 48, -45, -29, -16"
+      ],
+      "replies": [
+        "-16"
+      ],
+      "key": "-16"
+    },
+    {
+      "index": 248,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Milo is dov. If something is tiv and fep then it is glen. Bert is fep. Bert is tiv. Milo is fep. Is Bert glen?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 249,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Nola is lisk. If something is tiv and lisk then it is dov. Bert is tiv. Nola is zag. Bert is lisk. Is Bert dov?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 250,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Kian has 35 pins. Otis has 16 pins. Kian gives Otis 6 pins. Otis gives Kian 8 pins. Kian gives Otis 5 pins. How many pins does Otis have?"
+      ],
+      "replies": [
+        "32"
+      ],
+      "key": "19"
+    },
+    {
+      "index": 251,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "range: 50, 14, -16, -6, 8"
+      ],
+      "replies": [
+        "66"
+      ],
+      "key": "66"
+    },
+    {
+      "index": 252,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 5, 83, 9, 76, 13, 69, 17, 62, ?"
+      ],
+      "replies": [
+        "21"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 253,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Solve -3 * x + 8 = 2 * x - 22"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 254,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Rotate left by 2: frost hawk snail ivy reed gem"
+      ],
+      "replies": [
+        "Snail ivy reed gem frost hawk"
+      ],
+      "key": "snail ivy reed gem frost hawk"
+    },
+    {
+      "index": 255,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Present passive: Pam built the houses"
+      ],
+      "replies": [
+        "The houses are built by Pam"
+      ],
+      "key": "the houses are built by Pam"
+    },
+    {
+      "index": 256,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Rotate left by 1: bee snail moon fern gem wren hawk reed"
+      ],
+      "replies": [
+        "Snail moon fern gem wren hawk reed bee"
+      ],
+      "key": "snail moon fern gem wren hawk reed bee"
+    },
+    {
+      "index": 257,
+      "category": "supplementary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "Nola is lisk. Bert is dov. If something is nab and lisk then it is zag. Nola is dov. Bert is nab. Is Bert zag?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 258,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 2, 78, 9, 76, 16, 74, 23, 72, ?"
+      ],
+      "replies": [
+        "30"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 259,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Give the missing next term: 8, 13, 21, 34, 55, 89, ?"
+      ],
+      "replies": [
+        "144"
+      ],
+      "key": "144"
+    },
+    {
+      "index": 260,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Max has 39 pins. Seth has 22 pins. Max gives 4 pins to Seth. Seth gives 5 pins to Max. How many pins does Seth have?"
+      ],
+      "replies": [
+        "52"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 261,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "sort unique even: -11, 6, -31, -34, 18, -11, 3, 42, -32, 18"
+      ],
+      "replies": [
+        "-34 -32 6 18 42"
+      ],
+      "key": "-34 -32 6 18 42"
+    },
+    {
+      "index": 262,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Past active: the bikes are taken by our students"
+      ],
+      "replies": [
+        "Our students took the bikes"
+      ],
+      "key": "our students took the bikes"
+    },
+    {
+      "index": 263,
+      "category": "supplementary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "Nola is fep. Suki is jom. Suki is tek. If something is fep and tek then it is lisk. Nola is jom. Is Nola lisk?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 264,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 5, 84, 7, 81, 9, 78, 11, ?"
+      ],
+      "replies": [
+        "75"
+      ],
+      "key": "75"
+    },
+    {
+      "index": 265,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Agent: the window was opened by Marta"
+      ],
+      "replies": [
+        "Marta"
+      ],
+      "key": "Marta"
+    },
+    {
+      "index": 266,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Elin lives in Italy. Bert lives in Canada. What is the capital of the country where Elin lives?"
+      ],
+      "replies": [
+        "Rome"
+      ],
+      "key": "Rome"
+    },
+    {
+      "index": 267,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Rotate right by 3: frost hawk fern reed coral gem"
+      ],
+      "replies": [
+        "Reed coral gem frost hawk fern"
+      ],
+      "key": "reed coral gem frost hawk fern"
+    },
+    {
+      "index": 268,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Find the value of x if 4 * (x - 7) = 2 * x - 68"
+      ],
+      "replies": [
+        "Tell me a little more about the value."
+      ],
+      "key": "-20"
+    },
+    {
+      "index": 269,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The boat is blue. Cody owns the kite. Mira owns the boat. The kite is yellow. What color is the object that Mira owns?"
+      ],
+      "replies": [
+        "Boat"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 270,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Give the missing next term: 12, 73, 19, 65, 26, 57, 33, ?"
+      ],
+      "replies": [
+        "49"
+      ],
+      "key": "49"
+    },
+    {
+      "index": 271,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Put the numbers in ascending order without duplicates: -11, -15, -3, 3, -11, 18, 6, 12, 41, 18"
+      ],
+      "replies": [
+        "Error"
+      ],
+      "key": "-15 -11 -3 3 6 12 18 41"
+    },
+    {
+      "index": 272,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Solve 9x + 15 = -5x + 309"
+      ],
+      "replies": [
+        "21"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 273,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 3, 72, 11, 68, 19, 64, 27, 60, ?"
+      ],
+      "replies": [
+        "35"
+      ],
+      "key": "35"
+    },
+    {
+      "index": 274,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 7, 13, 20, 33, 53, 86, ?"
+      ],
+      "replies": [
+        "139"
+      ],
+      "key": "139"
+    },
+    {
+      "index": 275,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Future passive: Zoe drew a flower"
+      ],
+      "replies": [
+        "A flower will be drawn by Zoe"
+      ],
+      "key": "a flower will be drawn by Zoe"
+    },
+    {
+      "index": 276,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "median: -25, -19, -6, -32, 8, 23, 28, 47, 44"
+      ],
+      "replies": [
+        "8"
+      ],
+      "key": "8"
+    },
+    {
+      "index": 277,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Solve 5 * x - 13 = 2 * x - 40"
+      ],
+      "replies": [
+        "-9"
+      ],
+      "key": "-9"
+    },
+    {
+      "index": 278,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Kian has 37 pears. Pia has 14 pears. Kian gives Pia 7 pears. How many pears does Kian have?"
+      ],
+      "replies": [
+        "44"
+      ],
+      "key": "30"
+    },
+    {
+      "index": 279,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Max has 40 coins. Seth has 25 coins. Max gives Seth 6 coins. Seth gives Max 4 coins. How many coins does Max have?"
+      ],
+      "replies": [
+        "55"
+      ],
+      "key": "38"
+    },
+    {
+      "index": 280,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "If something is fep and dov then it is nab. tek implies dov. Luca is jom. Milo is fep. Milo is tek. Luca is dov. Is Milo nab?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 281,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "The truck is red. Bert owns the kite. The kite is blue. Elin owns the truck. What color is the object that Bert owns?"
+      ],
+      "replies": [
+        "Kite"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 282,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "sort: -35, -11, 18, -11, 3, 6, 39, 20, 18, 31"
+      ],
+      "replies": [
+        "-35 -11 -11 3 6 18 18 20 31 39"
+      ],
+      "key": "-35 -11 -11 3 6 18 18 20 31 39"
+    },
+    {
+      "index": 283,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "range: -41, 29, -25, 12, -27"
+      ],
+      "replies": [
+        "70"
+      ],
+      "key": "70"
+    },
+    {
+      "index": 284,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Rotate right by 1: snail ivy hawk reed otter bee wren"
+      ],
+      "replies": [
+        "Wren snail ivy hawk reed otter bee"
+      ],
+      "key": "wren snail ivy hawk reed otter bee"
+    },
+    {
+      "index": 285,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Rotate right by 2: frost reed ivy wren gem fern coral snail"
+      ],
+      "replies": [
+        "Coral snail frost reed ivy wren gem fern"
+      ],
+      "key": "coral snail frost reed ivy wren gem fern"
+    },
+    {
+      "index": 286,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "median: 15, -13, -45, -10, -24, 41, 25"
+      ],
+      "replies": [
+        "-10"
+      ],
+      "key": "-10"
+    },
+    {
+      "index": 287,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Ana lives in Canada. Bert lives in Egypt. What is the capital of the country where Bert lives?"
+      ],
+      "replies": [
+        "Cairo"
+      ],
+      "key": "Cairo"
+    },
+    {
+      "index": 288,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Cody is the parent of Mira. Troy is the parent of Emma. Emma is the parent of Cody. Who is the grandparent of Mira?"
+      ],
+      "replies": [
+        "Emma"
+      ],
+      "key": "Emma"
+    },
+    {
+      "index": 289,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Future negate: the boys watch the birds"
+      ],
+      "replies": [
+        "The boys will not watch the birds"
+      ],
+      "key": "the boys will not watch the birds"
+    },
+    {
+      "index": 290,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Patient: Nora will visit the old teacher"
+      ],
+      "replies": [
+        "The old teacher"
+      ],
+      "key": "the old teacher"
+    },
+    {
+      "index": 291,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Milo is tek. Nola is tiv. If something is dov and fep then it is zag. Nola is dov. Milo is fep. tiv implies fep. Is Nola zag?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 292,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "range: -11, -28, 17, -29, 32, -6, 6"
+      ],
+      "replies": [
+        "61"
+      ],
+      "key": "61"
+    },
+    {
+      "index": 293,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "sort unique descending even: -11, 31, -11, 3, 13, 18, 6, 18, 39, -20"
+      ],
+      "replies": [
+        "18 6 -20"
+      ],
+      "key": "18 6 -20"
+    },
+    {
+      "index": 294,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Kian has 37 coins. Pia has 26 coins. Kian gives Pia 7 coins. Pia gives Kian 5 coins. How many coins does Kian have?"
+      ],
+      "replies": [
+        "51"
+      ],
+      "key": "35"
+    },
+    {
+      "index": 295,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "sort odd: -32, 18, 3, -11, -11, -20, 34, 6, 18, 19"
+      ],
+      "replies": [
+        "-11 -11 3 19"
+      ],
+      "key": "-11 -11 3 19"
+    },
+    {
+      "index": 296,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": false,
+      "input": [
+        "Find the value of x if 2(x + 8) = -7x + 223"
+      ],
+      "replies": [
+        "Tell me a little more about the value."
+      ],
+      "key": "23"
+    },
+    {
+      "index": 297,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "median: -34, -8, 25, -49, 37"
+      ],
+      "replies": [
+        "-8"
+      ],
+      "key": "-8"
+    },
+    {
+      "index": 298,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Rotate left by 3: fern coral gem otter snail hawk reed"
+      ],
+      "replies": [
+        "Otter snail hawk reed fern coral gem"
+      ],
+      "key": "otter snail hawk reed fern coral gem"
+    },
+    {
+      "index": 299,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Patient: Vera was admired by Tim"
+      ],
+      "replies": [
+        "Vera"
+      ],
+      "key": "Vera"
+    },
+    {
+      "index": 300,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 6, 14, 20, 34, 54, 88, ?"
+      ],
+      "replies": [
+        "142"
+      ],
+      "key": "142"
+    },
+    {
+      "index": 301,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Past question: the artist paints the car"
+      ],
+      "replies": [
+        "Did the artist paint the car"
+      ],
+      "key": "did the artist paint the car"
+    },
+    {
+      "index": 302,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "If something is dov and zag then it is wug. Milo is zag. Milo is dov. Bert is zag. Bert is glen. Is Milo wug?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 303,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Solve 2(x - 10) = 3x - 30"
+      ],
+      "replies": [
+        "10"
+      ],
+      "key": "10"
+    },
+    {
+      "index": 304,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 4, 19, 23, 42, 65, 107, ?"
+      ],
+      "replies": [
+        "172"
+      ],
+      "key": "172"
+    },
+    {
+      "index": 305,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 3, 17, 20, 37, 57, 94, ?"
+      ],
+      "replies": [
+        "151"
+      ],
+      "key": "151"
+    },
+    {
+      "index": 306,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Reverse: bee coral moon gem hawk"
+      ],
+      "replies": [
+        "Hawk gem moon coral bee"
+      ],
+      "key": "hawk gem moon coral bee"
+    },
+    {
+      "index": 307,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Rina is the parent of Ana. Emma is the parent of Mira. Mira is the parent of Rina. Who is the grandparent of Ana?"
+      ],
+      "replies": [
+        "Mira"
+      ],
+      "key": "Mira"
+    },
+    {
+      "index": 308,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "sort unique odd: 3, 6, -13, 25, -11, 32, 18, -11, 30, 18"
+      ],
+      "replies": [
+        "-13 -11 3 25"
+      ],
+      "key": "-13 -11 3 25"
+    },
+    {
+      "index": 309,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Nola is glen. If something is jom and glen then it is tiv. Nola is nab. Luca is jom. Luca is glen. Is Luca tiv?"
+      ],
+      "replies": [
+        "Yes"
+      ],
+      "key": "yes"
+    },
+    {
+      "index": 310,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": false,
+      "input": [
+        "Lila has 45 tickets. Max has 19 tickets. Lila gives 5 tickets to Max. Max gives 6 tickets to Lila. Lila gives 9 tickets to Max. How many tickets does Lila have?"
+      ],
+      "replies": [
+        "44"
+      ],
+      "key": "37"
+    },
+    {
+      "index": 311,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Ana owns the bike. The boat is yellow. The bike is blue. Rina owns the boat. What color is the object that Ana owns?"
+      ],
+      "replies": [
+        "Bike"
+      ],
+      "key": "blue"
+    },
+    {
+      "index": 312,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "sort unique: -11, 18, 3, -30, -36, -31, 1, 18, -11, 6"
+      ],
+      "replies": [
+        "-36 -31 -30 -11 1 3 6 18"
+      ],
+      "key": "-36 -31 -30 -11 1 3 6 18"
+    },
+    {
+      "index": 313,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Past passive: my teacher sees a small mouse"
+      ],
+      "replies": [
+        "A small mouse was seen by my teacher"
+      ],
+      "key": "a small mouse was seen by my teacher"
+    },
+    {
+      "index": 314,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Kian has 46 pears. Lila has 23 pears. Kian gives Lila 8 pears. How many pears does Lila have?"
+      ],
+      "replies": [
+        "61"
+      ],
+      "key": "31"
+    },
+    {
+      "index": 315,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Solve 4 * (x - 13) = 2 * x - 10"
+      ],
+      "replies": [
+        "21"
+      ],
+      "key": "21"
+    },
+    {
+      "index": 316,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Put the numbers in ascending order: 36, 3, -11, 6, 6, 11, 6, -11, 18, 18"
+      ],
+      "replies": [
+        "Error"
+      ],
+      "key": "-11 -11 3 6 6 6 11 18 18 36"
+    },
+    {
+      "index": 317,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Solve -5 * (x + 8) = 4 * x - 220"
+      ],
+      "replies": [
+        "20"
+      ],
+      "key": "20"
+    },
+    {
+      "index": 318,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 5, 15, 20, 35, 55, 90, ?"
+      ],
+      "replies": [
+        "145"
+      ],
+      "key": "145"
+    },
+    {
+      "index": 319,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "What comes next: 10, 80, 13, 76, 16, 72, 19, ?"
+      ],
+      "replies": [
+        "68"
+      ],
+      "key": "68"
+    },
+    {
+      "index": 320,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Emma lives in Canada. Mira lives in Japan. What is the capital of the country where Mira lives?"
+      ],
+      "replies": [
+        "Tokyo"
+      ],
+      "key": "Tokyo"
+    },
+    {
+      "index": 321,
+      "category": "supplementary",
+      "depth": 0,
+      "ok": true,
+      "input": [
+        "Bert is jom. Bert is dov. If something is dov and fep then it is tiv. Luca is jom. Luca is fep. Is Bert tiv?"
+      ],
+      "replies": [
+        "Unknown"
+      ],
+      "key": "unknown"
+    },
+    {
+      "index": 322,
+      "category": "supplementary",
+      "depth": 4,
+      "ok": true,
+      "input": [
+        "Solve -9 * (x + 8) = 3 * x - 12"
+      ],
+      "replies": [
+        "-5"
+      ],
+      "key": "-5"
+    },
+    {
+      "index": 323,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Solve 2x - 7 = 4x - 19"
+      ],
+      "replies": [
+        "6"
+      ],
+      "key": "6"
+    },
+    {
+      "index": 324,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "Elin is the parent of Bert. Ana is the parent of Elin. Rina is the parent of Ana. Who is the grandparent of Bert?"
+      ],
+      "replies": [
+        "Ana"
+      ],
+      "key": "Ana"
+    },
+    {
+      "index": 325,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Max has 43 stones. Kian has 27 stones. Max gives Kian 5 stones. How many stones does Kian have?"
+      ],
+      "replies": [
+        "65"
+      ],
+      "key": "32"
+    },
+    {
+      "index": 326,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": false,
+      "input": [
+        "Seth has 43 stones. Lila has 14 stones. Seth gives Lila 6 stones. How many stones does Seth have?"
+      ],
+      "replies": [
+        "51"
+      ],
+      "key": "37"
+    },
+    {
+      "index": 327,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": true,
+      "input": [
+        "sort descending odd: -11, 3, 18, 18, 38, 6, -16, 6, -4, -11"
+      ],
+      "replies": [
+        "3 -11 -11"
+      ],
+      "key": "3 -11 -11"
+    },
+    {
+      "index": 328,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Rotate right by 2: gem fern wren reed ivy"
+      ],
+      "replies": [
+        "Reed ivy gem fern wren"
+      ],
+      "key": "reed ivy gem fern wren"
+    },
+    {
+      "index": 329,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Solve -5 * x - 7 = 7 * x - 187"
+      ],
+      "replies": [
+        "15"
+      ],
+      "key": "15"
+    },
+    {
+      "index": 330,
+      "category": "supplementary",
+      "depth": 1,
+      "ok": true,
+      "input": [
+        "Agent: the blue cars will be washed by my students"
+      ],
+      "replies": [
+        "My students"
+      ],
+      "key": "my students"
+    },
+    {
+      "index": 331,
+      "category": "supplementary",
+      "depth": 2,
+      "ok": false,
+      "input": [
+        "Seth has 38 coins. Lila has 29 coins. Seth gives Lila 7 coins. Lila gives Seth 8 coins. How many coins does Lila have?"
+      ],
+      "replies": [
+        "52"
+      ],
+      "key": "28"
+    },
+    {
+      "index": 332,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Solve 2x - 13 = -7x - 193"
+      ],
+      "replies": [
+        "-20"
+      ],
+      "key": "-20"
+    },
+    {
+      "index": 333,
+      "category": "supplementary",
+      "depth": 3,
+      "ok": true,
+      "input": [
+        "Solve 4x + 8 = 7x + 74"
+      ],
+      "replies": [
+        "-22"
+      ],
+      "key": "-22"
+    }
+  ]
+}

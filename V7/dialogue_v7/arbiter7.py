@@ -1,0 +1,37 @@
+"""Generate the shared V7 validity, evidence and precedence circuit."""
+from importlib import import_module
+
+MODULES=('scope7','rational7','finance7','affine7','timeline7','chart7')
+
+def extend(E):
+    c=E['c']
+    A,O,N=c.all,c.any,c.inv
+    ranked={i:[] for i in range(1,5)}
+    proofs={}
+    journal=[]
+    def offer(gate,amount,level=2,cents=False,proof=None):
+        assert level in ranked and len(amount.bits)==32
+        valid=A(gate,N(amount.bad))
+        ranked[level].append((valid,amount.bits,bool(cents),proof,label))
+    E['offer']=offer
+    for label in MODULES:
+        import_module(label).extend(E)
+    pre=E['strong6']
+    any6=E['any6']
+    # One priority chain across both monetary and ordinary values. Score
+    # bands 4 and 3 outrank old solvers. Band 2 precedes weaker fallbacks.
+    # Band 1 abstains whenever an earlier solver is active.
+    take=1
+    selected=[]
+    for band in (4,3,2,1):
+        if band==2:take=A(take,N(pre))
+        if band==1:take=A(take,N(any6))
+        for gate,value,scaled,proof,label in ranked[band]:
+            enabled=A(gate, N(pre) if band<=2 else 1,N(any6) if band==1 else 1)
+            chosen=A(take,gate)
+            take=A(take,N(gate))
+            selected.append((chosen,value,scaled))
+            if proof is not None:proofs[chosen,id(value)]=proof
+            journal.append((enabled,value,scaled,label,band))
+    return selected,proofs,journal
+
